@@ -1,0 +1,578 @@
+{
+ "pack": "stories",
+ "category": "ancient-history",
+ "questions": [
+  {
+   "difficulty": 1,
+   "question": "According to legend, who was the first king of Rome?",
+   "correct": "Romulus",
+   "incorrect": [
+    "Remus",
+    "Numa",
+    "Tarquin"
+   ],
+   "explanation": "Legend says he founded the city in 753 BC after killing his twin brother Remus."
+  },
+  {
+   "difficulty": 1,
+   "question": "On what date was Julius Caesar assassinated in 44 BC, the 'Ides of March'?",
+   "correct": "March 15",
+   "incorrect": [
+    "March 1",
+    "March 21",
+    "March 31"
+   ],
+   "explanation": "In the Roman calendar the Ides fell mid-month: the 15th in March, May, July and October."
+  },
+  {
+   "difficulty": 1,
+   "question": "In which country was the ancient Library of Alexandria?",
+   "correct": "Egypt",
+   "incorrect": [
+    "Greece",
+    "Turkey",
+    "Italy"
+   ],
+   "explanation": "The Ptolemies built it in the 3rd century BC and tried to collect a copy of every book."
+  },
+  {
+   "difficulty": 2,
+   "question": "Where is the Rosetta Stone on display today?",
+   "correct": "The British Museum",
+   "incorrect": [
+    "The Louvre",
+    "The Egyptian Museum in Cairo",
+    "The Vatican Museums"
+   ],
+   "explanation": "French soldiers found it in 1799, but Britain took it after defeating the French in Egypt."
+  },
+  {
+   "difficulty": 2,
+   "question": "Besides Pompeii, which other Roman town was buried by Vesuvius in AD 79?",
+   "correct": "Herculaneum",
+   "incorrect": [
+    "Ostia",
+    "Paestum",
+    "Capua"
+   ],
+   "explanation": "Herculaneum was buried under deep, hot volcanic flows that preserved even wooden furniture and scrolls."
+  },
+  {
+   "difficulty": 2,
+   "question": "How did athletes usually compete at the ancient Olympic Games?",
+   "correct": "Naked",
+   "incorrect": [
+    "In bronze armor",
+    "In linen robes",
+    "In leather tunics"
+   ],
+   "explanation": "The word 'gymnasium' comes from the Greek gymnos, meaning naked."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which famous knot did Alexander the Great supposedly cut with his sword?",
+   "correct": "The Gordian Knot",
+   "incorrect": [
+    "The Trojan Knot",
+    "The Delphic Knot",
+    "The Spartan Knot"
+   ],
+   "explanation": "A prophecy said whoever untied it would rule Asia, so he simply sliced through it."
+  },
+  {
+   "difficulty": 2,
+   "question": "The Roman bundle of rods called the fasces later gave its name to which 20th-century movement?",
+   "correct": "Fascism",
+   "incorrect": [
+    "Communism",
+    "Anarchism",
+    "Futurism"
+   ],
+   "explanation": "Mussolini adopted the fasces, a Roman symbol of authority, for his party in 1919."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which legendary queen founded Carthage, according to Virgil's Aeneid?",
+   "correct": "Dido",
+   "incorrect": [
+    "Zenobia",
+    "Semiramis",
+    "Nefertari"
+   ],
+   "explanation": "In the Aeneid she falls for Aeneas and takes her own life when he sails away."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Persian king did Alexander the Great defeat at Gaugamela in 331 BC?",
+   "correct": "Darius III",
+   "incorrect": [
+    "Xerxes I",
+    "Cyrus the Great",
+    "Cambyses II"
+   ],
+   "explanation": "Darius fled the battle and was later killed by his own nobles."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Greek city-state was unusual for being ruled by two kings at once?",
+   "correct": "Sparta",
+   "incorrect": [
+    "Athens",
+    "Corinth",
+    "Thebes"
+   ],
+   "explanation": "Sparta had two royal families, the Agiads and the Eurypontids, ruling side by side."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Lydian king was so rich that 'rich as ___' became a saying?",
+   "correct": "Croesus",
+   "incorrect": [
+    "Midas",
+    "Darius",
+    "Solomon"
+   ],
+   "explanation": "Croesus ruled Lydia in what is now Turkey until Cyrus the Great conquered it around 546 BC."
+  },
+  {
+   "difficulty": 3,
+   "question": "Which Roman writer died trying to rescue people from the eruption of Vesuvius?",
+   "correct": "Pliny the Elder",
+   "incorrect": [
+    "Pliny the Younger",
+    "Seneca",
+    "Tacitus"
+   ],
+   "explanation": "He commanded the fleet at Misenum; his nephew, Pliny the Younger, described the eruption in letters."
+  },
+  {
+   "difficulty": 3,
+   "question": "Which ancient people are credited with minting the first coins, around 600 BC?",
+   "correct": "The Lydians",
+   "incorrect": [
+    "The Egyptians",
+    "The Phoenicians",
+    "The Sumerians"
+   ],
+   "explanation": "Their coins were made of electrum, a natural mix of gold and silver."
+  },
+  {
+   "difficulty": 3,
+   "question": "Which Athenian lawmaker's code was so harsh that his name now means 'severe'?",
+   "correct": "Draco",
+   "incorrect": [
+    "Solon",
+    "Cleisthenes",
+    "Lycurgus"
+   ],
+   "explanation": "Plutarch says almost every crime under Draco's laws carried the death penalty."
+  },
+  {
+   "difficulty": 3,
+   "question": "In AD 9, three Roman legions were wiped out in an ambush in which forest?",
+   "correct": "The Teutoburg Forest",
+   "incorrect": [
+    "The Black Forest",
+    "The Ardennes",
+    "The Forest of Dean"
+   ],
+   "explanation": "Augustus reportedly cried out, 'Varus, give me back my legions!'"
+  },
+  {
+   "difficulty": 3,
+   "question": "Which animals supposedly saved Rome by raising the alarm during a Gallic night attack in 390 BC?",
+   "correct": "Geese",
+   "incorrect": [
+    "Dogs",
+    "Horses",
+    "Crows"
+   ],
+   "explanation": "Legend says the sacred geese of Juno honked while the guard dogs slept."
+  },
+  {
+   "difficulty": 3,
+   "question": "What did Rome's Vestal Virgins guard?",
+   "correct": "The sacred fire of Vesta",
+   "incorrect": [
+    "The emperor's treasury",
+    "The city's grain stores",
+    "The Sibylline Books"
+   ],
+   "explanation": "If the flame went out, Romans feared disaster; the Vestals served for 30 years."
+  },
+  {
+   "difficulty": 3,
+   "question": "Archimedes was killed during the Roman siege of which city in 212 BC?",
+   "correct": "Syracuse",
+   "incorrect": [
+    "Carthage",
+    "Corinth",
+    "Alexandria"
+   ],
+   "explanation": "A legend says his last words to the soldier were 'Do not disturb my circles.'"
+  },
+  {
+   "difficulty": 3,
+   "question": "The Antikythera mechanism, found in a Greek shipwreck, is thought to be what?",
+   "correct": "A gear-driven astronomical calculator",
+   "incorrect": [
+    "A ship's compass",
+    "A water clock",
+    "A music box"
+   ],
+   "explanation": "Its bronze gears predicted eclipses and planet positions; nothing like it is known for another 1,000 years."
+  },
+  {
+   "difficulty": 3,
+   "question": "A later legend says the Romans did what to Carthage's fields after destroying the city in 146 BC?",
+   "correct": "Sowed them with salt",
+   "incorrect": [
+    "Flooded them",
+    "Planted olive trees",
+    "Covered them with sand"
+   ],
+   "explanation": "No ancient source mentions it; the salt story appears to have been invented in modern times."
+  },
+  {
+   "difficulty": 3,
+   "question": "The Olmec of ancient Mexico are best known for carving what?",
+   "correct": "Giant stone heads",
+   "incorrect": [
+    "Rock-cut temples",
+    "Stone moai statues",
+    "Obelisks"
+   ],
+   "explanation": "Seventeen colossal heads have been found; some weigh over 20 tons."
+  },
+  {
+   "difficulty": 3,
+   "question": "Which number did the Maya use, which many ancient cultures lacked?",
+   "correct": "Zero",
+   "incorrect": [
+    "Pi",
+    "Negative numbers",
+    "Fractions"
+   ],
+   "explanation": "Maya scribes drew zero as a shell; they used it in their long-count calendar."
+  },
+  {
+   "difficulty": 3,
+   "question": "The Rosetta Stone repeats one decree in Egyptian hieroglyphs, Demotic script and which other language?",
+   "correct": "Ancient Greek",
+   "incorrect": [
+    "Latin",
+    "Aramaic",
+    "Hebrew"
+   ],
+   "explanation": "Scholars could read the Greek, which gave them a key to the hieroglyphs."
+  },
+  {
+   "difficulty": 3,
+   "question": "Ancient historians say a giant earthquake toppled which wonder of the world about 54 years after it was built?",
+   "correct": "The Colossus of Rhodes",
+   "incorrect": [
+    "The Lighthouse of Alexandria",
+    "The Temple of Artemis",
+    "The Statue of Zeus"
+   ],
+   "explanation": "It lay in ruins for about 800 years and was still a tourist sight."
+  },
+  {
+   "difficulty": 3,
+   "question": "The word 'mausoleum' comes from the tomb of which ruler?",
+   "correct": "Mausolus",
+   "incorrect": [
+    "Ramesses II",
+    "Darius I",
+    "Philip II"
+   ],
+   "explanation": "His tomb at Halicarnassus, in today's Turkey, was one of the Seven Wonders."
+  },
+  {
+   "difficulty": 3,
+   "question": "Who sacked Rome in about 390 BC?",
+   "correct": "The Gauls led by Brennus",
+   "incorrect": [
+    "The Carthaginians led by Hamilcar",
+    "The Etruscans led by Porsena",
+    "The Samnites led by Pontius"
+   ],
+   "explanation": "Brennus is said to have thrown his sword on the scales, saying 'Vae victis': woe to the conquered."
+  },
+  {
+   "difficulty": 3,
+   "question": "What was Roman soldiers' pay supposedly linked to, giving us the word 'salary'?",
+   "correct": "Salt",
+   "incorrect": [
+    "Silver",
+    "Wine",
+    "Wheat"
+   ],
+   "explanation": "The word comes from the Latin sal; whether soldiers were really paid in salt is debated."
+  },
+  {
+   "difficulty": 4,
+   "question": "Which ancient city, carved into rose-red rock in Jordan, was built by the Nabataeans?",
+   "correct": "Petra",
+   "incorrect": [
+    "Palmyra",
+    "Jerash",
+    "Baalbek"
+   ],
+   "explanation": "The Nabataeans grew rich controlling incense trade routes; Petra was 'rediscovered' by Europeans in 1812."
+  },
+  {
+   "difficulty": 4,
+   "question": "Which battle between Egypt and the Hittites around 1274 BC led to one of the first known peace treaties?",
+   "correct": "The Battle of Kadesh",
+   "incorrect": [
+    "The Battle of Megiddo",
+    "The Battle of Qarqar",
+    "The Battle of Carchemish"
+   ],
+   "explanation": "Ramesses II claimed victory; a copy of the later treaty hangs at the United Nations."
+  },
+  {
+   "difficulty": 4,
+   "question": "Whose library at Nineveh preserved the Epic of Gilgamesh on clay tablets?",
+   "correct": "Ashurbanipal",
+   "incorrect": [
+    "Nebuchadnezzar II",
+    "Hammurabi",
+    "Sargon of Akkad"
+   ],
+   "explanation": "The Assyrian king collected over 30,000 tablets; fire baked them hard when the city fell."
+  },
+  {
+   "difficulty": 4,
+   "question": "Which queen of Palmyra rebelled against Rome and seized Egypt around AD 270?",
+   "correct": "Zenobia",
+   "incorrect": [
+    "Boudica",
+    "Dido",
+    "Artemisia"
+   ],
+   "explanation": "Emperor Aurelian defeated her in 272 and paraded her in Rome."
+  },
+  {
+   "difficulty": 4,
+   "question": "Who was the first emperor of India's Maurya Empire?",
+   "correct": "Chandragupta Maurya",
+   "incorrect": [
+    "Ashoka",
+    "Bindusara",
+    "Harsha"
+   ],
+   "explanation": "He built the empire around 320 BC; his grandson Ashoka spread Buddhism."
+  },
+  {
+   "difficulty": 4,
+   "question": "What did Romans call the Mediterranean Sea?",
+   "correct": "Mare Nostrum",
+   "incorrect": [
+    "Mare Magnum",
+    "Mare Imperium",
+    "Mare Romanum"
+   ],
+   "explanation": "It means 'our sea'; Rome controlled every shore of it."
+  },
+  {
+   "difficulty": 4,
+   "question": "What was the agoge in ancient Sparta?",
+   "correct": "Harsh military training for boys",
+   "incorrect": [
+    "The city's marketplace",
+    "A council of elders",
+    "A religious festival"
+   ],
+   "explanation": "Boys left home at seven and were kept hungry, so they'd learn to steal food without getting caught."
+  },
+  {
+   "difficulty": 4,
+   "question": "In 356 BC, a man named Herostratus burned which wonder of the world just to become famous?",
+   "correct": "The Temple of Artemis at Ephesus",
+   "incorrect": [
+    "The Lighthouse of Alexandria",
+    "The Mausoleum at Halicarnassus",
+    "The Statue of Zeus at Olympia"
+   ],
+   "explanation": "Ephesus banned saying his name, which only made it more famous."
+  },
+  {
+   "difficulty": 4,
+   "question": "Who emerged as emperor from Rome's 'Year of the Four Emperors', AD 69?",
+   "correct": "Vespasian",
+   "incorrect": [
+    "Galba",
+    "Otho",
+    "Vitellius"
+   ],
+   "explanation": "Galba, Otho and Vitellius each held power briefly; Vespasian founded the Flavian dynasty."
+  },
+  {
+   "difficulty": 4,
+   "question": "Which emperor was nicknamed 'the Apostate' for trying to bring back the old Roman gods?",
+   "correct": "Julian",
+   "incorrect": [
+    "Diocletian",
+    "Valerian",
+    "Theodosius I"
+   ],
+   "explanation": "He ruled only from 361 to 363, dying on campaign in Persia."
+  },
+  {
+   "difficulty": 4,
+   "question": "Which Visigoth king sacked Rome in AD 410?",
+   "correct": "Alaric",
+   "incorrect": [
+    "Theodoric",
+    "Odoacer",
+    "Genseric"
+   ],
+   "explanation": "It was the first time in about 800 years that Rome fell to a foreign enemy."
+  },
+  {
+   "difficulty": 4,
+   "question": "Which woman mathematician and philosopher of Alexandria was killed by a mob in AD 415?",
+   "correct": "Hypatia",
+   "incorrect": [
+    "Sappho",
+    "Aspasia",
+    "Theano"
+   ],
+   "explanation": "She taught astronomy and philosophy and was caught up in a political feud in the city."
+  },
+  {
+   "difficulty": 4,
+   "question": "Alexander the Great named the city of Bucephala after whom?",
+   "correct": "His horse",
+   "incorrect": [
+    "His mother",
+    "His tutor",
+    "His best general"
+   ],
+   "explanation": "Bucephalus was his warhorse; the city stood near the Jhelum River, where the horse died."
+  },
+  {
+   "difficulty": 4,
+   "question": "About how many terracotta soldiers are thought to guard China's first emperor?",
+   "correct": "About 8,000",
+   "incorrect": [
+    "About 800",
+    "About 80,000",
+    "About 800,000"
+   ],
+   "explanation": "Each face appears different; they were originally brightly painted."
+  },
+  {
+   "difficulty": 4,
+   "question": "The ancient Hittites of Anatolia were early masters of working which metal?",
+   "correct": "Iron",
+   "incorrect": [
+    "Bronze",
+    "Gold",
+    "Tin"
+   ],
+   "explanation": "Iron objects were rare and precious before the Iron Age spread after about 1200 BC."
+  },
+  {
+   "difficulty": 4,
+   "question": "Which Persian city, a ceremonial capital, did Alexander burn in 330 BC?",
+   "correct": "Persepolis",
+   "incorrect": [
+    "Babylon",
+    "Susa",
+    "Ecbatana"
+   ],
+   "explanation": "Some say it was revenge for Persia burning Athens 150 years earlier; Alexander reportedly regretted it."
+  },
+  {
+   "difficulty": 4,
+   "question": "What were the Great Pyramid's original smooth outer casing stones made of?",
+   "correct": "Polished white limestone",
+   "incorrect": [
+    "Red granite",
+    "Sheets of gold",
+    "Painted mud brick"
+   ],
+   "explanation": "They made the pyramid gleam; most were later stripped to build Cairo."
+  },
+  {
+   "difficulty": 5,
+   "question": "Who is the earliest known author in history known by name, a priestess of the Sumerian city of Ur?",
+   "correct": "Enheduanna",
+   "incorrect": [
+    "Sappho",
+    "Puabi",
+    "Semiramis"
+   ],
+   "explanation": "The daughter of Sargon of Akkad, she wrote hymns to the goddess Inanna around 2300 BC."
+  },
+  {
+   "difficulty": 5,
+   "question": "Which boy emperor was deposed in AD 476, traditionally marking the fall of the Western Roman Empire?",
+   "correct": "Romulus Augustulus",
+   "incorrect": [
+    "Valentinian III",
+    "Honorius",
+    "Majorian"
+   ],
+   "explanation": "The Germanic general Odoacer sent the imperial regalia to Constantinople instead of naming a new emperor."
+  },
+  {
+   "difficulty": 5,
+   "question": "Which Germanic chief, raised as a Roman hostage, led the ambush in the Teutoburg Forest?",
+   "correct": "Arminius",
+   "incorrect": [
+    "Alaric",
+    "Vercingetorix",
+    "Caratacus"
+   ],
+   "explanation": "He had served as an officer in the Roman army, so Varus trusted him."
+  },
+  {
+   "difficulty": 5,
+   "question": "What were the Linear B tablets of Mycenaean Greece mostly about?",
+   "correct": "Palace record-keeping",
+   "incorrect": [
+    "Epic poetry",
+    "Laws and punishments",
+    "Prayers to the gods"
+   ],
+   "explanation": "Deciphered in 1952 by Michael Ventris, they're mostly lists of goods, livestock and workers, in an early form of Greek."
+  },
+  {
+   "difficulty": 5,
+   "question": "Which Roman frontier town on the Euphrates, buried after a siege around AD 256, holds the oldest known Christian house church?",
+   "correct": "Dura-Europos",
+   "incorrect": [
+    "Palmyra",
+    "Hatra",
+    "Ctesiphon"
+   ],
+   "explanation": "Buried after a Persian siege around AD 256, it preserved a synagogue, a Christian house church and Roman armor."
+  },
+  {
+   "difficulty": 5,
+   "question": "The Library of Alexandria's chief librarian Callimachus created the Pinakes, often called the first what?",
+   "correct": "Library catalog",
+   "incorrect": [
+    "Encyclopedia",
+    "Dictionary",
+    "Atlas"
+   ],
+   "explanation": "It listed authors and works by subject and filled 120 scrolls."
+  },
+  {
+   "difficulty": 5,
+   "question": "Which Greek general reportedly said 'Another such victory and we are undone', giving us a word for a costly win?",
+   "correct": "Pyrrhus",
+   "incorrect": [
+    "Themistocles",
+    "Epaminondas",
+    "Alcibiades"
+   ],
+   "explanation": "Pyrrhus of Epirus beat Rome at Heraclea and Asculum but lost so many men he couldn't win the war."
+  }
+ ]
+}

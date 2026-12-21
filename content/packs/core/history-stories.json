@@ -1,0 +1,1480 @@
+{
+ "pack": "stories",
+ "category": "history",
+ "questions": [
+  {
+   "difficulty": 2,
+   "question": "Legend says Cleopatra kept her skin soft by bathing in milk from which animal?",
+   "correct": "Donkey",
+   "incorrect": [
+    "Goat",
+    "Camel",
+    "Cow"
+   ],
+   "explanation": "Donkey-milk baths are part of Cleopatra's legend. The Roman writer Pliny says Nero's wife Poppaea kept a herd of donkeys for hers."
+  },
+  {
+   "difficulty": 3,
+   "question": "Ancient writers say Cleopatra tested poisons on whom, to find a painless way to die?",
+   "correct": "Condemned prisoners",
+   "incorrect": [
+    "Her own servants",
+    "Captured Roman soldiers",
+    "Temple priests"
+   ],
+   "explanation": "Plutarch says she tried poisons on prisoners sentenced to death and found the asp's bite the gentlest."
+  },
+  {
+   "difficulty": 3,
+   "question": "During the fighting in Alexandria in 48 BC, whose fire is said to have burned part of the city's great library?",
+   "correct": "Julius Caesar",
+   "incorrect": [
+    "Mark Antony",
+    "Alexander the Great",
+    "Octavian"
+   ],
+   "explanation": "Caesar set fire to ships in the harbor; ancient writers say the flames spread to warehouses and part of the library. It declined over centuries after."
+  },
+  {
+   "difficulty": 1,
+   "question": "According to the famous story, how did Cleopatra die?",
+   "correct": "The bite of an asp",
+   "incorrect": [
+    "Poisoned wine",
+    "Falling on a sword",
+    "Drowning in the Nile"
+   ],
+   "explanation": "The traditional account is a venomous snake, an asp (probably an Egyptian cobra). Mark Antony was the one who fell on his sword."
+  },
+  {
+   "difficulty": 2,
+   "question": "In the popular story, Cleopatra was smuggled in to meet Julius Caesar hidden inside what?",
+   "correct": "A rolled-up carpet",
+   "incorrect": [
+    "A wine barrel",
+    "A hollow statue",
+    "A laundry basket"
+   ],
+   "explanation": "Plutarch actually says a bedding sack, carried in by her servant Apollodorus; retellings turned it into a carpet."
+  },
+  {
+   "difficulty": 3,
+   "question": "Cleopatra belonged to a ruling family descended from which people?",
+   "correct": "Macedonian Greeks",
+   "incorrect": [
+    "Native Egyptians",
+    "Romans",
+    "Persians"
+   ],
+   "explanation": "The Ptolemies descended from Ptolemy, one of Alexander the Great's Macedonian generals."
+  },
+  {
+   "difficulty": 4,
+   "question": "Plutarch says Cleopatra was the first of her dynasty to bother learning which language?",
+   "correct": "Egyptian",
+   "incorrect": [
+    "Latin",
+    "Greek",
+    "Hebrew"
+   ],
+   "explanation": "Her family had ruled Egypt for nearly 300 years speaking Greek. Cleopatra reportedly spoke about nine languages."
+  },
+  {
+   "difficulty": 3,
+   "question": "Cleopatra lived closer in time to the Moon landing than to what?",
+   "correct": "The building of the Great Pyramid",
+   "incorrect": [
+    "The fall of Troy",
+    "The first Olympic Games",
+    "The founding of Rome"
+   ],
+   "explanation": "The Great Pyramid went up around 2560 BC, about 2,500 years before Cleopatra; the Moon landing came about 2,000 years after her."
+  },
+  {
+   "difficulty": 2,
+   "question": "As a young man, Julius Caesar was kidnapped and held for ransom by whom?",
+   "correct": "Pirates",
+   "incorrect": [
+    "Gauls",
+    "Egyptians",
+    "Parthians"
+   ],
+   "explanation": "Pirates seized him around 75 BC. He joked he'd come back and crucify them, and after he was ransomed, he did."
+  },
+  {
+   "difficulty": 4,
+   "question": "When pirates set Julius Caesar's ransom at 20 talents, what did he do?",
+   "correct": "Told them to ask for 50",
+   "incorrect": [
+    "Offered them 10",
+    "Challenged them to a duel",
+    "Escaped the same night"
+   ],
+   "explanation": "Plutarch says Caesar laughed that they didn't know who they had captured and insisted on 50."
+  },
+  {
+   "difficulty": 1,
+   "question": "Roman emperor Caligula reportedly planned to make which animal a consul?",
+   "correct": "His horse",
+   "incorrect": [
+    "His dog",
+    "A lion",
+    "An eagle"
+   ],
+   "explanation": "Suetonius says Caligula's horse Incitatus had a marble stall, an ivory manger and was going to be made consul."
+  },
+  {
+   "difficulty": 3,
+   "question": "Emperor Vespasian put a tax on what, giving rise to the saying 'money doesn't stink'?",
+   "correct": "Urine",
+   "incorrect": [
+    "Salt",
+    "Beards",
+    "Olive oil"
+   ],
+   "explanation": "Urine from public toilets was collected and sold to launderers and tanners. When his son objected, Vespasian held up a coin and said it didn't smell."
+  },
+  {
+   "difficulty": 1,
+   "question": "Rome's emperor Nero is famous for supposedly doing what while the city burned in AD 64?",
+   "correct": "Playing music",
+   "incorrect": [
+    "Taking a bath",
+    "Feasting",
+    "Sleeping"
+   ],
+   "explanation": "The rumor was that he sang about the fall of Troy. Fiddles didn't exist yet, and Tacitus says he was 35 miles away at Antium."
+  },
+  {
+   "difficulty": 2,
+   "question": "The Colosseum was sometimes flooded so it could host what?",
+   "correct": "Mock naval battles",
+   "incorrect": [
+    "Swimming races",
+    "Fishing contests",
+    "Hippo fights"
+   ],
+   "explanation": "Early in its life the arena could be flooded for staged sea battles called naumachiae."
+  },
+  {
+   "difficulty": 3,
+   "question": "Without soap, how did Romans get clean at the baths?",
+   "correct": "Rubbing on oil and scraping it off",
+   "incorrect": [
+    "Rolling in sand",
+    "Scrubbing with salt",
+    "Washing with milk"
+   ],
+   "explanation": "They oiled their skin and scraped off the dirt with a curved metal tool called a strigil."
+  },
+  {
+   "difficulty": 3,
+   "question": "The Roman 'vomitorium' was actually what?",
+   "correct": "A passage for crowds to exit",
+   "incorrect": [
+    "A room for overeaters",
+    "A doctor's office",
+    "A kitchen drain"
+   ],
+   "explanation": "Vomitoria were wide exits that let a stadium 'spew out' its crowd. The room-for-vomiting idea is a myth."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Roman emperor liked to fight in the arena as a gladiator?",
+   "correct": "Commodus",
+   "incorrect": [
+    "Hadrian",
+    "Augustus",
+    "Trajan"
+   ],
+   "explanation": "Commodus fought hundreds of rigged bouts and charged Rome a fortune for each appearance."
+  },
+  {
+   "difficulty": 1,
+   "question": "What did Hannibal famously bring across the Alps to invade Italy?",
+   "correct": "War elephants",
+   "incorrect": [
+    "Camels",
+    "Siege towers",
+    "Chariots"
+   ],
+   "explanation": "He set out in 218 BC with about 37 elephants; very few survived the crossing and the winter that followed."
+  },
+  {
+   "difficulty": 4,
+   "question": "According to the Roman historian Livy, how did Hannibal's army break up boulders blocking their way in the Alps?",
+   "correct": "Heated them and poured on vinegar",
+   "incorrect": [
+    "Rammed them with elephants",
+    "Hurled them off with catapults",
+    "Split them with a diverted stream"
+   ],
+   "explanation": "Livy says they built fires on the rocks, then doused them with sour wine to crack them."
+  },
+  {
+   "difficulty": 3,
+   "question": "Legend says the playwright Aeschylus was killed when an eagle dropped what on his head?",
+   "correct": "A tortoise",
+   "incorrect": [
+    "A rock",
+    "A fish",
+    "A snake"
+   ],
+   "explanation": "The story goes that the eagle mistook his bald head for a stone to crack the tortoise's shell on."
+  },
+  {
+   "difficulty": 4,
+   "question": "The philosopher Diogenes famously lived in what?",
+   "correct": "A large clay jar",
+   "incorrect": [
+    "A cave",
+    "A hollow tree",
+    "A tomb"
+   ],
+   "explanation": "He slept in a big ceramic storage jar (a pithos) in Athens, often mistranslated as a barrel or tub."
+  },
+  {
+   "difficulty": 3,
+   "question": "When Alexander the Great offered Diogenes anything he wanted, what did Diogenes ask for?",
+   "correct": "For him to stand out of his sunlight",
+   "incorrect": [
+    "A bowl of soup",
+    "His freedom",
+    "A new jar to live in"
+   ],
+   "explanation": "Alexander supposedly said that if he weren't Alexander, he'd want to be Diogenes."
+  },
+  {
+   "difficulty": 1,
+   "question": "According to the story, where was Archimedes when he shouted 'Eureka!'?",
+   "correct": "In his bath",
+   "incorrect": [
+    "On a ship",
+    "In a temple",
+    "At the market"
+   ],
+   "explanation": "He realized that the water he displaced could measure the volume of a king's crown, and ran home without dressing."
+  },
+  {
+   "difficulty": 1,
+   "question": "What did athletes wear in the ancient Olympic Games?",
+   "correct": "Nothing",
+   "incorrect": [
+    "Linen tunics",
+    "Leather armor",
+    "Togas"
+   ],
+   "explanation": "Greek athletes competed naked; the word gymnasium comes from the Greek for 'naked'."
+  },
+  {
+   "difficulty": 3,
+   "question": "Spartan boys were encouraged to do what, but punished if they got caught?",
+   "correct": "Steal food",
+   "incorrect": [
+    "Skip training",
+    "Talk back",
+    "Leave the city"
+   ],
+   "explanation": "They were kept hungry so they'd learn stealth. Getting caught meant a beating for clumsiness."
+  },
+  {
+   "difficulty": 2,
+   "question": "The word 'draconian' comes from an Athenian lawmaker whose laws punished even minor crimes how?",
+   "correct": "With death",
+   "incorrect": [
+    "With exile",
+    "With slavery",
+    "With branding"
+   ],
+   "explanation": "Draco's laws (about 621 BC) were said to have been written in blood rather than ink."
+  },
+  {
+   "difficulty": 1,
+   "question": "The philosopher Socrates was executed by being made to drink what?",
+   "correct": "Hemlock",
+   "incorrect": [
+    "Wine with lead",
+    "Snake venom",
+    "Seawater"
+   ],
+   "explanation": "Athens sentenced him to death in 399 BC; he drank a cup of poison hemlock."
+  },
+  {
+   "difficulty": 3,
+   "question": "Pythagoras reportedly banned his followers from eating which food?",
+   "correct": "Beans",
+   "incorrect": [
+    "Pork",
+    "Bread",
+    "Fish"
+   ],
+   "explanation": "Why is still debated. One legend says he let himself be caught by enemies rather than cross a bean field."
+  },
+  {
+   "difficulty": 2,
+   "question": "Byzantine 'Greek fire' terrified enemies because it did what?",
+   "correct": "Kept burning on water",
+   "incorrect": [
+    "Turned the sky green",
+    "Exploded like gunpowder",
+    "Gave off poison gas"
+   ],
+   "explanation": "Sprayed from ships through tubes, it couldn't be put out with water. Its recipe is still unknown."
+  },
+  {
+   "difficulty": 2,
+   "question": "How did Egyptian embalmers usually remove a mummy's brain?",
+   "correct": "Through the nose",
+   "incorrect": [
+    "Through the ears",
+    "Through the mouth",
+    "By opening the skull"
+   ],
+   "explanation": "They broke through the nasal bone with a hook. They thought the brain was useless."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which organ did Egyptian embalmers leave inside the mummy, believing it held the person's mind?",
+   "correct": "The heart",
+   "incorrect": [
+    "The brain",
+    "The liver",
+    "The lungs"
+   ],
+   "explanation": "The heart was weighed against a feather in the afterlife, so it stayed in the body."
+  },
+  {
+   "difficulty": 2,
+   "question": "Workers who built Egypt's pyramids were largely paid in what?",
+   "correct": "Bread and beer",
+   "incorrect": [
+    "Gold rings",
+    "Salt",
+    "Cattle"
+   ],
+   "explanation": "Records show rations of bread and beer. The builders were paid laborers, not slaves."
+  },
+  {
+   "difficulty": 1,
+   "question": "Ancient Egyptians mummified millions of which animal, sacred to the goddess Bastet?",
+   "correct": "Cats",
+   "incorrect": [
+    "Dogs",
+    "Crocodiles",
+    "Snakes"
+   ],
+   "explanation": "So many cat mummies were found in the 1800s that tons were shipped to Britain and ground up as fertilizer."
+  },
+  {
+   "difficulty": 2,
+   "question": "What did the female pharaoh Hatshepsut often wear in official portraits?",
+   "correct": "A false beard",
+   "incorrect": [
+    "A lion's mane",
+    "A crown of feathers",
+    "A golden mask"
+   ],
+   "explanation": "Pharaohs were shown with a ceremonial false beard, and Hatshepsut kept the tradition."
+  },
+  {
+   "difficulty": 3,
+   "question": "In the 1970s, the mummy of Ramesses II was given what before flying to Paris for repairs?",
+   "correct": "A passport",
+   "incorrect": [
+    "A military salute",
+    "A first-class seat",
+    "A royal title"
+   ],
+   "explanation": "Egypt issued the 3,000-year-old pharaoh a passport listing his occupation as 'King (deceased)'."
+  },
+  {
+   "difficulty": 3,
+   "question": "Ancient Egyptians tested for pregnancy by having a woman urinate on what?",
+   "correct": "Wheat and barley seeds",
+   "incorrect": [
+    "A papyrus scroll",
+    "A clay tablet",
+    "A live frog"
+   ],
+   "explanation": "If the seeds sprouted, she was pregnant. Modern tests found it often worked, thanks to pregnancy hormones."
+  },
+  {
+   "difficulty": 5,
+   "question": "A legend about Egypt's Pharaoh Pepi II says he kept servants smeared with honey nearby. Why?",
+   "correct": "To draw flies away from him",
+   "incorrect": [
+    "To please the gods",
+    "To soothe their skin",
+    "To feed his pet bees"
+   ],
+   "explanation": "The story comes from later writers and may not be true, but it has stuck to Pepi II for centuries."
+  },
+  {
+   "difficulty": 2,
+   "question": "China's first emperor, Qin Shi Huang, may have died from pills meant to make him immortal. What did they contain?",
+   "correct": "Mercury",
+   "incorrect": [
+    "Gold dust",
+    "Jade",
+    "Arsenic"
+   ],
+   "explanation": "He was obsessed with living forever. His tomb is said to contain rivers of mercury too."
+  },
+  {
+   "difficulty": 2,
+   "question": "Who discovered China's Terracotta Army in 1974?",
+   "correct": "Farmers digging a well",
+   "incorrect": [
+    "A team of archaeologists",
+    "Soldiers building a road",
+    "A boy chasing a goat"
+   ],
+   "explanation": "Farmers near Xi'an hit pottery fragments while digging; it turned out to be thousands of clay soldiers."
+  },
+  {
+   "difficulty": 3,
+   "question": "Builders of parts of the Great Wall of China mixed which food into their mortar?",
+   "correct": "Sticky rice",
+   "incorrect": [
+    "Egg whites",
+    "Honey",
+    "Millet porridge"
+   ],
+   "explanation": "Sticky-rice lime mortar from the Ming era is so strong that some of it is still standing."
+  },
+  {
+   "difficulty": 3,
+   "question": "Two Mongol invasions of Japan in the 1200s were wrecked by typhoons, which the Japanese called what?",
+   "correct": "Kamikaze",
+   "incorrect": [
+    "Tsunami",
+    "Shogun",
+    "Bushido"
+   ],
+   "explanation": "Kamikaze means 'divine wind'. The name was reused for suicide pilots in World War II."
+  },
+  {
+   "difficulty": 2,
+   "question": "What made Genghis Khan's tomb so famous?",
+   "correct": "Nobody has ever found it",
+   "incorrect": [
+    "It's made of solid gold",
+    "It's under a lake in Beijing",
+    "It's guarded by real wolves"
+   ],
+   "explanation": "Legend says everyone who saw the funeral was killed to keep the site secret. It still hasn't been located."
+  },
+  {
+   "difficulty": 4,
+   "question": "Marco Polo told the story of his travels while he was where?",
+   "correct": "In a prison in Genoa",
+   "incorrect": [
+    "On his deathbed",
+    "At the Pope's court",
+    "On a ship home"
+   ],
+   "explanation": "He dictated it to a fellow prisoner, a writer named Rustichello, after being captured in a war with Genoa."
+  },
+  {
+   "difficulty": 2,
+   "question": "What did the Aztecs use as money?",
+   "correct": "Cacao beans",
+   "incorrect": [
+    "Seashells",
+    "Jade beads",
+    "Salt cakes"
+   ],
+   "explanation": "Cacao was so valuable that people made counterfeit beans by filling empty shells with mud."
+  },
+  {
+   "difficulty": 2,
+   "question": "The Inca kept records without writing. What did they use?",
+   "correct": "Knotted strings",
+   "incorrect": [
+    "Painted pebbles",
+    "Carved sticks",
+    "Clay tokens"
+   ],
+   "explanation": "Called quipu, they were cords whose knots stored numbers, and possibly stories."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which item, popular in pictures of Vikings, did they almost certainly NOT wear in battle?",
+   "correct": "Horned helmets",
+   "incorrect": [
+    "Chain mail",
+    "Round shields",
+    "Swords"
+   ],
+   "explanation": "Horns came from 1800s costume designers, especially for Wagner's operas."
+  },
+  {
+   "difficulty": 3,
+   "question": "About when did the Viking Leif Erikson reach North America?",
+   "correct": "Around AD 1000",
+   "incorrect": [
+    "Around AD 800",
+    "Around AD 1200",
+    "Around AD 1400"
+   ],
+   "explanation": "He reached a land he called Vinland, almost 500 years before Columbus."
+  },
+  {
+   "difficulty": 3,
+   "question": "In medieval Europe, which of these were sometimes put on trial in court?",
+   "correct": "Animals",
+   "incorrect": [
+    "Ghosts",
+    "Rivers",
+    "Dead kings"
+   ],
+   "explanation": "Pigs, rats and even insects were tried, given lawyers, and sometimes executed."
+  },
+  {
+   "difficulty": 1,
+   "question": "The Black Death was spread mostly by fleas living on which animals?",
+   "correct": "Rats",
+   "incorrect": [
+    "Pigeons",
+    "Cats",
+    "Horses"
+   ],
+   "explanation": "Fleas on black rats carried the plague bacteria, which killed millions in the 1340s."
+  },
+  {
+   "difficulty": 2,
+   "question": "Roughly how much of Europe's population did the Black Death kill?",
+   "correct": "A third to a half",
+   "incorrect": [
+    "About a tenth",
+    "Nearly all",
+    "About one in a hundred"
+   ],
+   "explanation": "Somewhere between 30 and 50 percent of Europeans died between 1347 and 1351."
+  },
+  {
+   "difficulty": 2,
+   "question": "What did plague doctors put in the beaks of their bird-like masks?",
+   "correct": "Sweet-smelling herbs",
+   "incorrect": [
+    "Ice",
+    "Holy water",
+    "Gunpowder"
+   ],
+   "explanation": "They believed disease spread through bad air, so herbs in the beak were meant to filter it."
+  },
+  {
+   "difficulty": 2,
+   "question": "In 1518, dozens of people in Strasbourg couldn't stop doing what, for days on end?",
+   "correct": "Dancing",
+   "incorrect": [
+    "Laughing",
+    "Sneezing",
+    "Singing"
+   ],
+   "explanation": "The 'dancing plague' saw people dance until they collapsed. The cause is still a mystery."
+  },
+  {
+   "difficulty": 3,
+   "question": "Joan of Arc was about how old when she was burned at the stake?",
+   "correct": "19",
+   "incorrect": [
+    "25",
+    "31",
+    "15"
+   ],
+   "explanation": "She was executed in Rouen in 1431, only about two years after leading the French at Orléans."
+  },
+  {
+   "difficulty": 4,
+   "question": "Which part of Galileo's body is on display in a museum in Florence?",
+   "correct": "His middle finger",
+   "incorrect": [
+    "His skull",
+    "His heart",
+    "His right eye"
+   ],
+   "explanation": "Admirers removed fingers when his body was moved in 1737. The middle finger points skyward in a glass case."
+  },
+  {
+   "difficulty": 1,
+   "question": "How many times did King Henry VIII marry?",
+   "correct": "6",
+   "incorrect": [
+    "4",
+    "8",
+    "3"
+   ],
+   "explanation": "Divorced, beheaded, died; divorced, beheaded, survived."
+  },
+  {
+   "difficulty": 3,
+   "question": "Which of Henry VIII's wives outlived him?",
+   "correct": "Catherine Parr",
+   "incorrect": [
+    "Jane Seymour",
+    "Catherine Howard",
+    "Catherine of Aragon"
+   ],
+   "explanation": "Catherine Parr, his sixth wife, outlived him. (Anne of Cleves did too, but they'd divorced.)"
+  },
+  {
+   "difficulty": 3,
+   "question": "Anne Boleyn was executed with what instead of the usual axe?",
+   "correct": "A sword",
+   "incorrect": [
+    "A guillotine",
+    "Poison",
+    "A firing squad"
+   ],
+   "explanation": "Henry brought in an expert swordsman from Calais, which was seen as a quicker death."
+  },
+  {
+   "difficulty": 3,
+   "question": "Queen Elizabeth I's famous white face makeup contained which toxic metal?",
+   "correct": "Lead",
+   "incorrect": [
+    "Copper",
+    "Tin",
+    "Silver"
+   ],
+   "explanation": "'Venetian ceruse' was white lead mixed with vinegar. It damaged the skin it was covering up."
+  },
+  {
+   "difficulty": 3,
+   "question": "What was found hiding under Mary, Queen of Scots' skirts after her execution?",
+   "correct": "Her pet dog",
+   "incorrect": [
+    "A dagger",
+    "A secret letter",
+    "A rosary"
+   ],
+   "explanation": "Her little terrier had crept in with her and refused to leave her body."
+  },
+  {
+   "difficulty": 2,
+   "question": "Who tried to blow up England's Parliament in the 1605 Gunpowder Plot?",
+   "correct": "Guy Fawkes",
+   "incorrect": [
+    "Oliver Cromwell",
+    "Walter Raleigh",
+    "Thomas Cromwell"
+   ],
+   "explanation": "Fawkes was caught guarding 36 barrels of gunpowder; Britain still lights bonfires on 5 November."
+  },
+  {
+   "difficulty": 1,
+   "question": "The Great Fire of London in 1666 started where?",
+   "correct": "In a bakery",
+   "incorrect": [
+    "In a church",
+    "In a theater",
+    "At the docks"
+   ],
+   "explanation": "It began in Thomas Farriner's bakery on Pudding Lane and burned for four days."
+  },
+  {
+   "difficulty": 3,
+   "question": "During the Great Fire of London, diarist Samuel Pepys buried what in his garden to save it?",
+   "correct": "A wheel of Parmesan cheese",
+   "incorrect": [
+    "His telescope",
+    "His wig collection",
+    "A pet parrot"
+   ],
+   "explanation": "His diary says he dug a pit for his Parmesan and some wine."
+  },
+  {
+   "difficulty": 4,
+   "question": "To study how eyes work, Isaac Newton pushed what behind his own eyeball?",
+   "correct": "A blunt needle",
+   "incorrect": [
+    "A spoon",
+    "A feather",
+    "A glass bead"
+   ],
+   "explanation": "He pressed a bodkin between his eye and the bone and wrote down the colored circles he saw."
+  },
+  {
+   "difficulty": 3,
+   "question": "Legend says that if which birds ever leave the Tower of London, the kingdom will fall?",
+   "correct": "Ravens",
+   "incorrect": [
+    "Pigeons",
+    "Swans",
+    "Crows"
+   ],
+   "explanation": "At least six ravens are kept there, and their wings are trimmed so they stay."
+  },
+  {
+   "difficulty": 2,
+   "question": "Lady Godiva supposedly rode naked through which English city to protest taxes?",
+   "correct": "Coventry",
+   "incorrect": [
+    "York",
+    "Bristol",
+    "Oxford"
+   ],
+   "explanation": "The legend says her husband promised to cut taxes if she did it. 'Peeping Tom' was the man who looked."
+  },
+  {
+   "difficulty": 3,
+   "question": "In his will, what did Shakespeare famously leave to his wife Anne?",
+   "correct": "His second-best bed",
+   "incorrect": [
+    "His best horse",
+    "His theater shares",
+    "His pen"
+   ],
+   "explanation": "Historians still argue about whether it was an insult or a sentimental gift."
+  },
+  {
+   "difficulty": 2,
+   "question": "Russia's Peter the Great put a tax on what?",
+   "correct": "Beards",
+   "incorrect": [
+    "Windows",
+    "Hats",
+    "Cats"
+   ],
+   "explanation": "He wanted Russians to look modern and European. Men who paid got a token to carry."
+  },
+  {
+   "difficulty": 2,
+   "question": "England's window tax led many people to do what?",
+   "correct": "Brick up their windows",
+   "incorrect": [
+    "Paint them black",
+    "Move to caves",
+    "Build round houses"
+   ],
+   "explanation": "The tax lasted from 1696 to 1851; you can still see bricked-up windows on old buildings."
+  },
+  {
+   "difficulty": 3,
+   "question": "Russia's Ivan the Terrible killed whom in a fit of rage in 1581?",
+   "correct": "His own son",
+   "incorrect": [
+    "His wife",
+    "His brother",
+    "The Pope's envoy"
+   ],
+   "explanation": "He struck his son and heir, also named Ivan, with a staff. It's the subject of a famous painting by Repin."
+  },
+  {
+   "difficulty": 3,
+   "question": "Anna Anderson claimed for decades to be which Russian grand duchess?",
+   "correct": "Anastasia",
+   "incorrect": [
+    "Olga",
+    "Tatiana",
+    "Maria"
+   ],
+   "explanation": "She said she'd survived the 1918 execution of the Romanovs. DNA tests after her death proved she wasn't."
+  },
+  {
+   "difficulty": 3,
+   "question": "According to his killers, Rasputin survived being fed what before they shot him?",
+   "correct": "Poisoned cakes",
+   "incorrect": [
+    "A cup of hemlock",
+    "Shards of glass",
+    "Rotten fish"
+   ],
+   "explanation": "Prince Yusupov said the cyanide cakes and wine had no effect. Later historians doubt parts of his story."
+  },
+  {
+   "difficulty": 3,
+   "question": "Records say King George III's urine sometimes turned which color?",
+   "correct": "Blue",
+   "incorrect": [
+    "Green",
+    "Black",
+    "Silver"
+   ],
+   "explanation": "It may have been the porphyria blamed for his madness, or a medicine he took."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which famous line is credited to Marie Antoinette, though there's no evidence she said it?",
+   "correct": "Let them eat cake",
+   "incorrect": [
+    "After me, the flood",
+    "I am the state",
+    "Not tonight, Josephine"
+   ],
+   "explanation": "The line appears in Rousseau's writing from when she was still a child in Austria."
+  },
+  {
+   "difficulty": 3,
+   "question": "In what year did France last use the guillotine?",
+   "correct": "1977",
+   "incorrect": [
+    "1793",
+    "1871",
+    "1939"
+   ],
+   "explanation": "Hamida Djandoubi was the last person executed by guillotine, in Marseille. France abolished the death penalty in 1981."
+  },
+  {
+   "difficulty": 3,
+   "question": "Revolutionary France briefly divided the day into how many hours?",
+   "correct": "10",
+   "incorrect": [
+    "20",
+    "12",
+    "100"
+   ],
+   "explanation": "Each hour had 100 minutes of 100 seconds. Decimal time was dropped after about a year and a half."
+  },
+  {
+   "difficulty": 4,
+   "question": "The idea that Napoleon was very short partly came from confusion over what?",
+   "correct": "French versus English inches",
+   "incorrect": [
+    "A misprinted portrait",
+    "A mix-up with his brother",
+    "His love of tall horses"
+   ],
+   "explanation": "He was 5'2\" in French measure, about 5'7\" in English. His nickname 'the little corporal' didn't help."
+  },
+  {
+   "difficulty": 3,
+   "question": "Napoleon was once mobbed during a hunt by a horde of which animals?",
+   "correct": "Rabbits",
+   "incorrect": [
+    "Geese",
+    "Monkeys",
+    "Pigs"
+   ],
+   "explanation": "The rabbits had been bought from a farm and were tame, so they ran at him hoping for food."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which huge territory did Napoleon sell to the United States in 1803?",
+   "correct": "Louisiana",
+   "incorrect": [
+    "Florida",
+    "Texas",
+    "Alaska"
+   ],
+   "explanation": "The Louisiana Purchase doubled the size of the US for about $15 million."
+  },
+  {
+   "difficulty": 2,
+   "question": "Where was Napoleon first exiled, before he escaped and returned to power?",
+   "correct": "Elba",
+   "incorrect": [
+    "Corsica",
+    "Saint Helena",
+    "Sardinia"
+   ],
+   "explanation": "He escaped Elba in 1815 for the Hundred Days. After Waterloo he was sent to remote Saint Helena."
+  },
+  {
+   "difficulty": 2,
+   "question": "The Eiffel Tower was originally meant to stand for how long?",
+   "correct": "20 years",
+   "incorrect": [
+    "5 years",
+    "100 years",
+    "1 year"
+   ],
+   "explanation": "It was built for the 1889 World's Fair. It survived partly because it was useful as a radio tower."
+  },
+  {
+   "difficulty": 3,
+   "question": "When the Mona Lisa was stolen in 1911, which famous artist was questioned by police?",
+   "correct": "Pablo Picasso",
+   "incorrect": [
+    "Henri Matisse",
+    "Claude Monet",
+    "Salvador Dalí"
+   ],
+   "explanation": "The thief was a Louvre handyman who hid it in his apartment for two years."
+  },
+  {
+   "difficulty": 3,
+   "question": "Christopher Columbus scared Jamaica's people into feeding his crew by predicting what?",
+   "correct": "A lunar eclipse",
+   "incorrect": [
+    "A hurricane",
+    "An earthquake",
+    "A comet"
+   ],
+   "explanation": "He used an almanac to predict the eclipse of February 29, 1504."
+  },
+  {
+   "difficulty": 1,
+   "question": "When Columbus reached the Caribbean, where did he think he was?",
+   "correct": "Asia",
+   "incorrect": [
+    "Africa",
+    "Australia",
+    "An unknown continent"
+   ],
+   "explanation": "He believed he'd reached the Indies, which is why Native Americans were called 'Indians'."
+  },
+  {
+   "difficulty": 2,
+   "question": "During the Boston Tea Party, many of the colonists disguised themselves as whom?",
+   "correct": "Mohawk warriors",
+   "incorrect": [
+    "British soldiers",
+    "Sailors",
+    "Women"
+   ],
+   "explanation": "The disguises were thin, but they helped hide identities and made a political point."
+  },
+  {
+   "difficulty": 1,
+   "question": "Whose huge signature on the Declaration of Independence made his name slang for a signature?",
+   "correct": "John Hancock",
+   "incorrect": [
+    "Thomas Jefferson",
+    "Benjamin Franklin",
+    "John Adams"
+   ],
+   "explanation": "As president of Congress he signed first, and largest."
+  },
+  {
+   "difficulty": 2,
+   "question": "In a letter, Benjamin Franklin praised which bird as more respectable than the bald eagle?",
+   "correct": "The turkey",
+   "incorrect": [
+    "The owl",
+    "The robin",
+    "The hawk"
+   ],
+   "explanation": "He called the eagle a bird of 'bad moral character' and the turkey 'a true original native of America'."
+  },
+  {
+   "difficulty": 3,
+   "question": "George Washington's false teeth were partly made from what?",
+   "correct": "Hippopotamus ivory",
+   "incorrect": [
+    "Wood",
+    "Whalebone",
+    "Porcelain"
+   ],
+   "explanation": "They also used human and cow teeth. The wooden-teeth story is a myth."
+  },
+  {
+   "difficulty": 2,
+   "question": "Former presidents John Adams and Thomas Jefferson both died on the same day. Which?",
+   "correct": "July 4, 1826",
+   "incorrect": [
+    "January 1, 1800",
+    "July 4, 1800",
+    "December 25, 1825"
+   ],
+   "explanation": "It was the 50th anniversary of the Declaration. Adams's last words were said to be 'Thomas Jefferson survives' (he'd died hours earlier)."
+  },
+  {
+   "difficulty": 4,
+   "question": "What did Thomas Jefferson cut out of his personal copy of the Bible?",
+   "correct": "The miracles",
+   "incorrect": [
+    "The Old Testament",
+    "Every mention of kings",
+    "The book of Revelation"
+   ],
+   "explanation": "He kept Jesus's moral teachings and removed the supernatural parts. It's now called the Jefferson Bible."
+  },
+  {
+   "difficulty": 2,
+   "question": "Abraham Lincoln was elected to a hall of fame for which sport?",
+   "correct": "Wrestling",
+   "incorrect": [
+    "Boxing",
+    "Baseball",
+    "Rowing"
+   ],
+   "explanation": "As a young man he reportedly lost only one of about 300 matches."
+  },
+  {
+   "difficulty": 4,
+   "question": "Abraham Lincoln is the only president to hold a patent. What was it for?",
+   "correct": "Lifting boats over shallow water",
+   "incorrect": [
+    "A better plow",
+    "A folding chair",
+    "A tamper-proof ballot box"
+   ],
+   "explanation": "His 1849 design used inflatable chambers to float boats over sandbars. It was never built."
+  },
+  {
+   "difficulty": 4,
+   "question": "Abraham Lincoln's son Robert was once saved from a train accident by whom?",
+   "correct": "The brother of Lincoln's assassin",
+   "incorrect": [
+    "Ulysses S. Grant",
+    "Frederick Douglass",
+    "A young Thomas Edison"
+   ],
+   "explanation": "Actor Edwin Booth pulled him to safety. Months later, his brother John Wilkes Booth shot the president."
+  },
+  {
+   "difficulty": 2,
+   "question": "Why was President Andrew Jackson's parrot removed from his funeral?",
+   "correct": "It kept swearing",
+   "incorrect": [
+    "It bit a senator",
+    "It wouldn't stop singing",
+    "It escaped into the crowd"
+   ],
+   "explanation": "A witness wrote that the bird got excited and began cursing."
+  },
+  {
+   "difficulty": 3,
+   "question": "Which president had an extra-large bathtub installed, big enough to fit four workmen?",
+   "correct": "William Howard Taft",
+   "incorrect": [
+    "Grover Cleveland",
+    "Theodore Roosevelt",
+    "Franklin D. Roosevelt"
+   ],
+   "explanation": "Taft weighed over 300 pounds. A photo shows four men sitting in the new tub."
+  },
+  {
+   "difficulty": 1,
+   "question": "The teddy bear was named after which president?",
+   "correct": "Theodore Roosevelt",
+   "incorrect": [
+    "Woodrow Wilson",
+    "Abraham Lincoln",
+    "Ulysses S. Grant"
+   ],
+   "explanation": "Roosevelt refused to shoot a captured bear on a 1902 hunt, and a toymaker named a stuffed bear after him."
+  },
+  {
+   "difficulty": 3,
+   "question": "How long did the Pony Express mail service last?",
+   "correct": "About 18 months",
+   "incorrect": [
+    "About 10 years",
+    "About 3 years",
+    "About 6 weeks"
+   ],
+   "explanation": "It ran from 1860 to 1861 and was put out of business by the telegraph."
+  },
+  {
+   "difficulty": 3,
+   "question": "In 1919, a giant tank burst and flooded part of Boston with what?",
+   "correct": "Molasses",
+   "incorrect": [
+    "Beer",
+    "Maple syrup",
+    "Milk"
+   ],
+   "explanation": "A wave of molasses up to 25 feet high killed 21 people. Locals said the area smelled sweet for decades."
+  },
+  {
+   "difficulty": 1,
+   "question": "What crime finally put gangster Al Capone in prison?",
+   "correct": "Tax evasion",
+   "incorrect": [
+    "Murder",
+    "Bootlegging",
+    "Bank robbery"
+   ],
+   "explanation": "In 1931 he was sentenced to 11 years for not paying taxes on his illegal income."
+  },
+  {
+   "difficulty": 3,
+   "question": "In the 1962 escape from Alcatraz, the inmates fooled guards with dummy heads made partly of what?",
+   "correct": "Soap and toilet paper",
+   "incorrect": [
+    "Bread dough",
+    "Candle wax",
+    "Wet newspaper"
+   ],
+   "explanation": "The heads had real hair from the prison barbershop. The three escapees were never found."
+  },
+  {
+   "difficulty": 2,
+   "question": "'Typhoid Mary' spread typhoid to dozens of people while working as what?",
+   "correct": "A cook",
+   "incorrect": [
+    "A nurse",
+    "A nanny",
+    "A milkmaid"
+   ],
+   "explanation": "Mary Mallon carried the disease without getting sick. She spent nearly 30 years in quarantine."
+  },
+  {
+   "difficulty": 1,
+   "question": "Coca-Cola's original recipe contained a small amount of which drug?",
+   "correct": "Cocaine",
+   "incorrect": [
+    "Opium",
+    "Morphine",
+    "Heroin"
+   ],
+   "explanation": "It came from coca leaves and was removed in the early 1900s. Coke still uses coca leaves with the drug taken out."
+  },
+  {
+   "difficulty": 2,
+   "question": "In the 1830s, ketchup was sold in America as what?",
+   "correct": "Medicine",
+   "incorrect": [
+    "Hair dye",
+    "Paint",
+    "Perfume"
+   ],
+   "explanation": "A doctor claimed tomato ketchup cured indigestion and diarrhea, and it was sold as pills."
+  },
+  {
+   "difficulty": 2,
+   "question": "Captain James Cook was killed in 1779 in which place?",
+   "correct": "Hawaii",
+   "incorrect": [
+    "Tahiti",
+    "New Zealand",
+    "Australia"
+   ],
+   "explanation": "He died in a fight at Kealakekua Bay on the Big Island."
+  },
+  {
+   "difficulty": 3,
+   "question": "What did the pirate Blackbeard reportedly put under his hat to look terrifying in battle?",
+   "correct": "Lit fuses",
+   "incorrect": [
+    "Live snakes",
+    "Bird skulls",
+    "Burning incense"
+   ],
+   "explanation": "Slow-burning fuses smoking around his face made him look like a demon."
+  },
+  {
+   "difficulty": 4,
+   "question": "Which two women sailed as pirates with Calico Jack Rackham?",
+   "correct": "Anne Bonny and Mary Read",
+   "incorrect": [
+    "Grace O'Malley and Ching Shih",
+    "Anne Bonny and Grace O'Malley",
+    "Mary Read and Ching Shih"
+   ],
+   "explanation": "Both were captured with his crew in 1720 and escaped hanging because they were pregnant."
+  },
+  {
+   "difficulty": 4,
+   "question": "As a student, Charles Darwin belonged to a club devoted to eating what?",
+   "correct": "Unusual animals",
+   "incorrect": [
+    "Only vegetables",
+    "Raw meat",
+    "Insects only"
+   ],
+   "explanation": "The Glutton Club ate hawks and owls. On the Beagle voyage he later ate armadillo and puma."
+  },
+  {
+   "difficulty": 4,
+   "question": "The Titanic's chief baker survived hours in freezing water. What did he credit for it?",
+   "correct": "Drinking alcohol",
+   "incorrect": [
+    "Wearing three coats",
+    "Clinging to a piano",
+    "Swimming nonstop"
+   ],
+   "explanation": "Charles Joughin said he'd been drinking whiskey. He reportedly barely felt the cold."
+  },
+  {
+   "difficulty": 2,
+   "question": "The Hindenburg airship was filled with which gas, making it easy to burn?",
+   "correct": "Hydrogen",
+   "incorrect": [
+    "Helium",
+    "Methane",
+    "Oxygen"
+   ],
+   "explanation": "Germany couldn't get helium from the US. The 1937 fire at Lakehurst ended the airship era."
+  },
+  {
+   "difficulty": 2,
+   "question": "How long did the Wright brothers' first powered flight last in 1903?",
+   "correct": "12 seconds",
+   "incorrect": [
+    "2 minutes",
+    "1 hour",
+    "45 seconds"
+   ],
+   "explanation": "Orville flew 120 feet at Kitty Hawk, shorter than the wingspan of a modern airliner."
+  },
+  {
+   "difficulty": 3,
+   "question": "Gavrilo Princip got his chance to shoot Archduke Franz Ferdinand after the archduke's driver did what?",
+   "correct": "Took a wrong turn",
+   "incorrect": [
+    "Ran out of fuel",
+    "Stopped for lunch",
+    "Crashed into a cart"
+   ],
+   "explanation": "After an earlier bomb attack failed, the car turned down the wrong street and stalled right by Princip."
+  },
+  {
+   "difficulty": 1,
+   "question": "During the 1914 Christmas truce, British and German soldiers famously played what?",
+   "correct": "Football",
+   "incorrect": [
+    "Cricket",
+    "Cards",
+    "Chess"
+   ],
+   "explanation": "Along parts of the Western Front, soldiers left the trenches, swapped gifts and kicked a ball around."
+  },
+  {
+   "difficulty": 1,
+   "question": "Australia's army fought a 'war' in 1932 against which animal?",
+   "correct": "Emus",
+   "incorrect": [
+    "Kangaroos",
+    "Rabbits",
+    "Crocodiles"
+   ],
+   "explanation": "Soldiers with machine guns tried to cull 20,000 emus damaging crops. The emus mostly won."
+  },
+  {
+   "difficulty": 2,
+   "question": "The Anglo-Zanzibar War of 1896, the shortest war on record, lasted about how long?",
+   "correct": "Under an hour",
+   "incorrect": [
+    "One day",
+    "One week",
+    "Three months"
+   ],
+   "explanation": "The sultan surrendered after about 38 to 45 minutes of shelling."
+  },
+  {
+   "difficulty": 3,
+   "question": "The War of Jenkins' Ear began after Spanish coast guards did what to a British captain?",
+   "correct": "Cut off his ear",
+   "incorrect": [
+    "Stole his ship's cat",
+    "Shaved his head",
+    "Sank his rowboat"
+   ],
+   "explanation": "Robert Jenkins reportedly showed his pickled ear to Parliament, and Britain declared war in 1739."
+  },
+  {
+   "difficulty": 3,
+   "question": "How many people were killed in the 1859 'Pig War' between the US and Britain?",
+   "correct": "None",
+   "incorrect": [
+    "One",
+    "Twelve",
+    "About 300"
+   ],
+   "explanation": "The only casualty was the pig, shot for eating an American farmer's potatoes."
+  },
+  {
+   "difficulty": 3,
+   "question": "How many years did the Hundred Years' War actually last?",
+   "correct": "116",
+   "incorrect": [
+    "100",
+    "99",
+    "132"
+   ],
+   "explanation": "England and France fought on and off from 1337 to 1453."
+  },
+  {
+   "difficulty": 2,
+   "question": "In World War II, the US 'Ghost Army' fooled the Germans using what?",
+   "correct": "Inflatable tanks",
+   "incorrect": [
+    "Holograms",
+    "Cardboard soldiers",
+    "Trained parrots"
+   ],
+   "explanation": "Artists and sound engineers faked whole divisions with rubber tanks and recorded noise."
+  },
+  {
+   "difficulty": 3,
+   "question": "In Operation Mincemeat, the British fooled Hitler using what?",
+   "correct": "A dead body carrying fake plans",
+   "incorrect": [
+    "A double of Churchill",
+    "A fake radio station",
+    "A captured U-boat"
+   ],
+   "explanation": "The corpse washed up in Spain dressed as an officer, with papers saying the Allies would invade Greece, not Sicily."
+  },
+  {
+   "difficulty": 4,
+   "question": "In World War II, the US tested bombs carrying which animal with tiny firebombs attached?",
+   "correct": "Bats",
+   "incorrect": [
+    "Pigeons",
+    "Rats",
+    "Dolphins"
+   ],
+   "explanation": "The bats were meant to roost in Japanese buildings and set them alight. One test burned down a US airfield."
+  },
+  {
+   "difficulty": 3,
+   "question": "Wojtek, a brown bear in the Polish army in World War II, helped by carrying what?",
+   "correct": "Artillery shells",
+   "incorrect": [
+    "Wounded soldiers",
+    "Mail sacks",
+    "Radio equipment"
+   ],
+   "explanation": "He was officially enlisted as a private so he could travel with his unit, and helped at Monte Cassino."
+  },
+  {
+   "difficulty": 3,
+   "question": "Japanese soldier Hiroo Onoda kept fighting in the Philippine jungle until what year?",
+   "correct": "1974",
+   "incorrect": [
+    "1946",
+    "1955",
+    "1989"
+   ],
+   "explanation": "He refused to believe the war was over until his old commanding officer flew out to order him to stop."
+  },
+  {
+   "difficulty": 2,
+   "question": "During the Berlin Airlift, pilot Gail Halvorsen dropped what to children on tiny parachutes?",
+   "correct": "Candy",
+   "incorrect": [
+    "Toys",
+    "Letters",
+    "Comic books"
+   ],
+   "explanation": "The 'Candy Bomber' and his fellow pilots dropped about 23 tons of sweets."
+  },
+  {
+   "difficulty": 4,
+   "question": "The famous Cold War hotline between Washington and Moscow was never a red telephone. What was it at first?",
+   "correct": "A teletype machine",
+   "incorrect": [
+    "A radio link",
+    "A fax machine",
+    "A telegraph key"
+   ],
+   "explanation": "It sent typed messages, which made mistranslation less likely."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which of these did the CIA consider using to assassinate Fidel Castro?",
+   "correct": "An exploding cigar",
+   "incorrect": [
+    "A poisoned baseball",
+    "A trained eagle",
+    "A booby-trapped guitar"
+   ],
+   "explanation": "Other plots included a poisoned diving suit and a seashell rigged to explode."
+  },
+  {
+   "difficulty": 1,
+   "question": "What was the first animal to orbit the Earth?",
+   "correct": "A dog",
+   "incorrect": [
+    "A monkey",
+    "A cat",
+    "A mouse"
+   ],
+   "explanation": "Laika, a stray from Moscow, went up on Sputnik 2 in 1957."
+  },
+  {
+   "difficulty": 2,
+   "question": "After returning from the Moon, the Apollo 11 astronauts had to spend about three weeks doing what?",
+   "correct": "Living in quarantine",
+   "incorrect": [
+    "Learning to walk again",
+    "Giving speeches",
+    "Training for Apollo 12"
+   ],
+   "explanation": "NASA worried about moon germs, so they spent 21 days in isolation."
+  },
+  {
+   "difficulty": 3,
+   "question": "Buzz Aldrin fixed a broken switch on the lunar module with what, so they could leave the Moon?",
+   "correct": "A felt-tip pen",
+   "incorrect": [
+    "A paperclip",
+    "A spoon",
+    "Duct tape"
+   ],
+   "explanation": "A circuit breaker knob had snapped off, so he pushed the switch in with a pen."
+  },
+  {
+   "difficulty": 3,
+   "question": "A test tube said to hold Thomas Edison's last breath was kept by which friend of his?",
+   "correct": "Henry Ford",
+   "incorrect": [
+    "Nikola Tesla",
+    "Alexander Graham Bell",
+    "Harvey Firestone"
+   ],
+   "explanation": "Ford asked Edison's son to save it. It's on display at the Henry Ford Museum."
+  },
+  {
+   "difficulty": 3,
+   "question": "Who took Albert Einstein's brain after he died?",
+   "correct": "The doctor who did his autopsy",
+   "incorrect": [
+    "His son",
+    "Princeton University",
+    "The FBI"
+   ],
+   "explanation": "Pathologist Thomas Harvey kept it without permission for decades, slicing it up for study."
+  },
+  {
+   "difficulty": 2,
+   "question": "In 1952, Albert Einstein was offered the job of president of which country?",
+   "correct": "Israel",
+   "incorrect": [
+    "Germany",
+    "Switzerland",
+    "The United States"
+   ],
+   "explanation": "He turned it down, saying he lacked the people skills for it."
+  },
+  {
+   "difficulty": 2,
+   "question": "What color was the Statue of Liberty when it was first put up?",
+   "correct": "Copper brown",
+   "incorrect": [
+    "Gold",
+    "White",
+    "Silver"
+   ],
+   "explanation": "It was shiny copper, and over about 30 years it weathered to green."
+  },
+  {
+   "difficulty": 2,
+   "question": "When did the Leaning Tower of Pisa start to lean?",
+   "correct": "While it was being built",
+   "incorrect": [
+    "After a 1700s earthquake",
+    "During World War II",
+    "Only in the 1900s"
+   ],
+   "explanation": "The soft ground sank after the second floor went up in the 1170s, so later floors were built slightly curved."
+  },
+  {
+   "difficulty": 2,
+   "question": "'Big Ben' is officially the name of what?",
+   "correct": "The great bell",
+   "incorrect": [
+    "The clock tower",
+    "The clock face",
+    "The minute hand"
+   ],
+   "explanation": "The tower was renamed the Elizabeth Tower in 2012. Big Ben is the 13.7-tonne bell inside."
+  },
+  {
+   "difficulty": 2,
+   "question": "Victorian families sometimes posed for photographs with whom?",
+   "correct": "Recently dead relatives",
+   "incorrect": [
+    "Wax copies of the Queen",
+    "Hired actors",
+    "Stuffed bears"
+   ],
+   "explanation": "Post-mortem photos were often the only picture a family ever had of a loved one."
+  }
+ ]
+}

@@ -1,0 +1,1909 @@
+{
+ "pack": "core-easy",
+ "category": "astronomy",
+ "questions": [
+  {
+   "difficulty": 1,
+   "question": "What is the closest star to Earth?",
+   "correct": "The Sun",
+   "incorrect": [
+    "Proxima Centauri",
+    "Sirius",
+    "Polaris"
+   ],
+   "explanation": "The Sun is about 93 million miles away."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which planet do we live on?",
+   "correct": "Earth",
+   "incorrect": [
+    "Mars",
+    "Venus",
+    "Jupiter"
+   ],
+   "explanation": "Earth is the third planet from the Sun."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which planet is known as the Red Planet?",
+   "correct": "Mars",
+   "incorrect": [
+    "Jupiter",
+    "Venus",
+    "Mercury"
+   ],
+   "explanation": "Iron oxide (rust) in its soil makes Mars look red."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which planet is the largest in our solar system?",
+   "correct": "Jupiter",
+   "incorrect": [
+    "Saturn",
+    "Neptune",
+    "Earth"
+   ],
+   "explanation": "More than 1,300 Earths could fit inside Jupiter."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which planet is famous for its rings?",
+   "correct": "Saturn",
+   "incorrect": [
+    "Mars",
+    "Mercury",
+    "Venus"
+   ],
+   "explanation": "All four giant planets have rings, but Saturn's are by far the brightest."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which planet is closest to the Sun?",
+   "correct": "Mercury",
+   "incorrect": [
+    "Venus",
+    "Mars",
+    "Earth"
+   ],
+   "explanation": "A year on Mercury lasts 88 Earth days."
+  },
+  {
+   "difficulty": 1,
+   "question": "What is Earth's natural satellite called?",
+   "correct": "The Moon",
+   "incorrect": [
+    "The Sun",
+    "Mars",
+    "Titan"
+   ],
+   "explanation": "The Moon is about 239,000 miles away."
+  },
+  {
+   "difficulty": 1,
+   "question": "What is the name of our galaxy?",
+   "correct": "The Milky Way",
+   "incorrect": [
+    "Andromeda",
+    "The Whirlpool",
+    "The Sombrero"
+   ],
+   "explanation": "The Sun is one of hundreds of billions of stars in it."
+  },
+  {
+   "difficulty": 1,
+   "question": "What is the star at the center of our solar system?",
+   "correct": "The Sun",
+   "incorrect": [
+    "Polaris",
+    "Sirius",
+    "Betelgeuse"
+   ],
+   "explanation": "The Sun holds more than 99% of the solar system's mass."
+  },
+  {
+   "difficulty": 1,
+   "question": "What do we call a scientist who studies stars and planets?",
+   "correct": "An astronomer",
+   "incorrect": [
+    "An astrologer",
+    "A geologist",
+    "A meteorologist"
+   ],
+   "explanation": "Astrologers make horoscopes; astronomers do science."
+  },
+  {
+   "difficulty": 1,
+   "question": "What do astronauts wear to survive outside a spacecraft?",
+   "correct": "A spacesuit",
+   "incorrect": [
+    "A wetsuit",
+    "A flight suit only",
+    "A parachute"
+   ],
+   "explanation": "Spacesuits supply oxygen and pressure."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which U.S. agency runs the American space program?",
+   "correct": "NASA",
+   "incorrect": [
+    "The FAA",
+    "The NSA",
+    "The EPA"
+   ],
+   "explanation": "NASA was founded in 1958."
+  },
+  {
+   "difficulty": 1,
+   "question": "What was the first U.S. mission to land people on the Moon?",
+   "correct": "Apollo 11",
+   "incorrect": [
+    "Apollo 13",
+    "Gemini 4",
+    "Mercury 7"
+   ],
+   "explanation": "It landed in July 1969."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Apollo mission had the famous line 'Houston, we've had a problem'?",
+   "correct": "Apollo 13",
+   "incorrect": [
+    "Apollo 11",
+    "Apollo 1",
+    "Apollo 17"
+   ],
+   "explanation": "An oxygen tank exploded, but the crew made it home."
+  },
+  {
+   "difficulty": 1,
+   "question": "What is a 'shooting star' actually?",
+   "correct": "A meteor",
+   "incorrect": [
+    "A falling star",
+    "A comet hitting Earth",
+    "A satellite"
+   ],
+   "explanation": "It's a bit of space rock burning up in the atmosphere."
+  },
+  {
+   "difficulty": 1,
+   "question": "What is a space rock that reaches the ground called?",
+   "correct": "A meteorite",
+   "incorrect": [
+    "A meteor",
+    "A comet",
+    "An asteroid belt"
+   ],
+   "explanation": "A meteor is the streak of light; a meteorite is what lands."
+  },
+  {
+   "difficulty": 1,
+   "question": "What do you call an icy body that grows a glowing tail near the Sun?",
+   "correct": "A comet",
+   "incorrect": [
+    "An asteroid",
+    "A meteor",
+    "A moon"
+   ],
+   "explanation": "The tail always points away from the Sun."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which famous comet returns about every 76 years?",
+   "correct": "Halley's Comet",
+   "incorrect": [
+    "Comet Hale-Bopp",
+    "Comet Encke",
+    "Comet NEOWISE"
+   ],
+   "explanation": "Its next visit is in 2061."
+  },
+  {
+   "difficulty": 1,
+   "question": "What do we call the Moon when it is fully lit?",
+   "correct": "A full moon",
+   "incorrect": [
+    "A new moon",
+    "A half moon",
+    "A crescent moon"
+   ],
+   "explanation": "We see the whole sunlit side."
+  },
+  {
+   "difficulty": 1,
+   "question": "When the Moon blocks the Sun, what is it called?",
+   "correct": "A solar eclipse",
+   "incorrect": [
+    "A lunar eclipse",
+    "A supernova",
+    "A meteor shower"
+   ],
+   "explanation": "A total solar eclipse briefly turns day into twilight."
+  },
+  {
+   "difficulty": 1,
+   "question": "When Earth's shadow falls on the Moon, what is it called?",
+   "correct": "A lunar eclipse",
+   "incorrect": [
+    "A solar eclipse",
+    "A new moon",
+    "A blue moon"
+   ],
+   "explanation": "The Moon often turns a coppery red."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which planet is closest in size to Earth?",
+   "correct": "Venus",
+   "incorrect": [
+    "Mars",
+    "Mercury",
+    "Neptune"
+   ],
+   "explanation": "Venus is often called Earth's twin."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which planet is the hottest?",
+   "correct": "Venus",
+   "incorrect": [
+    "Mercury",
+    "Mars",
+    "Jupiter"
+   ],
+   "explanation": "Its thick atmosphere traps heat; it's hotter than Mercury."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which planet is farthest from the Sun?",
+   "correct": "Neptune",
+   "incorrect": [
+    "Uranus",
+    "Pluto",
+    "Saturn"
+   ],
+   "explanation": "Since 2006, Pluto has been classed as a dwarf planet."
+  },
+  {
+   "difficulty": 1,
+   "question": "What was Pluto reclassified as in 2006?",
+   "correct": "A dwarf planet",
+   "incorrect": [
+    "A moon",
+    "An asteroid",
+    "A comet"
+   ],
+   "explanation": "The International Astronomical Union made the change."
+  },
+  {
+   "difficulty": 1,
+   "question": "How many planets are in our solar system?",
+   "correct": "Eight",
+   "incorrect": [
+    "Nine",
+    "Seven",
+    "Ten"
+   ],
+   "explanation": "Pluto was reclassified as a dwarf planet in 2006."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which force keeps the planets in orbit around the Sun?",
+   "correct": "Gravity",
+   "incorrect": [
+    "Magnetism",
+    "Friction",
+    "Wind"
+   ],
+   "explanation": "Newton explained it in 1687."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which constellation contains the Big Dipper?",
+   "correct": "Ursa Major",
+   "incorrect": [
+    "Orion",
+    "Cassiopeia",
+    "Scorpius"
+   ],
+   "explanation": "The Big Dipper is part of the constellation Ursa Major."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which star is also called the North Star?",
+   "correct": "Polaris",
+   "incorrect": [
+    "Sirius",
+    "Vega",
+    "Betelgeuse"
+   ],
+   "explanation": "It sits almost directly above Earth's North Pole."
+  },
+  {
+   "difficulty": 1,
+   "question": "What is the brightest object in the night sky?",
+   "correct": "The Moon",
+   "incorrect": [
+    "Venus",
+    "Sirius",
+    "Jupiter"
+   ],
+   "explanation": "After the Moon, Venus is the brightest."
+  },
+  {
+   "difficulty": 1,
+   "question": "What do we call a group of stars that forms a picture, like Orion?",
+   "correct": "A constellation",
+   "incorrect": [
+    "A galaxy",
+    "A nebula",
+    "A solar system"
+   ],
+   "explanation": "There are 88 official constellations."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which constellation is known as the Hunter?",
+   "correct": "Orion",
+   "incorrect": [
+    "Leo",
+    "Taurus",
+    "Cassiopeia"
+   ],
+   "explanation": "Orion's Belt is three bright stars in a row."
+  },
+  {
+   "difficulty": 1,
+   "question": "What is the name of the reusable U.S. spacecraft that flew from 1981 to 2011?",
+   "correct": "The Space Shuttle",
+   "incorrect": [
+    "Apollo",
+    "Soyuz",
+    "Dragon"
+   ],
+   "explanation": "Five shuttles flew 135 missions."
+  },
+  {
+   "difficulty": 1,
+   "question": "What is the large orbiting lab where astronauts live called?",
+   "correct": "The International Space Station",
+   "incorrect": [
+    "Skylab",
+    "Mir",
+    "Hubble"
+   ],
+   "explanation": "It has been continuously occupied since 2000."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which famous space telescope launched in 1990?",
+   "correct": "Hubble",
+   "incorrect": [
+    "James Webb",
+    "Kepler",
+    "Spitzer"
+   ],
+   "explanation": "Hubble orbits about 340 miles above Earth."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which space telescope launched in 2021 as Hubble's successor?",
+   "correct": "James Webb Space Telescope",
+   "incorrect": [
+    "Kepler",
+    "Chandra",
+    "Spitzer"
+   ],
+   "explanation": "Webb observes mostly in infrared light."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which company, founded by Elon Musk, launches Falcon rockets?",
+   "correct": "SpaceX",
+   "incorrect": [
+    "Blue Origin",
+    "Boeing",
+    "Virgin Galactic"
+   ],
+   "explanation": "SpaceX was founded in 2002."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which company founded by Jeff Bezos builds rockets?",
+   "correct": "Blue Origin",
+   "incorrect": [
+    "SpaceX",
+    "Virgin Galactic",
+    "Rocket Lab"
+   ],
+   "explanation": "Blue Origin was founded in 2000."
+  },
+  {
+   "difficulty": 1,
+   "question": "What do we call the path a planet follows around the Sun?",
+   "correct": "An orbit",
+   "incorrect": [
+    "An axis",
+    "An eclipse",
+    "A rotation"
+   ],
+   "explanation": "Earth's orbit takes one year."
+  },
+  {
+   "difficulty": 1,
+   "question": "About how long does Earth take to orbit the Sun?",
+   "correct": "One year",
+   "incorrect": [
+    "One day",
+    "One month",
+    "Ten years"
+   ],
+   "explanation": "About 365.25 days, which is why we have leap years."
+  },
+  {
+   "difficulty": 1,
+   "question": "About how long does Earth take to spin once on its axis?",
+   "correct": "One day",
+   "incorrect": [
+    "One week",
+    "One month",
+    "One year"
+   ],
+   "explanation": "That's why we have day and night."
+  },
+  {
+   "difficulty": 1,
+   "question": "What is at the center of the Earth?",
+   "correct": "The core",
+   "incorrect": [
+    "The mantle",
+    "The crust",
+    "Lava lakes"
+   ],
+   "explanation": "Earth's inner core is solid iron and nickel."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which planet is known for its Great Red Spot?",
+   "correct": "Jupiter",
+   "incorrect": [
+    "Mars",
+    "Saturn",
+    "Neptune"
+   ],
+   "explanation": "The Great Red Spot is a storm bigger than Earth."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which planet is tipped on its side and spins sideways?",
+   "correct": "Uranus",
+   "incorrect": [
+    "Neptune",
+    "Saturn",
+    "Venus"
+   ],
+   "explanation": "Its axis is tilted about 98 degrees."
+  },
+  {
+   "difficulty": 1,
+   "question": "What is a light-year a measure of?",
+   "correct": "Distance",
+   "incorrect": [
+    "Time",
+    "Brightness",
+    "Speed"
+   ],
+   "explanation": "It's how far light travels in a year: about 5.9 trillion miles."
+  },
+  {
+   "difficulty": 1,
+   "question": "What is a black hole?",
+   "correct": "A region where gravity is so strong not even light escapes",
+   "incorrect": [
+    "A hole in Earth's ozone layer",
+    "A dark spot on the Sun",
+    "An empty part of space with no stars"
+   ],
+   "explanation": "Black holes form when massive stars collapse."
+  },
+  {
+   "difficulty": 1,
+   "question": "What is a galaxy?",
+   "correct": "A huge system of stars, gas and dust",
+   "incorrect": [
+    "A single very bright star",
+    "A group of planets around a star",
+    "A type of comet"
+   ],
+   "explanation": "The Milky Way is our home galaxy."
+  },
+  {
+   "difficulty": 1,
+   "question": "What is the Sun mostly made of?",
+   "correct": "Hydrogen and helium",
+   "incorrect": [
+    "Oxygen and carbon",
+    "Iron and nickel",
+    "Rock and ice"
+   ],
+   "explanation": "It turns hydrogen into helium by fusion."
+  },
+  {
+   "difficulty": 1,
+   "question": "Who was the first American in space?",
+   "correct": "Alan Shepard",
+   "incorrect": [
+    "John Glenn",
+    "Neil Armstrong",
+    "Buzz Aldrin"
+   ],
+   "explanation": "His Freedom 7 flight was in May 1961."
+  },
+  {
+   "difficulty": 1,
+   "question": "Who was the second person to walk on the Moon?",
+   "correct": "Buzz Aldrin",
+   "incorrect": [
+    "Michael Collins",
+    "Neil Armstrong",
+    "John Glenn"
+   ],
+   "explanation": "Aldrin followed Armstrong onto the surface."
+  },
+  {
+   "difficulty": 1,
+   "question": "Who was the first American woman in space?",
+   "correct": "Sally Ride",
+   "incorrect": [
+    "Mae Jemison",
+    "Christa McAuliffe",
+    "Valentina Tereshkova"
+   ],
+   "explanation": "She flew on the Space Shuttle in 1983."
+  },
+  {
+   "difficulty": 1,
+   "question": "Who was the first American to orbit the Earth?",
+   "correct": "John Glenn",
+   "incorrect": [
+    "Alan Shepard",
+    "Neil Armstrong",
+    "Gus Grissom"
+   ],
+   "explanation": "He orbited three times in 1962."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which animal was famously sent into orbit by the Soviets in 1957?",
+   "correct": "A dog",
+   "incorrect": [
+    "A monkey",
+    "A cat",
+    "A mouse"
+   ],
+   "explanation": "Laika was the first animal to orbit Earth."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which planet has a day longer than its year?",
+   "correct": "Venus",
+   "incorrect": [
+    "Mercury",
+    "Mars",
+    "Jupiter"
+   ],
+   "explanation": "Venus spins very slowly, and backward."
+  },
+  {
+   "difficulty": 1,
+   "question": "What is the name of NASA's program to return astronauts to the Moon?",
+   "correct": "Artemis",
+   "incorrect": [
+    "Apollo",
+    "Gemini",
+    "Orion"
+   ],
+   "explanation": "Artemis is Apollo's twin sister in Greek myth."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which planet has the most famous rovers, like Curiosity and Perseverance?",
+   "correct": "Mars",
+   "incorrect": [
+    "The Moon",
+    "Venus",
+    "Mercury"
+   ],
+   "explanation": "Perseverance landed in 2021."
+  },
+  {
+   "difficulty": 1,
+   "question": "What is the outermost layer of the Sun's atmosphere, seen during eclipses?",
+   "correct": "The corona",
+   "incorrect": [
+    "The core",
+    "The crust",
+    "The aurora"
+   ],
+   "explanation": "It looks like a glowing crown around the dark Moon."
+  },
+  {
+   "difficulty": 1,
+   "question": "What causes the northern lights?",
+   "correct": "Particles from the Sun hitting the atmosphere",
+   "incorrect": [
+    "Moonlight reflecting off ice",
+    "Lightning high in the sky",
+    "City lights reflecting off clouds"
+   ],
+   "explanation": "They're called the aurora borealis."
+  },
+  {
+   "difficulty": 1,
+   "question": "What is the scientific name for the northern lights?",
+   "correct": "Aurora borealis",
+   "incorrect": [
+    "Aurora australis",
+    "Corona borealis",
+    "Nebula borealis"
+   ],
+   "explanation": "The southern lights are the aurora australis."
+  },
+  {
+   "difficulty": 1,
+   "question": "What is the time of the year with the longest day called?",
+   "correct": "The summer solstice",
+   "incorrect": [
+    "The winter solstice",
+    "The spring equinox",
+    "The fall equinox"
+   ],
+   "explanation": "In the Northern Hemisphere it's around June 21."
+  },
+  {
+   "difficulty": 1,
+   "question": "What causes Earth's seasons?",
+   "correct": "The tilt of Earth's axis",
+   "incorrect": [
+    "Earth's distance from the Sun",
+    "The Moon's phases",
+    "Sunspots"
+   ],
+   "explanation": "The tilt changes how directly sunlight hits each hemisphere."
+  },
+  {
+   "difficulty": 1,
+   "question": "What does the Moon do to Earth's oceans?",
+   "correct": "Causes tides",
+   "incorrect": [
+    "Causes waves only during storms",
+    "Makes the water salty",
+    "Nothing at all"
+   ],
+   "explanation": "The Moon's gravity pulls on the oceans."
+  },
+  {
+   "difficulty": 1,
+   "question": "What is a 'blue moon'?",
+   "correct": "A second full moon in one calendar month",
+   "incorrect": [
+    "A moon that looks blue",
+    "A moon during an eclipse",
+    "A new moon"
+   ],
+   "explanation": "Blue moons happen about every two or three years."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which of these is NOT a planet?",
+   "correct": "The Moon",
+   "incorrect": [
+    "Mars",
+    "Venus",
+    "Neptune"
+   ],
+   "explanation": "The Moon is Earth's natural satellite."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which planet is the smallest?",
+   "correct": "Mercury",
+   "incorrect": [
+    "Mars",
+    "Venus",
+    "Pluto"
+   ],
+   "explanation": "Mercury is only a bit bigger than our Moon."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which planet is fourth from the Sun?",
+   "correct": "Mars",
+   "incorrect": [
+    "Earth",
+    "Jupiter",
+    "Venus"
+   ],
+   "explanation": "The order is Mercury, Venus, Earth, Mars."
+  },
+  {
+   "difficulty": 1,
+   "question": "What do astronauts experience floating in orbit?",
+   "correct": "Weightlessness",
+   "incorrect": [
+    "Extra gravity",
+    "Strong winds",
+    "Freezing water"
+   ],
+   "explanation": "They're actually in constant free fall around Earth."
+  },
+  {
+   "difficulty": 1,
+   "question": "What is the name of the dark side of the Moon that never faces Earth?",
+   "correct": "The far side",
+   "incorrect": [
+    "The dark pole",
+    "The shadow side",
+    "The back crater"
+   ],
+   "explanation": "It actually gets sunlight; we just never see it from Earth."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which space shuttle broke apart on reentry in 2003?",
+   "correct": "Columbia",
+   "incorrect": [
+    "Challenger",
+    "Discovery",
+    "Endeavour"
+   ],
+   "explanation": "All seven astronauts were lost."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which planet has a moon called Titan?",
+   "correct": "Saturn",
+   "incorrect": [
+    "Jupiter",
+    "Neptune",
+    "Mars"
+   ],
+   "explanation": "Titan is the only moon with a thick atmosphere."
+  },
+  {
+   "difficulty": 1,
+   "question": "What is a supernova?",
+   "correct": "A star exploding",
+   "incorrect": [
+    "A newborn planet",
+    "A very bright comet",
+    "A new galaxy"
+   ],
+   "explanation": "A supernova can briefly outshine a whole galaxy."
+  },
+  {
+   "difficulty": 1,
+   "question": "What is the theory for how the universe began?",
+   "correct": "The Big Bang",
+   "incorrect": [
+    "The Big Crunch",
+    "The Steady Bang",
+    "The Great Spark"
+   ],
+   "explanation": "The universe began about 13.8 billion years ago."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which planet do the moons Phobos and Deimos orbit?",
+   "correct": "Mars",
+   "incorrect": [
+    "Jupiter",
+    "Saturn",
+    "Earth"
+   ],
+   "explanation": "Their names mean 'fear' and 'dread'."
+  },
+  {
+   "difficulty": 1,
+   "question": "What is the main belt of rocky objects between Mars and Jupiter?",
+   "correct": "The asteroid belt",
+   "incorrect": [
+    "The Kuiper Belt",
+    "The Oort Cloud",
+    "The Van Allen belt"
+   ],
+   "explanation": "Ceres is the biggest object in it."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which planet's moon Europa may have an ocean under its ice?",
+   "correct": "Jupiter",
+   "incorrect": [
+    "Saturn",
+    "Mars",
+    "Uranus"
+   ],
+   "explanation": "Scientists think Europa's hidden ocean could support life."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which famous rover landed on Mars in 2012?",
+   "correct": "Curiosity",
+   "incorrect": [
+    "Spirit",
+    "Sojourner",
+    "Perseverance"
+   ],
+   "explanation": "It landed in Gale Crater."
+  },
+  {
+   "difficulty": 1,
+   "question": "What is the name of the Moon's large dark plains?",
+   "correct": "Seas (maria)",
+   "incorrect": [
+    "Craters",
+    "Deserts",
+    "Valleys"
+   ],
+   "explanation": "Early astronomers thought they were seas of water."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which planet has the most known moons?",
+   "correct": "Saturn",
+   "incorrect": [
+    "Jupiter",
+    "Uranus",
+    "Neptune"
+   ],
+   "explanation": "Saturn passed Jupiter in 2023 after a batch of new discoveries."
+  },
+  {
+   "difficulty": 2,
+   "question": "What is the largest moon in the solar system?",
+   "correct": "Ganymede",
+   "incorrect": [
+    "Titan",
+    "The Moon",
+    "Europa"
+   ],
+   "explanation": "Jupiter's Ganymede is bigger than Mercury."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which planet has the moons Io, Europa, Ganymede and Callisto?",
+   "correct": "Jupiter",
+   "incorrect": [
+    "Saturn",
+    "Neptune",
+    "Uranus"
+   ],
+   "explanation": "Galileo discovered them in 1610."
+  },
+  {
+   "difficulty": 2,
+   "question": "Who discovered Jupiter's four largest moons?",
+   "correct": "Galileo Galilei",
+   "incorrect": [
+    "Isaac Newton",
+    "Johannes Kepler",
+    "Nicolaus Copernicus"
+   ],
+   "explanation": "They're called the Galilean moons."
+  },
+  {
+   "difficulty": 2,
+   "question": "Who proposed that the Earth goes around the Sun?",
+   "correct": "Nicolaus Copernicus",
+   "incorrect": [
+    "Ptolemy",
+    "Aristotle",
+    "Isaac Newton"
+   ],
+   "explanation": "His book came out in 1543."
+  },
+  {
+   "difficulty": 2,
+   "question": "Who is famous for the laws of gravity and motion?",
+   "correct": "Isaac Newton",
+   "incorrect": [
+    "Albert Einstein",
+    "Galileo Galilei",
+    "Johannes Kepler"
+   ],
+   "explanation": "He published the Principia in 1687."
+  },
+  {
+   "difficulty": 2,
+   "question": "What is the largest planet's Great Red Spot?",
+   "correct": "A giant storm",
+   "incorrect": [
+    "A volcano",
+    "A crater",
+    "An ocean"
+   ],
+   "explanation": "It has raged for centuries."
+  },
+  {
+   "difficulty": 2,
+   "question": "What is the closest star system to the Sun?",
+   "correct": "Alpha Centauri",
+   "incorrect": [
+    "Sirius",
+    "Betelgeuse",
+    "Vega"
+   ],
+   "explanation": "Proxima Centauri, part of the system, is about 4.2 light-years away."
+  },
+  {
+   "difficulty": 2,
+   "question": "What is the brightest star in the night sky?",
+   "correct": "Sirius",
+   "incorrect": [
+    "Polaris",
+    "Betelgeuse",
+    "Vega"
+   ],
+   "explanation": "Sirius is called the Dog Star."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which red star marks Orion's shoulder?",
+   "correct": "Betelgeuse",
+   "incorrect": [
+    "Rigel",
+    "Sirius",
+    "Polaris"
+   ],
+   "explanation": "Betelgeuse is a red supergiant."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which planet was discovered in 1781 by William Herschel?",
+   "correct": "Uranus",
+   "incorrect": [
+    "Neptune",
+    "Pluto",
+    "Saturn"
+   ],
+   "explanation": "It was the first planet found with a telescope."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Kuiper Belt world did New Horizons fly past in 2015?",
+   "correct": "Pluto",
+   "incorrect": [
+    "Ceres",
+    "Eris",
+    "Neptune"
+   ],
+   "explanation": "It revealed a heart-shaped plain on Pluto."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which spacecraft is the farthest human-made object from Earth?",
+   "correct": "Voyager 1",
+   "incorrect": [
+    "Voyager 2",
+    "New Horizons",
+    "Pioneer 10"
+   ],
+   "explanation": "It entered interstellar space in 2012."
+  },
+  {
+   "difficulty": 2,
+   "question": "What did the Voyager probes carry as a message to aliens?",
+   "correct": "A golden record",
+   "incorrect": [
+    "A flag",
+    "A copy of the Bible",
+    "A map of New York"
+   ],
+   "explanation": "The records hold sounds and images of Earth."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which astronaut stayed in orbit around the Moon during Apollo 11?",
+   "correct": "Michael Collins",
+   "incorrect": [
+    "Buzz Aldrin",
+    "Jim Lovell",
+    "John Young"
+   ],
+   "explanation": "He piloted the command module Columbia."
+  },
+  {
+   "difficulty": 2,
+   "question": "What was the Apollo 11 lunar module called?",
+   "correct": "Eagle",
+   "incorrect": [
+    "Columbia",
+    "Falcon",
+    "Odyssey"
+   ],
+   "explanation": "'The Eagle has landed,' Armstrong reported."
+  },
+  {
+   "difficulty": 2,
+   "question": "Who was the first woman in space?",
+   "correct": "Valentina Tereshkova",
+   "incorrect": [
+    "Sally Ride",
+    "Mae Jemison",
+    "Svetlana Savitskaya"
+   ],
+   "explanation": "The Soviet cosmonaut flew in 1963."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which teacher died aboard the Challenger in 1986?",
+   "correct": "Christa McAuliffe",
+   "incorrect": [
+    "Sally Ride",
+    "Judith Resnik",
+    "Mae Jemison"
+   ],
+   "explanation": "She was to be the first teacher in space."
+  },
+  {
+   "difficulty": 2,
+   "question": "Who was the first African American woman in space?",
+   "correct": "Mae Jemison",
+   "incorrect": [
+    "Sally Ride",
+    "Katherine Johnson",
+    "Stephanie Wilson"
+   ],
+   "explanation": "She flew on Endeavour in 1992."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which NASA mathematician's story was told in 'Hidden Figures'?",
+   "correct": "Katherine Johnson",
+   "incorrect": [
+    "Margaret Hamilton",
+    "Grace Hopper",
+    "Sally Ride"
+   ],
+   "explanation": "She calculated trajectories for John Glenn's flight."
+  },
+  {
+   "difficulty": 2,
+   "question": "What was the first U.S. space station, launched in 1973?",
+   "correct": "Skylab",
+   "incorrect": [
+    "Mir",
+    "Salyut",
+    "Freedom"
+   ],
+   "explanation": "It fell back to Earth in 1979."
+  },
+  {
+   "difficulty": 2,
+   "question": "What was the Soviet and Russian space station that orbited from 1986 to 2001?",
+   "correct": "Mir",
+   "incorrect": [
+    "Skylab",
+    "Tiangong",
+    "Salyut"
+   ],
+   "explanation": "Mir means 'peace' or 'world'."
+  },
+  {
+   "difficulty": 2,
+   "question": "What is the name of the Russian spacecraft that carries crews to the ISS?",
+   "correct": "Soyuz",
+   "incorrect": [
+    "Dragon",
+    "Orion",
+    "Vostok"
+   ],
+   "explanation": "Soyuz has flown since 1967."
+  },
+  {
+   "difficulty": 2,
+   "question": "What is SpaceX's crew capsule called?",
+   "correct": "Dragon",
+   "incorrect": [
+    "Orion",
+    "Starliner",
+    "Soyuz"
+   ],
+   "explanation": "Crew Dragon first carried astronauts in 2020."
+  },
+  {
+   "difficulty": 2,
+   "question": "What is the name of SpaceX's giant rocket meant for Mars?",
+   "correct": "Starship",
+   "incorrect": [
+    "Falcon 9",
+    "New Glenn",
+    "Saturn V"
+   ],
+   "explanation": "Starship is the largest rocket ever flown."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which rocket launched the Apollo missions to the Moon?",
+   "correct": "Saturn V",
+   "incorrect": [
+    "Falcon Heavy",
+    "Atlas",
+    "Titan II"
+   ],
+   "explanation": "Saturn V was 363 feet tall."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which famous NASA center in Houston runs Mission Control?",
+   "correct": "Johnson Space Center",
+   "incorrect": [
+    "Kennedy Space Center",
+    "Goddard Space Flight Center",
+    "Ames Research Center"
+   ],
+   "explanation": "'Houston' in radio calls means Mission Control."
+  },
+  {
+   "difficulty": 2,
+   "question": "From which Florida site does NASA launch rockets?",
+   "correct": "Kennedy Space Center",
+   "incorrect": [
+    "Johnson Space Center",
+    "Edwards Air Force Base",
+    "Marshall Space Flight Center"
+   ],
+   "explanation": "It's on Merritt Island near Cape Canaveral."
+  },
+  {
+   "difficulty": 2,
+   "question": "What is the name of the boundary around a black hole beyond which nothing returns?",
+   "correct": "The event horizon",
+   "incorrect": [
+    "The singularity",
+    "The corona",
+    "The accretion line"
+   ],
+   "explanation": "Not even light can escape from inside it."
+  },
+  {
+   "difficulty": 2,
+   "question": "What is a nebula?",
+   "correct": "A cloud of gas and dust in space",
+   "incorrect": [
+    "A dead star",
+    "A type of galaxy",
+    "A comet's tail"
+   ],
+   "explanation": "Stars are born inside some nebulae."
+  },
+  {
+   "difficulty": 2,
+   "question": "What type of star will our Sun become at the end of its life?",
+   "correct": "A white dwarf",
+   "incorrect": [
+    "A black hole",
+    "A neutron star",
+    "A blue giant"
+   ],
+   "explanation": "It will swell into a red giant first."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which planet has winds faster than any other, up to about 1,200 mph?",
+   "correct": "Neptune",
+   "incorrect": [
+    "Jupiter",
+    "Saturn",
+    "Uranus"
+   ],
+   "explanation": "Neptune's winds are the fastest measured in the solar system."
+  },
+  {
+   "difficulty": 2,
+   "question": "What is the largest volcano in the solar system?",
+   "correct": "Olympus Mons",
+   "incorrect": [
+    "Mauna Kea",
+    "Mount Everest",
+    "Maxwell Montes"
+   ],
+   "explanation": "The Martian volcano is about 2.5 times taller than Everest."
+  },
+  {
+   "difficulty": 2,
+   "question": "What is the giant canyon on Mars called?",
+   "correct": "Valles Marineris",
+   "incorrect": [
+    "Olympus Mons",
+    "Gale Crater",
+    "Hellas Basin"
+   ],
+   "explanation": "It would stretch across the United States."
+  },
+  {
+   "difficulty": 2,
+   "question": "What is the largest object in the asteroid belt?",
+   "correct": "Ceres",
+   "incorrect": [
+    "Vesta",
+    "Pallas",
+    "Eros"
+   ],
+   "explanation": "Ceres is classed as a dwarf planet."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which dwarf planet's discovery led to Pluto's reclassification?",
+   "correct": "Eris",
+   "incorrect": [
+    "Ceres",
+    "Makemake",
+    "Haumea"
+   ],
+   "explanation": "Eris, found in 2005, is about the same size as Pluto."
+  },
+  {
+   "difficulty": 2,
+   "question": "What is the region of icy bodies beyond Neptune called?",
+   "correct": "The Kuiper Belt",
+   "incorrect": [
+    "The asteroid belt",
+    "The Van Allen belt",
+    "The Milky Way"
+   ],
+   "explanation": "Pluto is one of its largest members."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which moon of Saturn shoots geysers of water into space?",
+   "correct": "Enceladus",
+   "incorrect": [
+    "Titan",
+    "Mimas",
+    "Iapetus"
+   ],
+   "explanation": "The Cassini probe flew through its plumes."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which spacecraft orbited Saturn from 2004 to 2017?",
+   "correct": "Cassini",
+   "incorrect": [
+    "Galileo",
+    "Juno",
+    "Voyager 2"
+   ],
+   "explanation": "It ended by diving into Saturn."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which NASA spacecraft has orbited Jupiter since 2016?",
+   "correct": "Juno",
+   "incorrect": [
+    "Galileo",
+    "Cassini",
+    "New Horizons"
+   ],
+   "explanation": "Juno is named after Jupiter's wife in Roman myth."
+  },
+  {
+   "difficulty": 2,
+   "question": "What is the name of the galaxy that will one day collide with the Milky Way?",
+   "correct": "Andromeda",
+   "incorrect": [
+    "Triangulum",
+    "The Large Magellanic Cloud",
+    "The Whirlpool"
+   ],
+   "explanation": "The collision is about 4 to 5 billion years away."
+  },
+  {
+   "difficulty": 2,
+   "question": "What color are the hottest stars?",
+   "correct": "Blue",
+   "incorrect": [
+    "Red",
+    "Orange",
+    "Yellow"
+   ],
+   "explanation": "Red stars are the coolest."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Dutch-born invention did Galileo improve to study the sky?",
+   "correct": "The telescope",
+   "incorrect": [
+    "The microscope",
+    "The compass",
+    "The sextant"
+   ],
+   "explanation": "The telescope was invented in the Netherlands in 1608."
+  },
+  {
+   "difficulty": 2,
+   "question": "Whose laws describe planets moving in ellipses?",
+   "correct": "Johannes Kepler",
+   "incorrect": [
+    "Galileo Galilei",
+    "Tycho Brahe",
+    "Edwin Hubble"
+   ],
+   "explanation": "Kepler published his first two laws in 1609."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which astronomer showed the universe is expanding?",
+   "correct": "Edwin Hubble",
+   "incorrect": [
+    "Carl Sagan",
+    "Stephen Hawking",
+    "Albert Einstein"
+   ],
+   "explanation": "The Hubble Space Telescope is named after him."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which astronomer hosted the 1980 TV series 'Cosmos'?",
+   "correct": "Carl Sagan",
+   "incorrect": [
+    "Neil deGrasse Tyson",
+    "Stephen Hawking",
+    "Bill Nye"
+   ],
+   "explanation": "Neil deGrasse Tyson hosted the 2014 remake."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which physicist wrote 'A Brief History of Time'?",
+   "correct": "Stephen Hawking",
+   "incorrect": [
+    "Carl Sagan",
+    "Albert Einstein",
+    "Richard Feynman"
+   ],
+   "explanation": "It came out in 1988."
+  },
+  {
+   "difficulty": 2,
+   "question": "What is the bright 'evening star' usually?",
+   "correct": "Venus",
+   "incorrect": [
+    "Mars",
+    "Sirius",
+    "Jupiter"
+   ],
+   "explanation": "Venus shines brightly after sunset or before sunrise."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which meteor shower peaks every August?",
+   "correct": "The Perseids",
+   "incorrect": [
+    "The Geminids",
+    "The Leonids",
+    "The Orionids"
+   ],
+   "explanation": "It comes from debris of Comet Swift-Tuttle."
+  },
+  {
+   "difficulty": 2,
+   "question": "What do we call the Sun's cooler, darker patches?",
+   "correct": "Sunspots",
+   "incorrect": [
+    "Solar flares",
+    "Craters",
+    "Coronas"
+   ],
+   "explanation": "They come and go in an 11-year cycle."
+  },
+  {
+   "difficulty": 2,
+   "question": "What are the Moon's phases between new moon and full moon called (when it grows)?",
+   "correct": "Waxing",
+   "incorrect": [
+    "Waning",
+    "Ebbing",
+    "Eclipsing"
+   ],
+   "explanation": "After full moon, it's waning."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which planet would float in water because it's less dense than water?",
+   "correct": "Saturn",
+   "incorrect": [
+    "Jupiter",
+    "Neptune",
+    "Uranus"
+   ],
+   "explanation": "Its average density is less than water's."
+  },
+  {
+   "difficulty": 2,
+   "question": "What is the name of the NASA rover that carried the Ingenuity helicopter?",
+   "correct": "Perseverance",
+   "incorrect": [
+    "Curiosity",
+    "Opportunity",
+    "Spirit"
+   ],
+   "explanation": "Ingenuity made the first powered flight on another planet in 2021."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Mars rover was planned for 90 days but lasted about 15 years?",
+   "correct": "Opportunity",
+   "incorrect": [
+    "Curiosity",
+    "Spirit",
+    "Sojourner"
+   ],
+   "explanation": "It landed in 2004 and went silent in 2018."
+  },
+  {
+   "difficulty": 2,
+   "question": "What is the name of the U.S. military branch created in 2019 for space?",
+   "correct": "The Space Force",
+   "incorrect": [
+    "The Star Corps",
+    "The Space Guard",
+    "The Orbital Command"
+   ],
+   "explanation": "It's the newest branch of the armed forces."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which planet's moon Triton orbits backward?",
+   "correct": "Neptune",
+   "incorrect": [
+    "Uranus",
+    "Saturn",
+    "Jupiter"
+   ],
+   "explanation": "Triton was probably captured from the Kuiper Belt."
+  },
+  {
+   "difficulty": 2,
+   "question": "What do we call the point where a planet is closest to the Sun?",
+   "correct": "Perihelion",
+   "incorrect": [
+    "Aphelion",
+    "Apogee",
+    "Zenith"
+   ],
+   "explanation": "Earth reaches it in early January."
+  },
+  {
+   "difficulty": 2,
+   "question": "What is the name of the Moon landing site of Apollo 11?",
+   "correct": "The Sea of Tranquility",
+   "incorrect": [
+    "The Sea of Storms",
+    "The Sea of Serenity",
+    "Tycho Crater"
+   ],
+   "explanation": "Its Latin name is Mare Tranquillitatis."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Apollo mission was the last to land on the Moon?",
+   "correct": "Apollo 17",
+   "incorrect": [
+    "Apollo 13",
+    "Apollo 15",
+    "Apollo 20"
+   ],
+   "explanation": "It landed in December 1972."
+  },
+  {
+   "difficulty": 2,
+   "question": "Who was the commander of Apollo 13?",
+   "correct": "Jim Lovell",
+   "incorrect": [
+    "Neil Armstrong",
+    "Buzz Aldrin",
+    "Alan Shepard"
+   ],
+   "explanation": "Tom Hanks played him in the 1995 film."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which astronaut hit golf balls on the Moon?",
+   "correct": "Alan Shepard",
+   "incorrect": [
+    "Neil Armstrong",
+    "Buzz Aldrin",
+    "John Glenn"
+   ],
+   "explanation": "He did it during Apollo 14 in 1971."
+  },
+  {
+   "difficulty": 2,
+   "question": "What was the first U.S. human spaceflight program?",
+   "correct": "Project Mercury",
+   "incorrect": [
+    "Project Gemini",
+    "Apollo",
+    "Skylab"
+   ],
+   "explanation": "Mercury flew one astronaut at a time."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which program came between Mercury and Apollo?",
+   "correct": "Gemini",
+   "incorrect": [
+    "Skylab",
+    "Artemis",
+    "Voyager"
+   ],
+   "explanation": "Gemini flew two astronauts at a time."
+  },
+  {
+   "difficulty": 2,
+   "question": "What was the name of the first satellite in space?",
+   "correct": "Sputnik 1",
+   "incorrect": [
+    "Explorer 1",
+    "Vostok 1",
+    "Telstar"
+   ],
+   "explanation": "The Soviet Union launched it in 1957."
+  },
+  {
+   "difficulty": 2,
+   "question": "What was the first American satellite?",
+   "correct": "Explorer 1",
+   "incorrect": [
+    "Sputnik 1",
+    "Vanguard 1",
+    "Telstar"
+   ],
+   "explanation": "It launched in 1958 and found the Van Allen belts."
+  },
+  {
+   "difficulty": 2,
+   "question": "What was the name of Yuri Gagarin's spacecraft?",
+   "correct": "Vostok 1",
+   "incorrect": [
+    "Sputnik 1",
+    "Soyuz 1",
+    "Mir"
+   ],
+   "explanation": "He orbited Earth once in 1961."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which planet did the Magellan probe map with radar through thick clouds?",
+   "correct": "Venus",
+   "incorrect": [
+    "Mars",
+    "Jupiter",
+    "Mercury"
+   ],
+   "explanation": "Venus's clouds hide its surface from ordinary cameras."
+  },
+  {
+   "difficulty": 2,
+   "question": "What are Venus's clouds mostly made of?",
+   "correct": "Sulfuric acid",
+   "incorrect": [
+    "Water",
+    "Methane",
+    "Ammonia"
+   ],
+   "explanation": "Its air below is mostly carbon dioxide."
+  },
+  {
+   "difficulty": 2,
+   "question": "What gas makes up most of Mars's thin atmosphere?",
+   "correct": "Carbon dioxide",
+   "incorrect": [
+    "Oxygen",
+    "Nitrogen",
+    "Methane"
+   ],
+   "explanation": "Mars's air is about 95% carbon dioxide."
+  },
+  {
+   "difficulty": 2,
+   "question": "What gas makes up most of Earth's atmosphere?",
+   "correct": "Nitrogen",
+   "incorrect": [
+    "Oxygen",
+    "Carbon dioxide",
+    "Hydrogen"
+   ],
+   "explanation": "Nitrogen is about 78%, oxygen about 21%."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which planet's rings were discovered in 1977, before Neptune's?",
+   "correct": "Uranus",
+   "incorrect": [
+    "Jupiter",
+    "Mars",
+    "Venus"
+   ],
+   "explanation": "They were found when the planet passed in front of a star."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which planet has the Great Dark Spot, seen by Voyager 2?",
+   "correct": "Neptune",
+   "incorrect": [
+    "Uranus",
+    "Jupiter",
+    "Saturn"
+   ],
+   "explanation": "It had vanished when Hubble looked in 1994."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which is the only spacecraft to have visited Uranus and Neptune?",
+   "correct": "Voyager 2",
+   "incorrect": [
+    "Voyager 1",
+    "Cassini",
+    "New Horizons"
+   ],
+   "explanation": "It flew past Uranus in 1986 and Neptune in 1989."
+  },
+  {
+   "difficulty": 2,
+   "question": "What is the hexagon-shaped storm found at one of Saturn's poles?",
+   "correct": "Saturn's hexagon",
+   "incorrect": [
+    "The Great Red Spot",
+    "The Great Dark Spot",
+    "The polar vortex of Venus"
+   ],
+   "explanation": "It's at Saturn's north pole."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Saturn moon has lakes of liquid methane?",
+   "correct": "Titan",
+   "incorrect": [
+    "Enceladus",
+    "Mimas",
+    "Rhea"
+   ],
+   "explanation": "The Huygens probe landed there in 2005."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Jupiter moon is the most volcanic place in the solar system?",
+   "correct": "Io",
+   "incorrect": [
+    "Europa",
+    "Ganymede",
+    "Callisto"
+   ],
+   "explanation": "Tidal squeezing by Jupiter heats its interior."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Saturn moon looks like the Death Star because of a huge crater?",
+   "correct": "Mimas",
+   "incorrect": [
+    "Titan",
+    "Enceladus",
+    "Iapetus"
+   ],
+   "explanation": "The crater is called Herschel."
+  },
+  {
+   "difficulty": 2,
+   "question": "Roughly how long does sunlight take to reach Earth?",
+   "correct": "About 8 minutes",
+   "incorrect": [
+    "About 8 seconds",
+    "About 8 hours",
+    "About 8 days"
+   ],
+   "explanation": "The average is about 8 minutes 20 seconds."
+  },
+  {
+   "difficulty": 2,
+   "question": "What is the name of the explosion of a star that leaves a neutron star or black hole?",
+   "correct": "A supernova",
+   "incorrect": [
+    "A nova",
+    "A solar flare",
+    "A quasar"
+   ],
+   "explanation": "The Crab Nebula is the remains of one seen in 1054."
+  },
+  {
+   "difficulty": 2,
+   "question": "What is a pulsar?",
+   "correct": "A spinning neutron star sending out beams",
+   "incorrect": [
+    "A pulsing comet",
+    "A double planet",
+    "A type of galaxy"
+   ],
+   "explanation": "Jocelyn Bell Burnell discovered the first in 1967."
+  },
+  {
+   "difficulty": 2,
+   "question": "What did the Event Horizon Telescope photograph for the first time in 2019?",
+   "correct": "A black hole",
+   "incorrect": [
+    "An exoplanet",
+    "A neutron star",
+    "The Big Bang"
+   ],
+   "explanation": "It imaged the black hole in galaxy M87."
+  },
+  {
+   "difficulty": 2,
+   "question": "What are planets around other stars called?",
+   "correct": "Exoplanets",
+   "incorrect": [
+    "Dwarf planets",
+    "Moons",
+    "Asteroids"
+   ],
+   "explanation": "Thousands have been found."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which NASA telescope found thousands of exoplanets from 2009 to 2018?",
+   "correct": "Kepler",
+   "incorrect": [
+    "Hubble",
+    "Spitzer",
+    "Chandra"
+   ],
+   "explanation": "It watched stars dim as planets passed in front."
+  },
+  {
+   "difficulty": 2,
+   "question": "What is the name for the 'Goldilocks' region around a star where water could be liquid?",
+   "correct": "The habitable zone",
+   "incorrect": [
+    "The frost line",
+    "The event horizon",
+    "The corona"
+   ],
+   "explanation": "Earth is in the Sun's habitable zone."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which galaxy shape is the Milky Way?",
+   "correct": "A barred spiral",
+   "incorrect": [
+    "Elliptical",
+    "Irregular",
+    "Ring"
+   ],
+   "explanation": "It has a bar of stars across its center."
+  },
+  {
+   "difficulty": 2,
+   "question": "What lies at the center of the Milky Way?",
+   "correct": "A supermassive black hole",
+   "incorrect": [
+    "A giant star",
+    "An empty void",
+    "A white dwarf"
+   ],
+   "explanation": "It's called Sagittarius A*."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which constellation's 'teapot' shape points toward the Milky Way's center?",
+   "correct": "Sagittarius",
+   "incorrect": [
+    "Scorpius",
+    "Orion",
+    "Leo"
+   ],
+   "explanation": "Sagittarius is the Archer."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which star cluster is known as the Seven Sisters?",
+   "correct": "The Pleiades",
+   "incorrect": [
+    "The Hyades",
+    "Orion's Belt",
+    "The Big Dipper"
+   ],
+   "explanation": "In Japan it's called Subaru, like the car brand logo."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which constellation looks like a W or M in the northern sky?",
+   "correct": "Cassiopeia",
+   "incorrect": [
+    "Orion",
+    "Cygnus",
+    "Ursa Minor"
+   ],
+   "explanation": "It's named after a vain queen in Greek myth."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which constellation contains the Little Dipper and Polaris?",
+   "correct": "Ursa Minor",
+   "incorrect": [
+    "Ursa Major",
+    "Draco",
+    "Cassiopeia"
+   ],
+   "explanation": "Polaris is at the end of the Little Dipper's handle."
+  },
+  {
+   "difficulty": 2,
+   "question": "What are the 12 constellations the Sun passes through called?",
+   "correct": "The zodiac",
+   "incorrect": [
+    "The ecliptic stars",
+    "The meridian",
+    "The galactic plane"
+   ],
+   "explanation": "The ecliptic actually crosses 13, including Ophiuchus."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Greek astronomer's Earth-centered model ruled for over 1,000 years?",
+   "correct": "Ptolemy",
+   "incorrect": [
+    "Copernicus",
+    "Aristotle",
+    "Archimedes"
+   ],
+   "explanation": "Copernicus later put the Sun at the center."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Danish astronomer made precise naked-eye observations used by Kepler?",
+   "correct": "Tycho Brahe",
+   "incorrect": [
+    "Galileo Galilei",
+    "Edmond Halley",
+    "Christiaan Huygens"
+   ],
+   "explanation": "He had a metal nose after losing his in a duel."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Italian astronomer was put on trial for supporting the Sun-centered model?",
+   "correct": "Galileo Galilei",
+   "incorrect": [
+    "Copernicus",
+    "Giordano Bruno",
+    "Kepler"
+   ],
+   "explanation": "He was tried by the Inquisition in 1633."
+  },
+  {
+   "difficulty": 2,
+   "question": "Who predicted the return of the comet now named after him?",
+   "correct": "Edmond Halley",
+   "incorrect": [
+    "Isaac Newton",
+    "Charles Messier",
+    "William Herschel"
+   ],
+   "explanation": "It came back in 1758, after his death."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which scientist's theory of relativity explains gravity as curved space-time?",
+   "correct": "Albert Einstein",
+   "incorrect": [
+    "Isaac Newton",
+    "Stephen Hawking",
+    "Max Planck"
+   ],
+   "explanation": "His general theory of relativity came out in 1915."
+  }
+ ]
+}

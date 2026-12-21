@@ -1,0 +1,41 @@
+{
+ "category": "food-drink",
+ "name": "cocktail",
+ "templates": [
+  { "key": "spirit", "q": "What is the base spirit of a {cocktail}?", "answer": "spirit", "explain": "A {cocktail} is made with {spirit}: {desc}." }
+ ],
+ "rows": [
+  {"cocktail":"Margarita","spirit":"Tequila","fame":1,"desc":"tequila, orange liqueur and lime, often with a salted rim"},
+  {"cocktail":"Paloma","spirit":"Tequila","fame":3,"desc":"tequila with grapefruit soda and lime"},
+  {"cocktail":"Mojito","spirit":"Rum","fame":1,"desc":"white rum, lime, sugar, mint and soda"},
+  {"cocktail":"Daiquiri","spirit":"Rum","fame":2,"desc":"rum, lime juice and sugar"},
+  {"cocktail":"Piña colada","spirit":"Rum","fame":1,"desc":"rum, coconut cream and pineapple"},
+  {"cocktail":"Mai Tai","spirit":"Rum","fame":2,"desc":"rum, lime, orange curaçao and orgeat"},
+  {"cocktail":"Cuba Libre","spirit":"Rum","fame":2,"desc":"rum and cola with lime"},
+  {"cocktail":"Dark 'n' Stormy","spirit":"Rum","fame":3,"desc":"dark rum and ginger beer"},
+  {"cocktail":"Zombie","spirit":"Rum","fame":3,"desc":"several rums, fruit juices and spices"},
+  {"cocktail":"Old Fashioned","spirit":"Whiskey","fame":2,"desc":"whiskey, sugar, bitters and an orange twist"},
+  {"cocktail":"Manhattan","spirit":"Whiskey","fame":2,"desc":"whiskey, sweet vermouth and bitters"},
+  {"cocktail":"Mint julep","spirit":"Whiskey","fame":2,"desc":"bourbon, mint and sugar over crushed ice: the Kentucky Derby drink"},
+  {"cocktail":"Sazerac","spirit":"Whiskey","fame":3,"desc":"rye whiskey, sugar and bitters in an absinthe-rinsed glass"},
+  {"cocktail":"Rob Roy","spirit":"Whiskey","fame":3,"desc":"Scotch whisky, sweet vermouth and bitters"},
+  {"cocktail":"Irish coffee","spirit":"Whiskey","fame":2,"desc":"hot coffee, Irish whiskey and sugar topped with cream"},
+  {"cocktail":"Martini","spirit":"Gin","fame":1,"desc":"gin and dry vermouth, garnished with an olive or twist"},
+  {"cocktail":"Negroni","spirit":"Gin","fame":2,"desc":"gin, Campari and sweet vermouth in equal parts"},
+  {"cocktail":"Gimlet","spirit":"Gin","fame":3,"desc":"gin and lime cordial"},
+  {"cocktail":"Tom Collins","spirit":"Gin","fame":2,"desc":"gin, lemon, sugar and soda water"},
+  {"cocktail":"French 75","spirit":"Gin","fame":3,"desc":"gin, lemon and sugar topped with Champagne"},
+  {"cocktail":"Singapore Sling","spirit":"Gin","fame":3,"desc":"gin, cherry liqueur, pineapple and lime"},
+  {"cocktail":"Aviation","spirit":"Gin","fame":3,"desc":"gin, maraschino and crème de violette"},
+  {"cocktail":"Cosmopolitan","spirit":"Vodka","fame":1,"desc":"vodka, orange liqueur, cranberry and lime"},
+  {"cocktail":"Moscow Mule","spirit":"Vodka","fame":1,"desc":"vodka, ginger beer and lime in a copper mug"},
+  {"cocktail":"Bloody Mary","spirit":"Vodka","fame":1,"desc":"vodka and spiced tomato juice"},
+  {"cocktail":"White Russian","spirit":"Vodka","fame":2,"desc":"vodka, coffee liqueur and cream"},
+  {"cocktail":"Screwdriver","spirit":"Vodka","fame":2,"desc":"vodka and orange juice"},
+  {"cocktail":"Espresso martini","spirit":"Vodka","fame":2,"desc":"vodka, coffee liqueur and fresh espresso"},
+  {"cocktail":"Caipirinha","spirit":"Cachaça","fame":2,"desc":"cachaça, lime and sugar: Brazil's national cocktail"},
+  {"cocktail":"Pisco Sour","spirit":"Pisco","fame":2,"desc":"pisco, citrus, sugar and egg white"},
+  {"cocktail":"Sidecar","spirit":"Brandy","fame":3,"desc":"cognac, orange liqueur and lemon"},
+  {"cocktail":"Brandy Alexander","spirit":"Brandy","fame":3,"desc":"brandy, crème de cacao and cream"}
+ ]
+}

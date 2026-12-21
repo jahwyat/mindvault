@@ -1,0 +1,479 @@
+{
+ "pack": "stories",
+ "category": "astronomy",
+ "questions": [
+  {
+   "difficulty": 1,
+   "question": "Which planet has more known moons than any other?",
+   "correct": "Saturn",
+   "incorrect": [
+    "Jupiter",
+    "Uranus",
+    "Neptune"
+   ],
+   "explanation": "A batch of 128 new discoveries in 2025 pushed Saturn's count past 270."
+  },
+  {
+   "difficulty": 2,
+   "question": "On Venus, how does a day (one full spin) compare with a year (one trip around the Sun)?",
+   "correct": "The day is longer",
+   "incorrect": [
+    "The year is longer",
+    "They are exactly equal",
+    "The day is half as long"
+   ],
+   "explanation": "Venus takes 243 Earth days to spin once, but only 225 to circle the Sun."
+  },
+  {
+   "difficulty": 2,
+   "question": "What is the closest star to the Sun?",
+   "correct": "Proxima Centauri",
+   "incorrect": [
+    "Sirius",
+    "Barnard's Star",
+    "Betelgeuse"
+   ],
+   "explanation": "It's about 4.2 light-years away, a small red dwarf too faint to see without a telescope."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which spacecraft flew past Pluto in 2015?",
+   "correct": "New Horizons",
+   "incorrect": [
+    "Voyager 2",
+    "Cassini",
+    "Juno"
+   ],
+   "explanation": "It traveled over nine years and three billion miles to get there."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which shape did New Horizons photograph on Pluto's surface in 2015?",
+   "correct": "A giant heart",
+   "incorrect": [
+    "A smiley face",
+    "A perfect circle",
+    "A star"
+   ],
+   "explanation": "The heart-shaped plain of nitrogen ice is named Tombaugh Regio."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which planet's four largest moons did Galileo discover in 1610?",
+   "correct": "Jupiter",
+   "incorrect": [
+    "Saturn",
+    "Mars",
+    "Uranus"
+   ],
+   "explanation": "Io, Europa, Ganymede and Callisto are still called the Galilean moons."
+  },
+  {
+   "difficulty": 2,
+   "question": "What was the name of the dog who became the first animal to orbit Earth, in 1957?",
+   "correct": "Laika",
+   "incorrect": [
+    "Belka",
+    "Strelka",
+    "Zvezdochka"
+   ],
+   "explanation": "Laika flew on Sputnik 2 and died during the flight; Belka and Strelka returned safely in 1960."
+  },
+  {
+   "difficulty": 2,
+   "question": "On Apollo 13, what exploded and forced the crew to abandon their Moon landing?",
+   "correct": "An oxygen tank",
+   "incorrect": [
+    "A fuel line",
+    "A rocket engine",
+    "A battery"
+   ],
+   "explanation": "They used the lunar module as a lifeboat to loop around the Moon and get home."
+  },
+  {
+   "difficulty": 2,
+   "question": "What was the name of the small helicopter that flew on Mars with the Perseverance rover?",
+   "correct": "Ingenuity",
+   "incorrect": [
+    "Dragonfly",
+    "Sojourner",
+    "Pathfinder"
+   ],
+   "explanation": "Planned for 5 flights, it made 72 before a damaged blade grounded it in 2024."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which planet has the strongest winds in the solar system?",
+   "correct": "Neptune",
+   "incorrect": [
+    "Jupiter",
+    "Saturn",
+    "Venus"
+   ],
+   "explanation": "Winds there top 1,200 mph, even though it's the planet farthest from the Sun."
+  },
+  {
+   "difficulty": 2,
+   "question": "In which year did the Hubble Space Telescope launch?",
+   "correct": "1990",
+   "incorrect": [
+    "1981",
+    "1986",
+    "1995"
+   ],
+   "explanation": "It rode up on the Space Shuttle Discovery."
+  },
+  {
+   "difficulty": 3,
+   "question": "Who discovered Pluto in 1930?",
+   "correct": "Clyde Tombaugh",
+   "incorrect": [
+    "Percival Lowell",
+    "Edwin Hubble",
+    "William Herschel"
+   ],
+   "explanation": "He was 24 and compared photos taken nights apart to spot it moving; some of his ashes flew on New Horizons."
+  },
+  {
+   "difficulty": 3,
+   "question": "What is the name of Pluto's largest moon?",
+   "correct": "Charon",
+   "incorrect": [
+    "Nix",
+    "Hydra",
+    "Triton"
+   ],
+   "explanation": "Charon is so big compared to Pluto that the two orbit a point in space between them."
+  },
+  {
+   "difficulty": 3,
+   "question": "Which planet was the first discovered with a telescope?",
+   "correct": "Uranus",
+   "incorrect": [
+    "Neptune",
+    "Saturn",
+    "Pluto"
+   ],
+   "explanation": "William Herschel spotted it in 1781 and wanted to name it after King George III."
+  },
+  {
+   "difficulty": 3,
+   "question": "How was Neptune found in 1846?",
+   "correct": "Predicted by math, then spotted",
+   "incorrect": [
+    "Seen by a space probe",
+    "Found by accident on a photo",
+    "Seen through a rival's telescope"
+   ],
+   "explanation": "Wobbles in Uranus's orbit pointed to an unseen planet; Johann Galle found it within a degree of the predicted spot."
+  },
+  {
+   "difficulty": 3,
+   "question": "Mars has two small moons, Phobos and which other?",
+   "correct": "Deimos",
+   "incorrect": [
+    "Charon",
+    "Titan",
+    "Triton"
+   ],
+   "explanation": "Their names mean 'fear' and 'dread', after the sons of the war god Ares."
+  },
+  {
+   "difficulty": 3,
+   "question": "Why do we always see the same side of the Moon?",
+   "correct": "It's tidally locked to Earth",
+   "incorrect": [
+    "It doesn't spin at all",
+    "Earth's shadow hides the other side",
+    "The far side doesn't reflect light"
+   ],
+   "explanation": "It spins exactly once per orbit; the far side gets just as much sunlight."
+  },
+  {
+   "difficulty": 3,
+   "question": "What is the supermassive black hole at the center of the Milky Way called?",
+   "correct": "Sagittarius A*",
+   "incorrect": [
+    "Cygnus X-1",
+    "M87*",
+    "Andromeda Prime"
+   ],
+   "explanation": "It's about 4 million times the Sun's mass; its first image was released in 2022."
+  },
+  {
+   "difficulty": 3,
+   "question": "Which NASA mission deliberately crashed into the asteroid moonlet Dimorphos in 2022?",
+   "correct": "DART",
+   "incorrect": [
+    "OSIRIS-REx",
+    "Lucy",
+    "Psyche"
+   ],
+   "explanation": "The impact shortened Dimorphos's orbit by about 32 minutes, a test of planetary defense."
+  },
+  {
+   "difficulty": 3,
+   "question": "What was the first known interstellar object, spotted passing through our solar system in 2017?",
+   "correct": "ʻOumuamua",
+   "incorrect": [
+    "Borisov",
+    "Arrokoth",
+    "Sedna"
+   ],
+   "explanation": "Its Hawaiian name means 'a messenger from afar arriving first'; it was long, thin and tumbling."
+  },
+  {
+   "difficulty": 3,
+   "question": "Which planet's Great Red Spot is a storm bigger than Earth?",
+   "correct": "Jupiter",
+   "incorrect": [
+    "Saturn",
+    "Neptune",
+    "Mars"
+   ],
+   "explanation": "It's been observed for at least 190 years but is slowly shrinking."
+  },
+  {
+   "difficulty": 3,
+   "question": "Which NASA probe became the first to 'touch the Sun', flying through its outer atmosphere in 2021?",
+   "correct": "Parker Solar Probe",
+   "incorrect": [
+    "SOHO",
+    "Solar Orbiter",
+    "Ulysses"
+   ],
+   "explanation": "It's the fastest object humans have ever built, reaching about 430,000 mph."
+  },
+  {
+   "difficulty": 3,
+   "question": "In 2023, which country became the first to land a spacecraft near the Moon's south pole?",
+   "correct": "India",
+   "incorrect": [
+    "China",
+    "Japan",
+    "Russia"
+   ],
+   "explanation": "Chandrayaan-3 touched down days after Russia's Luna 25 crashed trying the same thing."
+  },
+  {
+   "difficulty": 3,
+   "question": "In 2019, which country made the first soft landing on the far side of the Moon?",
+   "correct": "China",
+   "incorrect": [
+    "The United States",
+    "India",
+    "Russia"
+   ],
+   "explanation": "Chang'e 4 carried the Yutu-2 rover; a relay satellite passed its signals back to Earth."
+  },
+  {
+   "difficulty": 3,
+   "question": "What do astronomers call the faint afterglow of the Big Bang that fills the sky?",
+   "correct": "The cosmic microwave background",
+   "incorrect": [
+    "Dark energy",
+    "The zodiacal light",
+    "Hawking radiation"
+   ],
+   "explanation": "It's light released about 380,000 years after the Big Bang, now stretched into microwaves."
+  },
+  {
+   "difficulty": 3,
+   "question": "Johannes Kepler showed that planets travel around the Sun in what shape?",
+   "correct": "Ellipses",
+   "incorrect": [
+    "Perfect circles",
+    "Spirals",
+    "Figure eights"
+   ],
+   "explanation": "His first law (1609) ended 2,000 years of belief in circular orbits."
+  },
+  {
+   "difficulty": 4,
+   "question": "What is the boundary called where the Sun's solar wind gives way to interstellar space?",
+   "correct": "The heliopause",
+   "incorrect": [
+    "The Oort cloud",
+    "The Kármán line",
+    "The Roche limit"
+   ],
+   "explanation": "Voyager 1 crossed it in 2012 and Voyager 2 in 2018."
+  },
+  {
+   "difficulty": 4,
+   "question": "Who was the last person to walk on the Moon?",
+   "correct": "Eugene Cernan",
+   "incorrect": [
+    "Harrison Schmitt",
+    "Alan Bean",
+    "Charles Duke"
+   ],
+   "explanation": "On Apollo 17 in December 1972, Schmitt climbed back in first, so Cernan's were the last steps."
+  },
+  {
+   "difficulty": 4,
+   "question": "In what year will Halley's Comet next swing closest to the Sun?",
+   "correct": "2061",
+   "incorrect": [
+    "2036",
+    "2048",
+    "2076"
+   ],
+   "explanation": "Its last visit was in 1986; it turned around at the far end of its orbit in 2023."
+  },
+  {
+   "difficulty": 4,
+   "question": "Which comet broke into pieces and smashed into Jupiter in 1994?",
+   "correct": "Shoemaker–Levy 9",
+   "incorrect": [
+    "Hale–Bopp",
+    "Hyakutake",
+    "Swift–Tuttle"
+   ],
+   "explanation": "Some impact scars on Jupiter were bigger than Earth."
+  },
+  {
+   "difficulty": 4,
+   "question": "In 2019, the Event Horizon Telescope released the first image of a black hole in which galaxy?",
+   "correct": "M87",
+   "incorrect": [
+    "Andromeda",
+    "The Milky Way",
+    "The Large Magellanic Cloud"
+   ],
+   "explanation": "That black hole is about 6.5 billion times the Sun's mass and 55 million light-years away."
+  },
+  {
+   "difficulty": 4,
+   "question": "Where in space is the James Webb Space Telescope stationed?",
+   "correct": "About a million miles from Earth, away from the Sun",
+   "incorrect": [
+    "In low Earth orbit, near the ISS",
+    "On the far side of the Moon",
+    "In orbit around Mars"
+   ],
+   "explanation": "It sits near the L2 point, where a giant sunshield keeps it at about −380 °F."
+  },
+  {
+   "difficulty": 4,
+   "question": "Astronauts fixed a flaw in Hubble's mirror during a 1993 mission. What was wrong with it?",
+   "correct": "It was ground to the wrong shape",
+   "incorrect": [
+    "It was cracked",
+    "It was dirty",
+    "It was too small"
+   ],
+   "explanation": "The error was about 1/50th the width of a hair, enough to blur every image."
+  },
+  {
+   "difficulty": 4,
+   "question": "When Penzias and Wilson first heard the mysterious hiss of the Big Bang's afterglow in 1964, what did they blame?",
+   "correct": "Pigeon droppings",
+   "incorrect": [
+    "A nearby radio station",
+    "Faulty wiring",
+    "Nuclear tests"
+   ],
+   "explanation": "They cleaned out their horn antenna, the hiss stayed, and they won the 1978 Nobel Prize."
+  },
+  {
+   "difficulty": 4,
+   "question": "Who discovered the first pulsar in 1967, as a graduate student?",
+   "correct": "Jocelyn Bell Burnell",
+   "incorrect": [
+    "Vera Rubin",
+    "Henrietta Leavitt",
+    "Cecilia Payne"
+   ],
+   "explanation": "Her supervisor shared the 1974 Nobel Prize; she later gave her $3 million Breakthrough Prize to fund students."
+  },
+  {
+   "difficulty": 4,
+   "question": "What nickname was the first pulsar signal jokingly given?",
+   "correct": "LGM-1, for 'Little Green Men'",
+   "incorrect": [
+    "WOW-1, for the 'Wow! signal'",
+    "SETI-1, for the alien search",
+    "E.T.-1, for extraterrestrial"
+   ],
+   "explanation": "The pulses were so regular the team briefly wondered about aliens; it was a spinning neutron star."
+  },
+  {
+   "difficulty": 4,
+   "question": "Which spacecraft became the first to land on a comet, in 2014?",
+   "correct": "Philae",
+   "incorrect": [
+    "Rosetta",
+    "Deep Impact",
+    "Stardust"
+   ],
+   "explanation": "Rosetta was the mothership; Philae bounced twice and ended up in a shadowy crack."
+  },
+  {
+   "difficulty": 4,
+   "question": "About how much would a teaspoon of neutron star material weigh on Earth?",
+   "correct": "About a billion tons",
+   "incorrect": [
+    "About a ton",
+    "About a thousand tons",
+    "About a million tons"
+   ],
+   "explanation": "A neutron star packs more than the Sun's mass into a ball about 12 miles across."
+  },
+  {
+   "difficulty": 5,
+   "question": "Which astronomer found the link between a Cepheid star's brightness and its pulse rate, later used to measure the universe?",
+   "correct": "Henrietta Swan Leavitt",
+   "incorrect": [
+    "Annie Jump Cannon",
+    "Williamina Fleming",
+    "Cecilia Payne"
+   ],
+   "explanation": "Working as a 'computer' at Harvard, she published the relationship in 1912; Hubble used it to measure galaxies."
+  },
+  {
+   "difficulty": 5,
+   "question": "Uranus's moon Miranda has one of the tallest cliffs in the solar system. About how tall is Verona Rupes?",
+   "correct": "About 12 miles",
+   "incorrect": [
+    "About 1 mile",
+    "About 3 miles",
+    "About 50 miles"
+   ],
+   "explanation": "It's around 20 km high; in Miranda's weak gravity, a fall from the top would last about 12 minutes."
+  },
+  {
+   "difficulty": 5,
+   "question": "What did astronomers name the Kuiper Belt object visited by New Horizons in 2019, which looks like a flattened snowman?",
+   "correct": "Arrokoth",
+   "incorrect": [
+    "Sedna",
+    "Quaoar",
+    "Makemake"
+   ],
+   "explanation": "It's the most distant object ever explored up close; its name means 'sky' in the Powhatan language."
+  },
+  {
+   "difficulty": 5,
+   "question": "Which star, one of the brightest in Orion, dimmed dramatically in 2019–2020, leading to talk it might explode?",
+   "correct": "Betelgeuse",
+   "incorrect": [
+    "Rigel",
+    "Bellatrix",
+    "Saiph"
+   ],
+   "explanation": "The 'Great Dimming' turned out to be a dust cloud it had puffed out."
+  },
+  {
+   "difficulty": 5,
+   "question": "The 1977 'Wow! signal' was picked up by a radio telescope searching for what?",
+   "correct": "Alien radio signals",
+   "incorrect": [
+    "New pulsars",
+    "Exploding stars",
+    "Lost space probes"
+   ],
+   "explanation": "Astronomer Jerry Ehman circled it on a printout and wrote 'Wow!'; it was never detected again."
+  }
+ ]
+}

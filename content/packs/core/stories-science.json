@@ -1,0 +1,468 @@
+{
+ "pack": "stories",
+ "category": "science",
+ "questions": [
+  {
+   "difficulty": 1,
+   "question": "What did Wilhelm Röntgen discover in 1895?",
+   "correct": "X-rays",
+   "incorrect": [
+    "Radioactivity",
+    "The electron",
+    "Radio waves"
+   ],
+   "explanation": "His first X-ray photo showed his wife's hand bones and wedding ring; she reportedly said she'd seen her death."
+  },
+  {
+   "difficulty": 1,
+   "question": "What was the name of the first mammal cloned from an adult cell, born in 1996?",
+   "correct": "Dolly",
+   "incorrect": [
+    "Molly",
+    "Polly",
+    "Daisy"
+   ],
+   "explanation": "Dolly the sheep was cloned from a mammary cell, so she was named after Dolly Parton."
+  },
+  {
+   "difficulty": 1,
+   "question": "What does a Geiger counter detect?",
+   "correct": "Radiation",
+   "incorrect": [
+    "Earthquakes",
+    "Magnetic fields",
+    "Air pressure"
+   ],
+   "explanation": "Each particle passing through its gas tube makes a click."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which very light rock is famous for floating on water?",
+   "correct": "Pumice",
+   "incorrect": [
+    "Granite",
+    "Marble",
+    "Basalt"
+   ],
+   "explanation": "It forms when frothy lava cools fast, trapping gas bubbles."
+  },
+  {
+   "difficulty": 2,
+   "question": "In which two sciences did Marie Curie win Nobel Prizes?",
+   "correct": "Physics and chemistry",
+   "incorrect": [
+    "Chemistry and medicine",
+    "Physics and medicine",
+    "Biology and chemistry"
+   ],
+   "explanation": "She's still the only person to win Nobels in two different sciences."
+  },
+  {
+   "difficulty": 2,
+   "question": "What did Ivan Pavlov's experiments with dogs famously demonstrate?",
+   "correct": "Classical conditioning",
+   "incorrect": [
+    "Natural selection",
+    "Pack hierarchy",
+    "Color blindness"
+   ],
+   "explanation": "The dogs learned to drool at a signal that meant food was coming."
+  },
+  {
+   "difficulty": 2,
+   "question": "Legend says Galileo dropped two balls of different weight from which building?",
+   "correct": "The Leaning Tower of Pisa",
+   "incorrect": [
+    "St. Peter's Basilica",
+    "Florence Cathedral",
+    "The Doge's Palace"
+   ],
+   "explanation": "The story comes from his student; he did show that heavy and light objects fall at the same rate."
+  },
+  {
+   "difficulty": 2,
+   "question": "What did the 19th-century doctor Ignaz Semmelweis beg other doctors to do?",
+   "correct": "Wash their hands",
+   "incorrect": [
+    "Boil their water",
+    "Open the windows",
+    "Stop bloodletting"
+   ],
+   "explanation": "Hand-washing slashed deaths in his maternity ward, but colleagues mocked him."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which machine confirmed the Higgs boson in 2012?",
+   "correct": "The Large Hadron Collider",
+   "incorrect": [
+    "The Hubble Space Telescope",
+    "The Tevatron",
+    "LIGO"
+   ],
+   "explanation": "The LHC is a 17-mile ring under the French-Swiss border at CERN."
+  },
+  {
+   "difficulty": 2,
+   "question": "What does the gene technology CRISPR let scientists do?",
+   "correct": "Edit DNA",
+   "incorrect": [
+    "Clone whole animals",
+    "Read brain waves",
+    "Grow organs from scratch"
+   ],
+   "explanation": "Emmanuelle Charpentier and Jennifer Doudna won the 2020 Chemistry Nobel for it."
+  },
+  {
+   "difficulty": 2,
+   "question": "How many hearts does an octopus have?",
+   "correct": "3",
+   "incorrect": [
+    "1",
+    "2",
+    "8"
+   ],
+   "explanation": "Two pump blood to the gills and one to the rest of the body; their blood is blue."
+  },
+  {
+   "difficulty": 2,
+   "question": "Who first proposed that living things evolve by natural selection, along with Darwin?",
+   "correct": "Alfred Russel Wallace",
+   "incorrect": [
+    "Gregor Mendel",
+    "Thomas Huxley",
+    "Jean-Baptiste Lamarck"
+   ],
+   "explanation": "Wallace's letter to Darwin in 1858 pushed Darwin to finally publish."
+  },
+  {
+   "difficulty": 3,
+   "question": "What was Alexander Fleming doing when mold grew on his bacteria dishes in 1928?",
+   "correct": "On vacation",
+   "incorrect": [
+    "At a conference",
+    "Ill in bed",
+    "Teaching a class"
+   ],
+   "explanation": "He came back from a holiday and noticed the mold had killed the bacteria around it: penicillin."
+  },
+  {
+   "difficulty": 3,
+   "question": "What did Robert Hooke look at when he coined the word 'cell' in 1665?",
+   "correct": "A slice of cork",
+   "incorrect": [
+    "A drop of pond water",
+    "A flea",
+    "His own blood"
+   ],
+   "explanation": "The tiny boxes reminded him of monks' cells; the cork cells were dead and empty."
+  },
+  {
+   "difficulty": 3,
+   "question": "Edward Jenner's first vaccine, against smallpox, used material from which disease?",
+   "correct": "Cowpox",
+   "incorrect": [
+    "Chickenpox",
+    "Measles",
+    "Swine flu"
+   ],
+   "explanation": "Milkmaids who caught cowpox didn't get smallpox; 'vaccine' comes from vacca, Latin for cow."
+  },
+  {
+   "difficulty": 3,
+   "question": "In 1854, John Snow traced a London cholera outbreak to what?",
+   "correct": "A public water pump",
+   "incorrect": [
+    "A meat market",
+    "Rats in the sewers",
+    "A hospital"
+   ],
+   "explanation": "He had the handle removed from the Broad Street pump, and cases fell."
+  },
+  {
+   "difficulty": 3,
+   "question": "At what temperature are Celsius and Fahrenheit the same?",
+   "correct": "−40",
+   "incorrect": [
+    "0",
+    "−32",
+    "100"
+   ],
+   "explanation": "−40 °C is exactly −40 °F."
+  },
+  {
+   "difficulty": 3,
+   "question": "Einstein's Nobel Prize was for explaining what?",
+   "correct": "The photoelectric effect",
+   "incorrect": [
+    "Relativity",
+    "E = mc²",
+    "Brownian motion"
+   ],
+   "explanation": "It showed light comes in packets, photons; relativity was still too controversial for the committee."
+  },
+  {
+   "difficulty": 3,
+   "question": "What did Ernest Rutherford's gold foil experiment reveal in 1911?",
+   "correct": "Atoms have a tiny, dense nucleus",
+   "incorrect": [
+    "Electrons orbit in shells",
+    "Atoms can be split",
+    "Gold is radioactive"
+   ],
+   "explanation": "A few particles bounced straight back; he said it was like a shell bouncing off tissue paper."
+  },
+  {
+   "difficulty": 3,
+   "question": "Who discovered radioactivity in 1896, using uranium salts and photographic plates?",
+   "correct": "Henri Becquerel",
+   "incorrect": [
+    "Pierre Curie",
+    "Ernest Rutherford",
+    "Wilhelm Röntgen"
+   ],
+   "explanation": "He'd left the plates in a drawer with uranium; they fogged without any sunlight."
+  },
+  {
+   "difficulty": 3,
+   "question": "Which tiny animals, nicknamed 'water bears', survived being exposed to outer space in 2007?",
+   "correct": "Tardigrades",
+   "incorrect": [
+    "Rotifers",
+    "Nematodes",
+    "Copepods"
+   ],
+   "explanation": "They can dry out and survive extreme cold, radiation and vacuum."
+  },
+  {
+   "difficulty": 3,
+   "question": "Which observatory first detected gravitational waves, in 2015?",
+   "correct": "LIGO",
+   "incorrect": [
+    "The Hubble Space Telescope",
+    "Arecibo",
+    "The Very Large Array"
+   ],
+   "explanation": "The waves came from two black holes colliding 1.3 billion years ago; Einstein predicted them a century earlier."
+  },
+  {
+   "difficulty": 3,
+   "question": "Bananas are slightly radioactive because they contain which element?",
+   "correct": "Potassium",
+   "incorrect": [
+    "Uranium",
+    "Radium",
+    "Iron"
+   ],
+   "explanation": "A tiny share of natural potassium is radioactive potassium-40; you'd need millions of bananas to be harmed."
+  },
+  {
+   "difficulty": 3,
+   "question": "What is the most common element in Earth's crust?",
+   "correct": "Oxygen",
+   "incorrect": [
+    "Silicon",
+    "Iron",
+    "Aluminum"
+   ],
+   "explanation": "Oxygen is about 46% of the crust by weight, locked into rocks like quartz."
+  },
+  {
+   "difficulty": 3,
+   "question": "In which country was Dolly the sheep cloned?",
+   "correct": "Scotland",
+   "incorrect": [
+    "England",
+    "The United States",
+    "New Zealand"
+   ],
+   "explanation": "She was created at the Roslin Institute near Edinburgh; she's now on display in a Scottish museum."
+  },
+  {
+   "difficulty": 3,
+   "question": "Who published the first widely recognized periodic table, in 1869?",
+   "correct": "Dmitri Mendeleev",
+   "incorrect": [
+    "John Dalton",
+    "Antoine Lavoisier",
+    "Robert Boyle"
+   ],
+   "explanation": "He left gaps for elements not yet discovered and predicted their properties."
+  },
+  {
+   "difficulty": 3,
+   "question": "Who discovered the electron in 1897?",
+   "correct": "J. J. Thomson",
+   "incorrect": [
+    "Ernest Rutherford",
+    "Niels Bohr",
+    "James Chadwick"
+   ],
+   "explanation": "He pictured atoms as a 'plum pudding' with electrons dotted through them."
+  },
+  {
+   "difficulty": 4,
+   "question": "Which element filled Mendeleev's predicted gap 'eka-aluminium' when it was found in 1875?",
+   "correct": "Gallium",
+   "incorrect": [
+    "Germanium",
+    "Scandium",
+    "Indium"
+   ],
+   "explanation": "Its properties matched his predictions closely, which made his table famous."
+  },
+  {
+   "difficulty": 4,
+   "question": "In his 1945 Nobel lecture, what did Alexander Fleming warn about?",
+   "correct": "Bacteria becoming resistant to penicillin",
+   "incorrect": [
+    "Penicillin running out",
+    "Allergies to mold",
+    "Doctors overcharging"
+   ],
+   "explanation": "He warned that underdosing would breed resistant germs, exactly what happened."
+  },
+  {
+   "difficulty": 4,
+   "question": "What did Louis Pasteur's swan-neck flask experiments disprove?",
+   "correct": "Spontaneous generation",
+   "incorrect": [
+    "The germ theory of disease",
+    "Evolution",
+    "The cell theory"
+   ],
+   "explanation": "Broth stayed sterile when dust couldn't get in, showing life comes from existing life."
+  },
+  {
+   "difficulty": 4,
+   "question": "Linus Pauling won two unshared Nobel Prizes. In which fields?",
+   "correct": "Chemistry and peace",
+   "incorrect": [
+    "Chemistry and medicine",
+    "Physics and peace",
+    "Physics and chemistry"
+   ],
+   "explanation": "Chemistry in 1954 for chemical bonds, and peace in 1962 for campaigning against nuclear testing."
+  },
+  {
+   "difficulty": 4,
+   "question": "Which is the densest naturally occurring element?",
+   "correct": "Osmium",
+   "incorrect": [
+    "Lead",
+    "Gold",
+    "Uranium"
+   ],
+   "explanation": "A 1-liter bottle of osmium would weigh about 22.6 kg, nearly twice as much as lead."
+  },
+  {
+   "difficulty": 4,
+   "question": "By about how much does water expand when it freezes?",
+   "correct": "About 9%",
+   "incorrect": [
+    "About 1%",
+    "About 25%",
+    "It shrinks instead"
+   ],
+   "explanation": "That's why ice floats and frozen pipes burst."
+  },
+  {
+   "difficulty": 4,
+   "question": "Which gas did Joseph Priestley call 'dephlogisticated air' in 1774?",
+   "correct": "Oxygen",
+   "incorrect": [
+    "Hydrogen",
+    "Nitrogen",
+    "Carbon dioxide"
+   ],
+   "explanation": "Lavoisier later named it oxygen; Carl Scheele had found it independently a little earlier."
+  },
+  {
+   "difficulty": 4,
+   "question": "What do biologists call animals that are mostly active at dawn and dusk?",
+   "correct": "Crepuscular",
+   "incorrect": [
+    "Nocturnal",
+    "Diurnal",
+    "Cathemeral"
+   ],
+   "explanation": "Deer, rabbits and cats are typical examples."
+  },
+  {
+   "difficulty": 4,
+   "question": "What is the most common blood type in the world?",
+   "correct": "O positive",
+   "incorrect": [
+    "A positive",
+    "B positive",
+    "AB negative"
+   ],
+   "explanation": "Roughly a third or more of people worldwide have O+; AB− is the rarest."
+  },
+  {
+   "difficulty": 4,
+   "question": "Which scientist first identified the 'greenhouse' warming power of carbon dioxide in experiments around 1856?",
+   "correct": "Eunice Foote",
+   "incorrect": [
+    "Rachel Carson",
+    "Mary Anning",
+    "Ada Lovelace"
+   ],
+   "explanation": "She showed CO₂ heats up more in sunlight; John Tyndall's more detailed work came three years later."
+  },
+  {
+   "difficulty": 5,
+   "question": "Which fungus did Fleming's famous mold turn out to be?",
+   "correct": "Penicillium",
+   "incorrect": [
+    "Aspergillus",
+    "Rhizopus",
+    "Mucor"
+   ],
+   "explanation": "The spores probably drifted up from a mycology lab on the floor below."
+  },
+  {
+   "difficulty": 5,
+   "question": "Which 1953 experiment made amino acids by passing sparks through a mix of gases, imitating early Earth?",
+   "correct": "The Miller–Urey experiment",
+   "incorrect": [
+    "The Hershey–Chase experiment",
+    "The Meselson–Stahl experiment",
+    "The Avery–MacLeod experiment"
+   ],
+   "explanation": "Stanley Miller was a 23-year-old graduate student; old vials re-tested in 2008 held even more amino acids."
+  },
+  {
+   "difficulty": 5,
+   "question": "Who discovered the neutron in 1932?",
+   "correct": "James Chadwick",
+   "incorrect": [
+    "Enrico Fermi",
+    "J. J. Thomson",
+    "Otto Hahn"
+   ],
+   "explanation": "It earned him the 1935 Nobel Prize and opened the way to nuclear fission."
+  },
+  {
+   "difficulty": 5,
+   "question": "Which woman's 1925 thesis showed that stars are made mostly of hydrogen and helium?",
+   "correct": "Cecilia Payne-Gaposchkin",
+   "incorrect": [
+    "Vera Rubin",
+    "Lise Meitner",
+    "Annie Jump Cannon"
+   ],
+   "explanation": "Under pressure from a senior astronomer she called the result 'almost certainly not real' in her own thesis; she was right all along."
+  },
+  {
+   "difficulty": 5,
+   "question": "Which physicist, working with Otto Hahn, first explained nuclear fission but was left out of the Nobel Prize?",
+   "correct": "Lise Meitner",
+   "incorrect": [
+    "Marie Curie",
+    "Irène Joliot-Curie",
+    "Chien-Shiung Wu"
+   ],
+   "explanation": "Element 109, meitnerium, is named after her."
+  }
+ ]
+}

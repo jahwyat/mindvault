@@ -1,0 +1,710 @@
+{
+ "pack": "stories",
+ "category": "history",
+ "questions": [
+  {
+   "difficulty": 1,
+   "question": "Which 1815 battle ended Napoleon's rule for good?",
+   "correct": "Waterloo",
+   "incorrect": [
+    "Austerlitz",
+    "Trafalgar",
+    "Leipzig"
+   ],
+   "explanation": "Wellington and the Prussian commander Blücher beat him near Brussels; he was exiled to Saint Helena."
+  },
+  {
+   "difficulty": 1,
+   "question": "What crop failed in Ireland in the 1840s, causing the Great Famine?",
+   "correct": "Potatoes",
+   "incorrect": [
+    "Wheat",
+    "Barley",
+    "Oats"
+   ],
+   "explanation": "A blight destroyed the potato harvest; about a million people died and another million emigrated."
+  },
+  {
+   "difficulty": 1,
+   "question": "In 1947, British India was split into India and which new country?",
+   "correct": "Pakistan",
+   "incorrect": [
+    "Bangladesh",
+    "Sri Lanka",
+    "Nepal"
+   ],
+   "explanation": "Partition created India and Pakistan; East Pakistan later became Bangladesh in 1971."
+  },
+  {
+   "difficulty": 1,
+   "question": "Where were the first modern Olympic Games held in 1896?",
+   "correct": "Athens",
+   "incorrect": [
+    "Paris",
+    "London",
+    "Rome"
+   ],
+   "explanation": "The Greek capital hosted 14 nations; Paris followed in 1900."
+  },
+  {
+   "difficulty": 1,
+   "question": "What did the stock market do on 'Black Tuesday' in October 1929?",
+   "correct": "It crashed",
+   "incorrect": [
+    "It closed for a week",
+    "It hit a record high",
+    "It moved to Chicago"
+   ],
+   "explanation": "The crash of October 29, 1929 helped tip the world into the Great Depression."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which British king gave up the throne in 1936 to marry Wallis Simpson?",
+   "correct": "Edward VIII",
+   "incorrect": [
+    "George VI",
+    "George V",
+    "Edward VII"
+   ],
+   "explanation": "He reigned less than a year; his brother became George VI, father of Elizabeth II."
+  },
+  {
+   "difficulty": 1,
+   "question": "In 1953, Edmund Hillary and which Sherpa became the first confirmed climbers to reach the top of Everest?",
+   "correct": "Tenzing Norgay",
+   "incorrect": [
+    "Ang Rita",
+    "Pemba Dorje",
+    "Nawang Gombu"
+   ],
+   "explanation": "They reached the summit on May 29, 1953; news broke in London on Elizabeth II's coronation day."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which British explorer reached the South Pole in 1912, only to find Roald Amundsen had beaten him?",
+   "correct": "Robert Falcon Scott",
+   "incorrect": [
+    "Ernest Shackleton",
+    "John Franklin",
+    "James Clark Ross"
+   ],
+   "explanation": "Scott's party arrived 34 days after Amundsen and died on the way back."
+  },
+  {
+   "difficulty": 2,
+   "question": "Where did Napoleon die in exile in 1821?",
+   "correct": "Saint Helena",
+   "incorrect": [
+    "Corsica",
+    "Malta",
+    "Sardinia"
+   ],
+   "explanation": "Saint Helena is a remote British island in the South Atlantic, about 1,200 miles off Africa."
+  },
+  {
+   "difficulty": 2,
+   "question": "The Boxer Rebellion of 1899–1901 broke out in which country?",
+   "correct": "China",
+   "incorrect": [
+    "Japan",
+    "Korea",
+    "India"
+   ],
+   "explanation": "The Boxers attacked foreigners and Christians; an eight-nation army crushed the uprising."
+  },
+  {
+   "difficulty": 2,
+   "question": "'Seward's Folly' was the mocking name for America's 1867 purchase of what?",
+   "correct": "Alaska",
+   "incorrect": [
+    "Hawaii",
+    "Florida",
+    "The Philippines"
+   ],
+   "explanation": "Secretary of State William Seward bought it from Russia; gold and oil later proved it a bargain."
+  },
+  {
+   "difficulty": 2,
+   "question": "What colour was the world's first postage stamp, issued in Britain in 1840?",
+   "correct": "Black",
+   "incorrect": [
+    "Red",
+    "Blue",
+    "Green"
+   ],
+   "explanation": "The Penny Black showed young Queen Victoria; it was replaced by the Penny Red because red cancellation marks were hard to see on it."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which disaster gave 1816 the name 'the Year Without a Summer'?",
+   "correct": "A huge volcanic eruption",
+   "incorrect": [
+    "A meteor strike",
+    "A solar eclipse",
+    "A great forest fire"
+   ],
+   "explanation": "Mount Tambora in Indonesia erupted in 1815; its ash cooled the planet, bringing snow to New England in June."
+  },
+  {
+   "difficulty": 2,
+   "question": "Stuck indoors during the cold, rainy 'Year Without a Summer', Mary Shelley began writing which novel?",
+   "correct": "Frankenstein",
+   "incorrect": [
+    "Dracula",
+    "Jane Eyre",
+    "Wuthering Heights"
+   ],
+   "explanation": "Lord Byron challenged his guests at Lake Geneva to write ghost stories in June 1816."
+  },
+  {
+   "difficulty": 2,
+   "question": "Ernest Shackleton's ship, crushed by Antarctic ice in 1915, was called what?",
+   "correct": "Endurance",
+   "incorrect": [
+    "Terra Nova",
+    "Discovery",
+    "Fram"
+   ],
+   "explanation": "Every one of his 28 men survived after Shackleton sailed a lifeboat 800 miles for help."
+  },
+  {
+   "difficulty": 2,
+   "question": "The 1773 Boston Tea Party was a protest against what?",
+   "correct": "Being taxed by Britain",
+   "incorrect": [
+    "A ban on coffee",
+    "Slavery in the colonies",
+    "French trade rules"
+   ],
+   "explanation": "Colonists dumped 342 chests of East India Company tea into the harbor: 'no taxation without representation'."
+  },
+  {
+   "difficulty": 2,
+   "question": "The Great Fire of London in 1666 destroyed the old version of which cathedral?",
+   "correct": "St Paul's Cathedral",
+   "incorrect": [
+    "Westminster Abbey",
+    "Canterbury Cathedral",
+    "Southwark Cathedral"
+   ],
+   "explanation": "Christopher Wren designed the domed replacement, finished in 1710."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Aztec emperor was ruling when Hernán Cortés arrived in 1519?",
+   "correct": "Moctezuma II",
+   "incorrect": [
+    "Cuauhtémoc",
+    "Atahualpa",
+    "Itzcóatl"
+   ],
+   "explanation": "Moctezuma welcomed the Spanish into Tenochtitlan and died in their custody in 1520."
+  },
+  {
+   "difficulty": 2,
+   "question": "What did the Dutch reportedly pay Native Americans for Manhattan in 1626, according to the famous story?",
+   "correct": "Goods worth 60 guilders",
+   "incorrect": [
+    "A barrel of gold",
+    "Two ships",
+    "A cannon"
+   ],
+   "explanation": "A Dutch letter says 60 guilders' worth of trade goods; it later became the legend of '$24 in beads'."
+  },
+  {
+   "difficulty": 2,
+   "question": "What did Rosa Parks's 1955 arrest spark in Montgomery, Alabama?",
+   "correct": "A 381-day bus boycott",
+   "incorrect": [
+    "A national strike",
+    "A march on Washington",
+    "A school walkout"
+   ],
+   "explanation": "The boycott ended when the Supreme Court ruled bus segregation unconstitutional."
+  },
+  {
+   "difficulty": 3,
+   "question": "The 1883 eruption of which volcano was heard nearly 3,000 miles away?",
+   "correct": "Krakatoa",
+   "incorrect": [
+    "Tambora",
+    "Mount Pelée",
+    "Vesuvius"
+   ],
+   "explanation": "It's often called the loudest sound in recorded history; people on Rodrigues Island in the Indian Ocean heard it."
+  },
+  {
+   "difficulty": 3,
+   "question": "The Tunguska event of 1908, a huge explosion that flattened about 80 million trees, happened where?",
+   "correct": "Siberia",
+   "incorrect": [
+    "Alaska",
+    "Northern Canada",
+    "Lapland"
+   ],
+   "explanation": "An incoming asteroid or comet probably burst in the air above the forest; no crater was ever found."
+  },
+  {
+   "difficulty": 3,
+   "question": "London's 'Great Stink' of 1858 pushed the city to build what?",
+   "correct": "A modern sewer system",
+   "incorrect": [
+    "The first subway line",
+    "Tower Bridge",
+    "Public bathhouses"
+   ],
+   "explanation": "The smell from the Thames was so bad Parliament acted; engineer Joseph Bazalgette built the sewers."
+  },
+  {
+   "difficulty": 3,
+   "question": "The 'Radium Girls' of the 1920s were poisoned while painting what?",
+   "correct": "Glow-in-the-dark watch dials",
+   "incorrect": [
+    "Toy soldiers",
+    "Lighthouse lenses",
+    "Theater posters"
+   ],
+   "explanation": "They were told to point their brushes with their lips; their lawsuits changed US worker-safety law."
+  },
+  {
+   "difficulty": 3,
+   "question": "Which ship rescued the Titanic's survivors in 1912?",
+   "correct": "RMS Carpathia",
+   "incorrect": [
+    "SS Californian",
+    "RMS Olympic",
+    "RMS Lusitania"
+   ],
+   "explanation": "Carpathia raced through the ice and picked up 705 people; the nearer Californian didn't answer the distress calls."
+  },
+  {
+   "difficulty": 3,
+   "question": "Which 1381 English uprising was led by Wat Tyler?",
+   "correct": "The Peasants' Revolt",
+   "incorrect": [
+    "Jack Cade's Rebellion",
+    "The Pilgrimage of Grace",
+    "The Jacobite Rising"
+   ],
+   "explanation": "Rebels took London over a poll tax; Tyler was killed while meeting 14-year-old King Richard II."
+  },
+  {
+   "difficulty": 3,
+   "question": "The Dutch 'tulip mania' of the 1630s is famous as an early example of what?",
+   "correct": "A financial bubble",
+   "incorrect": [
+    "A plague outbreak",
+    "A peasant revolt",
+    "A religious war"
+   ],
+   "explanation": "Single rare bulbs sold for more than a house before prices collapsed in 1637."
+  },
+  {
+   "difficulty": 3,
+   "question": "England's Lady Jane Grey reigned for how long in 1553?",
+   "correct": "Nine days",
+   "incorrect": [
+    "Nine weeks",
+    "Nine months",
+    "Three years"
+   ],
+   "explanation": "Mary I overthrew her; Jane was beheaded the next year, aged about 17."
+  },
+  {
+   "difficulty": 3,
+   "question": "Which 1688 event replaced England's King James II with William of Orange and Mary?",
+   "correct": "The Glorious Revolution",
+   "incorrect": [
+    "The Restoration",
+    "The English Civil War",
+    "The Act of Union"
+   ],
+   "explanation": "It was nearly bloodless in England and led to the 1689 Bill of Rights."
+  },
+  {
+   "difficulty": 3,
+   "question": "Which war of 1756–1763 is sometimes called the first true world war?",
+   "correct": "The Seven Years' War",
+   "incorrect": [
+    "The Thirty Years' War",
+    "The War of the Austrian Succession",
+    "The Napoleonic Wars"
+   ],
+   "explanation": "It was fought in Europe, North America, India, Africa and at sea; in America it's the French and Indian War."
+  },
+  {
+   "difficulty": 3,
+   "question": "Whose 'black ships' forced Japan to open its ports to trade in 1853?",
+   "correct": "Commodore Matthew Perry",
+   "incorrect": [
+    "Admiral George Dewey",
+    "Commodore David Farragut",
+    "Captain John Paul Jones"
+   ],
+   "explanation": "Perry's steam warships ended more than two centuries of Japanese isolation."
+  },
+  {
+   "difficulty": 3,
+   "question": "Pilot Gail Halvorsen became a hero of which 1948–49 operation by dropping treats to children?",
+   "correct": "The Berlin Airlift",
+   "incorrect": [
+    "The Marshall Plan",
+    "Operation Overlord",
+    "The Korean War"
+   ],
+   "explanation": "When the Soviets blockaded West Berlin, Allied planes flew in food and coal for nearly a year."
+  },
+  {
+   "difficulty": 3,
+   "question": "The 1986 Chernobyl disaster emptied which nearby city, now a ghost town?",
+   "correct": "Pripyat",
+   "incorrect": [
+    "Kyiv",
+    "Minsk",
+    "Odesa"
+   ],
+   "explanation": "About 49,000 people left Pripyat, built for the plant's workers, and never came back."
+  },
+  {
+   "difficulty": 3,
+   "question": "Which Polish trade union, led by Lech Wałęsa, challenged communist rule in the 1980s?",
+   "correct": "Solidarity",
+   "incorrect": [
+    "Unity",
+    "Freedom",
+    "Workers' Front"
+   ],
+   "explanation": "Born in the Gdańsk shipyard in 1980, it won Poland's first partly free election in 1989."
+  },
+  {
+   "difficulty": 3,
+   "question": "The 1989 Velvet Revolution ended communist rule in which country?",
+   "correct": "Czechoslovakia",
+   "incorrect": [
+    "Hungary",
+    "Romania",
+    "Bulgaria"
+   ],
+   "explanation": "Playwright Václav Havel became president; the country split peacefully in 1993."
+  },
+  {
+   "difficulty": 3,
+   "question": "Shot down in 1960, American U-2 spy pilot Francis Gary Powers was captured by which country?",
+   "correct": "The Soviet Union",
+   "incorrect": [
+    "Cuba",
+    "China",
+    "East Germany"
+   ],
+   "explanation": "The incident wrecked a planned summit between Eisenhower and Khrushchev."
+  },
+  {
+   "difficulty": 3,
+   "question": "What did Ireland's Great Hunger push about a million people to do?",
+   "correct": "Emigrate",
+   "incorrect": [
+    "Join the army",
+    "Move to Dublin",
+    "Become farmers in England"
+   ],
+   "explanation": "Most went to the United States, Canada and Britain; Ireland's population still hasn't recovered its 1841 peak."
+  },
+  {
+   "difficulty": 3,
+   "question": "The 1917 Halifax Explosion, the biggest man-made blast before the atomic bomb, happened in which country?",
+   "correct": "Canada",
+   "incorrect": [
+    "England",
+    "Australia",
+    "the United States"
+   ],
+   "explanation": "A French munitions ship collided with another ship in the harbor; nearly 2,000 people died."
+  },
+  {
+   "difficulty": 3,
+   "question": "What was the Northwest Passage that so many explorers, including John Franklin, died searching for?",
+   "correct": "A sea route over North America",
+   "incorrect": [
+    "A land path to Alaska",
+    "A river to the Pacific",
+    "A tunnel through the Rockies"
+   ],
+   "explanation": "Franklin's 1845 expedition vanished; his ships Erebus and Terror were found in 2014 and 2016."
+  },
+  {
+   "difficulty": 3,
+   "question": "What trapped the Donner Party in the winter of 1846–47?",
+   "correct": "Snow in the Sierra Nevada",
+   "incorrect": [
+    "A flood on the Missouri",
+    "A desert sandstorm",
+    "A war with Mexico"
+   ],
+   "explanation": "Taking an untested shortcut put them behind schedule; snow blocked the pass and about half died."
+  },
+  {
+   "difficulty": 4,
+   "question": "The 1870 'Ems Dispatch', edited by Bismarck to sound insulting, helped start which war?",
+   "correct": "The Franco-Prussian War",
+   "incorrect": [
+    "The Crimean War",
+    "The Austro-Prussian War",
+    "The Boer War"
+   ],
+   "explanation": "Bismarck trimmed a telegram about the Prussian king and the French ambassador; France declared war days later."
+  },
+  {
+   "difficulty": 4,
+   "question": "The War of Jenkins' Ear began after a British captain said his ear was cut off by coast guards from which country?",
+   "correct": "Spain",
+   "incorrect": [
+    "France",
+    "The Netherlands",
+    "Portugal"
+   ],
+   "explanation": "Robert Jenkins reportedly showed Parliament his pickled ear; war followed in 1739."
+  },
+  {
+   "difficulty": 4,
+   "question": "Britain switched calendars in 1752 and skipped 11 days. What date came right after September 2 that year?",
+   "correct": "September 14",
+   "incorrect": [
+    "September 3",
+    "September 13",
+    "September 12"
+   ],
+   "explanation": "Moving from the Julian to the Gregorian calendar meant Wednesday the 2nd was followed by Thursday the 14th."
+  },
+  {
+   "difficulty": 4,
+   "question": "The South Sea Bubble of 1720 ruined investors in which country?",
+   "correct": "Great Britain",
+   "incorrect": [
+    "Spain",
+    "Portugal",
+    "The Netherlands"
+   ],
+   "explanation": "Isaac Newton lost a fortune and supposedly said he could calculate the stars but not the madness of people."
+  },
+  {
+   "difficulty": 4,
+   "question": "Which Inca emperor did Francisco Pizarro capture at Cajamarca in 1532?",
+   "correct": "Atahualpa",
+   "incorrect": [
+    "Huáscar",
+    "Pachacuti",
+    "Manco Cápac"
+   ],
+   "explanation": "Atahualpa had just won a civil war against his brother Huáscar when the Spanish arrived."
+  },
+  {
+   "difficulty": 4,
+   "question": "For his ransom, Atahualpa offered to fill a room once with gold and twice with what?",
+   "correct": "Silver",
+   "incorrect": [
+    "Emeralds",
+    "Copper",
+    "Pearls"
+   ],
+   "explanation": "The Spanish took the treasure and executed him anyway in 1533."
+  },
+  {
+   "difficulty": 4,
+   "question": "In 1431, Joan of Arc was burned at the stake in which city?",
+   "correct": "Rouen",
+   "incorrect": [
+    "Orléans",
+    "Paris",
+    "Reims"
+   ],
+   "explanation": "The English held Rouen; a later church trial cleared her name in 1456."
+  },
+  {
+   "difficulty": 4,
+   "question": "In 1919, Alcock and Brown made the first nonstop flight across the Atlantic. Where did they land?",
+   "correct": "In an Irish bog",
+   "incorrect": [
+    "On a Scottish beach",
+    "In a field in Cornwall",
+    "At a London airfield"
+   ],
+   "explanation": "They flew from Newfoundland and nosed over in a bog near Clifden, County Galway."
+  },
+  {
+   "difficulty": 4,
+   "question": "Romania's communist dictator was overthrown and executed in December 1989. Who was he?",
+   "correct": "Nicolae Ceaușescu",
+   "incorrect": [
+    "Todor Zhivkov",
+    "Enver Hoxha",
+    "Erich Honecker"
+   ],
+   "explanation": "Days after a rally turned against him, he and his wife Elena were tried and shot on Christmas Day."
+  },
+  {
+   "difficulty": 4,
+   "question": "In November 1989, an East German spokesman read a note at a press conference that led crowds to the Berlin Wall that night. What did he announce?",
+   "correct": "Border crossings were open immediately",
+   "incorrect": [
+    "Free elections were coming",
+    "The leader had resigned",
+    "Soviet troops were leaving"
+   ],
+   "explanation": "Asked when the new travel rules started, Günter Schabowski said 'immediately', though they were meant for the next day."
+  },
+  {
+   "difficulty": 4,
+   "question": "The 1969 'Football War' between El Salvador and which country lasted about 100 hours?",
+   "correct": "Honduras",
+   "incorrect": [
+    "Guatemala",
+    "Nicaragua",
+    "Costa Rica"
+   ],
+   "explanation": "World Cup qualifying matches inflamed a quarrel over land and migrants; thousands died."
+  },
+  {
+   "difficulty": 4,
+   "question": "How much did the United States pay Russia for Alaska in 1867?",
+   "correct": "$7.2 million",
+   "incorrect": [
+    "$15 million",
+    "$72 million",
+    "$720,000"
+   ],
+   "explanation": "It worked out to about two cents an acre."
+  },
+  {
+   "difficulty": 4,
+   "question": "Juan Sebastián Elcano is famous for what?",
+   "correct": "Finishing Magellan's round-the-world voyage",
+   "incorrect": [
+    "Discovering the Amazon River",
+    "Founding Buenos Aires",
+    "Conquering the Philippines"
+   ],
+   "explanation": "After Magellan was killed in 1521, Elcano brought the Victoria home to Spain in 1522 with 18 men."
+  },
+  {
+   "difficulty": 4,
+   "question": "During WWII, which unit of artists and sound engineers fooled the Germans with fake tanks and recorded noise?",
+   "correct": "The Ghost Army",
+   "incorrect": [
+    "The Monuments Men",
+    "The Desert Rats",
+    "The Night Witches"
+   ],
+   "explanation": "The US 23rd Headquarters Special Troops included future fashion designer Bill Blass and painter Ellsworth Kelly."
+  },
+  {
+   "difficulty": 4,
+   "question": "Which all-female Soviet bomber regiment did German troops nickname 'the Night Witches'?",
+   "correct": "The 588th Night Bomber Regiment",
+   "incorrect": [
+    "The 1st Guards Fighter Regiment",
+    "The 46th Tank Brigade",
+    "The Red Falcons"
+   ],
+   "explanation": "They flew wooden biplanes and cut their engines to glide silently onto targets."
+  },
+  {
+   "difficulty": 4,
+   "question": "What was unusual about the 1904 Olympic marathon winner Fred Lorz, at first?",
+   "correct": "He rode part of the way in a car",
+   "incorrect": [
+    "He ran barefoot",
+    "He ran the wrong way",
+    "He wasn't entered"
+   ],
+   "explanation": "He was disqualified; the real winner, Thomas Hicks, had been given rat poison and brandy as stimulants."
+  },
+  {
+   "difficulty": 5,
+   "question": "Spy pilot Francis Gary Powers was swapped for a Soviet spy in 1962 on which Berlin bridge?",
+   "correct": "Glienicke Bridge",
+   "incorrect": [
+    "Oberbaum Bridge",
+    "Weidendammer Bridge",
+    "Mühlendamm Bridge"
+   ],
+   "explanation": "It became known as the 'Bridge of Spies'; Powers was traded for KGB colonel Rudolf Abel."
+  },
+  {
+   "difficulty": 5,
+   "question": "The wreck of Shackleton's ship Endurance was finally found in the Weddell Sea in which year?",
+   "correct": "2022",
+   "incorrect": [
+    "2009",
+    "2015",
+    "2019"
+   ],
+   "explanation": "It lay 3,000 meters down, remarkably intact, with its name still clear on the stern."
+  },
+  {
+   "difficulty": 5,
+   "question": "Which king led a 1683 relief army that broke the Ottoman siege of Vienna?",
+   "correct": "John III Sobieski of Poland",
+   "incorrect": [
+    "Louis XIV of France",
+    "Charles XII of Sweden",
+    "Peter the Great of Russia"
+   ],
+   "explanation": "The winged hussars' charge is often called the largest cavalry charge in history."
+  },
+  {
+   "difficulty": 5,
+   "question": "The 1908 Messina earthquake and tsunami devastated which country?",
+   "correct": "Italy",
+   "incorrect": [
+    "Greece",
+    "Turkey",
+    "Portugal"
+   ],
+   "explanation": "It killed around 80,000 people in Sicily and Calabria, one of Europe's deadliest earthquakes."
+  },
+  {
+   "difficulty": 5,
+   "question": "The 1755 Lisbon earthquake struck on which holy day, while many were in church?",
+   "correct": "All Saints' Day",
+   "incorrect": [
+    "Christmas Day",
+    "Easter Sunday",
+    "Good Friday"
+   ],
+   "explanation": "Earthquake, tsunami and fire killed tens of thousands on November 1, shaking European philosophy."
+  },
+  {
+   "difficulty": 5,
+   "question": "Which 1902 volcanic eruption destroyed the town of Saint-Pierre on Martinique, leaving only a few survivors?",
+   "correct": "Mount Pelée",
+   "incorrect": [
+    "Soufrière Hills",
+    "Mount Tambora",
+    "La Soufrière"
+   ],
+   "explanation": "One famous survivor, Ludger Sylbaris, was shielded in a thick-walled prison cell."
+  },
+  {
+   "difficulty": 5,
+   "question": "The 'Carrington Event' of 1859 was the strongest recorded what?",
+   "correct": "Solar storm",
+   "incorrect": [
+    "Earthquake",
+    "Hurricane",
+    "Meteor shower"
+   ],
+   "explanation": "Auroras reached the Caribbean and telegraph lines sparked and even worked with batteries unplugged."
+  },
+  {
+   "difficulty": 5,
+   "question": "In the 1850s, British soldiers' fear of cartridges greased with cow and pig fat helped spark a rebellion where?",
+   "correct": "India",
+   "incorrect": [
+    "Egypt",
+    "Afghanistan",
+    "Burma"
+   ],
+   "explanation": "The 1857 Indian Rebellion led Britain to end East India Company rule and govern India directly."
+  }
+ ]
+}

@@ -1,0 +1,996 @@
+{
+ "pack": "stories",
+ "category": "geography",
+ "questions": [
+  {
+   "difficulty": 1,
+   "question": "Which city is the capital of Norway?",
+   "correct": "Oslo",
+   "incorrect": [
+    "Bergen",
+    "Stockholm",
+    "Helsinki"
+   ],
+   "explanation": "Oslo sits at the head of the Oslofjord; it was called Christiania until 1925."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which city is the capital of Sweden?",
+   "correct": "Stockholm",
+   "incorrect": [
+    "Gothenburg",
+    "Oslo",
+    "Copenhagen"
+   ],
+   "explanation": "Stockholm is built on 14 islands where Lake Mälaren meets the Baltic Sea."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which city is the capital of Austria?",
+   "correct": "Vienna",
+   "incorrect": [
+    "Salzburg",
+    "Munich",
+    "Prague"
+   ],
+   "explanation": "Vienna was the seat of the Habsburg emperors for centuries."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which city is the capital of Poland?",
+   "correct": "Warsaw",
+   "incorrect": [
+    "Kraków",
+    "Gdańsk",
+    "Prague"
+   ],
+   "explanation": "Kraków was the capital until about 1596; Warsaw's old town was rebuilt after WWII."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which city is the capital of Thailand?",
+   "correct": "Bangkok",
+   "incorrect": [
+    "Phuket",
+    "Chiang Mai",
+    "Hanoi"
+   ],
+   "explanation": "Thais call it Krung Thep, 'city of angels'; its full ceremonial name is one of the longest place names."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which city is the capital of Kenya?",
+   "correct": "Nairobi",
+   "incorrect": [
+    "Mombasa",
+    "Kampala",
+    "Addis Ababa"
+   ],
+   "explanation": "Nairobi began as a railway depot in 1899; it even has a national park inside city limits."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which city is the capital of Peru?",
+   "correct": "Lima",
+   "incorrect": [
+    "Cusco",
+    "Quito",
+    "Bogotá"
+   ],
+   "explanation": "Francisco Pizarro founded Lima in 1535 as the 'City of Kings'."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which city is the capital of Cuba?",
+   "correct": "Havana",
+   "incorrect": [
+    "Santiago de Cuba",
+    "San Juan",
+    "Santo Domingo"
+   ],
+   "explanation": "Havana's old town and fortifications are a UNESCO World Heritage Site."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which city is the capital of Denmark?",
+   "correct": "Copenhagen",
+   "incorrect": [
+    "Aarhus",
+    "Oslo",
+    "Amsterdam"
+   ],
+   "explanation": "Its name means 'merchants' harbor'; the Little Mermaid statue sits in its port."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which city is the capital of Belgium?",
+   "correct": "Brussels",
+   "incorrect": [
+    "Antwerp",
+    "Bruges",
+    "Amsterdam"
+   ],
+   "explanation": "Brussels is also home to the main institutions of the European Union and NATO's headquarters."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which city is the capital of Iraq?",
+   "correct": "Baghdad",
+   "incorrect": [
+    "Basra",
+    "Mosul",
+    "Tehran"
+   ],
+   "explanation": "Baghdad was founded in 762 as the Abbasid capital, then one of the world's largest cities."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which city is the capital of Ukraine?",
+   "correct": "Kyiv",
+   "incorrect": [
+    "Lviv",
+    "Odesa",
+    "Kharkiv"
+   ],
+   "explanation": "Kyiv sits on the Dnipro River and is one of the oldest cities in Eastern Europe."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which city is the capital of Scotland?",
+   "correct": "Edinburgh",
+   "incorrect": [
+    "Glasgow",
+    "Aberdeen",
+    "Inverness"
+   ],
+   "explanation": "Glasgow is bigger, but Edinburgh has the castle, the Scottish Parliament and Holyrood Palace."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which city is the capital of Iran?",
+   "correct": "Tehran",
+   "incorrect": [
+    "Isfahan",
+    "Baghdad",
+    "Shiraz"
+   ],
+   "explanation": "Tehran has been the capital since 1786; Isfahan held the title in the 1600s."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which city is the capital of New Zealand?",
+   "correct": "Wellington",
+   "incorrect": [
+    "Auckland",
+    "Christchurch",
+    "Queenstown"
+   ],
+   "explanation": "Auckland is bigger, but Wellington became capital in 1865 because it's central."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which city is the capital of Vietnam?",
+   "correct": "Hanoi",
+   "incorrect": [
+    "Ho Chi Minh City",
+    "Da Nang",
+    "Hue"
+   ],
+   "explanation": "Ho Chi Minh City (Saigon) is larger; Hanoi has been the capital of reunified Vietnam since 1976."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which city is the capital of Morocco?",
+   "correct": "Rabat",
+   "incorrect": [
+    "Casablanca",
+    "Marrakesh",
+    "Fez"
+   ],
+   "explanation": "Casablanca is the biggest city; Rabat has been the capital since 1912."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which city is the capital of Nigeria?",
+   "correct": "Abuja",
+   "incorrect": [
+    "Lagos",
+    "Kano",
+    "Ibadan"
+   ],
+   "explanation": "Abuja was purpose-built in the center of the country and replaced Lagos in 1991."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which city is the capital of Pakistan?",
+   "correct": "Islamabad",
+   "incorrect": [
+    "Karachi",
+    "Lahore",
+    "Peshawar"
+   ],
+   "explanation": "Islamabad was built in the 1960s to replace Karachi as capital."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which city is the capital of Colombia?",
+   "correct": "Bogotá",
+   "incorrect": [
+    "Medellín",
+    "Cartagena",
+    "Caracas"
+   ],
+   "explanation": "Bogotá sits on a plateau about 8,700 feet up in the Andes."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which city is the capital of Chile?",
+   "correct": "Santiago",
+   "incorrect": [
+    "Valparaíso",
+    "Lima",
+    "Concepción"
+   ],
+   "explanation": "Chile's Congress meets in Valparaíso, but the government and president are in Santiago."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which city is the capital of the Philippines?",
+   "correct": "Manila",
+   "incorrect": [
+    "Cebu",
+    "Davao",
+    "Quezon City"
+   ],
+   "explanation": "Quezon City, next door, is the biggest city and was the capital from 1948 to 1976."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which city is the capital of Venezuela?",
+   "correct": "Caracas",
+   "incorrect": [
+    "Maracaibo",
+    "Bogotá",
+    "Valencia"
+   ],
+   "explanation": "Caracas was the birthplace of Simón Bolívar."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which city is the capital of Ecuador?",
+   "correct": "Quito",
+   "incorrect": [
+    "Guayaquil",
+    "Cuenca",
+    "Lima"
+   ],
+   "explanation": "At about 9,350 feet, Quito is one of the highest capitals, just south of the equator."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which city is the capital of Ethiopia?",
+   "correct": "Addis Ababa",
+   "incorrect": [
+    "Nairobi",
+    "Asmara",
+    "Mogadishu"
+   ],
+   "explanation": "Its name means 'new flower'; it hosts the African Union's headquarters."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which city is the capital of Malaysia?",
+   "correct": "Kuala Lumpur",
+   "incorrect": [
+    "Penang",
+    "Singapore",
+    "Jakarta"
+   ],
+   "explanation": "Kuala Lumpur is the capital; many government offices moved to nearby Putrajaya."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which city is the capital of Indonesia?",
+   "correct": "Jakarta",
+   "incorrect": [
+    "Bali",
+    "Surabaya",
+    "Bandung"
+   ],
+   "explanation": "Indonesia is building a new capital, Nusantara, on Borneo, because Jakarta is sinking."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which city is the capital of Hungary?",
+   "correct": "Budapest",
+   "incorrect": [
+    "Debrecen",
+    "Bucharest",
+    "Belgrade"
+   ],
+   "explanation": "Budapest was formed in 1873 by joining Buda, Óbuda and Pest across the Danube."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which city is the capital of Romania?",
+   "correct": "Bucharest",
+   "incorrect": [
+    "Budapest",
+    "Cluj-Napoca",
+    "Sofia"
+   ],
+   "explanation": "Its Palace of the Parliament is one of the heaviest buildings in the world."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which city is the capital of Ghana?",
+   "correct": "Accra",
+   "incorrect": [
+    "Kumasi",
+    "Lagos",
+    "Dakar"
+   ],
+   "explanation": "In 1957 Ghana became the first sub-Saharan African colony to win independence."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which city is the capital of Iceland?",
+   "correct": "Reykjavík",
+   "incorrect": [
+    "Akureyri",
+    "Oslo",
+    "Tórshavn"
+   ],
+   "explanation": "Reykjavík is the world's northernmost capital of a sovereign country."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which city is the capital of Uruguay?",
+   "correct": "Montevideo",
+   "incorrect": [
+    "Buenos Aires",
+    "Asunción",
+    "Punta del Este"
+   ],
+   "explanation": "Montevideo sits across the Río de la Plata from Buenos Aires."
+  },
+  {
+   "difficulty": 3,
+   "question": "Which city became Myanmar's capital in 2005, replacing Yangon?",
+   "correct": "Naypyidaw",
+   "incorrect": [
+    "Mandalay",
+    "Bago",
+    "Mawlamyine"
+   ],
+   "explanation": "Built from scratch, it has highways up to 20 lanes wide that are mostly empty."
+  },
+  {
+   "difficulty": 3,
+   "question": "Which city is officially Tanzania's capital, though Dar es Salaam is far bigger?",
+   "correct": "Dodoma",
+   "incorrect": [
+    "Arusha",
+    "Zanzibar City",
+    "Mwanza"
+   ],
+   "explanation": "The move to Dodoma was decided in 1973 and took decades to complete."
+  },
+  {
+   "difficulty": 3,
+   "question": "Which inland city is the official capital of Ivory Coast?",
+   "correct": "Yamoussoukro",
+   "incorrect": [
+    "Bouaké",
+    "Accra",
+    "Bamako"
+   ],
+   "explanation": "It was President Houphouët-Boigny's hometown; its basilica is modeled on St. Peter's in Rome."
+  },
+  {
+   "difficulty": 3,
+   "question": "Which city is the capital of Mongolia?",
+   "correct": "Ulaanbaatar",
+   "incorrect": [
+    "Erdenet",
+    "Almaty",
+    "Bishkek"
+   ],
+   "explanation": "Ulaanbaatar is the coldest national capital, averaging below freezing over the year."
+  },
+  {
+   "difficulty": 3,
+   "question": "Which city replaced Belize City as Belize's capital after a 1961 hurricane?",
+   "correct": "Belmopan",
+   "incorrect": [
+    "San Ignacio",
+    "Orange Walk",
+    "Dangriga"
+   ],
+   "explanation": "Hurricane Hattie flooded Belize City, so the government moved inland."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which river runs through London?",
+   "correct": "The Thames",
+   "incorrect": [
+    "The Severn",
+    "The Seine",
+    "The Mersey"
+   ],
+   "explanation": "The Thames flows about 215 miles across southern England to the North Sea."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which river runs through Paris?",
+   "correct": "The Seine",
+   "incorrect": [
+    "The Loire",
+    "The Rhône",
+    "The Thames"
+   ],
+   "explanation": "The Seine's Paris riverbanks are a UNESCO World Heritage Site."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which river is sacred in Hinduism?",
+   "correct": "The Ganges",
+   "incorrect": [
+    "The Indus",
+    "The Mekong",
+    "The Yangtze"
+   ],
+   "explanation": "Pilgrims bathe in it at Varanasi, believing it washes away sins."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which mountain range divides France from Spain?",
+   "correct": "The Pyrenees",
+   "incorrect": [
+    "The Alps",
+    "The Apennines",
+    "The Carpathians"
+   ],
+   "explanation": "The tiny country of Andorra sits in the Pyrenees between the two."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which river runs through Rome?",
+   "correct": "The Tiber",
+   "incorrect": [
+    "The Po",
+    "The Arno",
+    "The Danube"
+   ],
+   "explanation": "Legend says Romulus and Remus were set adrift on the Tiber as babies."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which river flows through Vienna, Budapest and Belgrade?",
+   "correct": "The Danube",
+   "incorrect": [
+    "The Rhine",
+    "The Volga",
+    "The Elbe"
+   ],
+   "explanation": "Strauss's 'Blue Danube' waltz celebrates it, though it's rarely blue."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which is the longest river in Asia?",
+   "correct": "The Yangtze",
+   "incorrect": [
+    "The Yellow River",
+    "The Mekong",
+    "The Ganges"
+   ],
+   "explanation": "At about 3,900 miles it's the third-longest river in the world."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which mountain range is traditionally used to divide Europe from Asia in Russia?",
+   "correct": "The Urals",
+   "incorrect": [
+    "The Caucasus",
+    "The Carpathians",
+    "The Altai"
+   ],
+   "explanation": "The Urals run about 1,600 miles from the Arctic to Kazakhstan."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which is the highest mountain in the Alps?",
+   "correct": "Mont Blanc",
+   "incorrect": [
+    "The Matterhorn",
+    "The Eiger",
+    "Monte Rosa"
+   ],
+   "explanation": "Mont Blanc stands about 15,770 feet on the French-Italian border."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which mountain is the second-highest on Earth?",
+   "correct": "K2",
+   "incorrect": [
+    "Kangchenjunga",
+    "Lhotse",
+    "Makalu"
+   ],
+   "explanation": "K2 is far deadlier than Everest; it wasn't climbed in winter until 2021."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Washington volcano blew its top off in 1980?",
+   "correct": "Mount St. Helens",
+   "incorrect": [
+    "Mount Rainier",
+    "Mount Hood",
+    "Mount Baker"
+   ],
+   "explanation": "The eruption took about 1,300 feet off the mountain and blasted down 230 square miles of forest."
+  },
+  {
+   "difficulty": 2,
+   "question": "Ben Nevis is the highest mountain in which country?",
+   "correct": "Scotland",
+   "incorrect": [
+    "Wales",
+    "Ireland",
+    "England"
+   ],
+   "explanation": "It's the highest peak in the whole of the UK, at about 4,400 feet."
+  },
+  {
+   "difficulty": 2,
+   "question": "Table Mountain overlooks which city?",
+   "correct": "Cape Town",
+   "incorrect": [
+    "Johannesburg",
+    "Durban",
+    "Nairobi"
+   ],
+   "explanation": "Its flat top is often covered by a cloud called the 'tablecloth'."
+  },
+  {
+   "difficulty": 2,
+   "question": "Venezuela's Angel Falls is famous for being what?",
+   "correct": "The world's tallest waterfall",
+   "incorrect": [
+    "The world's widest waterfall",
+    "The world's loudest waterfall",
+    "The world's only salt waterfall"
+   ],
+   "explanation": "It plunges about 3,200 feet; pilot Jimmie Angel made it famous in the 1930s."
+  },
+  {
+   "difficulty": 2,
+   "question": "The St. Lawrence River carries water from the Great Lakes to where?",
+   "correct": "The Atlantic Ocean",
+   "incorrect": [
+    "The Gulf of Mexico",
+    "Hudson Bay",
+    "The Mississippi River"
+   ],
+   "explanation": "The St. Lawrence Seaway lets ocean ships sail all the way to Lake Superior."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which is the deepest lake in the United States?",
+   "correct": "Crater Lake",
+   "incorrect": [
+    "Lake Tahoe",
+    "Lake Superior",
+    "Lake Michigan"
+   ],
+   "explanation": "It fills the caldera of a collapsed Oregon volcano and is about 1,940 feet deep."
+  },
+  {
+   "difficulty": 3,
+   "question": "Which river forms much of the border between Germany and Poland, along with the Neisse?",
+   "correct": "The Oder",
+   "incorrect": [
+    "The Elbe",
+    "The Vistula",
+    "The Spree"
+   ],
+   "explanation": "The Oder–Neisse line became the border after World War II."
+  },
+  {
+   "difficulty": 3,
+   "question": "Victoria Falls lies on which river?",
+   "correct": "The Zambezi",
+   "incorrect": [
+    "The Congo",
+    "The Limpopo",
+    "The Orange"
+   ],
+   "explanation": "The local name, Mosi-oa-Tunya, means 'the smoke that thunders'."
+  },
+  {
+   "difficulty": 3,
+   "question": "The Three Gorges Dam, the world's biggest power station, is on which river?",
+   "correct": "The Yangtze River",
+   "incorrect": [
+    "The Yellow River",
+    "The Pearl River",
+    "The Mekong River"
+   ],
+   "explanation": "Its reservoir stretches about 370 miles and displaced over a million people."
+  },
+  {
+   "difficulty": 3,
+   "question": "Which river flows from Tibet through Laos and Cambodia to a huge delta in Vietnam?",
+   "correct": "The Mekong",
+   "incorrect": [
+    "The Irrawaddy",
+    "The Salween",
+    "The Red River"
+   ],
+   "explanation": "Vietnamese call the Mekong Delta's waterway the 'Nine Dragons' river."
+  },
+  {
+   "difficulty": 3,
+   "question": "Which river flows past Cologne Cathedral and the Lorelei rock?",
+   "correct": "The Rhine",
+   "incorrect": [
+    "The Elbe",
+    "The Main",
+    "The Moselle"
+   ],
+   "explanation": "Legend says a siren on the Lorelei lured boatmen to wreck on the rocks."
+  },
+  {
+   "difficulty": 3,
+   "question": "In 1900, engineers reversed the flow of a river in which US city to keep sewage out of its drinking water?",
+   "correct": "Chicago",
+   "incorrect": [
+    "New York",
+    "Detroit",
+    "Pittsburgh"
+   ],
+   "explanation": "The Chicago River now flows away from Lake Michigan, toward the Mississippi."
+  },
+  {
+   "difficulty": 3,
+   "question": "What is Australia's longest river?",
+   "correct": "The Murray",
+   "incorrect": [
+    "The Darling",
+    "The Murrumbidgee",
+    "The Swan"
+   ],
+   "explanation": "It runs about 1,560 miles and forms most of the border between New South Wales and Victoria."
+  },
+  {
+   "difficulty": 3,
+   "question": "The White Nile is usually said to flow out of which lake?",
+   "correct": "Lake Victoria",
+   "incorrect": [
+    "Lake Tanganyika",
+    "Lake Malawi",
+    "Lake Chad"
+   ],
+   "explanation": "John Hanning Speke identified it as the Nile's source in 1858; the debate raged for years."
+  },
+  {
+   "difficulty": 3,
+   "question": "The Río de la Plata separates Argentina from which country?",
+   "correct": "Uruguay",
+   "incorrect": [
+    "Paraguay",
+    "Chile",
+    "Brazil"
+   ],
+   "explanation": "It's the estuary of the Paraná and Uruguay rivers, up to 140 miles wide."
+  },
+  {
+   "difficulty": 3,
+   "question": "What is the highest mountain in South America?",
+   "correct": "Aconcagua",
+   "incorrect": [
+    "Chimborazo",
+    "Huascarán",
+    "Ojos del Salado"
+   ],
+   "explanation": "At about 22,800 feet in Argentina, it's the highest peak outside Asia."
+  },
+  {
+   "difficulty": 3,
+   "question": "The Matterhorn straddles Switzerland and which other country?",
+   "correct": "Italy",
+   "incorrect": [
+    "France",
+    "Austria",
+    "Germany"
+   ],
+   "explanation": "Its 1865 first ascent ended in tragedy when four of the seven climbers fell to their deaths."
+  },
+  {
+   "difficulty": 3,
+   "question": "What is the highest mountain in the lower 48 US states?",
+   "correct": "Mount Whitney",
+   "incorrect": [
+    "Mount Rainier",
+    "Mount Elbert",
+    "Pikes Peak"
+   ],
+   "explanation": "It is in California's Sierra Nevada, only about 85 miles from Death Valley's lowest point."
+  },
+  {
+   "difficulty": 3,
+   "question": "Mauna Kea is taller than Everest if you measure it from where?",
+   "correct": "Its base on the ocean floor",
+   "incorrect": [
+    "The center of the Earth",
+    "The top of its crater",
+    "The edge of its lava field"
+   ],
+   "explanation": "From the seabed it rises about 33,500 feet, though only about 13,800 feet show above the sea."
+  },
+  {
+   "difficulty": 3,
+   "question": "Mount Elbrus, often named Europe's highest peak, is in which country?",
+   "correct": "Russia",
+   "incorrect": [
+    "Georgia",
+    "Switzerland",
+    "Turkey"
+   ],
+   "explanation": "The dormant volcano rises about 18,500 feet in the Caucasus."
+  },
+  {
+   "difficulty": 3,
+   "question": "Which is the highest active volcano in Europe?",
+   "correct": "Mount Etna",
+   "incorrect": [
+    "Vesuvius",
+    "Stromboli",
+    "Hekla"
+   ],
+   "explanation": "Etna in Sicily erupts often and is about 10,900 feet tall, changing height with each eruption."
+  },
+  {
+   "difficulty": 3,
+   "question": "Mount Ararat, linked to the legend of Noah's Ark, is in which country?",
+   "correct": "Turkey",
+   "incorrect": [
+    "Armenia",
+    "Iran",
+    "Iraq"
+   ],
+   "explanation": "Armenia sees it as a national symbol, but it lies just across the border in Turkey."
+  },
+  {
+   "difficulty": 3,
+   "question": "Which mountain range runs down the length of Italy?",
+   "correct": "The Apennines",
+   "incorrect": [
+    "The Alps",
+    "The Dolomites",
+    "The Pyrenees"
+   ],
+   "explanation": "The Apennines stretch about 750 miles; the Dolomites are part of the Alps in the north."
+  },
+  {
+   "difficulty": 3,
+   "question": "Transylvania is ringed by which mountain range?",
+   "correct": "The Carpathians",
+   "incorrect": [
+    "The Balkans",
+    "The Urals",
+    "The Tatras"
+   ],
+   "explanation": "The Carpathians arc through Romania, Ukraine, Poland and Slovakia."
+  },
+  {
+   "difficulty": 4,
+   "question": "Which river runs through Lisbon?",
+   "correct": "The Tagus",
+   "incorrect": [
+    "The Douro",
+    "The Ebro",
+    "The Guadalquivir"
+   ],
+   "explanation": "The Tagus is the longest river on the Iberian Peninsula and starts in Spain."
+  },
+  {
+   "difficulty": 4,
+   "question": "Which river runs through Florence?",
+   "correct": "The Arno",
+   "incorrect": [
+    "The Tiber",
+    "The Po",
+    "The Adige"
+   ],
+   "explanation": "The Ponte Vecchio, lined with shops, crosses the Arno."
+  },
+  {
+   "difficulty": 4,
+   "question": "Which river runs through Prague?",
+   "correct": "The Vltava",
+   "incorrect": [
+    "The Danube",
+    "The Morava",
+    "The Oder"
+   ],
+   "explanation": "Smetana's famous piece 'Vltava' (The Moldau) follows it from source to Prague."
+  },
+  {
+   "difficulty": 4,
+   "question": "Which river runs through Warsaw and Kraków?",
+   "correct": "The Vistula",
+   "incorrect": [
+    "The Oder",
+    "The Bug",
+    "The Warta"
+   ],
+   "explanation": "It's Poland's longest river, flowing about 650 miles to the Baltic."
+  },
+  {
+   "difficulty": 4,
+   "question": "Which river runs through Hamburg?",
+   "correct": "The Elbe",
+   "incorrect": [
+    "The Weser",
+    "The Rhine",
+    "The Oder"
+   ],
+   "explanation": "Hamburg's port on the Elbe is one of Europe's busiest, though it's about 70 miles from the sea."
+  },
+  {
+   "difficulty": 4,
+   "question": "The Blue Nile and the White Nile meet in which city?",
+   "correct": "Khartoum",
+   "incorrect": [
+    "Cairo",
+    "Juba",
+    "Aswan"
+   ],
+   "explanation": "The Blue Nile supplies most of the water in flood season."
+  },
+  {
+   "difficulty": 4,
+   "question": "Which river runs through Bangkok?",
+   "correct": "The Chao Phraya",
+   "incorrect": [
+    "The Mekong",
+    "The Salween",
+    "The Irrawaddy"
+   ],
+   "explanation": "Bangkok's canals once earned it the nickname 'Venice of the East'."
+  },
+  {
+   "difficulty": 4,
+   "question": "Which is Canada's longest river, flowing into the Arctic Ocean?",
+   "correct": "The Mackenzie",
+   "incorrect": [
+    "The Yukon",
+    "The St. Lawrence",
+    "The Fraser"
+   ],
+   "explanation": "It's named after explorer Alexander Mackenzie, who followed it to the Arctic in 1789 hoping to reach the Pacific."
+  },
+  {
+   "difficulty": 4,
+   "question": "The summit of which mountain is the farthest point from Earth's center?",
+   "correct": "Chimborazo",
+   "incorrect": [
+    "Mount Everest",
+    "Kilimanjaro",
+    "Aconcagua"
+   ],
+   "explanation": "Earth bulges at the equator, so this Ecuadorian volcano's peak is about 1.3 miles farther out than Everest's."
+  },
+  {
+   "difficulty": 4,
+   "question": "What is the highest mountain in Antarctica?",
+   "correct": "Vinson Massif",
+   "incorrect": [
+    "Mount Erebus",
+    "Mount Kirkpatrick",
+    "Mount Terror"
+   ],
+   "explanation": "It reaches about 16,050 feet and wasn't climbed until 1966."
+  },
+  {
+   "difficulty": 4,
+   "question": "What is the highest mountain on mainland Australia?",
+   "correct": "Mount Kosciuszko",
+   "incorrect": [
+    "Mount Wellington",
+    "Uluru",
+    "Mount Bogong"
+   ],
+   "explanation": "It's only about 7,310 feet; a Polish explorer named it after a national hero."
+  },
+  {
+   "difficulty": 4,
+   "question": "Toubkal, the highest peak in North Africa, is in which mountain range?",
+   "correct": "The Atlas Mountains",
+   "incorrect": [
+    "The Ahaggar Mountains",
+    "The Tibesti Mountains",
+    "The Rif Mountains"
+   ],
+   "explanation": "Toubkal rises about 13,670 feet in Morocco, a day's drive from Marrakesh."
+  },
+  {
+   "difficulty": 4,
+   "question": "K2 sits on the border of Pakistan and which other country?",
+   "correct": "China",
+   "incorrect": [
+    "India",
+    "Afghanistan",
+    "Nepal"
+   ],
+   "explanation": "Its name comes from a survey label: peak 2 of the Karakoram."
+  },
+  {
+   "difficulty": 5,
+   "question": "The Blue Nile begins at which lake in Ethiopia?",
+   "correct": "Lake Tana",
+   "incorrect": [
+    "Lake Turkana",
+    "Lake Abaya",
+    "Lake Malawi"
+   ],
+   "explanation": "Lake Tana's islands hold ancient monasteries; Ethiopia's giant GERD dam is downstream."
+  },
+  {
+   "difficulty": 5,
+   "question": "Near Manaus, the dark Rio Negro meets which pale river, flowing side by side for miles without mixing?",
+   "correct": "The Solimões",
+   "incorrect": [
+    "The Madeira",
+    "The Xingu",
+    "The Tapajós"
+   ],
+   "explanation": "Brazilians call the upper Amazon the Solimões; the 'Meeting of Waters' is a big tourist sight."
+  },
+  {
+   "difficulty": 5,
+   "question": "The Tigris and Euphrates join to form which waterway before reaching the Persian Gulf?",
+   "correct": "The Shatt al-Arab",
+   "incorrect": [
+    "The Karun",
+    "The Diyala",
+    "The Khabur"
+   ],
+   "explanation": "Part of the Iran–Iraq border runs along it; it was a cause of the 1980s war."
+  },
+  {
+   "difficulty": 5,
+   "question": "Which river runs through Saint Petersburg?",
+   "correct": "The Neva",
+   "incorrect": [
+    "The Volga",
+    "The Moskva",
+    "The Dvina"
+   ],
+   "explanation": "The Neva is only about 46 miles long but carries a huge amount of water from Lake Ladoga."
+  },
+  {
+   "difficulty": 5,
+   "question": "Through how many countries does the Danube flow, more than any other river?",
+   "correct": "10",
+   "incorrect": [
+    "6",
+    "8",
+    "14"
+   ],
+   "explanation": "Germany, Austria, Slovakia, Hungary, Croatia, Serbia, Romania, Bulgaria, Moldova and Ukraine."
+  },
+  {
+   "difficulty": 5,
+   "question": "Which is Africa's second-highest mountain, the one a country is named after?",
+   "correct": "Mount Kenya",
+   "incorrect": [
+    "Mount Stanley",
+    "Mount Meru",
+    "Mount Elgon"
+   ],
+   "explanation": "It rises about 17,060 feet; the country took its name from the mountain."
+  }
+ ]
+}

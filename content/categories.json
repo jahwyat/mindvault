@@ -1,0 +1,19 @@
+[
+  {"id": "general", "name": "General Knowledge", "icon": "💡", "color": "#e8c547"},
+  {"id": "history", "name": "History", "icon": "🏰", "color": "#e0794c"},
+  {"id": "ancient-history", "name": "Ancient History", "icon": "🏛️", "color": "#d4a24c"},
+  {"id": "geography", "name": "Geography", "icon": "🌍", "color": "#3fb27f"},
+  {"id": "science", "name": "Science", "icon": "🧪", "color": "#4cc3d9"},
+  {"id": "astronomy", "name": "Astronomy", "icon": "🪐", "color": "#7b6cf6"},
+  {"id": "technology", "name": "Technology", "icon": "💻", "color": "#4f8ef7"},
+  {"id": "literature", "name": "Literature", "icon": "📚", "color": "#c0699f"},
+  {"id": "gaming", "name": "Gaming", "icon": "🎮", "color": "#9d5cf0"},
+  {"id": "movies", "name": "Movies", "icon": "🎬", "color": "#e5484d"},
+  {"id": "food-drink", "name": "Food & Drink", "icon": "🍜", "color": "#f2a33a"},
+  {"id": "television", "name": "Television", "icon": "📺", "color": "#ef6f6c"},
+  {"id": "music", "name": "Music", "icon": "🎵", "color": "#ec4899"},
+  {"id": "sports", "name": "Sports", "icon": "🏆", "color": "#22c55e"},
+  {"id": "mythology", "name": "Mythology", "icon": "⚡", "color": "#a78bfa"},
+  {"id": "animals", "name": "Animals", "icon": "🦊", "color": "#f59e0b"},
+  {"id": "current-events", "name": "Current Events", "icon": "📰", "color": "#38bdf8"}
+]

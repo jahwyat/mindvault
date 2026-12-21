@@ -1,0 +1,1073 @@
+{
+ "pack": "core-easy",
+ "category": "history",
+ "questions": [
+  {
+   "difficulty": 1,
+   "question": "Whose assassination in 1914 sparked World War I?",
+   "correct": "Archduke Franz Ferdinand",
+   "incorrect": [
+    "Tsar Nicholas II",
+    "Kaiser Wilhelm II",
+    "King George V"
+   ],
+   "explanation": "He was shot in Sarajevo by Gavrilo Princip."
+  },
+  {
+   "difficulty": 1,
+   "question": "In which city was Archduke Franz Ferdinand shot?",
+   "correct": "Sarajevo",
+   "incorrect": [
+    "Vienna",
+    "Belgrade",
+    "Berlin"
+   ],
+   "explanation": "It's now the capital of Bosnia and Herzegovina."
+  },
+  {
+   "difficulty": 1,
+   "question": "What kind of warfare, with soldiers dug into long ditches, defined World War I's Western Front?",
+   "correct": "Trench warfare",
+   "incorrect": [
+    "Desert warfare",
+    "Jungle warfare",
+    "Guerrilla warfare"
+   ],
+   "explanation": "The trenches stretched from the North Sea to Switzerland."
+  },
+  {
+   "difficulty": 1,
+   "question": "What was the area between enemy trenches in World War I called?",
+   "correct": "No man's land",
+   "incorrect": [
+    "The dead zone",
+    "The front porch",
+    "The gap"
+   ],
+   "explanation": "It was full of barbed wire, mud and shell craters."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which new armored vehicle first went into battle in 1916?",
+   "correct": "The tank",
+   "incorrect": [
+    "The jeep",
+    "The helicopter",
+    "The submarine"
+   ],
+   "explanation": "The British first used tanks at the Somme."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which British passenger ship was sunk by a German U-boat in 1915?",
+   "correct": "The Lusitania",
+   "incorrect": [
+    "The Titanic",
+    "The Britannic",
+    "The Queen Mary"
+   ],
+   "explanation": "Of nearly 1,200 dead, 128 were Americans."
+  },
+  {
+   "difficulty": 1,
+   "question": "What were German submarines called?",
+   "correct": "U-boats",
+   "incorrect": [
+    "Panzers",
+    "Zeppelins",
+    "Stukas"
+   ],
+   "explanation": "Short for Unterseeboot, 'undersea boat.'"
+  },
+  {
+   "difficulty": 1,
+   "question": "Which famous German fighter pilot was nicknamed the 'Red Baron'?",
+   "correct": "Manfred von Richthofen",
+   "incorrect": [
+    "Hermann Göring",
+    "Erwin Rommel",
+    "Ernst Udet"
+   ],
+   "explanation": "He shot down 80 planes before he was killed in 1918."
+  },
+  {
+   "difficulty": 1,
+   "question": "What flower became a symbol of remembrance for soldiers killed in World War I?",
+   "correct": "The poppy",
+   "incorrect": [
+    "The rose",
+    "The lily",
+    "The daisy"
+   ],
+   "explanation": "Poppies grew in the fields of Flanders after the battles."
+  },
+  {
+   "difficulty": 1,
+   "question": "On which day and month did World War I's fighting stop in 1918?",
+   "correct": "November 11",
+   "incorrect": [
+    "July 4",
+    "June 6",
+    "May 8"
+   ],
+   "explanation": "At the 11th hour of the 11th day of the 11th month. It's now Veterans Day in the U.S."
+  },
+  {
+   "difficulty": 1,
+   "question": "What deadly disease swept the world in 1918, killing tens of millions?",
+   "correct": "The Spanish flu",
+   "incorrect": [
+    "The Black Death",
+    "Smallpox",
+    "Cholera"
+   ],
+   "explanation": "It killed more people than World War I itself."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which international group was formed after World War I to keep the peace?",
+   "correct": "The League of Nations",
+   "incorrect": [
+    "The United Nations",
+    "NATO",
+    "The European Union"
+   ],
+   "explanation": "It failed to stop World War II and was replaced by the UN."
+  },
+  {
+   "difficulty": 1,
+   "question": "Who was the dictator of Nazi Germany?",
+   "correct": "Adolf Hitler",
+   "incorrect": [
+    "Benito Mussolini",
+    "Joseph Stalin",
+    "Francisco Franco"
+   ],
+   "explanation": "He took power in 1933 and killed himself in 1945."
+  },
+  {
+   "difficulty": 1,
+   "question": "Who was the Fascist dictator of Italy during World War II?",
+   "correct": "Benito Mussolini",
+   "incorrect": [
+    "Adolf Hitler",
+    "Francisco Franco",
+    "Hideki Tojo"
+   ],
+   "explanation": "He was called Il Duce, 'the leader.'"
+  },
+  {
+   "difficulty": 1,
+   "question": "What were Germany, Italy and Japan called as a group in World War II?",
+   "correct": "The Axis Powers",
+   "incorrect": [
+    "The Allied Powers",
+    "The Central Powers",
+    "The Triple Entente"
+   ],
+   "explanation": "The other side were the Allies."
+  },
+  {
+   "difficulty": 1,
+   "question": "What was the German 'lightning war' of fast tank and air attacks called?",
+   "correct": "Blitzkrieg",
+   "incorrect": [
+    "Kamikaze",
+    "Luftwaffe",
+    "Panzer"
+   ],
+   "explanation": "It conquered Poland in weeks and France in six weeks."
+  },
+  {
+   "difficulty": 1,
+   "question": "What was the German bombing campaign against British cities in 1940–41 called?",
+   "correct": "The Blitz",
+   "incorrect": [
+    "The Battle of Britain",
+    "Operation Sea Lion",
+    "The Big Week"
+   ],
+   "explanation": "Londoners sheltered in subway stations."
+  },
+  {
+   "difficulty": 1,
+   "question": "What was the air battle in 1940 in which the RAF stopped a German invasion of Britain?",
+   "correct": "The Battle of Britain",
+   "incorrect": [
+    "The Blitz",
+    "The Battle of the Atlantic",
+    "Operation Overlord"
+   ],
+   "explanation": "Churchill said, \"Never was so much owed by so many to so few.\""
+  },
+  {
+   "difficulty": 1,
+   "question": "From which French beaches were over 300,000 Allied soldiers rescued in 1940?",
+   "correct": "Dunkirk",
+   "incorrect": [
+    "Normandy",
+    "Calais",
+    "Dieppe"
+   ],
+   "explanation": "Hundreds of small civilian boats helped with the rescue."
+  },
+  {
+   "difficulty": 1,
+   "question": "What was the Allied invasion of Normandy on June 6, 1944, called?",
+   "correct": "D-Day",
+   "incorrect": [
+    "V-E Day",
+    "Pearl Harbor Day",
+    "Operation Barbarossa"
+   ],
+   "explanation": "About 156,000 troops landed on five beaches."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which American general commanded the D-Day invasion?",
+   "correct": "Dwight D. Eisenhower",
+   "incorrect": [
+    "George Patton",
+    "Douglas MacArthur",
+    "Omar Bradley"
+   ],
+   "explanation": "He later became president."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which young Jewish girl kept a famous diary while hiding from the Nazis in Amsterdam?",
+   "correct": "Anne Frank",
+   "incorrect": [
+    "Corrie ten Boom",
+    "Hannah Arendt",
+    "Irena Sendler"
+   ],
+   "explanation": "She died in Bergen-Belsen in 1945, aged 15."
+  },
+  {
+   "difficulty": 1,
+   "question": "What was the Nazis' murder of about six million Jews called?",
+   "correct": "The Holocaust",
+   "incorrect": [
+    "The Blitz",
+    "The Purge",
+    "The Night of the Long Knives"
+   ],
+   "explanation": "Millions of others, including Roma and disabled people, were also murdered."
+  },
+  {
+   "difficulty": 1,
+   "question": "What was the largest Nazi death camp, in Poland?",
+   "correct": "Auschwitz",
+   "incorrect": [
+    "Dachau",
+    "Buchenwald",
+    "Bergen-Belsen"
+   ],
+   "explanation": "About 1.1 million people were murdered there."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which German businessman saved over 1,000 Jews by employing them in his factories?",
+   "correct": "Oskar Schindler",
+   "incorrect": [
+    "Raoul Wallenberg",
+    "Albert Speer",
+    "Claus von Stauffenberg"
+   ],
+   "explanation": "His story is told in the 1993 film \"Schindler's List.\""
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Japanese city was hit by the second atomic bomb?",
+   "correct": "Nagasaki",
+   "incorrect": [
+    "Hiroshima",
+    "Osaka",
+    "Kobe"
+   ],
+   "explanation": "It was bombed on August 9, 1945."
+  },
+  {
+   "difficulty": 1,
+   "question": "What was the secret U.S. project to build the atomic bomb called?",
+   "correct": "The Manhattan Project",
+   "incorrect": [
+    "Operation Overlord",
+    "Project Apollo",
+    "The Trinity Plan"
+   ],
+   "explanation": "Physicist J. Robert Oppenheimer led its laboratory at Los Alamos."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which American president decided to drop the atomic bombs on Japan?",
+   "correct": "Harry S. Truman",
+   "incorrect": [
+    "Franklin D. Roosevelt",
+    "Dwight D. Eisenhower",
+    "John F. Kennedy"
+   ],
+   "explanation": "He had been president for less than four months."
+  },
+  {
+   "difficulty": 1,
+   "question": "What were Japanese pilots who crashed their planes into enemy ships called?",
+   "correct": "Kamikaze",
+   "incorrect": [
+    "Samurai",
+    "Ninja",
+    "Banzai"
+   ],
+   "explanation": "The word means 'divine wind.'"
+  },
+  {
+   "difficulty": 1,
+   "question": "What does V-E Day celebrate?",
+   "correct": "Victory in Europe",
+   "incorrect": [
+    "Victory over Japan",
+    "Veterans' Exchange",
+    "Victory at El Alamein"
+   ],
+   "explanation": "Germany surrendered on May 8, 1945."
+  },
+  {
+   "difficulty": 1,
+   "question": "What was the German air force called?",
+   "correct": "The Luftwaffe",
+   "incorrect": [
+    "The Wehrmacht",
+    "The Kriegsmarine",
+    "The Gestapo"
+   ],
+   "explanation": "Hermann Göring commanded it."
+  },
+  {
+   "difficulty": 1,
+   "question": "What was the Nazi secret police called?",
+   "correct": "The Gestapo",
+   "incorrect": [
+    "The KGB",
+    "The Luftwaffe",
+    "The Stasi"
+   ],
+   "explanation": "The name was short for Geheime Staatspolizei."
+  },
+  {
+   "difficulty": 1,
+   "question": "What was the symbol of the Nazi Party?",
+   "correct": "The swastika",
+   "incorrect": [
+    "The hammer and sickle",
+    "The double-headed eagle",
+    "The iron cross"
+   ],
+   "explanation": "It was an ancient symbol of good luck before the Nazis adopted it."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which American general said, \"I shall return,\" when forced to leave the Philippines?",
+   "correct": "Douglas MacArthur",
+   "incorrect": [
+    "George Patton",
+    "Chester Nimitz",
+    "Omar Bradley"
+   ],
+   "explanation": "He kept his promise in October 1944."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which iconic photo shows U.S. Marines raising a flag on a Japanese island in 1945?",
+   "correct": "Raising the Flag on Iwo Jima",
+   "incorrect": [
+    "V-J Day in Times Square",
+    "Migrant Mother",
+    "The Falling Soldier"
+   ],
+   "explanation": "Joe Rosenthal won the Pulitzer Prize for it."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which British codebreaking center cracked the German Enigma code?",
+   "correct": "Bletchley Park",
+   "incorrect": [
+    "Scotland Yard",
+    "Buckingham Palace",
+    "The Tower of London"
+   ],
+   "explanation": "About 10,000 people worked there in secret."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which British mathematician led efforts to break the Enigma code?",
+   "correct": "Alan Turing",
+   "incorrect": [
+    "Isaac Newton",
+    "Charles Babbage",
+    "Stephen Hawking"
+   ],
+   "explanation": "He's also called the father of computer science."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which U.S. Navy battle in June 1942 turned the Pacific War in America's favor?",
+   "correct": "Midway",
+   "incorrect": [
+    "Pearl Harbor",
+    "Coral Sea",
+    "Leyte Gulf"
+   ],
+   "explanation": "Japan lost four aircraft carriers."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Soviet city's long siege by Germany ended in a huge German defeat in 1943?",
+   "correct": "Stalingrad",
+   "incorrect": [
+    "Moscow",
+    "Leningrad",
+    "Kyiv"
+   ],
+   "explanation": "It's often called the turning point of the war in Europe; it's now Volgograd."
+  },
+  {
+   "difficulty": 1,
+   "question": "What did the Allies call the leaders Roosevelt, Churchill and Stalin?",
+   "correct": "The Big Three",
+   "incorrect": [
+    "The Three Musketeers",
+    "The Triple Alliance",
+    "The Grand Trio"
+   ],
+   "explanation": "They met at Tehran in 1943 and Yalta in 1945."
+  },
+  {
+   "difficulty": 1,
+   "question": "What did the Germans call their surprise invasion of the Soviet Union in 1941?",
+   "correct": "Operation Barbarossa",
+   "incorrect": [
+    "Operation Overlord",
+    "Operation Sea Lion",
+    "Operation Torch"
+   ],
+   "explanation": "It was named after a medieval emperor, Frederick Barbarossa."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which international organization was founded in 1945 to keep world peace?",
+   "correct": "The United Nations",
+   "incorrect": [
+    "NATO",
+    "The League of Nations",
+    "The Red Cross"
+   ],
+   "explanation": "Its headquarters are in New York City."
+  },
+  {
+   "difficulty": 1,
+   "question": "In which German city were Nazi leaders put on trial after the war?",
+   "correct": "Nuremberg",
+   "incorrect": [
+    "Berlin",
+    "Munich",
+    "Hamburg"
+   ],
+   "explanation": "Twelve were sentenced to death in 1946."
+  },
+  {
+   "difficulty": 1,
+   "question": "What was the U.S. plan to help rebuild Europe after World War II called?",
+   "correct": "The Marshall Plan",
+   "incorrect": [
+    "The New Deal",
+    "The Truman Doctrine",
+    "The Monroe Doctrine"
+   ],
+   "explanation": "It gave about $13 billion in aid from 1948."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which country did Nazi Germany annex in 1938, in what was called the Anschluss?",
+   "correct": "Austria",
+   "incorrect": [
+    "Poland",
+    "Switzerland",
+    "Hungary"
+   ],
+   "explanation": "Hitler, who was born in Austria, annexed it in March 1938."
+  },
+  {
+   "difficulty": 1,
+   "question": "What color shirts did Mussolini's Fascist followers wear?",
+   "correct": "Black",
+   "incorrect": [
+    "Brown",
+    "Red",
+    "Green"
+   ],
+   "explanation": "Hitler's stormtroopers wore brown shirts."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which American general was famous for his ivory-handled pistols and fiery speeches?",
+   "correct": "George S. Patton",
+   "incorrect": [
+    "Omar Bradley",
+    "Mark Clark",
+    "Douglas MacArthur"
+   ],
+   "explanation": "He led the Third Army across France in 1944."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which group of Black American pilots flew with distinction in World War II?",
+   "correct": "The Tuskegee Airmen",
+   "incorrect": [
+    "The Flying Tigers",
+    "The Black Sheep Squadron",
+    "The Buffalo Soldiers"
+   ],
+   "explanation": "They trained at Tuskegee, Alabama."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Native American code talkers used their language to send secret Marine messages?",
+   "correct": "Navajo",
+   "incorrect": [
+    "Cherokee",
+    "Sioux",
+    "Apache"
+   ],
+   "explanation": "The Japanese never broke their code."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which large German battleship was sunk in 1941 after sinking HMS Hood?",
+   "correct": "The Bismarck",
+   "incorrect": [
+    "The Tirpitz",
+    "The Graf Spee",
+    "The Scharnhorst"
+   ],
+   "explanation": "The British Navy hunted it across the Atlantic."
+  },
+  {
+   "difficulty": 1,
+   "question": "What was the period of tension between the U.S. and the Soviet Union after World War II called?",
+   "correct": "The Cold War",
+   "incorrect": [
+    "The Great War",
+    "The Long Peace",
+    "The Iron Age"
+   ],
+   "explanation": "It lasted until the Soviet Union collapsed in 1991."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which three countries made up the Triple Entente in World War I?",
+   "correct": "Britain, France and Russia",
+   "incorrect": [
+    "Germany, Austria and Italy",
+    "Britain, France and the U.S.",
+    "France, Russia and Serbia"
+   ],
+   "explanation": "Italy and the U.S. joined that side later."
+  },
+  {
+   "difficulty": 2,
+   "question": "What were Germany, Austria-Hungary and their allies called in World War I?",
+   "correct": "The Central Powers",
+   "incorrect": [
+    "The Axis Powers",
+    "The Allied Powers",
+    "The Triple Entente"
+   ],
+   "explanation": "The Ottoman Empire and Bulgaria also joined them."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which 1916 battle saw the British Army lose about 57,000 casualties on its first day?",
+   "correct": "The Somme",
+   "incorrect": [
+    "Verdun",
+    "Ypres",
+    "Passchendaele"
+   ],
+   "explanation": "It's still the bloodiest day in British military history."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which 1916 battle was the longest of World War I, fought around a French fortress city?",
+   "correct": "Verdun",
+   "incorrect": [
+    "The Somme",
+    "The Marne",
+    "Ypres"
+   ],
+   "explanation": "It lasted about 300 days."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which 1915 campaign in Turkey cost the Allies heavily, especially Australians and New Zealanders?",
+   "correct": "Gallipoli",
+   "incorrect": [
+    "Mesopotamia",
+    "Salonika",
+    "Jutland"
+   ],
+   "explanation": "ANZAC Day, April 25, remembers the landings."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which British officer helped lead the Arab Revolt and was called 'of Arabia'?",
+   "correct": "T. E. Lawrence",
+   "incorrect": [
+    "Gordon",
+    "Allenby",
+    "Kitchener"
+   ],
+   "explanation": "His story became the 1962 film \"Lawrence of Arabia.\""
+  },
+  {
+   "difficulty": 2,
+   "question": "Which World War I truce saw British and German troops play soccer in no man's land?",
+   "correct": "The Christmas truce",
+   "incorrect": [
+    "The Easter truce",
+    "The Armistice",
+    "The New Year truce"
+   ],
+   "explanation": "It happened along parts of the front in December 1914."
+  },
+  {
+   "difficulty": 2,
+   "question": "What was the deadly gas that caused blistering and blindness in World War I?",
+   "correct": "Mustard gas",
+   "incorrect": [
+    "Nerve gas",
+    "Laughing gas",
+    "Tear gas"
+   ],
+   "explanation": "Soldiers were issued gas masks to protect themselves."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which 1916 sea battle was the largest of World War I?",
+   "correct": "Jutland",
+   "incorrect": [
+    "Trafalgar",
+    "Midway",
+    "The Falklands"
+   ],
+   "explanation": "Britain's Grand Fleet and Germany's High Seas Fleet met in the North Sea."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Dutch dancer was executed by France in 1917 as a German spy?",
+   "correct": "Mata Hari",
+   "incorrect": [
+    "Marlene Dietrich",
+    "Edith Cavell",
+    "Josephine Baker"
+   ],
+   "explanation": "Historians now doubt she was much of a spy at all."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which American general led U.S. forces in Europe in World War I?",
+   "correct": "John J. Pershing",
+   "incorrect": [
+    "Douglas MacArthur",
+    "George Patton",
+    "Dwight D. Eisenhower"
+   ],
+   "explanation": "He was nicknamed 'Black Jack.'"
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Russian ruler was overthrown in 1917 during World War I?",
+   "correct": "Tsar Nicholas II",
+   "incorrect": [
+    "Tsar Alexander III",
+    "Catherine the Great",
+    "Peter the Great"
+   ],
+   "explanation": "The Bolsheviks killed him and his family in 1918."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which 1918 treaty took Russia out of World War I?",
+   "correct": "The Treaty of Brest-Litovsk",
+   "incorrect": [
+    "The Treaty of Versailles",
+    "The Treaty of Trianon",
+    "The Treaty of Sèvres"
+   ],
+   "explanation": "Russia gave up huge areas of land to Germany."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which 1938 night of violence saw Nazis attack Jewish shops and synagogues?",
+   "correct": "Kristallnacht",
+   "incorrect": [
+    "The Night of the Long Knives",
+    "The Reichstag fire",
+    "The Beer Hall Putsch"
+   ],
+   "explanation": "The name means 'Night of Broken Glass.'"
+  },
+  {
+   "difficulty": 2,
+   "question": "What was Hitler's failed 1923 attempt to seize power in Munich called?",
+   "correct": "The Beer Hall Putsch",
+   "incorrect": [
+    "Kristallnacht",
+    "The Night of the Long Knives",
+    "The Kapp Putsch"
+   ],
+   "explanation": "He wrote \"Mein Kampf\" in prison afterward."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which book did Hitler write in prison?",
+   "correct": "\"Mein Kampf\"",
+   "incorrect": [
+    "\"Das Kapital\"",
+    "\"The Prince\"",
+    "\"Leviathan\""
+   ],
+   "explanation": "The title means 'My Struggle.'"
+  },
+  {
+   "difficulty": 2,
+   "question": "What was the name of the German parliament building that burned in 1933?",
+   "correct": "The Reichstag",
+   "incorrect": [
+    "The Bundestag",
+    "The Brandenburg Gate",
+    "The Chancellery"
+   ],
+   "explanation": "Hitler used the fire as an excuse to seize emergency powers."
+  },
+  {
+   "difficulty": 2,
+   "question": "Who was the head of the Nazi SS and a main organizer of the Holocaust?",
+   "correct": "Heinrich Himmler",
+   "incorrect": [
+    "Joseph Goebbels",
+    "Rudolf Hess",
+    "Albert Speer"
+   ],
+   "explanation": "He killed himself after being captured in 1945."
+  },
+  {
+   "difficulty": 2,
+   "question": "Who was the Nazi minister of propaganda?",
+   "correct": "Joseph Goebbels",
+   "incorrect": [
+    "Heinrich Himmler",
+    "Hermann Göring",
+    "Martin Bormann"
+   ],
+   "explanation": "He and his wife killed themselves and their children in Hitler's bunker."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which French general led the Free French from London during World War II?",
+   "correct": "Charles de Gaulle",
+   "incorrect": [
+    "Philippe Pétain",
+    "Ferdinand Foch",
+    "Jean Moulin"
+   ],
+   "explanation": "He later founded France's Fifth Republic."
+  },
+  {
+   "difficulty": 2,
+   "question": "What was the French government that cooperated with Nazi Germany called?",
+   "correct": "Vichy France",
+   "incorrect": [
+    "Free France",
+    "The Fourth Republic",
+    "The Paris Commune"
+   ],
+   "explanation": "It was named after the spa town where it was based."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Soviet city survived a nearly 900-day German siege?",
+   "correct": "Leningrad",
+   "incorrect": [
+    "Stalingrad",
+    "Moscow",
+    "Sevastopol"
+   ],
+   "explanation": "About a million civilians died, mostly from starvation; it's now St. Petersburg."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which 1943 tank battle in the Soviet Union was one of the largest in history?",
+   "correct": "Kursk",
+   "incorrect": [
+    "Stalingrad",
+    "El Alamein",
+    "Moscow"
+   ],
+   "explanation": "Thousands of tanks clashed, and Germany never attacked in the east again."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which 1942 battle in Egypt was a major British victory over Rommel?",
+   "correct": "El Alamein",
+   "incorrect": [
+    "Tobruk",
+    "Kasserine Pass",
+    "Benghazi"
+   ],
+   "explanation": "Churchill said, \"Before Alamein we never had a victory. After Alamein we never had a defeat.\""
+  },
+  {
+   "difficulty": 2,
+   "question": "Which British general beat Rommel at El Alamein?",
+   "correct": "Bernard Montgomery",
+   "incorrect": [
+    "Harold Alexander",
+    "Archibald Wavell",
+    "Claude Auchinleck"
+   ],
+   "explanation": "Soldiers called him 'Monty.'"
+  },
+  {
+   "difficulty": 2,
+   "question": "Which island in the Pacific saw the first major U.S. ground offensive against Japan in 1942?",
+   "correct": "Guadalcanal",
+   "incorrect": [
+    "Iwo Jima",
+    "Okinawa",
+    "Saipan"
+   ],
+   "explanation": "The fighting lasted six months."
+  },
+  {
+   "difficulty": 2,
+   "question": "What was the largest naval battle in history, fought off the Philippines in 1944?",
+   "correct": "Leyte Gulf",
+   "incorrect": [
+    "Midway",
+    "Coral Sea",
+    "Jutland"
+   ],
+   "explanation": "Japanese kamikaze attacks were first organized there."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Japanese island saw the last major battle of World War II, in 1945?",
+   "correct": "Okinawa",
+   "incorrect": [
+    "Iwo Jima",
+    "Guam",
+    "Hokkaido"
+   ],
+   "explanation": "Over 100,000 civilians died during the 82-day battle."
+  },
+  {
+   "difficulty": 2,
+   "question": "What was the march of American and Filipino prisoners by Japanese troops in 1942 called?",
+   "correct": "The Bataan Death March",
+   "incorrect": [
+    "The Trail of Tears",
+    "The Long March",
+    "The Corregidor March"
+   ],
+   "explanation": "Thousands died on the 65-mile march."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which 1942 raid by U.S. bombers was the first to strike Tokyo?",
+   "correct": "The Doolittle Raid",
+   "incorrect": [
+    "Operation Downfall",
+    "The Enola Gay mission",
+    "The Midway strike"
+   ],
+   "explanation": "Sixteen bombers took off from an aircraft carrier."
+  },
+  {
+   "difficulty": 2,
+   "question": "What was the name of the B-29 bomber that dropped the atomic bomb on Hiroshima?",
+   "correct": "The Enola Gay",
+   "incorrect": [
+    "Bockscar",
+    "The Memphis Belle",
+    "The Spirit of St. Louis"
+   ],
+   "explanation": "The pilot, Paul Tibbets, named it after his mother."
+  },
+  {
+   "difficulty": 2,
+   "question": "Where was the first atomic bomb tested, in July 1945?",
+   "correct": "New Mexico",
+   "incorrect": [
+    "Nevada",
+    "Utah",
+    "The Marshall Islands"
+   ],
+   "explanation": "The Trinity test was near Alamogordo."
+  },
+  {
+   "difficulty": 2,
+   "question": "On which U.S. battleship did Japan formally surrender in 1945?",
+   "correct": "The USS Missouri",
+   "incorrect": [
+    "The USS Arizona",
+    "The USS Enterprise",
+    "The USS Iowa"
+   ],
+   "explanation": "The ceremony was in Tokyo Bay on September 2."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which group of U.S. Army soldiers recovered art stolen by the Nazis?",
+   "correct": "The Monuments Men",
+   "incorrect": [
+    "The Band of Brothers",
+    "The Rangers",
+    "The Ghost Army"
+   ],
+   "explanation": "They found art hidden in salt mines and castles."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which 1944 plot by German officers tried to kill Hitler with a briefcase bomb?",
+   "correct": "The July 20 plot",
+   "incorrect": [
+    "The Beer Hall Putsch",
+    "The Night of the Long Knives",
+    "The Reichstag plot"
+   ],
+   "explanation": "Claus von Stauffenberg planted the bomb, but Hitler survived."
+  },
+  {
+   "difficulty": 2,
+   "question": "What happened to about 120,000 Japanese Americans during World War II?",
+   "correct": "They were sent to internment camps",
+   "incorrect": [
+    "They were drafted into the Navy",
+    "They were deported to Japan",
+    "They were given land in Hawaii"
+   ],
+   "explanation": "In 1988 the U.S. formally apologized and paid survivors $20,000 each."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which 1945 conference divided postwar Germany into zones?",
+   "correct": "The Potsdam Conference",
+   "incorrect": [
+    "The Munich Conference",
+    "The Paris Peace Conference",
+    "The Casablanca Conference"
+   ],
+   "explanation": "Truman, Stalin and Churchill (then Attlee) attended."
+  },
+  {
+   "difficulty": 2,
+   "question": "Where did Hitler spend his final days in 1945?",
+   "correct": "A bunker in Berlin",
+   "incorrect": [
+    "His mountain home in Bavaria",
+    "A castle in Austria",
+    "A train in Poland"
+   ],
+   "explanation": "He killed himself on April 30, 1945."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Swedish diplomat saved thousands of Hungarian Jews and then vanished in Soviet custody?",
+   "correct": "Raoul Wallenberg",
+   "incorrect": [
+    "Oskar Schindler",
+    "Folke Bernadotte",
+    "Dag Hammarskjöld"
+   ],
+   "explanation": "He gave out protective passports in Budapest in 1944."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which 1943 Jewish uprising fought the Nazis in Poland's capital?",
+   "correct": "The Warsaw Ghetto Uprising",
+   "incorrect": [
+    "The Warsaw Uprising",
+    "The Kraków Revolt",
+    "The Łódź Rising"
+   ],
+   "explanation": "Fighters held out for nearly a month."
+  },
+  {
+   "difficulty": 2,
+   "question": "What was the German code machine that Allied codebreakers cracked?",
+   "correct": "Enigma",
+   "incorrect": [
+    "Purple",
+    "Colossus",
+    "Lorenz"
+   ],
+   "explanation": "Its rotors scrambled every letter differently."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which German rockets hit London in 1944, the first long-range ballistic missiles?",
+   "correct": "V-2 rockets",
+   "incorrect": [
+    "Stuka bombers",
+    "Zeppelins",
+    "Big Bertha shells"
+   ],
+   "explanation": "Their designer, Wernher von Braun, later built the Saturn V moon rocket."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which 1944 battle in Belgium and Luxembourg was Germany's last big offensive in the West?",
+   "correct": "The Battle of the Bulge",
+   "incorrect": [
+    "Market Garden",
+    "The Battle of the Ardennes Wood",
+    "The Hürtgen Forest"
+   ],
+   "explanation": "It began on December 16, 1944, in the Ardennes."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which British warship, the pride of the Navy, was sunk by the Bismarck in 1941?",
+   "correct": "HMS Hood",
+   "incorrect": [
+    "HMS Victory",
+    "HMS Ark Royal",
+    "HMS Prince of Wales"
+   ],
+   "explanation": "Only three of its 1,418 crew survived."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Soviet leader's forces captured Berlin in 1945?",
+   "correct": "Joseph Stalin's",
+   "incorrect": [
+    "Vladimir Lenin's",
+    "Nikita Khrushchev's",
+    "Leon Trotsky's"
+   ],
+   "explanation": "Soviet soldiers raised their flag over the Reichstag."
+  },
+  {
+   "difficulty": 2,
+   "question": "What does V-J Day celebrate?",
+   "correct": "Victory over Japan",
+   "incorrect": [
+    "Victory in Europe",
+    "The Japanese attack on Pearl Harbor",
+    "The liberation of Paris"
+   ],
+   "explanation": "Japan announced its surrender on August 15, 1945."
+  }
+ ]
+}

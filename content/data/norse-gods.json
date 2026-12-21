@@ -1,0 +1,17 @@
+[
+ {"name":"Odin","domain":"all-father, chief of the gods","fame":1,"note":"He gave up an eye to drink from the well of wisdom. Wednesday is 'Woden's day'."},
+ {"name":"Thor","domain":"god of thunder","fame":1,"note":"He wields the hammer Mjölnir. Thursday is 'Thor's day'."},
+ {"name":"Loki","domain":"trickster god and shapeshifter","fame":1,"note":"He fathered the wolf Fenrir and the World Serpent."},
+ {"name":"Frigg","domain":"queen of the gods and goddess of marriage and motherhood","fame":2,"note":"She was Odin's wife; Friday is probably named after her."},
+ {"name":"Freyja","domain":"goddess of love, beauty and war who rides a chariot pulled by cats","fame":2,"note":"She received half of the warriors who died in battle."},
+ {"name":"Freyr","domain":"god of fertility, sunshine and good harvests","fame":3,"note":"He was Freyja's twin brother."},
+ {"name":"Tyr","domain":"one-handed god of war and justice","fame":2,"note":"He lost his hand to Fenrir. Tuesday is named after him."},
+ {"name":"Baldr","domain":"beloved god of light and purity","fame":2,"note":"Loki tricked the blind god Höðr into killing him with mistletoe."},
+ {"name":"Heimdall","domain":"watchman of the gods who guards the Bifröst bridge","fame":2,"note":"He'll sound the horn Gjallarhorn to announce Ragnarök."},
+ {"name":"Hel","domain":"ruler of the realm of the dead","fame":2,"note":"She was Loki's daughter; her realm shares her name."},
+ {"name":"Njord","domain":"god of the sea, wind and seafaring","fame":3,"note":"He was the father of Freyr and Freyja."},
+ {"name":"Idun","domain":"goddess who keeps the apples of youth","fame":3,"note":"Without her apples, the gods began to age."},
+ {"name":"Bragi","domain":"god of poetry","fame":3,"note":"He was said to have runes carved on his tongue."},
+ {"name":"Skadi","domain":"giantess and goddess of winter, skiing and the hunt","fame":3,"note":"She chose her husband by looking only at his feet."},
+ {"name":"Vidar","domain":"silent god of vengeance who will kill Fenrir at Ragnarök","fame":3,"note":"He was a son of Odin."}
+]

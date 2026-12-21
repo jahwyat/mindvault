@@ -1,0 +1,10 @@
+[
+ {"name":"New South Wales","capital":"Sydney","fame":1},
+ {"name":"Victoria","capital":"Melbourne","fame":1},
+ {"name":"Queensland","capital":"Brisbane","fame":2},
+ {"name":"Western Australia","capital":"Perth","fame":2,"note":"Perth is one of the most isolated major cities in the world."},
+ {"name":"South Australia","capital":"Adelaide","fame":2},
+ {"name":"Tasmania","capital":"Hobart","fame":3},
+ {"name":"the Northern Territory","capital":"Darwin","fame":3,"note":"Darwin is named after Charles Darwin."},
+ {"name":"the Australian Capital Territory","capital":"Canberra","fame":2}
+]

@@ -1,0 +1,666 @@
+{
+ "pack": "stories",
+ "category": "mythology",
+ "questions": [
+  {
+   "difficulty": 1,
+   "question": "What is the name of Thor's hammer?",
+   "correct": "Mjölnir",
+   "incorrect": [
+    "Gungnir",
+    "Excalibur",
+    "Gram"
+   ],
+   "explanation": "Forged by dwarves, it always returns to Thor's hand; Gungnir is Odin's spear."
+  },
+  {
+   "difficulty": 1,
+   "question": "What do Norse myths call the final battle at the end of the world?",
+   "correct": "Ragnarök",
+   "incorrect": [
+    "Valhalla",
+    "Yggdrasil",
+    "Midgard"
+   ],
+   "explanation": "Most gods die in it, but a new world rises from the sea afterward."
+  },
+  {
+   "difficulty": 1,
+   "question": "Valkyries carry slain warriors to which hall?",
+   "correct": "Valhalla",
+   "incorrect": [
+    "Asgard",
+    "Helheim",
+    "Bifröst"
+   ],
+   "explanation": "There the warriors fight all day and feast all night, waiting for Ragnarök."
+  },
+  {
+   "difficulty": 1,
+   "question": "What did Prometheus steal from the gods to give to humans?",
+   "correct": "Fire",
+   "incorrect": [
+    "Wine",
+    "Gold",
+    "Lightning"
+   ],
+   "explanation": "He hid it in a hollow fennel stalk."
+  },
+  {
+   "difficulty": 1,
+   "question": "What were Icarus's wings held together with?",
+   "correct": "Wax",
+   "incorrect": [
+    "Glue made from fish",
+    "Silver thread",
+    "Tree sap"
+   ],
+   "explanation": "He flew too close to the sun, the wax melted and he fell into the sea."
+  },
+  {
+   "difficulty": 1,
+   "question": "Achilles could only be wounded in which part of his body?",
+   "correct": "His heel",
+   "incorrect": [
+    "His knee",
+    "His neck",
+    "His shoulder"
+   ],
+   "explanation": "His mother dipped him in the River Styx, holding him by the heel."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which three-headed dog guards the gates of the Greek underworld?",
+   "correct": "Cerberus",
+   "incorrect": [
+    "Orthrus",
+    "Fenrir",
+    "Garm"
+   ],
+   "explanation": "Heracles dragged him up to the living world as his final labor."
+  },
+  {
+   "difficulty": 1,
+   "question": "What did Narcissus fall in love with?",
+   "correct": "His own reflection",
+   "incorrect": [
+    "A river nymph",
+    "A golden statue",
+    "The moon"
+   ],
+   "explanation": "He wasted away staring into a pool and became the narcissus flower."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Egyptian god has the head of a jackal?",
+   "correct": "Anubis",
+   "incorrect": [
+    "Horus",
+    "Thoth",
+    "Sobek"
+   ],
+   "explanation": "Anubis watched over mummification and guided the dead."
+  },
+  {
+   "difficulty": 1,
+   "question": "In Hindu belief, which god has the head of an elephant?",
+   "correct": "Ganesha",
+   "incorrect": [
+    "Hanuman",
+    "Vishnu",
+    "Indra"
+   ],
+   "explanation": "He's prayed to before new beginnings as the remover of obstacles."
+  },
+  {
+   "difficulty": 1,
+   "question": "What was Jason searching for aboard the Argo?",
+   "correct": "The Golden Fleece",
+   "incorrect": [
+    "The Holy Grail",
+    "The Apple of Discord",
+    "The Philosopher's Stone"
+   ],
+   "explanation": "His crew, the Argonauts, included Heracles and Orpheus."
+  },
+  {
+   "difficulty": 2,
+   "question": "What did Odin give up at Mímir's well in exchange for wisdom?",
+   "correct": "One of his eyes",
+   "incorrect": [
+    "His spear",
+    "His horse",
+    "His voice"
+   ],
+   "explanation": "That's why Odin is usually shown with one eye."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which giant wolf kills Odin at Ragnarök?",
+   "correct": "Fenrir",
+   "incorrect": [
+    "Sköll",
+    "Garm",
+    "Hati"
+   ],
+   "explanation": "Odin's son Víðarr then avenges him by tearing the wolf's jaws apart."
+  },
+  {
+   "difficulty": 2,
+   "question": "Who gave Theseus a ball of thread so he could escape the labyrinth?",
+   "correct": "Ariadne",
+   "incorrect": [
+    "Medea",
+    "Phaedra",
+    "Penelope"
+   ],
+   "explanation": "She was King Minos's daughter; Theseus later abandoned her on the island of Naxos."
+  },
+  {
+   "difficulty": 2,
+   "question": "Who built the labyrinth for King Minos?",
+   "correct": "Daedalus",
+   "incorrect": [
+    "Hephaestus",
+    "Icarus",
+    "Theseus"
+   ],
+   "explanation": "Minos then locked Daedalus up, so he made the wings he and his son Icarus used to escape."
+  },
+  {
+   "difficulty": 2,
+   "question": "What was Prometheus's punishment for stealing fire?",
+   "correct": "An eagle ate his liver every day",
+   "incorrect": [
+    "He was turned to stone",
+    "He rolled a boulder forever",
+    "He was blinded"
+   ],
+   "explanation": "Chained to a rock, his liver grew back each night, until Heracles freed him."
+  },
+  {
+   "difficulty": 2,
+   "question": "What was left inside Pandora's jar after she let all the evils out?",
+   "correct": "Hope",
+   "incorrect": [
+    "Love",
+    "Wisdom",
+    "Death"
+   ],
+   "explanation": "The original story says jar; 'box' came from a 16th-century mistranslation."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which winged horse sprang from the neck of Medusa when Perseus beheaded her?",
+   "correct": "Pegasus",
+   "incorrect": [
+    "Arion",
+    "Sleipnir",
+    "Chrysaor"
+   ],
+   "explanation": "Her other child, born at the same moment, was the warrior Chrysaor."
+  },
+  {
+   "difficulty": 2,
+   "question": "Who shot the arrow that killed Achilles?",
+   "correct": "Paris",
+   "incorrect": [
+    "Hector",
+    "Odysseus",
+    "Aeneas"
+   ],
+   "explanation": "The god Apollo is said to have guided the arrow to his heel."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which one-eyed giant did Odysseus blind to escape his cave?",
+   "correct": "Polyphemus",
+   "incorrect": [
+    "Argus",
+    "Talos",
+    "Antaeus"
+   ],
+   "explanation": "Polyphemus was a son of Poseidon, which is why the sea god made Odysseus's trip home so hard."
+  },
+  {
+   "difficulty": 2,
+   "question": "What did the sorceress Circe turn Odysseus's men into?",
+   "correct": "Pigs",
+   "incorrect": [
+    "Goats",
+    "Birds",
+    "Stones"
+   ],
+   "explanation": "The herb moly, from Hermes, protected Odysseus from her potion."
+  },
+  {
+   "difficulty": 2,
+   "question": "Who waited 20 years for Odysseus, putting off her suitors by weaving and unweaving a shroud?",
+   "correct": "Penelope",
+   "incorrect": [
+    "Helen",
+    "Calypso",
+    "Andromache"
+   ],
+   "explanation": "She said she'd remarry once the shroud was done, and secretly unpicked it every night."
+  },
+  {
+   "difficulty": 2,
+   "question": "Who ferries the souls of the dead across the river into the Greek underworld?",
+   "correct": "Charon",
+   "incorrect": [
+    "Hermes",
+    "Thanatos",
+    "Hades"
+   ],
+   "explanation": "Greeks put a coin, an obol, with the dead to pay the fare."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which king was punished by having to roll a boulder up a hill for all eternity?",
+   "correct": "Sisyphus",
+   "incorrect": [
+    "Tantalus",
+    "Ixion",
+    "Atlas"
+   ],
+   "explanation": "Every time it neared the top, it rolled back down."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which goddess sprang fully grown and armored from Zeus's head?",
+   "correct": "Athena",
+   "incorrect": [
+    "Artemis",
+    "Hera",
+    "Aphrodite"
+   ],
+   "explanation": "Zeus had a terrible headache; Hephaestus split his head open with an axe."
+  },
+  {
+   "difficulty": 2,
+   "question": "Why must Persephone spend part of every year in the underworld?",
+   "correct": "She ate pomegranate seeds there",
+   "incorrect": [
+    "She lost a bet with Hades",
+    "Zeus banished her",
+    "She broke an oath on the Styx"
+   ],
+   "explanation": "Her mother Demeter grieves while she's gone, which the Greeks said caused winter."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Egyptian god was killed by his brother Set and brought back to life by Isis?",
+   "correct": "Osiris",
+   "incorrect": [
+    "Ra",
+    "Horus",
+    "Ptah"
+   ],
+   "explanation": "Osiris became lord of the dead; his son Horus fought Set for the throne."
+  },
+  {
+   "difficulty": 2,
+   "question": "Why did Orpheus lose Eurydice on the way out of the underworld?",
+   "correct": "He looked back at her",
+   "incorrect": [
+    "He stopped playing his lyre",
+    "He spoke her name",
+    "He ate the food of the dead"
+   ],
+   "explanation": "Hades let her go on the condition he not look back until they reached daylight."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Trojan princess was cursed so that nobody ever believed her prophecies?",
+   "correct": "Cassandra",
+   "incorrect": [
+    "Andromache",
+    "Polyxena",
+    "Hecuba"
+   ],
+   "explanation": "Apollo gave her prophecy, then cursed her when she rejected him."
+  },
+  {
+   "difficulty": 2,
+   "question": "What did Rhea give Cronus to swallow instead of the baby Zeus?",
+   "correct": "A stone wrapped in cloth",
+   "incorrect": [
+    "A lamb",
+    "A clay doll",
+    "A loaf of bread"
+   ],
+   "explanation": "Zeus was raised in secret on Crete and later forced Cronus to cough up his siblings."
+  },
+  {
+   "difficulty": 2,
+   "question": "In Aztec belief, which god was a feathered serpent?",
+   "correct": "Quetzalcoatl",
+   "incorrect": [
+    "Huitzilopochtli",
+    "Tezcatlipoca",
+    "Tlaloc"
+   ],
+   "explanation": "He was linked with wind, learning and the morning star."
+  },
+  {
+   "difficulty": 3,
+   "question": "Odin hung himself on which tree for nine nights to learn the secret of the runes?",
+   "correct": "Yggdrasil",
+   "incorrect": [
+    "Glasir",
+    "Barnstokkr",
+    "Læraðr"
+   ],
+   "explanation": "He also pierced himself with his own spear in the sacrifice."
+  },
+  {
+   "difficulty": 3,
+   "question": "Which eight-legged horse did Loki give birth to after turning into a mare?",
+   "correct": "Sleipnir",
+   "incorrect": [
+    "Svaðilfari",
+    "Gullfaxi",
+    "Skinfaxi"
+   ],
+   "explanation": "Loki distracted a giant's stallion, Svaðilfari, to stop a wall being finished in time; Sleipnir became Odin's horse."
+  },
+  {
+   "difficulty": 3,
+   "question": "Which beloved Norse god was killed by a dart of mistletoe?",
+   "correct": "Baldr",
+   "incorrect": [
+    "Freyr",
+    "Týr",
+    "Heimdall"
+   ],
+   "explanation": "Every other thing had sworn not to hurt him; Loki tricked his blind brother Höðr into throwing the mistletoe."
+  },
+  {
+   "difficulty": 3,
+   "question": "Which rainbow bridge links Asgard to Midgard?",
+   "correct": "Bifröst",
+   "incorrect": [
+    "Gjallarbrú",
+    "Yggdrasil",
+    "Vígríðr"
+   ],
+   "explanation": "The god Heimdall guards it and will blow his horn when Ragnarök begins."
+  },
+  {
+   "difficulty": 3,
+   "question": "In Norse myth, what pulls the goddess Freyja's chariot?",
+   "correct": "Two cats",
+   "incorrect": [
+    "Two goats",
+    "Two boars",
+    "Two ravens"
+   ],
+   "explanation": "Thor's chariot is the one pulled by goats; Freyr rides a golden boar."
+  },
+  {
+   "difficulty": 3,
+   "question": "What pulls Thor's chariot across the sky?",
+   "correct": "Two goats",
+   "incorrect": [
+    "Two horses",
+    "Two wolves",
+    "Two bears"
+   ],
+   "explanation": "Thor could eat them for dinner and bring them back to life the next morning with his hammer."
+  },
+  {
+   "difficulty": 3,
+   "question": "What name did Odysseus give the Cyclops so that no one would come to help him?",
+   "correct": "Nobody",
+   "incorrect": [
+    "Everyone",
+    "Somebody",
+    "Odysseus"
+   ],
+   "explanation": "When Polyphemus shouted that 'Nobody' was hurting him, the other Cyclopes went away."
+  },
+  {
+   "difficulty": 3,
+   "question": "How did Heracles clean the Augean stables in a single day?",
+   "correct": "By redirecting two rivers through them",
+   "incorrect": [
+    "By burning them down",
+    "With the help of Athena's owls",
+    "By hiring a hundred servants"
+   ],
+   "explanation": "He diverted the Alpheus and Peneus rivers; the stables held thousands of cattle."
+  },
+  {
+   "difficulty": 3,
+   "question": "Which sorceress helped Jason win the Golden Fleece and later married him?",
+   "correct": "Medea",
+   "incorrect": [
+    "Circe",
+    "Ariadne",
+    "Hecate"
+   ],
+   "explanation": "When Jason left her, Euripides' version has her take terrible revenge."
+  },
+  {
+   "difficulty": 3,
+   "question": "Which nymph was cursed to repeat only the last words she heard?",
+   "correct": "Echo",
+   "incorrect": [
+    "Daphne",
+    "Calypso",
+    "Syrinx"
+   ],
+   "explanation": "Hera cursed her for distracting her with chatter while Zeus slipped away."
+  },
+  {
+   "difficulty": 3,
+   "question": "Tantalus stood in water beneath fruit he could never reach. Which English word comes from his name?",
+   "correct": "Tantalize",
+   "incorrect": [
+    "Tantrum",
+    "Titillate",
+    "Tease"
+   ],
+   "explanation": "He was punished for serving his own son to the gods at a feast."
+  },
+  {
+   "difficulty": 3,
+   "question": "In the Egyptian afterlife, a dead person's heart was weighed against the feather of which goddess?",
+   "correct": "Ma'at",
+   "incorrect": [
+    "Isis",
+    "Hathor",
+    "Bastet"
+   ],
+   "explanation": "A heart heavier than the feather was eaten by the monster Ammit."
+  },
+  {
+   "difficulty": 3,
+   "question": "Which monkey god helped Rama rescue Sita in the Ramayana?",
+   "correct": "Hanuman",
+   "incorrect": [
+    "Ganesha",
+    "Garuda",
+    "Ravana"
+   ],
+   "explanation": "He leapt across the sea to Lanka, where the demon king Ravana held Sita."
+  },
+  {
+   "difficulty": 3,
+   "question": "In Japanese myth, which sun goddess hid in a cave and plunged the world into darkness?",
+   "correct": "Amaterasu",
+   "incorrect": [
+    "Izanami",
+    "Tsukuyomi",
+    "Inari"
+   ],
+   "explanation": "The gods lured her out with a mirror, jewels and a rowdy dance."
+  },
+  {
+   "difficulty": 3,
+   "question": "Whose death drove Gilgamesh to search for immortality?",
+   "correct": "His friend Enkidu",
+   "incorrect": [
+    "His mother Ninsun",
+    "His wife Ishtar",
+    "His son Urshanabi"
+   ],
+   "explanation": "He finds a plant of youth on the sea floor, but a snake steals it while he bathes."
+  },
+  {
+   "difficulty": 3,
+   "question": "What was the name of the Greek titan who held up the sky?",
+   "correct": "Atlas",
+   "incorrect": [
+    "Cronus",
+    "Hyperion",
+    "Oceanus"
+   ],
+   "explanation": "Zeus punished him for siding with the titans; books of maps are called atlases after him."
+  },
+  {
+   "difficulty": 4,
+   "question": "Which Norse goddess keeps the golden apples that keep the gods young?",
+   "correct": "Idunn",
+   "incorrect": [
+    "Frigg",
+    "Sif",
+    "Skaði"
+   ],
+   "explanation": "When a giant kidnapped her, the gods began to age until Loki brought her back."
+  },
+  {
+   "difficulty": 4,
+   "question": "What was the name of Odysseus's faithful dog, who recognized him after 20 years?",
+   "correct": "Argos",
+   "incorrect": [
+    "Laelaps",
+    "Maera",
+    "Orthrus"
+   ],
+   "explanation": "Old and neglected, Argos wagged his tail at his master and then died."
+  },
+  {
+   "difficulty": 4,
+   "question": "Which river of the Greek underworld made the dead forget their past lives?",
+   "correct": "Lethe",
+   "incorrect": [
+    "Styx",
+    "Acheron",
+    "Cocytus"
+   ],
+   "explanation": "Its name means 'forgetfulness' or 'oblivion'."
+  },
+  {
+   "difficulty": 4,
+   "question": "How did King Midas finally get rid of his golden touch?",
+   "correct": "By washing in the river Pactolus",
+   "incorrect": [
+    "By touching his daughter",
+    "By praying to Apollo",
+    "By drinking from the Styx"
+   ],
+   "explanation": "Dionysus told him to bathe there; the river's sands turned gold, explaining the region's real gold deposits."
+  },
+  {
+   "difficulty": 4,
+   "question": "Which Irish hero gained great wisdom by tasting the Salmon of Knowledge?",
+   "correct": "Fionn mac Cumhaill",
+   "incorrect": [
+    "Cú Chulainn",
+    "Oisín",
+    "Lugh"
+   ],
+   "explanation": "He burned his thumb cooking it and sucked it; after that he only had to bite his thumb to know things."
+  },
+  {
+   "difficulty": 4,
+   "question": "How did the Irish hero Setanta earn the name Cú Chulainn, 'Hound of Culann'?",
+   "correct": "He killed Culann's guard dog and took its place",
+   "incorrect": [
+    "He was raised by wolves",
+    "He won a hunting contest",
+    "He tamed a giant hound"
+   ],
+   "explanation": "As a boy he killed the smith's fierce dog in self-defense, then offered to guard the house himself."
+  },
+  {
+   "difficulty": 4,
+   "question": "Which knight threw Excalibur back to the Lady of the Lake as King Arthur lay dying?",
+   "correct": "Sir Bedivere",
+   "incorrect": [
+    "Sir Lancelot",
+    "Sir Gawain",
+    "Sir Galahad"
+   ],
+   "explanation": "He disobeyed twice before finally throwing it; a hand rose from the lake and caught it."
+  },
+  {
+   "difficulty": 4,
+   "question": "Which Greek hero had to choose between the monster Scylla and the whirlpool Charybdis?",
+   "correct": "Odysseus",
+   "incorrect": [
+    "Jason",
+    "Perseus",
+    "Aeneas"
+   ],
+   "explanation": "He chose Scylla, losing six men rather than the whole ship."
+  },
+  {
+   "difficulty": 4,
+   "question": "Which Norse god lost his hand when he put it in Fenrir's mouth as a pledge?",
+   "correct": "Týr",
+   "incorrect": [
+    "Thor",
+    "Heimdall",
+    "Váli"
+   ],
+   "explanation": "Fenrir only let the gods bind him if one put a hand in his mouth; when the chain held, he bit it off."
+  },
+  {
+   "difficulty": 5,
+   "question": "From what was the magic chain Gleipnir, which bound Fenrir, made?",
+   "correct": "Six impossible things",
+   "incorrect": [
+    "Hairs from Thor's beard",
+    "Iron forged in a star",
+    "The roots of Yggdrasil"
+   ],
+   "explanation": "Dwarves made it from the sound of a cat's footsteps, a woman's beard, a mountain's roots, a bear's sinews, a fish's breath and a bird's spit."
+  },
+  {
+   "difficulty": 5,
+   "question": "In Norse myth, which ship made from the fingernails and toenails of the dead will carry giants at Ragnarök?",
+   "correct": "Naglfar",
+   "incorrect": [
+    "Skíðblaðnir",
+    "Hringhorni",
+    "Ellida"
+   ],
+   "explanation": "That's why Norse tradition said to trim the nails of the dead, to slow its building."
+  },
+  {
+   "difficulty": 5,
+   "question": "Which Mesopotamian flood hero told Gilgamesh how he'd survived the great flood?",
+   "correct": "Utnapishtim",
+   "incorrect": [
+    "Enkidu",
+    "Humbaba",
+    "Marduk"
+   ],
+   "explanation": "His story closely parallels Noah's: a warning from a god, a great boat, and birds sent out to find land."
+  },
+  {
+   "difficulty": 5,
+   "question": "In Aztec myth, which god sacrificed himself in a fire to become the Sun?",
+   "correct": "Nanahuatzin",
+   "incorrect": [
+    "Tecciztecatl",
+    "Quetzalcoatl",
+    "Xolotl"
+   ],
+   "explanation": "The humble, sore-covered god jumped first; the proud Tecciztecatl hesitated and became the Moon."
+  }
+ ]
+}

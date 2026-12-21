@@ -1,0 +1,40 @@
+{
+ "category": "food-drink",
+ "name": "drink",
+ "templates": [
+  { "key": "country", "q": "{Drink} is most associated with which country?", "answer": "country", "explain": "{Drink} is from {country}: {desc}." },
+  { "key": "desc", "q": "What is {drink}?", "answer": "desc", "explain": "{Drink}, from {country}, is {desc}.", "shift": 1 }
+ ],
+ "rows": [
+  {"drink":"ouzo","country":"Greece","fame":1,"desc":"an anise-flavored spirit that turns cloudy with water"},
+  {"drink":"retsina","country":"Greece","fame":3,"desc":"a white wine flavored with pine resin"},
+  {"drink":"raki","country":"Turkey","fame":2,"desc":"an anise spirit nicknamed 'lion's milk'"},
+  {"drink":"ayran","country":"Turkey","fame":3,"desc":"a salty yogurt drink"},
+  {"drink":"soju","country":"South Korea","fame":2,"desc":"a clear distilled spirit, often made from rice"},
+  {"drink":"baijiu","country":"China","fame":2,"desc":"a strong grain spirit, often made from sorghum"},
+  {"drink":"bubble tea","country":"Taiwan","fame":1,"desc":"sweet tea with chewy tapioca pearls"},
+  {"drink":"lassi","country":"India","fame":2,"desc":"a blended yogurt drink, sweet or salty"},
+  {"drink":"masala chai","country":"India","fame":2,"desc":"black tea brewed with milk and spices"},
+  {"drink":"cachaça","country":"Brazil","fame":2,"desc":"a spirit distilled from fresh sugarcane juice"},
+  {"drink":"mezcal","country":"Mexico","fame":2,"desc":"an agave spirit with a smoky flavor from roasted agave hearts"},
+  {"drink":"grappa","country":"Italy","fame":2,"desc":"a brandy distilled from grape skins and seeds left over from winemaking"},
+  {"drink":"limoncello","country":"Italy","fame":1,"desc":"a sweet lemon liqueur"},
+  {"drink":"Aperol","country":"Italy","fame":2,"desc":"a bitter orange aperitif, the base of the spritz"},
+  {"drink":"sangria","country":"Spain","fame":1,"desc":"red wine punch with chopped fruit"},
+  {"drink":"sherry","country":"Spain","fame":2,"desc":"a fortified wine from around Jerez"},
+  {"drink":"port","country":"Portugal","fame":2,"desc":"a sweet fortified wine from the Douro valley"},
+  {"drink":"Madeira","country":"Portugal","fame":3,"desc":"a fortified wine deliberately heated during aging"},
+  {"drink":"Calvados","country":"France","fame":3,"desc":"an apple brandy from Normandy"},
+  {"drink":"pastis","country":"France","fame":3,"desc":"an anise aperitif popular in Provence"},
+  {"drink":"Chartreuse","country":"France","fame":3,"desc":"a herbal liqueur still made by Carthusian monks"},
+  {"drink":"Armagnac","country":"France","fame":3,"desc":"a grape brandy from Gascony, older than cognac"},
+  {"drink":"Kölsch","country":"Germany","fame":3,"desc":"a pale beer brewed in Cologne"},
+  {"drink":"Pilsner","country":"the Czech Republic","fame":2,"desc":"a pale lager first brewed in Plzeň in 1842"},
+  {"drink":"kvass","country":"Russia","fame":3,"desc":"a mildly fermented drink made from rye bread"},
+  {"drink":"Tokaji","country":"Hungary","fame":3,"desc":"a sweet wine made from grapes affected by noble rot"},
+  {"drink":"arak","country":"Lebanon","fame":3,"desc":"an anise spirit distilled from grapes"},
+  {"drink":"pulque","country":"Mexico","fame":3,"desc":"a milky drink fermented from agave sap"},
+  {"drink":"Guinness","country":"Ireland","fame":1,"desc":"a dark stout first brewed at St. James's Gate in Dublin"},
+  {"drink":"Pimm's","country":"England","fame":3,"desc":"a gin-based fruit cup served with lemonade at summer events"}
+ ]
+}

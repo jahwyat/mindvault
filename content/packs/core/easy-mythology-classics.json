@@ -1,0 +1,182 @@
+{
+ "pack": "core-easy",
+ "category": "mythology",
+ "questions": [
+  {
+   "difficulty": 1,
+   "question": "Which winged messenger god wore winged sandals?",
+   "correct": "Hermes",
+   "incorrect": [
+    "Apollo",
+    "Ares",
+    "Dionysus"
+   ],
+   "explanation": "The Romans called him Mercury."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Greek god of war was called Mars by the Romans?",
+   "correct": "Ares",
+   "incorrect": [
+    "Apollo",
+    "Hermes",
+    "Hephaestus"
+   ],
+   "explanation": "Even the other gods found him hard to like, in Greek myths."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Greek hero killed the snake-haired Medusa?",
+   "correct": "Perseus",
+   "incorrect": [
+    "Theseus",
+    "Heracles",
+    "Jason"
+   ],
+   "explanation": "He used a polished shield as a mirror so he wouldn't look at her directly."
+  },
+  {
+   "difficulty": 1,
+   "question": "On which island was the Minotaur's labyrinth, according to legend?",
+   "correct": "Crete",
+   "incorrect": [
+    "Rhodes",
+    "Cyprus",
+    "Sicily"
+   ],
+   "explanation": "The ruins of the palace at Knossos may have inspired the story."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Greek boy flew too close to the sun on wings of wax and feathers?",
+   "correct": "Icarus",
+   "incorrect": [
+    "Daedalus",
+    "Narcissus",
+    "Phaethon"
+   ],
+   "explanation": "His father Daedalus had made the wings."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which one-eyed giant did Odysseus blind?",
+   "correct": "The Cyclops Polyphemus",
+   "incorrect": [
+    "The Titan Atlas",
+    "The giant Goliath",
+    "The monster Scylla"
+   ],
+   "explanation": "Odysseus told the Cyclops his name was 'Nobody.'"
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Titan was forced to hold up the sky?",
+   "correct": "Atlas",
+   "incorrect": [
+    "Kronos",
+    "Prometheus",
+    "Hyperion"
+   ],
+   "explanation": "A book of maps is called an atlas after him."
+  },
+  {
+   "difficulty": 1,
+   "question": "What did Pandora open, releasing all the evils into the world?",
+   "correct": "A box, or jar",
+   "incorrect": [
+    "A door",
+    "A book",
+    "A chest of gold"
+   ],
+   "explanation": "Only hope was left inside."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Roman god of the sea gave his name to the eighth planet?",
+   "correct": "Neptune",
+   "incorrect": [
+    "Mercury",
+    "Saturn",
+    "Pluto"
+   ],
+   "explanation": "The Greeks called him Poseidon."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Roman god with two faces gave his name to the first month?",
+   "correct": "Janus",
+   "incorrect": [
+    "Jupiter",
+    "Juno",
+    "Mars"
+   ],
+   "explanation": "He looked back at the old year and forward to the new."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Roman god, Jupiter's father, gave his name to the ringed planet?",
+   "correct": "Saturn",
+   "incorrect": [
+    "Uranus",
+    "Neptune",
+    "Mars"
+   ],
+   "explanation": "The Romans held a wild winter festival for him called Saturnalia."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Greek goddess of hunting did the Romans call Diana?",
+   "correct": "Artemis",
+   "incorrect": [
+    "Athena",
+    "Aphrodite",
+    "Demeter"
+   ],
+   "explanation": "She was Apollo's twin sister."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Greek god of music and the sun was Artemis' twin?",
+   "correct": "Apollo",
+   "incorrect": [
+    "Helios",
+    "Hermes",
+    "Dionysus"
+   ],
+   "explanation": "NASA named its Moon program after him."
+  },
+  {
+   "difficulty": 1,
+   "question": "Who was the queen of the Greek gods and wife of Zeus?",
+   "correct": "Hera",
+   "incorrect": [
+    "Athena",
+    "Aphrodite",
+    "Demeter"
+   ],
+   "explanation": "The Romans called her Juno."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Greek god was the blacksmith of the gods?",
+   "correct": "Hephaestus",
+   "incorrect": [
+    "Ares",
+    "Hermes",
+    "Apollo"
+   ],
+   "explanation": "The Romans called him Vulcan, which gave us the word 'volcano.'"
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Trojan princess was cursed to tell true prophecies that nobody believed?",
+   "correct": "Cassandra",
+   "incorrect": [
+    "Andromache",
+    "Helen",
+    "Hecuba"
+   ],
+   "explanation": "She warned the Trojans about the wooden horse."
+  }
+ ]
+}

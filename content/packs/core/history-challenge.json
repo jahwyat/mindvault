@@ -1,0 +1,1183 @@
+{
+  "pack": "core",
+  "category": "history",
+  "questions": [
+    {
+      "difficulty": 1,
+      "question": "From which country did the United States buy Alaska?",
+      "correct": "Russia",
+      "incorrect": [
+        "Canada",
+        "Britain",
+        "Spain"
+      ],
+      "explanation": "The U.S. bought Alaska from Russia in 1867 for $7.2 million, about two cents an acre."
+    },
+    {
+      "difficulty": 1,
+      "question": "Who was the first woman to fly solo across the Atlantic?",
+      "correct": "Amelia Earhart",
+      "incorrect": [
+        "Bessie Coleman",
+        "Harriet Quimby",
+        "Jacqueline Cochran"
+      ],
+      "explanation": "Earhart flew from Newfoundland to Northern Ireland in 1932, five years after Lindbergh."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which city was split in two by a wall from 1961 to 1989?",
+      "correct": "Berlin",
+      "incorrect": [
+        "Vienna",
+        "Prague",
+        "Budapest"
+      ],
+      "explanation": "The Berlin Wall separated East and West Berlin until it fell in November 1989."
+    },
+    {
+      "difficulty": 1,
+      "question": "Who gave the famous 'I Have a Dream' speech?",
+      "correct": "Martin Luther King Jr.",
+      "incorrect": [
+        "Malcolm X",
+        "Frederick Douglass",
+        "John Lewis"
+      ],
+      "explanation": "King delivered it at the March on Washington in August 1963."
+    },
+    {
+      "difficulty": 1,
+      "question": "What name is given to 6 June 1944, when the Allies landed in Normandy?",
+      "correct": "D-Day",
+      "incorrect": [
+        "V-E Day",
+        "Armistice Day",
+        "Victory Day"
+      ],
+      "explanation": "V-E Day (Victory in Europe) came almost a year later, on 8 May 1945."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which civilization built Machu Picchu?",
+      "correct": "The Inca",
+      "incorrect": [
+        "The Aztecs",
+        "The Maya",
+        "The Olmecs"
+      ],
+      "explanation": "The Inca built it in the 15th century, high in the Peruvian Andes."
+    },
+    {
+      "difficulty": 1,
+      "question": "Who was the first person to walk on the Moon?",
+      "correct": "Neil Armstrong",
+      "incorrect": [
+        "Buzz Aldrin",
+        "Yuri Gagarin",
+        "Michael Collins"
+      ],
+      "explanation": "Armstrong stepped out first on 20 July 1969; Aldrin followed, while Collins orbited above."
+    },
+    {
+      "difficulty": 1,
+      "question": "Fidel Castro led which country?",
+      "correct": "Cuba",
+      "incorrect": [
+        "Venezuela",
+        "Nicaragua",
+        "Bolivia"
+      ],
+      "explanation": "Castro took power in the 1959 Cuban Revolution and led Cuba until 2008."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which empire was ruled by tsars?",
+      "correct": "The Russian Empire",
+      "incorrect": [
+        "The Ottoman Empire",
+        "The Austro-Hungarian Empire",
+        "The Persian Empire"
+      ],
+      "explanation": "'Tsar' comes from 'Caesar'; the last tsar, Nicholas II, abdicated in 1917."
+    },
+    {
+      "difficulty": 1,
+      "question": "The Cold War was mainly a rivalry between the United States and which country?",
+      "correct": "The Soviet Union",
+      "incorrect": [
+        "China",
+        "Germany",
+        "Japan"
+      ],
+      "explanation": "It lasted from the late 1940s until the Soviet Union collapsed in 1991."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which U.S. president gave the Gettysburg Address?",
+      "correct": "Abraham Lincoln",
+      "incorrect": [
+        "Ulysses S. Grant",
+        "Andrew Johnson",
+        "James Buchanan"
+      ],
+      "explanation": "Lincoln's 272-word speech in November 1863 began 'Four score and seven years ago'."
+    },
+    {
+      "difficulty": 1,
+      "question": "In which city did Anne Frank and her family hide during World War II?",
+      "correct": "Amsterdam",
+      "incorrect": [
+        "Berlin",
+        "Paris",
+        "Brussels"
+      ],
+      "explanation": "They hid in a secret annex above her father's business for over two years."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which woman led dozens of enslaved people to freedom on the Underground Railroad?",
+      "correct": "Harriet Tubman",
+      "incorrect": [
+        "Sojourner Truth",
+        "Rosa Parks",
+        "Harriet Beecher Stowe"
+      ],
+      "explanation": "Tubman escaped slavery herself in 1849 and returned about 13 times to guide others north."
+    },
+    {
+      "difficulty": 1,
+      "question": "What did Prohibition ban in the United States from 1920 to 1933?",
+      "correct": "Alcohol",
+      "incorrect": [
+        "Gambling",
+        "Tobacco",
+        "Firearms"
+      ],
+      "explanation": "The 18th Amendment banned alcohol; the 21st Amendment repealed it in 1933."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Japanese city was hit by the first atomic bomb used in war?",
+      "correct": "Hiroshima",
+      "incorrect": [
+        "Nagasaki",
+        "Tokyo",
+        "Kokura"
+      ],
+      "explanation": "Hiroshima was bombed on 6 August 1945, Nagasaki three days later."
+    },
+    {
+      "difficulty": 1,
+      "question": "What were Japan's suicide pilots in World War II called?",
+      "correct": "Kamikaze",
+      "incorrect": [
+        "Samurai",
+        "Ninja",
+        "Shogun"
+      ],
+      "explanation": "'Kamikaze' means 'divine wind', after typhoons that wrecked Mongol invasion fleets in the 1200s."
+    },
+    {
+      "difficulty": 1,
+      "question": "Who was U.S. president during the Cuban Missile Crisis?",
+      "correct": "John F. Kennedy",
+      "incorrect": [
+        "Dwight D. Eisenhower",
+        "Lyndon B. Johnson",
+        "Richard Nixon"
+      ],
+      "explanation": "Kennedy faced down the Soviet missiles in Cuba in October 1962."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which English king had six wives?",
+      "correct": "Henry VIII",
+      "incorrect": [
+        "Henry VII",
+        "Edward VI",
+        "Richard III"
+      ],
+      "explanation": "Divorced, beheaded, died; divorced, beheaded, survived: the rhyme for his six wives."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which ship carried the Pilgrims to America in 1620?",
+      "correct": "The Mayflower",
+      "incorrect": [
+        "The Speedwell",
+        "The Santa María",
+        "The Endeavour"
+      ],
+      "explanation": "The Speedwell was meant to sail too, but it leaked and turned back to England."
+    },
+    {
+      "difficulty": 2,
+      "question": "Who was president when the U.S. made the Louisiana Purchase?",
+      "correct": "Thomas Jefferson",
+      "incorrect": [
+        "James Madison",
+        "John Adams",
+        "James Monroe"
+      ],
+      "explanation": "Jefferson bought the territory from Napoleon's France in 1803."
+    },
+    {
+      "difficulty": 2,
+      "question": "Who led the Soviet Union for most of World War II?",
+      "correct": "Joseph Stalin",
+      "incorrect": [
+        "Vladimir Lenin",
+        "Nikita Khrushchev",
+        "Leon Trotsky"
+      ],
+      "explanation": "Stalin ruled from the late 1920s until his death in 1953; Lenin died in 1924."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which explorer was the first European to reach India by sea?",
+      "correct": "Vasco da Gama",
+      "incorrect": [
+        "Ferdinand Magellan",
+        "Bartolomeu Dias",
+        "Christopher Columbus"
+      ],
+      "explanation": "Da Gama sailed around Africa and reached Calicut in 1498. Dias had rounded the Cape of Good Hope ten years earlier."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which two cities were destroyed by atomic bombs in 1945?",
+      "correct": "Hiroshima and Nagasaki",
+      "incorrect": [
+        "Tokyo and Osaka",
+        "Hiroshima and Kyoto",
+        "Nagasaki and Yokohama"
+      ],
+      "explanation": "Kyoto was on an early target list but was removed, reportedly for its cultural importance."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which country was known as Persia until 1935?",
+      "correct": "Iran",
+      "incorrect": [
+        "Iraq",
+        "Turkey",
+        "Afghanistan"
+      ],
+      "explanation": "The Shah asked foreign governments to use the name Iran from 1935."
+    },
+    {
+      "difficulty": 2,
+      "question": "Who was the last queen of France before the Revolution?",
+      "correct": "Marie Antoinette",
+      "incorrect": [
+        "Catherine de' Medici",
+        "Joséphine de Beauharnais",
+        "Anne of Austria"
+      ],
+      "explanation": "Marie Antoinette was guillotined in 1793. Joséphine was Napoleon's empress, not a queen of the old monarchy."
+    },
+    {
+      "difficulty": 2,
+      "question": "What was the codename for the U.S. program that built the first atomic bomb?",
+      "correct": "The Manhattan Project",
+      "incorrect": [
+        "Project Trinity",
+        "Operation Overlord",
+        "Project Mercury"
+      ],
+      "explanation": "'Trinity' was the name of the first test explosion, in New Mexico in July 1945."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which British monarch reigned the longest?",
+      "correct": "Elizabeth II",
+      "incorrect": [
+        "Victoria",
+        "George III",
+        "Henry VIII"
+      ],
+      "explanation": "Elizabeth II reigned 70 years (1952–2022), passing Victoria's 63 years in 2015."
+    },
+    {
+      "difficulty": 2,
+      "question": "What was the name of the airship that exploded at Lakehurst, New Jersey, in 1937?",
+      "correct": "The Hindenburg",
+      "incorrect": [
+        "The Graf Zeppelin",
+        "The R101",
+        "The Akron"
+      ],
+      "explanation": "The fire killed 36 people and ended the era of passenger airships."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which event triggered the outbreak of World War I?",
+      "correct": "The assassination of Archduke Franz Ferdinand",
+      "incorrect": [
+        "The sinking of the Lusitania",
+        "The invasion of Poland",
+        "The Zimmermann Telegram"
+      ],
+      "explanation": "The Archduke was shot in Sarajevo on 28 June 1914; war followed within weeks."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which was the last state to join the United States?",
+      "correct": "Hawaii",
+      "incorrect": [
+        "Alaska",
+        "Arizona",
+        "New Mexico"
+      ],
+      "explanation": "Alaska became the 49th state in January 1959; Hawaii became the 50th that August."
+    },
+    {
+      "difficulty": 2,
+      "question": "What did the 13th Amendment to the U.S. Constitution do?",
+      "correct": "Abolished slavery",
+      "incorrect": [
+        "Gave women the vote",
+        "Created the income tax",
+        "Ended Prohibition"
+      ],
+      "explanation": "It was ratified in December 1865, months after the Civil War ended."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which dictator was known as 'Il Duce'?",
+      "correct": "Benito Mussolini",
+      "incorrect": [
+        "Francisco Franco",
+        "Adolf Hitler",
+        "Miklós Horthy"
+      ],
+      "explanation": "'Il Duce' means 'the leader'; Franco was 'El Caudillo' and Hitler 'der Führer'."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Spanish conquistador conquered the Aztec Empire?",
+      "correct": "Hernán Cortés",
+      "incorrect": [
+        "Francisco Pizarro",
+        "Hernando de Soto",
+        "Vasco Núñez de Balboa"
+      ],
+      "explanation": "Cortés took Tenochtitlan in 1521. Pizarro conquered the Inca a decade later."
+    },
+    {
+      "difficulty": 2,
+      "question": "On which ship did Charles Darwin make his famous voyage?",
+      "correct": "HMS Beagle",
+      "incorrect": [
+        "HMS Endeavour",
+        "HMS Bounty",
+        "HMS Victory"
+      ],
+      "explanation": "The Beagle's five-year voyage (1831–36) included the Galápagos Islands."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which explorer led the first expedition to reach the South Pole?",
+      "correct": "Roald Amundsen",
+      "incorrect": [
+        "Robert Falcon Scott",
+        "Ernest Shackleton",
+        "Richard Byrd"
+      ],
+      "explanation": "Amundsen's Norwegian team got there in December 1911, five weeks ahead of Scott."
+    },
+    {
+      "difficulty": 2,
+      "question": "Who led North Vietnam during most of the Vietnam War?",
+      "correct": "Ho Chi Minh",
+      "incorrect": [
+        "Pol Pot",
+        "Ngo Dinh Diem",
+        "Mao Zedong"
+      ],
+      "explanation": "Ho Chi Minh died in 1969; Saigon was renamed Ho Chi Minh City after the war. Diem led South Vietnam."
+    },
+    {
+      "difficulty": 2,
+      "question": "Who rode to warn colonial militia that British troops were coming in April 1775?",
+      "correct": "Paul Revere",
+      "incorrect": [
+        "Benedict Arnold",
+        "John Hancock",
+        "Samuel Adams"
+      ],
+      "explanation": "He most likely warned that 'the Regulars are coming out', not 'the British are coming'."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which gangster was finally jailed for tax evasion?",
+      "correct": "Al Capone",
+      "incorrect": [
+        "Bugsy Siegel",
+        "Lucky Luciano",
+        "John Dillinger"
+      ],
+      "explanation": "Capone was convicted in 1931 and later held at Alcatraz."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which U.S. president launched the New Deal?",
+      "correct": "Franklin D. Roosevelt",
+      "incorrect": [
+        "Herbert Hoover",
+        "Harry S. Truman",
+        "Woodrow Wilson"
+      ],
+      "explanation": "FDR's New Deal programs responded to the Great Depression from 1933."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Soviet leader introduced the policies of glasnost and perestroika?",
+      "correct": "Mikhail Gorbachev",
+      "incorrect": [
+        "Leonid Brezhnev",
+        "Boris Yeltsin",
+        "Yuri Andropov"
+      ],
+      "explanation": "Openness (glasnost) and restructuring (perestroika) helped bring about the end of the USSR."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which dynasty ruled Russia from 1613 to 1917?",
+      "correct": "The Romanovs",
+      "incorrect": [
+        "The Habsburgs",
+        "The Hohenzollerns",
+        "The Rurikids"
+      ],
+      "explanation": "The Rurikids ruled before them; the Romanov dynasty ended with Nicholas II."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which royal house ruled England from 1485 to 1603?",
+      "correct": "The Tudors",
+      "incorrect": [
+        "The Stuarts",
+        "The Plantagenets",
+        "The Windsors"
+      ],
+      "explanation": "Henry VII founded it after Bosworth; it ended with Elizabeth I."
+    },
+    {
+      "difficulty": 2,
+      "question": "Who led Parliament's armies and later ruled England as Lord Protector?",
+      "correct": "Oliver Cromwell",
+      "incorrect": [
+        "Thomas Fairfax",
+        "John Pym",
+        "Richard Cromwell"
+      ],
+      "explanation": "Oliver ruled from 1653 to 1658; his son Richard briefly succeeded him."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which 1605 plot tried to blow up the English Parliament?",
+      "correct": "The Gunpowder Plot",
+      "incorrect": [
+        "The Babington Plot",
+        "The Rye House Plot",
+        "The Popish Plot"
+      ],
+      "explanation": "Guy Fawkes was caught guarding the gunpowder; Britain still marks 5 November with bonfires."
+    },
+    {
+      "difficulty": 2,
+      "question": "Who was Emperor of Japan during World War II?",
+      "correct": "Hirohito",
+      "incorrect": [
+        "Meiji",
+        "Akihito",
+        "Taishō"
+      ],
+      "explanation": "Hirohito reigned from 1926 to 1989; Akihito was his son."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which machine did Germany use to encrypt messages in WWII, famously cracked at Bletchley Park?",
+      "correct": "Enigma",
+      "incorrect": [
+        "Colossus",
+        "Purple",
+        "Typex"
+      ],
+      "explanation": "Colossus was a British codebreaking computer, Purple a Japanese cipher machine, and Typex Britain's own."
+    },
+    {
+      "difficulty": 3,
+      "question": "Which country sent the first woman into space?",
+      "correct": "The Soviet Union",
+      "incorrect": [
+        "The United States",
+        "China",
+        "France"
+      ],
+      "explanation": "Valentina Tereshkova flew in 1963; the first American woman, Sally Ride, flew in 1983."
+    },
+    {
+      "difficulty": 3,
+      "question": "Who is the only U.S. president to resign from office?",
+      "correct": "Richard Nixon",
+      "incorrect": [
+        "Andrew Johnson",
+        "Bill Clinton",
+        "Gerald Ford"
+      ],
+      "explanation": "Nixon resigned over Watergate in 1974. Johnson and Clinton were impeached but stayed in office."
+    },
+    {
+      "difficulty": 3,
+      "question": "Which of these countries was NOT one of the Axis powers in World War II?",
+      "correct": "Spain",
+      "incorrect": [
+        "Germany",
+        "Italy",
+        "Japan"
+      ],
+      "explanation": "Franco's Spain was friendly to the Axis but officially stayed out of the war."
+    },
+    {
+      "difficulty": 3,
+      "question": "Which empire was ruled from Constantinople for over 1,000 years?",
+      "correct": "The Byzantine Empire",
+      "incorrect": [
+        "The Ottoman Empire",
+        "The Holy Roman Empire",
+        "The Persian Empire"
+      ],
+      "explanation": "The Byzantine Empire lasted from 330 until 1453. The Ottomans ruled from there for about 470 years."
+    },
+    {
+      "difficulty": 3,
+      "question": "Which founding document begins with the words 'We the People'?",
+      "correct": "The U.S. Constitution",
+      "incorrect": [
+        "The Declaration of Independence",
+        "The Bill of Rights",
+        "The Articles of Confederation"
+      ],
+      "explanation": "The Declaration begins 'When in the Course of human events…'."
+    },
+    {
+      "difficulty": 3,
+      "question": "Who was President of the Confederate States of America?",
+      "correct": "Jefferson Davis",
+      "incorrect": [
+        "Robert E. Lee",
+        "Stonewall Jackson",
+        "Alexander Stephens"
+      ],
+      "explanation": "Alexander Stephens was the Confederate vice president; Lee was its top general."
+    },
+    {
+      "difficulty": 3,
+      "question": "Soldiers of which army found the Rosetta Stone in 1799?",
+      "correct": "The French army",
+      "incorrect": [
+        "The British army",
+        "The Ottoman army",
+        "The Egyptian army"
+      ],
+      "explanation": "Napoleon's soldiers found it in Egypt; the British took it in 1801 and it's now in the British Museum."
+    },
+    {
+      "difficulty": 3,
+      "question": "What was the name of South Africa's system of racial segregation?",
+      "correct": "Apartheid",
+      "incorrect": [
+        "Jim Crow",
+        "Partition",
+        "Gerrymandering"
+      ],
+      "explanation": "Apartheid ran from 1948 until the early 1990s. Jim Crow laws were the American equivalent."
+    },
+    {
+      "difficulty": 3,
+      "question": "Which king turned Versailles into a grand royal palace?",
+      "correct": "Louis XIV",
+      "incorrect": [
+        "Louis XVI",
+        "Napoleon",
+        "Henry IV"
+      ],
+      "explanation": "The 'Sun King' moved the court there in 1682."
+    },
+    {
+      "difficulty": 3,
+      "question": "Which country built the Berlin Wall?",
+      "correct": "East Germany",
+      "incorrect": [
+        "The Soviet Union",
+        "West Germany",
+        "Poland"
+      ],
+      "explanation": "East Germany built it, with Soviet backing, to stop its citizens fleeing west."
+    },
+    {
+      "difficulty": 3,
+      "question": "Who was the first Chancellor of a unified Germany?",
+      "correct": "Otto von Bismarck",
+      "incorrect": [
+        "Wilhelm I",
+        "Konrad Adenauer",
+        "Paul von Hindenburg"
+      ],
+      "explanation": "Bismarck served from 1871 to 1890. Wilhelm I was the emperor, not the chancellor."
+    },
+    {
+      "difficulty": 3,
+      "question": "Which conquistador conquered the Inca Empire?",
+      "correct": "Francisco Pizarro",
+      "incorrect": [
+        "Hernán Cortés",
+        "Vasco Núñez de Balboa",
+        "Francisco Vázquez de Coronado"
+      ],
+      "explanation": "Pizarro captured the Inca emperor Atahualpa in 1532."
+    },
+    {
+      "difficulty": 3,
+      "question": "Which American general promised 'I shall return' after leaving the Philippines?",
+      "correct": "Douglas MacArthur",
+      "incorrect": [
+        "Chester Nimitz",
+        "George S. Patton",
+        "Dwight D. Eisenhower"
+      ],
+      "explanation": "MacArthur left in 1942 and returned in October 1944."
+    },
+    {
+      "difficulty": 3,
+      "question": "The Marshall Plan sent American aid mainly to which region after WWII?",
+      "correct": "Western Europe",
+      "incorrect": [
+        "Japan",
+        "Latin America",
+        "Eastern Europe"
+      ],
+      "explanation": "Aid was offered to Eastern Europe too, but Stalin made the Soviet bloc refuse it."
+    },
+    {
+      "difficulty": 3,
+      "question": "Which country was divided at the 38th parallel?",
+      "correct": "Korea",
+      "incorrect": [
+        "Vietnam",
+        "Germany",
+        "Cyprus"
+      ],
+      "explanation": "Vietnam was divided at the 17th parallel."
+    },
+    {
+      "difficulty": 3,
+      "question": "Whose sinking in 1915 helped turn American opinion against Germany?",
+      "correct": "The Lusitania",
+      "incorrect": [
+        "The Titanic",
+        "The Britannic",
+        "The Andrea Doria"
+      ],
+      "explanation": "A U-boat torpedoed the liner in May 1915, killing 128 Americans."
+    },
+    {
+      "difficulty": 3,
+      "question": "Which country completed the Panama Canal?",
+      "correct": "The United States",
+      "incorrect": [
+        "France",
+        "The United Kingdom",
+        "Panama"
+      ],
+      "explanation": "France's effort failed in the 1880s; the U.S. finished the canal in 1914."
+    },
+    {
+      "difficulty": 3,
+      "question": "Which country did Pol Pot's Khmer Rouge rule?",
+      "correct": "Cambodia",
+      "incorrect": [
+        "Laos",
+        "Vietnam",
+        "Myanmar"
+      ],
+      "explanation": "The Khmer Rouge ruled from 1975 to 1979; around a quarter of the population died."
+    },
+    {
+      "difficulty": 3,
+      "question": "What was the capital of the Aztec Empire?",
+      "correct": "Tenochtitlan",
+      "incorrect": [
+        "Cusco",
+        "Teotihuacan",
+        "Tikal"
+      ],
+      "explanation": "Tenochtitlan was built on an island in Lake Texcoco; Mexico City stands on its site."
+    },
+    {
+      "difficulty": 3,
+      "question": "How did Anne Boleyn, Henry VIII's second wife, die?",
+      "correct": "She was beheaded",
+      "incorrect": [
+        "She died in childbirth",
+        "She died in exile",
+        "She outlived Henry"
+      ],
+      "explanation": "She was executed in 1536. Jane Seymour died after childbirth, and Catherine Parr outlived Henry."
+    },
+    {
+      "difficulty": 3,
+      "question": "Who said 'Give me liberty, or give me death!'?",
+      "correct": "Patrick Henry",
+      "incorrect": [
+        "Thomas Paine",
+        "Samuel Adams",
+        "Nathan Hale"
+      ],
+      "explanation": "Henry said it in a 1775 speech in Virginia. Nathan Hale is credited with 'I only regret that I have but one life to lose for my country'."
+    },
+    {
+      "difficulty": 3,
+      "question": "Which American general defected to the British during the Revolutionary War?",
+      "correct": "Benedict Arnold",
+      "incorrect": [
+        "Charles Lee",
+        "Horatio Gates",
+        "Nathanael Greene"
+      ],
+      "explanation": "Arnold plotted to hand West Point to the British in 1780; his name became a byword for traitor."
+    },
+    {
+      "difficulty": 3,
+      "question": "Who became the first president of Russia after the Soviet Union collapsed?",
+      "correct": "Boris Yeltsin",
+      "incorrect": [
+        "Vladimir Putin",
+        "Mikhail Gorbachev",
+        "Dmitry Medvedev"
+      ],
+      "explanation": "Yeltsin served from 1991 to 1999. Gorbachev was president of the USSR, not Russia."
+    },
+    {
+      "difficulty": 3,
+      "question": "What name did the British royal family adopt in 1917?",
+      "correct": "Windsor",
+      "incorrect": [
+        "Saxe-Coburg and Gotha",
+        "Hanover",
+        "Mountbatten"
+      ],
+      "explanation": "George V dropped the German-sounding Saxe-Coburg and Gotha during World War I."
+    },
+    {
+      "difficulty": 3,
+      "question": "Which royal house took the English throne when James VI of Scotland became king?",
+      "correct": "The Stuarts",
+      "incorrect": [
+        "The Tudors",
+        "The Hanoverians",
+        "The Yorkists"
+      ],
+      "explanation": "James I of England succeeded Elizabeth I in 1603, uniting the two crowns."
+    },
+    {
+      "difficulty": 3,
+      "question": "Which queen was executed on Elizabeth I's orders in 1587?",
+      "correct": "Mary, Queen of Scots",
+      "incorrect": [
+        "Mary I",
+        "Anne Boleyn",
+        "Lady Jane Grey"
+      ],
+      "explanation": "Mary was Elizabeth's cousin and a Catholic rival for the English throne."
+    },
+    {
+      "difficulty": 3,
+      "question": "Who was Queen of England for just nine days in 1553?",
+      "correct": "Lady Jane Grey",
+      "incorrect": [
+        "Mary I",
+        "Empress Matilda",
+        "Catherine Howard"
+      ],
+      "explanation": "She was deposed by Mary I and executed the following year, aged about 17."
+    },
+    {
+      "difficulty": 3,
+      "question": "Who was the first President of the Republic of Turkey?",
+      "correct": "Mustafa Kemal Atatürk",
+      "incorrect": [
+        "İsmet İnönü",
+        "Enver Pasha",
+        "Mehmed VI"
+      ],
+      "explanation": "Atatürk founded the republic in 1923. Mehmed VI was the last Ottoman sultan."
+    },
+    {
+      "difficulty": 3,
+      "question": "What was the 'Trail of Tears'?",
+      "correct": "The forced removal of Native nations",
+      "incorrect": [
+        "A Civil War retreat",
+        "A route used by escaped slaves",
+        "A Gold Rush wagon trail"
+      ],
+      "explanation": "In the 1830s the U.S. forced Cherokee and other nations west; thousands died on the way."
+    },
+    {
+      "difficulty": 3,
+      "question": "Who succeeded Lenin as leader of the Soviet Union?",
+      "correct": "Joseph Stalin",
+      "incorrect": [
+        "Leon Trotsky",
+        "Nikita Khrushchev",
+        "Georgy Malenkov"
+      ],
+      "explanation": "After Lenin died in 1924, Stalin outmaneuvered Trotsky, who was exiled and later assassinated."
+    },
+    {
+      "difficulty": 4,
+      "question": "What was Germany's 1914 plan to defeat France quickly before turning on Russia?",
+      "correct": "The Schlieffen Plan",
+      "incorrect": [
+        "Plan XVII",
+        "Operation Barbarossa",
+        "The Hindenburg Line"
+      ],
+      "explanation": "It sent German armies through neutral Belgium, bringing Britain into the war. Plan XVII was France's plan."
+    },
+    {
+      "difficulty": 4,
+      "question": "Which British prime minister promised 'peace for our time' in 1938?",
+      "correct": "Neville Chamberlain",
+      "incorrect": [
+        "Stanley Baldwin",
+        "Winston Churchill",
+        "Ramsay MacDonald"
+      ],
+      "explanation": "He returned from Munich claiming peace; Germany invaded Poland less than a year later."
+    },
+    {
+      "difficulty": 4,
+      "question": "What was Operation Barbarossa?",
+      "correct": "Germany's invasion of the Soviet Union",
+      "incorrect": [
+        "The Allied invasion of Sicily",
+        "Germany's invasion of France",
+        "The bombing of Britain"
+      ],
+      "explanation": "Launched in June 1941, it was the largest invasion in history."
+    },
+    {
+      "difficulty": 4,
+      "question": "Which pope launched the First Crusade?",
+      "correct": "Urban II",
+      "incorrect": [
+        "Innocent III",
+        "Gregory VII",
+        "Leo III"
+      ],
+      "explanation": "Urban II called for it at Clermont in 1095. Leo III crowned Charlemagne."
+    },
+    {
+      "difficulty": 4,
+      "question": "Who led the Haitian Revolution before being captured by the French?",
+      "correct": "Toussaint Louverture",
+      "incorrect": [
+        "Jean-Jacques Dessalines",
+        "Henri Christophe",
+        "Simón Bolívar"
+      ],
+      "explanation": "Toussaint was seized in 1802 and died in a French prison; Dessalines completed the revolution."
+    },
+    {
+      "difficulty": 4,
+      "question": "Who is known as 'El Libertador' for freeing much of South America from Spain?",
+      "correct": "Simón Bolívar",
+      "incorrect": [
+        "José de San Martín",
+        "Bernardo O'Higgins",
+        "Miguel Hidalgo"
+      ],
+      "explanation": "Bolivia is named after him."
+    },
+    {
+      "difficulty": 4,
+      "question": "In which country did the Boxer Rebellion take place?",
+      "correct": "China",
+      "incorrect": [
+        "Japan",
+        "Korea",
+        "The Philippines"
+      ],
+      "explanation": "The 1899–1901 uprising targeted foreigners and Christians and was crushed by an eight-nation alliance."
+    },
+    {
+      "difficulty": 4,
+      "question": "Which three leaders met at the Yalta Conference in February 1945?",
+      "correct": "Churchill, Roosevelt and Stalin",
+      "incorrect": [
+        "Churchill, Truman and Stalin",
+        "Roosevelt, de Gaulle and Stalin",
+        "Churchill, Roosevelt and Chiang Kai-shek"
+      ],
+      "explanation": "By the Potsdam Conference that summer, Truman had replaced Roosevelt and Attlee replaced Churchill partway through."
+    },
+    {
+      "difficulty": 4,
+      "question": "Which Mongol ruler founded the Yuan dynasty in China?",
+      "correct": "Kublai Khan",
+      "incorrect": [
+        "Genghis Khan",
+        "Ögedei Khan",
+        "Timur"
+      ],
+      "explanation": "Kublai, Genghis Khan's grandson, founded the Yuan in 1271; Marco Polo visited his court."
+    },
+    {
+      "difficulty": 4,
+      "question": "What was the Domesday Book?",
+      "correct": "A survey of England's land",
+      "incorrect": [
+        "A list of executed traitors",
+        "A medieval prophecy",
+        "A record of Viking raids"
+      ],
+      "explanation": "William the Conqueror ordered it in 1086 to record who owned what, for taxation."
+    },
+    {
+      "difficulty": 4,
+      "question": "In which city was the 1957 treaty creating the European Economic Community signed?",
+      "correct": "Rome",
+      "incorrect": [
+        "Maastricht",
+        "Paris",
+        "Brussels"
+      ],
+      "explanation": "The Treaty of Rome founded the EEC; the 1992 Maastricht Treaty created the European Union."
+    },
+    {
+      "difficulty": 4,
+      "question": "Who was the last Emperor of China?",
+      "correct": "Puyi",
+      "incorrect": [
+        "Guangxu",
+        "Cixi",
+        "Yuan Shikai"
+      ],
+      "explanation": "Puyi abdicated in 1912 aged six; his life inspired the film The Last Emperor."
+    },
+    {
+      "difficulty": 4,
+      "question": "The Long March of 1934–35 was a retreat by which army?",
+      "correct": "The Chinese Communist Red Army",
+      "incorrect": [
+        "The Chinese Nationalist Army",
+        "Japan's Kwantung Army",
+        "The Soviet Red Army"
+      ],
+      "explanation": "Mao Zedong rose to leadership during the roughly 6,000-mile retreat."
+    },
+    {
+      "difficulty": 4,
+      "question": "Which treaty returned Alsace-Lorraine to France in 1919?",
+      "correct": "The Treaty of Versailles",
+      "incorrect": [
+        "The Treaty of Frankfurt",
+        "The Treaty of Locarno",
+        "The Treaty of Trianon"
+      ],
+      "explanation": "France had lost the region to Germany under the 1871 Treaty of Frankfurt."
+    },
+    {
+      "difficulty": 4,
+      "question": "Which empire did Mansa Musa rule, famously making a gold-laden pilgrimage to Mecca?",
+      "correct": "The Mali Empire",
+      "incorrect": [
+        "The Songhai Empire",
+        "The Ghana Empire",
+        "The Kingdom of Kush"
+      ],
+      "explanation": "His 1324 pilgrimage spent so much gold that it reportedly depressed gold prices in Cairo."
+    },
+    {
+      "difficulty": 4,
+      "question": "Who led a famous slave rebellion in Virginia in 1831?",
+      "correct": "Nat Turner",
+      "incorrect": [
+        "Denmark Vesey",
+        "John Brown",
+        "Gabriel Prosser"
+      ],
+      "explanation": "Turner's rebellion in Southampton County led Southern states to pass harsher slave laws."
+    },
+    {
+      "difficulty": 4,
+      "question": "Which abolitionist led the 1859 raid on the arsenal at Harpers Ferry?",
+      "correct": "John Brown",
+      "incorrect": [
+        "Frederick Douglass",
+        "Nat Turner",
+        "William Lloyd Garrison"
+      ],
+      "explanation": "Brown was hanged for treason; the raid deepened the divide before the Civil War."
+    },
+    {
+      "difficulty": 4,
+      "question": "What was the Dust Bowl?",
+      "correct": "Severe dust storms on the U.S. plains",
+      "incorrect": [
+        "A 1930s college football game",
+        "A desert battle in North Africa",
+        "A Gold Rush mining town"
+      ],
+      "explanation": "Drought and over-farming in the 1930s turned the southern plains to dust, driving thousands west."
+    },
+    {
+      "difficulty": 4,
+      "question": "Which royal house ruled Austria for over six centuries?",
+      "correct": "The Habsburgs",
+      "incorrect": [
+        "The Bourbons",
+        "The Hohenzollerns",
+        "The Wittelsbachs"
+      ],
+      "explanation": "The Habsburgs ruled Austria from the 1270s until 1918."
+    },
+    {
+      "difficulty": 4,
+      "question": "Which royal house ruled France at the time of the French Revolution?",
+      "correct": "The Bourbons",
+      "incorrect": [
+        "The Valois",
+        "The Habsburgs",
+        "The Stuarts"
+      ],
+      "explanation": "Louis XVI was a Bourbon; the dynasty also gave Spain its kings."
+    },
+    {
+      "difficulty": 4,
+      "question": "Who was the first Tudor king of England?",
+      "correct": "Henry VII",
+      "incorrect": [
+        "Henry VIII",
+        "Edward VI",
+        "Richard III"
+      ],
+      "explanation": "Henry Tudor took the crown after killing Richard III at Bosworth in 1485."
+    },
+    {
+      "difficulty": 4,
+      "question": "The 1961 Bay of Pigs invasion targeted which country?",
+      "correct": "Cuba",
+      "incorrect": [
+        "Panama",
+        "Grenada",
+        "Nicaragua"
+      ],
+      "explanation": "CIA-trained Cuban exiles landed and were defeated within three days."
+    },
+    {
+      "difficulty": 5,
+      "question": "What was the Zimmermann Telegram?",
+      "correct": "A German offer of alliance to Mexico",
+      "incorrect": [
+        "A British code-breaking manual",
+        "The order to sink the Lusitania",
+        "Russia's request for an armistice"
+      ],
+      "explanation": "Intercepted in 1917, it promised Mexico U.S. territory and helped bring America into WWI."
+    },
+    {
+      "difficulty": 5,
+      "question": "Mutineers from which ship settled on Pitcairn Island?",
+      "correct": "HMS Bounty",
+      "incorrect": [
+        "HMS Beagle",
+        "HMS Endeavour",
+        "HMS Resolution"
+      ],
+      "explanation": "The 1789 mutiny was against Captain William Bligh; descendants still live on Pitcairn."
+    },
+    {
+      "difficulty": 5,
+      "question": "From which country did the U.S. buy the Virgin Islands in 1917?",
+      "correct": "Denmark",
+      "incorrect": [
+        "Spain",
+        "The Netherlands",
+        "Britain"
+      ],
+      "explanation": "The U.S. paid $25 million for the Danish West Indies, partly to keep Germany out of the Caribbean."
+    },
+    {
+      "difficulty": 5,
+      "question": "Which Habsburg emperor ruled Austria(-Hungary) for 68 years until 1916?",
+      "correct": "Franz Joseph I",
+      "incorrect": [
+        "Franz Ferdinand",
+        "Charles I",
+        "Leopold II"
+      ],
+      "explanation": "Franz Joseph reigned from 1848 to 1916. Franz Ferdinand, his heir, was assassinated in 1914."
+    },
+    {
+      "difficulty": 5,
+      "question": "What was the name of the 1494 papal-backed line that divided new lands between Spain and Portugal?",
+      "correct": "The Treaty of Tordesillas line",
+      "incorrect": [
+        "The Mason–Dixon line",
+        "The Curzon line",
+        "The Durand line"
+      ],
+      "explanation": "The line ran 370 leagues west of Cape Verde, which is why Brazil speaks Portuguese."
+    },
+    {
+      "difficulty": 5,
+      "question": "Which 1648 settlement recognized the independence of the Dutch Republic?",
+      "correct": "The Peace of Westphalia",
+      "incorrect": [
+        "The Treaty of Utrecht",
+        "The Peace of Augsburg",
+        "The Union of Utrecht"
+      ],
+      "explanation": "The Peace of Münster, part of Westphalia, ended the Eighty Years' War with Spain."
+    },
+    {
+      "difficulty": 5,
+      "question": "Who was the British monarch during the American Revolution?",
+      "correct": "George III",
+      "incorrect": [
+        "George II",
+        "George IV",
+        "William IV"
+      ],
+      "explanation": "George III reigned from 1760 to 1820, the longest of any king before Elizabeth II's era."
+    },
+    {
+      "difficulty": 5,
+      "question": "What was the Marco Polo Bridge Incident of 1937?",
+      "correct": "The clash that started the Sino-Japanese War",
+      "incorrect": [
+        "A Silk Road trade dispute",
+        "The burning of the Summer Palace",
+        "The end of the Opium Wars"
+      ],
+      "explanation": "A skirmish near Beijing in July 1937 escalated into full war between China and Japan."
+    },
+    {
+      "difficulty": 5,
+      "question": "The Mason–Dixon line originally settled a border dispute between which two colonies?",
+      "correct": "Pennsylvania and Maryland",
+      "incorrect": [
+        "Virginia and North Carolina",
+        "New York and New Jersey",
+        "Maryland and Virginia"
+      ],
+      "explanation": "Surveyed in the 1760s, it later symbolized the divide between North and South."
+    }
+  ]
+}

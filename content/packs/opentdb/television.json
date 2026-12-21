@@ -1,0 +1,2978 @@
+{
+ "pack": "opentdb",
+ "category": "television",
+ "status": "approved",
+ "attribution": "Open Trivia Database (opentdb.com), CC BY-SA 4.0",
+ "questions": [
+  {
+   "category": "television",
+   "difficulty": 2,
+   "question": "How many seasons did \"Stargate SG-1\" have?",
+   "correct": "10",
+   "incorrect": [
+    "3",
+    "7",
+    "12"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "How long was Ken Jennings' win streak on Jeopardy?",
+   "correct": "74",
+   "incorrect": [
+    "88",
+    "49",
+    "62"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 4,
+   "question": "Who was the winner of \"Big Brother\" Season 10?",
+   "correct": "Dan Gheesling",
+   "incorrect": [
+    "Bryce Kranyik",
+    "Ryan Sutfin",
+    "Chris Mundorf"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 5,
+   "question": "In Star Trek, what is the name of Spock's father?",
+   "correct": "Sarek",
+   "incorrect": [
+    "Tuvok",
+    "T'Pal",
+    "Surak"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 2,
+   "question": "In Game of Thrones, what continent lies across the Narrow Sea from Westeros?",
+   "correct": "Essos",
+   "incorrect": [
+    "Easteros",
+    "Westereast",
+    "Esuntos"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 2,
+   "question": "The \"Psycho\" series of videos on YouTube was created by which of the following?",
+   "correct": "RiDGiD STUDiOS",
+   "incorrect": [
+    "Dan Bell",
+    "Billy Familia",
+    "VeganGainz"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "Which of these television shows makes everyone look under their chair?",
+   "correct": "Oprah",
+   "incorrect": [
+    "Jimmy Fallon",
+    "Saturday Night Live",
+    "Larry Rubert"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 2,
+   "question": "Which of these Bojack Horseman characters is a human?",
+   "correct": "Todd Chavez",
+   "incorrect": [
+    "Lennie Turtletaub",
+    "Princess Carolyn",
+    "Tom Jumbo-Grumbo"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "The first half-hour CGI cartoon, ReBoot, aired on which year?",
+   "correct": "1994",
+   "incorrect": [
+    "1993",
+    "1998",
+    "1999"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "Which of the following Autobot names in Michael Bay's movies was NOT a name for a Transformer in the original 1980's cartoon?",
+   "correct": "Mudflap",
+   "incorrect": [
+    "Skids",
+    "Sideswipe",
+    "Ratchet"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "Who was Firestorm's rival during the original run of UK Robot Wars?",
+   "correct": "Panic Attack",
+   "incorrect": [
+    "Razer",
+    "Chaos 2",
+    "Hypno Disc"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 2,
+   "question": "Which show is known for the songs \"You are a Pirate\", \"Cooking by the Book\" and \"We Are Number One\"?",
+   "correct": "LazyTown",
+   "incorrect": [
+    "Sofia the First",
+    "DuckTales",
+    "Tom and Jerry"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 4,
+   "question": "Which of the following actors portrayed the Ninth Doctor in the British television show \"Doctor Who\"?",
+   "correct": "Christopher Eccleston",
+   "incorrect": [
+    "David Tennant",
+    "Matt Smith",
+    "Tom Baker"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "Cesar Romero played which iconic Batman villain from the 1960's TV show?",
+   "correct": "The Joker",
+   "incorrect": [
+    "The Penguin",
+    "The Riddler",
+    "Mr. Freeze"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "In \"The Big Bang Theory\", what is Howard Wolowitz's nickname in World of Warcraft?",
+   "correct": "Wolowizard",
+   "incorrect": [
+    "Sheldor",
+    "Rajesh",
+    "Priya"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 2,
+   "question": "When Donkey Kong died in the \"Donkey Kong Country\" episode \"It's a Wonderful Life\", who was his guardian angel?",
+   "correct": "Eddie the Mean Old Yeti",
+   "incorrect": [
+    "Kiddy Kong",
+    "Diddy Kong",
+    "King K. Rool"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "What is the name of Chris's brother in \"Everybody Hates Chris\"?",
+   "correct": "Drew",
+   "incorrect": [
+    "Jerome",
+    "Greg",
+    "Joe"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "Which of these Disney shows is classified as an anime?",
+   "correct": "Stitch!",
+   "incorrect": [
+    "Cory in the House",
+    "The Emperor's New School",
+    "Hannah Montana"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 4,
+   "question": "Which of these in the Star Trek series is NOT Klingon food?",
+   "correct": "Hors d'oeuvre",
+   "incorrect": [
+    "Racht",
+    "Gagh",
+    "Bloodwine"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "What Nickelodeon game show featured a house on the set that the contestants would ransack to find hidden objects?",
+   "correct": "Finders Keepers",
+   "incorrect": [
+    "Double Dare",
+    "Nickelodeon Guts",
+    "Nick Arcade"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "In what year did \"The Big Bang Theory\" debut on CBS?",
+   "correct": "2007",
+   "incorrect": [
+    "2008",
+    "2006",
+    "2009"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 4,
+   "question": "What is the Klingon's afterlife called?",
+   "correct": "Sto-vo-kor",
+   "incorrect": [
+    "Valhalla",
+    "Karon'gahk",
+    "New Jersey"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 4,
+   "question": "What was the callsign of Commander William Adama in Battlestar Galactica (2004)?",
+   "correct": "Husker",
+   "incorrect": [
+    "Starbuck",
+    "Apollo",
+    "Crashdown"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 4,
+   "question": "The theme for the popular science fiction series \"Doctor Who\" was composed by who?",
+   "correct": "Ron Grainer",
+   "incorrect": [
+    "Murray Gold",
+    "Delia Derbyshire",
+    "Peter Howell"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 2,
+   "question": "Who was the first ever actor to play \"The Doctor\" on \"Doctor Who\"?",
+   "correct": "William Hartnell",
+   "incorrect": [
+    "David Tennant",
+    "Peter Capaldi",
+    "Tom Baker"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "Grant Gustin plays which superhero on the CW show of the same name?",
+   "correct": "The Flash",
+   "incorrect": [
+    "The Arrow",
+    "Black Canary",
+    "Daredevil"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "What breed of dog is \"Scooby Doo\"?",
+   "correct": "Great Dane",
+   "incorrect": [
+    "Pit bull",
+    "Boxer",
+    "Doberman Pinscher"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "Which actor portrays \"Walter White\" in the series \"Breaking Bad\"?",
+   "correct": "Bryan Cranston",
+   "incorrect": [
+    "Andrew Lincoln",
+    "Aaron Paul",
+    "RJ Mitte"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "In \"Star Trek\", what is the Klingon death ritual?",
+   "correct": "Look into sky and yell loudly in mourning.",
+   "incorrect": [
+    "Kiss the jagged forehead before burial.",
+    "Shoot into space in a torpedo casing.",
+    "Split the deceased's earnings between bloodkin."
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 2,
+   "question": "In the show, Doctor Who, what does T.A.R.D.I.S stand for?",
+   "correct": "Time And Relative Dimensions In Space",
+   "incorrect": [
+    "Time And Resting Dimensions In Space",
+    "Time And Relative Dimensions In Style",
+    "Toilet Aid Rope Dog Is Soup"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "Alan Reed is known for providing the voice of which character?",
+   "correct": "Fred Flintstone",
+   "incorrect": [
+    "Bugs Bunny",
+    "Fangface",
+    "G.I. Joe"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "Who was the winner of the 2016 WWE Royal Rumble?",
+   "correct": "Triple H",
+   "incorrect": [
+    "Roman Reigns",
+    "AJ Styles",
+    "Dean Ambrose"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 2,
+   "question": "What TV show is about a grandfather dragging his grandson around on adventures?",
+   "correct": "Rick & Morty",
+   "incorrect": [
+    "Family Guy",
+    "South Park",
+    "American Dad"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "What is the name of the race horse that Tony Soprano becomes attached to?",
+   "correct": "Pie-O-My",
+   "incorrect": [
+    "Man o' war",
+    "Bada Bing",
+    "Honest Earnings"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "In the comedy series \"Trailer Park Boys\", which of the following characters takes care of stray cats?",
+   "correct": "Bubbles",
+   "incorrect": [
+    "Ricky",
+    "Julian",
+    "Randy"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "In the TV show 'M*A*S*H', what was the nickname of Corporal Walter O'Reilly?",
+   "correct": "Radar",
+   "incorrect": [
+    "Hawkeye",
+    "Hot Lips",
+    "Trapper"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "At which university do \"The Big Bang Theory\" characters Mr. Wolowitz and Drs. Cooper, Hofstadter and Koothrappali work?",
+   "correct": "Caltech",
+   "incorrect": [
+    "UCLA",
+    "MIT",
+    "UC Berkeley"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "\"The A Team\" first aired in the USA and in the UK in what year?",
+   "correct": "1983",
+   "incorrect": [
+    "1981",
+    "1985",
+    "1987"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "In \"Breaking Bad,\" which main character was planned to be killed in Season 1 but wasn't because the show creator liked the actor?",
+   "correct": "Jesse Pinkman",
+   "incorrect": [
+    "Saul Goodman",
+    "Gus Fring",
+    "Hank Schrader"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 5,
+   "question": "Prior to working at Wizards of the Coast, \"Mark Rosewater\" was a writer for which show?",
+   "correct": "Roseanne",
+   "incorrect": [
+    "Boy Meets World",
+    "The X-Files",
+    "NYPD Blue"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "In the TV show \"Mad Men\", what was Donald Draper's birthname?",
+   "correct": "Richard \"Dick\" Whitman",
+   "incorrect": [
+    "Donald Draper",
+    "John Ashbury",
+    "Michael \"Mikey\" Wilhelm"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 4,
+   "question": "Which former Coronation Street actress was once a hostess on the British Game Show \"Double Your Money\"?",
+   "correct": "Amanda Barrie",
+   "incorrect": [
+    "Sue Nicholls",
+    "Violet Carson",
+    "Jean Alexander"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "What was the name of the police officer in the cartoon \"Top Cat\"?",
+   "correct": "Dibble",
+   "incorrect": [
+    "Barbrady",
+    "Mahoney",
+    "Murphy"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 4,
+   "question": "In the show 'Doctor Who', what is the name of the time-capsule model stolen by 'the Doctor'?",
+   "correct": "TT Type 40, Mark 3 (TARDIS)",
+   "incorrect": [
+    "TT Type 1, Mark 3 (TARDIS)",
+    "TT Type 40, Mark 5 (TARDIS)",
+    "TT Type 1, Mark 5 (TARDIS)"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "In which year did the British television series \"The Bill\" end?",
+   "correct": "2010",
+   "incorrect": [
+    "2001",
+    "2007",
+    "2012"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "What country is Cory in the House set in?",
+   "correct": "The United States of America",
+   "incorrect": [
+    "Canada",
+    "Venezuala",
+    "England"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "In the Doctor Who universe, how many times can a time lord normally regenerate?",
+   "correct": "12",
+   "incorrect": [
+    "11",
+    "13",
+    "15"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "This composer worked on the 2003 TV series Battlestar Galatica.",
+   "correct": "Bear McCreary",
+   "incorrect": [
+    "Ramin Djawadi",
+    "Jeremy Soule",
+    "Harry Gregson-Williams"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "In \"Star Trek\", what is the Ferengi's First Rule of Acquisition?",
+   "correct": "Once you have their money, you never give it back.",
+   "incorrect": [
+    "Never place friendship above profit",
+    "Greed is Eternal",
+    "Never allow family to stand in the way of opportunity"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "In the show \"Dragonball Z\", what is the name of Cell's most powerful attack?",
+   "correct": "Solar Kamehameha",
+   "incorrect": [
+    "Super Kamehameha",
+    "Cell Kamehameha",
+    "Android Kamehameha"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "What does Bart sell his soul for in The Simpsons episode 'Bart Sells His Soul'?",
+   "correct": "$5",
+   "incorrect": [
+    "A Copy of Bonestorm 2",
+    "$100",
+    "A Giant Gobstopper"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "What is the name of the planet that the Doctor from television series \"Doctor Who\" comes from?",
+   "correct": "Gallifrey",
+   "incorrect": [
+    "Sontar",
+    "Skaro",
+    "Mondas"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "On the NBC show Community, whose catch-phrase was \"Pop! Pop!\"?",
+   "correct": "Magnitude",
+   "incorrect": [
+    "Star Burns",
+    "Leonard",
+    "Senoir Chang"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 4,
+   "question": "In \"Star Trek\", what sauce is commonly used by Klingons on bregit lung?",
+   "correct": "Grapok sauce",
+   "incorrect": [
+    "Gazorpazorp pudding",
+    "Sweet chili sauce",
+    "Grapork sauce"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "In season one of the Netflix political drama \"House of Cards\", what government position does Frank Underwood hold?",
+   "correct": "House Majority Whip",
+   "incorrect": [
+    "Attorney General",
+    "President",
+    "Chief of Staff"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 4,
+   "question": "In season one of the US Kitchen Nightmares, Gordan Ramsay tried to save 10 different restaurants. How many ended up closing afterwards?",
+   "correct": "9",
+   "incorrect": [
+    "6",
+    "3",
+    "0"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 2,
+   "question": "In Two and a Half Men, what is Alan Harper's son's name?",
+   "correct": "Jake",
+   "incorrect": [
+    "John",
+    "Jeremy",
+    "James"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 5,
+   "question": "Which actor from The Young Ones also played Lord Flashheart in one episode of Blackadder II?",
+   "correct": "Rik Mayall",
+   "incorrect": [
+    "Adrian Edmondson",
+    "Nigel Planer",
+    "Christopher Ryan"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "In AMC's TV Series \"The Walking Dead\" what are \"Zombies\" referred to as?",
+   "correct": "Walkers",
+   "incorrect": [
+    "Creepers",
+    "Maggots",
+    "Hell Pigs"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "Which WWF wrestler had the nickname \"The Ayatollah of Rock 'N' Rolla\"?",
+   "correct": "Chris Jericho",
+   "incorrect": [
+    "Marty Jannetty",
+    "Scott Hall",
+    "Shawn Michaels"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "In the television show \"Lazy Town\", who is the actor of Robbie Rotten?",
+   "correct": "Stefán Stefánsson",
+   "incorrect": [
+    "Adam Sandler",
+    "Magnús Scheving",
+    "Stephen Carl"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "Who plays the character of Dennis Reynolds on It's Always Sunny in Philadelphia?",
+   "correct": "Glenn Howerton",
+   "incorrect": [
+    "Rob McElhenney",
+    "Charlie Day",
+    "Danny DeVito"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 2,
+   "question": "In which British seaside town was the BBC sitcom \"Fawlty Towers\" set?",
+   "correct": "Torquay",
+   "incorrect": [
+    "Blackpool",
+    "Bournemouth",
+    "Great Yarmouth"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 2,
+   "question": "In the original Star Trek TV series, what was Captain James T. Kirk's middle name?",
+   "correct": "Tiberius",
+   "incorrect": [
+    "Trevor",
+    "Travis",
+    "Tyrone"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 5,
+   "question": "What is the name of the pirate that sings the intro to \"Spongebob Squarepants\"?",
+   "correct": "Painty",
+   "incorrect": [
+    "Patchy",
+    "Lloyd",
+    "Larry"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "Which of the following won the first season of American Idol in 2002?",
+   "correct": "Kelly Clarkson",
+   "incorrect": [
+    "Justin Guarini",
+    "Ruben Studdard",
+    "Chris Daughtry"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "In \"Breaking Bad\", Walter White is a high school teacher diagnosed with which form of cancer?",
+   "correct": "Lung Cancer",
+   "incorrect": [
+    "Prostate Cancer",
+    "Brain Cancer",
+    "Testicular Cancer"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "In the show \"The Office\" who does Michael Scott eventually end up with?",
+   "correct": "Holly Flax",
+   "incorrect": [
+    "Angela Martin",
+    "Jan Levinson",
+    "Pam Beesly"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "In Breaking Bad, the initials W.W. refer to which of the following?",
+   "correct": "Walter White",
+   "incorrect": [
+    "William Wolf",
+    "Willy Wonka",
+    "Wally Walrus"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 2,
+   "question": "What TV show featured older women named Blanche, Rose, Dorothy and Sophia?",
+   "correct": "The Golden Girls",
+   "incorrect": [
+    "Cheers",
+    "The Wonder Years",
+    "Family Ties"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "In DuckTales, what is the name of the city where all the main characters live?",
+   "correct": "Duckburg",
+   "incorrect": [
+    "Duckwing",
+    "Tailspin",
+    "Wingford"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 2,
+   "question": "In the show \"Futurama\" what is Fry's full name?",
+   "correct": "Philip J. Fry",
+   "incorrect": [
+    "Fry J. Philip",
+    "Fry Rodríguez",
+    "Fry Philip"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 5,
+   "question": "What was the UK \"Who Wants to be a Millionaire?\" cheating scandal known as?",
+   "correct": "Major Fraud",
+   "incorrect": [
+    "Ingram Cheater",
+    "Coughing Major",
+    "Millionaire Crime"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 4,
+   "question": "In 2008, British celebrity chef Gordon Ramsay believes he almost died after suffering what accident in Iceland while filming?",
+   "correct": "Slipping off a cliff, and nearly drowning in icy water",
+   "incorrect": [
+    "Crash landing when arriving at Keflavík airport",
+    "A minor car accident in a snowstorm",
+    "Being served under-cooked chicken at his hotel"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "In the original Doctor Who series (1963), fourth doctor Tom Baker's scarf was how long?",
+   "correct": "7 Meters",
+   "incorrect": [
+    "10 Meters",
+    "2 Meters",
+    "5 Meters"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "What is the name of the main antagonists in Battlestar Galactica?",
+   "correct": "The Cylons",
+   "incorrect": [
+    "The Collective",
+    "The Federation",
+    "The Rebels"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 4,
+   "question": "What was the date of original airing of the pilot episode of My Little Pony: Friendship is Magic?",
+   "correct": "October 10th, 2010",
+   "incorrect": [
+    "November 6th, 2010",
+    "April 14th, 1984",
+    "May 18th, 2015"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "Which boxing personality was one of the presenters in the 1999 revival of It's a Knockout?",
+   "correct": "Frank Bruno",
+   "incorrect": [
+    "Henry Cooper",
+    "Muhammad Ali",
+    "Joe Fraiser"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "What is the real name of the famous spanish humorist, El Risitas?",
+   "correct": "Juan Joya Borga",
+   "incorrect": [
+    "Gabriel Garcia Marquez",
+    "Jesus Quintero",
+    "Ernesto Guevara"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "Which Star Trek race advances itself through assimilation?",
+   "correct": "Borg",
+   "incorrect": [
+    "Vulcan",
+    "Betazoid",
+    "Klingon"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "Who was the first Big Brother US winner to win with a perfect game?",
+   "correct": "Dan Gheesling",
+   "incorrect": [
+    "Ian Terry",
+    "Jordan Lloyd",
+    "Rachael Reilly"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 4,
+   "question": "Which of these Nickelodeon game shows aired first?",
+   "correct": "Double Dare",
+   "incorrect": [
+    "Nick Arcade",
+    "Finders Keepers",
+    "Nickelodeon Guts"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "Out of the 3 Tots in Tots TV, who speaks French in the UK Version and Spanish in the US Version?",
+   "correct": "Tilly",
+   "incorrect": [
+    "Tom",
+    "Tiny",
+    "None of the Above"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "Which movie served as the KTMA pilot episode for the show \"Mystery Science Theater 3000\"?",
+   "correct": "The Green Slime",
+   "incorrect": [
+    "The Robot Vs. The Aztec Mummy",
+    "The Crawling Eye",
+    "Plan 9 From Outer Space"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "The 1985 Toyota Corolla \"AE86\" was the hero car for what anime?",
+   "correct": "Initial D",
+   "incorrect": [
+    "Wangan Midnight",
+    "Ghost MF",
+    "Ex Driver"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 4,
+   "question": "In the TV Show \"Donkey Kong Country\", which episode did the song \"Eddie, Let Me Go Back To My Home\" play in?",
+   "correct": "It's a Wonderful Life",
+   "incorrect": [
+    "Message In A Bottle Show",
+    "To The Moon Baboon",
+    "Ape-Nesia"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 5,
+   "question": "In \"It's Always Sunny in Philadelphia\" what was the name of Frank's wrestling persona?",
+   "correct": "The Trash Man",
+   "incorrect": [
+    "Bird of War",
+    "Day Man",
+    "The Maniac"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "How many seasons did the TV show \"Donkey Kong Country\" last?",
+   "correct": "2",
+   "incorrect": [
+    "1",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 2,
+   "question": "Which company has exclusive rights to air episodes of the \"The Grand Tour\"?",
+   "correct": "Amazon",
+   "incorrect": [
+    "Netflix",
+    "BBC",
+    "CCTV"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "From what show is the character \"James Doakes\"?",
+   "correct": "Dexter",
+   "incorrect": [
+    "Marvel's Daredevil",
+    "Boardwalk Empire",
+    "The Walking Dead"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "Which character does voice actress Tara Strong NOT voice?",
+   "correct": "Bubbles (2016)",
+   "incorrect": [
+    "Twilight Sparkle",
+    "Timmy Turner",
+    "Harley Quinn"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "What year did the television company BBC officially launch the channel BBC One?",
+   "correct": "1936",
+   "incorrect": [
+    "1948",
+    "1932",
+    "1955"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "What is the title of The Allman Brothers Band instrumental used as the theme to the BBC motoring show, 'Top Gear'?",
+   "correct": "Jessica",
+   "incorrect": [
+    "Angela",
+    "Erica",
+    "Sandra"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 2,
+   "question": "Guy's Grocery Games is hosted by which presenter?",
+   "correct": "Guy Fieri",
+   "incorrect": [
+    "Guy Martin",
+    "Guy Ritchie",
+    "Ainsley Harriott"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "What is the name of the mad scientist who owns Planet Express in Futurama?",
+   "correct": "Hubert J. Farnsworth",
+   "incorrect": [
+    "Philip J. Fry",
+    "Rick Sanchez",
+    "Ogden Wernstrom"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "Who sang the theme song for the TV show 'Rawhide'?",
+   "correct": "Frankie Laine",
+   "incorrect": [
+    "Guy Mitchell",
+    "Tennessee Ernie Ford",
+    "Slim Whitman"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 2,
+   "question": "What was the name of the teenage witch played by Melisa Joan Hart who lives with her witch aunts Hilda and Zelda?",
+   "correct": "Sabrina",
+   "incorrect": [
+    "Hermione",
+    "Dorothy",
+    "Dahlia"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "In Game of Thrones what is the name of Jon Snow's sword?",
+   "correct": "Longclaw",
+   "incorrect": [
+    "Oathkeeper",
+    "Widow's Wail",
+    "Needle"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "In Battlestar Galactica (2004), what is the name of the President of the Twelve Colonies?",
+   "correct": "Laura Roslin",
+   "incorrect": [
+    "William Adama",
+    "Tricia Helfer",
+    "Harry Stills"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "British actor David Morrissey stars as which role in \"The Walking Dead\"?",
+   "correct": "The Governor",
+   "incorrect": [
+    "Negan",
+    "Rick Grimes",
+    "Daryl Dixon"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "What is Meg's full name in \"Family Guy\"?",
+   "correct": "Megatron Griffin",
+   "incorrect": [
+    "Who-Cares Griffin",
+    "Neil Griffin",
+    "Megan Griffin"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "Baron Silas Greenback is the arch nemesis of which cartoon hero?",
+   "correct": "Danger Mouse",
+   "incorrect": [
+    "Bananaman",
+    "SuperTed",
+    "Captain Star"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 5,
+   "question": "Which PBS station was the first station to air \"Monty Python's Flying Circus\" (1969-1974) in the United States?",
+   "correct": "KERA (Dallas-Fort Worth)",
+   "incorrect": [
+    "KLCS (Los Angeles)",
+    "WETA (Washington D.C.)",
+    "WNET (New York City)"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "When did Spongebob Squarepants first air?",
+   "correct": "May 1, 1999",
+   "incorrect": [
+    "July 20, 2000",
+    "February 6, 2003",
+    "June 27, 1997"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "Dee from \"It's Always Sunny in Philadelphia\" has dated all of the following guys EXCEPT",
+   "correct": "Matthew \"Rickety Cricket\" Mara",
+   "incorrect": [
+    "Colin the Thief",
+    "Ben the Soldier",
+    "Kevin Gallagher aka Lil' Kevin"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 4,
+   "question": "What was the name of the inflatable duck sacrified to the crowd at the end of Episode 34 of the 18th season of Big Brother?",
+   "correct": "Pablo",
+   "incorrect": [
+    "Esteban",
+    "Carlos",
+    "Duckster"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "In \"Spongebob Squarepants,\" what is Mr. Krabs' full name?",
+   "correct": "Eugene H. Krabs",
+   "incorrect": [
+    "Eugene G. Krabs",
+    "Eugene J. Krabs",
+    "Eugene D. Krabs"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "On the show \"Rick and Morty\", in episode \"Total Rickall\", who was a parasite?",
+   "correct": "Pencilvester",
+   "incorrect": [
+    "Beth Smith",
+    "Summer Smith",
+    "Mr. Poopy Butthole"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 2,
+   "question": "Which of the following awards do Matt Stone and Trey Parker NOT have?",
+   "correct": "Oscar",
+   "incorrect": [
+    "Emmy",
+    "Tony",
+    "Grammy"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "Which of the following was not an actor/actress on the American television show \"Saturday Night Live\" in Season 42?",
+   "correct": "Tina Fey",
+   "incorrect": [
+    "Mikey Day",
+    "Kate McKinnon",
+    "Sasheer Zamata"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "In the show \"Tengen Toppa Gurren Lagann\" what is the name of the character who force everyone to live underground?",
+   "correct": "Lordgenome",
+   "incorrect": [
+    "Kingloname",
+    "Lord Genome",
+    "King Loname"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "What episode of \"Mr. Bean\" saw him trying to prevent people from seeing him naked?",
+   "correct": "Mr. Bean in Room 426",
+   "incorrect": [
+    "Mr. Bean Goes to Town",
+    "The Trouble with Mr. Bean",
+    "Back to School Mr. Bean"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "What is the setting of the show \"Parks and Recreation\"?",
+   "correct": "Pawnee, Indiana",
+   "incorrect": [
+    "Eagleton, Indiana",
+    "Pasadena, California",
+    "London, England"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 2,
+   "question": "In the Star Trek universe, what color is Vulcan blood?",
+   "correct": "Green",
+   "incorrect": [
+    "Blue",
+    "Red",
+    "Purple"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "On the NBC show Community what was Star Burns' real name?",
+   "correct": "Alex",
+   "incorrect": [
+    "Todd",
+    "Neal",
+    "Grimus"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "Which actor was not a major character in TV Show Freaks and Geeks?",
+   "correct": "Jonah Hill",
+   "incorrect": [
+    "Jason Segel",
+    "Seth Rogen",
+    "James Franco"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "Which British writer wrote for both Doctor Who and Sherlock?",
+   "correct": "Steven Moffatt",
+   "incorrect": [
+    "Phil Ford",
+    "Russell T Davies",
+    "Toby Whithouse"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "What is the name of the main character in \"The Flash\" TV series?",
+   "correct": "Barry Allen",
+   "incorrect": [
+    "Oliver Queen",
+    "Bart Allen",
+    "Bruce Wayne"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 2,
+   "question": "Who played the Waitress in the Spam sketch of \"Monty Python's Flying Circus\"?",
+   "correct": "Terry Jones",
+   "incorrect": [
+    "Eric Idle",
+    "Graham Chapman",
+    "John Cleese"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "In the TV series \"Person of Interest\", who plays the character \"Harold Finch\"?",
+   "correct": "Michael Emerson",
+   "incorrect": [
+    "Jim Caviezel",
+    "Taraji P. Henson",
+    "Kevin Chapman"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 2,
+   "question": "When did the TV show Rick and Morty first air on Adult Swim?",
+   "correct": "2013",
+   "incorrect": [
+    "2014",
+    "2016",
+    "2015"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 4,
+   "question": "Who played the sun baby in the original run of Teletubbies?",
+   "correct": "Jessica Smith",
+   "incorrect": [
+    "Pui Fan Lee",
+    "Sue Monroe",
+    "Lisa Brockwell"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "The fictional movie 'Rochelle, Rochelle' features in which sitcom?",
+   "correct": "Seinfeld",
+   "incorrect": [
+    "Frasier",
+    "Cheers",
+    "Friends"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "In the Sci-Fi television show Doctor Who, who plays the Tenth Doctor?",
+   "correct": "David Tennant",
+   "incorrect": [
+    "William Hartnell",
+    "Peter Capaldi",
+    "Peter Davison"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "In Game of Thrones, what is Littlefinger's real name?",
+   "correct": "Petyr Baelish",
+   "incorrect": [
+    "Podrick Payne",
+    "Lancel Lannister",
+    "Torrhen Karstark"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "What is the name of the \"Flash\" and \"Arrow\" spinoff featuring a team of characters that have appeared on both shows?",
+   "correct": "Legends of Tomorrow",
+   "incorrect": [
+    "Heroes of Tomorrow",
+    "The Justice Society of America",
+    "The Justice Society"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "What year was Netflix founded?",
+   "correct": "1997",
+   "incorrect": [
+    "1999",
+    "2004",
+    "2001"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 2,
+   "question": "In Supernatural, what's is Sam's brothers name?",
+   "correct": "Dean",
+   "incorrect": [
+    "Dave",
+    "Steve",
+    "Mike"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 2,
+   "question": "In which state of America was the Fresh Prince of Bel-Air born and raised in?",
+   "correct": "Pennsylvania",
+   "incorrect": [
+    "Florida",
+    "California",
+    "New Jersey"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "Who played Agent Fox Mulder in the TV sci-fi drama \"The X-Files\"?",
+   "correct": "David Duchovny",
+   "incorrect": [
+    "Gillian Anderson",
+    "Robert Patrick",
+    "Mitch Pileggi"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "Who won Big Brother 2014 UK?",
+   "correct": "Helen Wood",
+   "incorrect": [
+    "Christopher Hall",
+    "Pauline Bennett",
+    "Pavandeep \"Pav\" Paul"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "In the Black Mirror episode \"Bandersnatch\", PAC-MAN stands for:",
+   "correct": "Program And Control Man",
+   "incorrect": [
+    "Postgraduate Aplications Centre Man",
+    "Political Action Committee Man",
+    "Physics & Astronomy Classification Man"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "What was the name of the the first episode of Doctor Who to air in 1963?",
+   "correct": "An Unearthly Child",
+   "incorrect": [
+    "The Daleks",
+    "The Aztecs",
+    "The Edge of Destruction"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 5,
+   "question": "In \"Star Trek\", what is the Klingon delicacy of \"gagh\" made from?",
+   "correct": "Serpent worms",
+   "incorrect": [
+    "Earthworms",
+    "Spaghetti noodles",
+    "Klingworms"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "Who was the original voice actor of Shaggy Rogers in Scooby-Doo?",
+   "correct": "Casey Kasem",
+   "incorrect": [
+    "Dante Basco",
+    "Billy West",
+    "Frank Welker"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 5,
+   "question": "In \"Donkey Kong Country\", why does Donkey Kong want to know the secret of the crystal coconut?",
+   "correct": "He's the big kahuna.",
+   "incorrect": [
+    "To find out where all the bananas are.",
+    "Because Diddy Kong forced him.",
+    "He wants to punish brutes."
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 2,
+   "question": "Which character was played by Dustin Diamond in the sitcom 'Saved by the Bell'?",
+   "correct": "Screech",
+   "incorrect": [
+    "Zack",
+    "Mr. Belding",
+    "A.C. Slater"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "What actor portrays Hogan \"Wash\" Washburne in the TV Show Firefly?",
+   "correct": "Alan Tudyk",
+   "incorrect": [
+    "Adam Baldwin",
+    "Nathan Fillion",
+    "Sean Maher"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 2,
+   "question": "In the TV show \"Cheers\", Sam Malone was a former relief pitcher for which baseball team?",
+   "correct": "Boston Red Sox",
+   "incorrect": [
+    "New York Mets",
+    "Baltimore Orioles",
+    "Milwaukee Brewers"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "Who composed the theme song for The Simpsons?",
+   "correct": "Danny Elfman",
+   "incorrect": [
+    "John Williams",
+    "Hans Zimmer",
+    "Ennio Morricone"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 2,
+   "question": "Who is the main character in the show \"Burn Notice\"?",
+   "correct": "Michael Westen",
+   "incorrect": [
+    "Sam Axe",
+    "Fiona Glenanne",
+    "Madeline Westen"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "In the Netflix show, Stranger Things, what song would Will sing to himself as he was missing?",
+   "correct": "Should I Stay or Should I Go?",
+   "incorrect": [
+    "Love Will Tear Us Apart",
+    "This Charming Man",
+    "Africa"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "What NBC sitcom once saw two of its characters try to pitch NBC on a sitcom about nothing?",
+   "correct": "Seinfeld",
+   "incorrect": [
+    "Frasier",
+    "Becker",
+    "Friends"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "What was the name of Ross' pet monkey on \"Friends\"?",
+   "correct": "Marcel",
+   "incorrect": [
+    "Jojo",
+    "George",
+    "Champ"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 5,
+   "question": "In \"Star Trek\", who was the founder of the Klingon Empire and its philosophy?",
+   "correct": "Kahless the Unforgettable",
+   "incorrect": [
+    "Lady Lukara of the Great Hall",
+    "Molor the Unforgiving",
+    "Dahar Master Kor"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 2,
+   "question": "Who won the 10th season of Big Brother in the United States?",
+   "correct": "Dan Gheesling",
+   "incorrect": [
+    "Adam Jasinski",
+    "Hayden Moss",
+    "Dick Donato"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 5,
+   "question": "Which country does the YouTuber \"SinowBeats\" originate from?",
+   "correct": "Scotland",
+   "incorrect": [
+    "England",
+    "Sweden",
+    "Germany"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "How many seasons did the Sci-Fi television show \"Stargate Universe\" have?",
+   "correct": "2",
+   "incorrect": [
+    "10",
+    "5",
+    "3"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "In the episode of SpongeBob SquarePants, \"Survival of the Idiots\", Spongebob called Patrick which nickname?",
+   "correct": "Pinhead",
+   "incorrect": [
+    "Starfish",
+    "Larry",
+    "Dirty Dan"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "In \"Rick And Morty\", who shot \"Mr. Poopybutthole\" in the episode \"Total Rickall\"?",
+   "correct": "Beth",
+   "incorrect": [
+    "Rick",
+    "Jerry",
+    "Morty"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "The HBO series \"Game of Thrones\" is based on which series of books?",
+   "correct": "A Song of Ice and Fire",
+   "incorrect": [
+    "The Wheel of Time",
+    "Harry Potter",
+    "The Notebook"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 2,
+   "question": "In Star Trek: The Next Generation, what is the name of Data's cat?",
+   "correct": "Spot",
+   "incorrect": [
+    "Mittens",
+    "Tom",
+    "Kitty"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 4,
+   "question": "What's Dr. Doofenshmirtz first name?",
+   "correct": "Heinz",
+   "incorrect": [
+    "Hans",
+    "Hank",
+    "Heidi"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "In \"The Simpsons\", what is the real name of \"Comic Book Guy\"?",
+   "correct": "Jeff Albertson",
+   "incorrect": [
+    "Comic Book Guy",
+    "Edward Stone",
+    "Jack Richardson"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "In Naruto: Shippuden, which of the following elements is a \"Kekkei Tōta?\"",
+   "correct": "Particle Style",
+   "incorrect": [
+    "Any Doujutsu",
+    "Shadow Style",
+    "Ice Style"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "What is the name of the inspector in the series \"On the Buses\"?",
+   "correct": "Blakey",
+   "incorrect": [
+    "Harper",
+    "Naily",
+    "Gally"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "Which track by \"Massive Attack\" is used for the theme of \"House\"?",
+   "correct": "Teardrop",
+   "incorrect": [
+    "Protection",
+    "Angel",
+    "Black Milk"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "In the television show Breaking Bad, what is the street name of Walter and Jesse's notorious product?",
+   "correct": "Blue Sky",
+   "incorrect": [
+    "Baby Blue",
+    "Rock Candy",
+    "Pure Glass"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "Which of following is rude and dishonorable by Klingon standards?",
+   "correct": "Taking his D'k tahg",
+   "incorrect": [
+    "Insulting and laughing at him at the dinner table",
+    "Reaching over and taking his meal",
+    "Punching him and taking his ship station position"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "Pat Cashman, the announcer for Super Smash Brothers: Brawl, also featured prominently in what famous TV show?",
+   "correct": "Bill Nye the Science Guy",
+   "incorrect": [
+    "The Muppet Show",
+    "Scooby-Doo",
+    "Seinfeld"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "Which of the following figures did NOT have a cameo on \"The Drew Carey Show\" (1995-2004)?",
+   "correct": "Bill Cosby",
+   "incorrect": [
+    "Donald Trump",
+    "\"Weird Al\" Yankovic",
+    "Daffy Duck"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "What is the surname of the character Daryl in AMC's show The Walking Dead?",
+   "correct": "Dixon",
+   "incorrect": [
+    "Grimes",
+    "Dickinson",
+    "Dicketson"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "Who co-founded the YouTube Let's Play channel \"Game Grumps\" alongside Newgrounds animator Egoraptor?",
+   "correct": "JonTron",
+   "incorrect": [
+    "Pewdiepie",
+    "Tobuscus",
+    "Markiplier"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "In \"Star Trek: Voyager\", which episode did Voyager establish real-time communication with Starfleet Headquarters?",
+   "correct": "Pathfinder",
+   "incorrect": [
+    "Message In A Bottle",
+    "Someone To Watch Over Me",
+    "Counterpoint"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "Who is the star of the AMC series Breaking Bad?",
+   "correct": "Walter White",
+   "incorrect": [
+    "Saul Goodman",
+    "Jesse Pinkman",
+    "Skyler White"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 4,
+   "question": "Which race enjoys a glass of warm baghol in \"Star Trek\"?",
+   "correct": "Klingon",
+   "incorrect": [
+    "Vulcan",
+    "Human",
+    "Botha"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "In the cartoon 'SpongeBob SquarePants', what did the acronym E.V.I.L stand for?",
+   "correct": "Every Villain Is Lemons",
+   "incorrect": [
+    "Every Villain Is Lemonade",
+    "Every Villain Is Limes",
+    "Each Villain Is Lemonade"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 2,
+   "question": "In the show Stranger Things, what is Eleven's favorite breakfast food?",
+   "correct": "Eggo Waffles",
+   "incorrect": [
+    "Toast",
+    "Captain Crunch",
+    "Bacon and Eggs"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 2,
+   "question": "Which of these characters in \"Stranger Things\" has the power of Telekinesis?",
+   "correct": "Eleven",
+   "incorrect": [
+    "Mike",
+    "Lucas",
+    "Karen"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 4,
+   "question": "Which of these voices wasn't a choice for the House AI in \"The Simpsons Treehouse of Horror\" short, House of Whacks?",
+   "correct": "George Clooney",
+   "incorrect": [
+    "Matthew Perry",
+    "Dennis Miller",
+    "Pierce Brosnan"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "What was Nickelodeon's original name?",
+   "correct": "Pinwheel",
+   "incorrect": [
+    "MTVKids",
+    "KidsTV",
+    "Splat!"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 2,
+   "question": "How many seasons did the Sci-Fi television show \"Stargate Atlantis\" have?",
+   "correct": "5",
+   "incorrect": [
+    "10",
+    "2",
+    "7"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "Who was the star of the TV series \"24\"?",
+   "correct": "Kiefer Sutherland",
+   "incorrect": [
+    "Kevin Bacon",
+    "Hugh Laurie",
+    "Rob Lowe"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "Which city did Anger berate for ruining pizza in \"Inside Out\"?",
+   "correct": "San Francisco",
+   "incorrect": [
+    "Minnesota",
+    "Washington",
+    "California"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "The stop motion comedy show \"Robot Chicken\" was created by which of the following?",
+   "correct": "Seth Green",
+   "incorrect": [
+    "Seth MacFarlane",
+    "Seth Rogen",
+    "Seth Rollins"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "In the 1993 Disney animated series \"Bonkers\", what is the name of Bonker's second partner?",
+   "correct": "Miranda Wright",
+   "incorrect": [
+    "Dick Tracy",
+    "Eddie Valiant",
+    "Dr. Ludwig von Drake"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "Which of the following is not a Flintstones character?",
+   "correct": "Lord Rockingham IX",
+   "incorrect": [
+    "Rockhead Slate",
+    "The Great Gazoo",
+    "Barney Rubble"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "What type of animal is Disney's Bambi?",
+   "correct": "Deer",
+   "incorrect": [
+    "Elephant",
+    "Wolf",
+    "Mouse"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 2,
+   "question": "Which cartoon family lives in 742 Evergreen Terrace, Springfield USA?",
+   "correct": "The Simpsons",
+   "incorrect": [
+    "The Hills",
+    "The Flintstones",
+    "The Griffins"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "In the show \"Foster's Home For Imaginary Friends\", which character had an obsession with basketball?",
+   "correct": "Wilt",
+   "incorrect": [
+    "Coco",
+    "Mac",
+    "Cheese"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "Who is Winnie the Pooh's gloomy donkey friend?",
+   "correct": "Eeyore",
+   "incorrect": [
+    "Piglet",
+    "Tigger",
+    "Kanga"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "Adam West was the mayor of which cartoon town?",
+   "correct": "Quahog",
+   "incorrect": [
+    "Springfield",
+    "South Park",
+    "Langley Falls"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 2,
+   "question": "Which Teenage Mutant Ninja Turtle traditionally wears an orange bandana?",
+   "correct": "Michelangelo",
+   "incorrect": [
+    "Leonardo",
+    "Donatello",
+    "Raphael"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "Who created \"RWBY\"?",
+   "correct": "Monty Oum",
+   "incorrect": [
+    "Miles Luna",
+    "Kerry Shawcross",
+    "Shane Newville"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 5,
+   "question": "What was the release date of the first episode of \"The Powerpuff Girls\"?",
+   "correct": "November 18, 1998",
+   "incorrect": [
+    "June 25, 1999",
+    "July 28, 2000",
+    "April 14, 2001"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "Which one of these cartoon characters is NOT voiced by Rob Paulsen?",
+   "correct": "Max Tennyson (Ben 10)",
+   "incorrect": [
+    "Carl Wheezer (Jimmy Neutron)",
+    "Yakko Warner (Animaniacs)",
+    "The Mask (The Mask, TV Series)"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "What was the first Disney movie to use CGI?",
+   "correct": "The Black Cauldron",
+   "incorrect": [
+    "Tron",
+    "Toy Story",
+    "Fantasia"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "Bugs Bunny, Tony the Tiger, and other bipedal animal characters are known as what type of character?",
+   "correct": "Anthropomorphic",
+   "incorrect": [
+    "Anthropolegic",
+    "Anthrologic",
+    "Anthrogenetic"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 4,
+   "question": "Townsend Coleman provided the voice for which turtle in the original 1987 series of \"Teenage Mutant Ninja Turtles\"?",
+   "correct": "Michelangelo",
+   "incorrect": [
+    "Leonardo",
+    "Donatello",
+    "Raphael"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 2,
+   "question": "What is lost in Hawaiian and is also the name of a little girl in a 2002 film which features a alien named \"Stitch\"?",
+   "correct": "Lilo",
+   "incorrect": [
+    "Lolo",
+    "Lucy",
+    "Lulu"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "In The Simpsons, which war did Seymour Skinner serve in the USA Army as a Green Beret?",
+   "correct": "Vietnam War",
+   "incorrect": [
+    "World War 2",
+    "World War 1",
+    "Cold War"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "What is the surname of one of the male teachers in the BBC series Postman Pat?",
+   "correct": "Pringle",
+   "incorrect": [
+    "Walker",
+    "Dorito",
+    "Lays"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 4,
+   "question": "Which cartoon family lives in 31 Spooner Street, Quahog, Rhode Island USA?",
+   "correct": "The Griffins",
+   "incorrect": [
+    "The Simpsons",
+    "The Jetsons",
+    "The Hills"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "How many episodes were in season five of Samurai Jack?",
+   "correct": "10",
+   "incorrect": [
+    "12",
+    "11",
+    "13"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 2,
+   "question": "Wendy O. Koopa appeared in the Super Mario DIC Cartoons, but what was she known as?",
+   "correct": "Kootie Pie",
+   "incorrect": [
+    "Sweetie Pie",
+    "Wendy Pie",
+    "Honey Pie"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "Which of these is NOT a Disney cartoon character?",
+   "correct": "Daffy Duck",
+   "incorrect": [
+    "Donald Duck",
+    "Daisy Duck",
+    "Scrooge McDuck"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "Which Hanna-Barbera cartoon character travelled with a canine companion named Beegle Beagle?",
+   "correct": "Grape Ape",
+   "incorrect": [
+    "Boss Gator",
+    "Wally Gator",
+    "Yogi Bear"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "What is the name of Sid's dog in \"Toy Story\"?",
+   "correct": "Scud",
+   "incorrect": [
+    "Buster",
+    "Whiskers",
+    "Mr. Jones"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "What was the number on Gerald's shirt in \"Hey Arnold!\"?",
+   "correct": "33",
+   "incorrect": [
+    "88",
+    "38",
+    "83"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "What is the relationship between Rick and Morty in the show \"Rick and Morty\"?",
+   "correct": "Grandfather and Grandson",
+   "incorrect": [
+    "Father and Son",
+    "Best Friends",
+    "Crimefighting Partners"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 2,
+   "question": "Which of these characters from \"SpongeBob SquarePants\" is not a squid?",
+   "correct": "Gary",
+   "incorrect": [
+    "Orvillie",
+    "Squidward",
+    "Squidette"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 5,
+   "question": "In the 1968 Cartoon Show \"Wacky Races\" what was the name of cavemen duo who rode in The Boulder Mobile?",
+   "correct": "The Slag Brothers",
+   "incorrect": [
+    "The Slate Brothers",
+    "The Rock Brothers",
+    "The Stone Brothers"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 2,
+   "question": "Who created the Cartoon Network series \"Adventure Time\"?",
+   "correct": "Pendleton Ward",
+   "incorrect": [
+    "J. G. Quintel",
+    "Ben Bocquelet",
+    "Rebecca Sugar"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "What year was the Disney film \"A Goofy Movie\" released?",
+   "correct": "1995",
+   "incorrect": [
+    "1999",
+    "2001",
+    "1997"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 2,
+   "question": "Who voiced the Genie in Disney's \"Aladdin\"?",
+   "correct": "Robin Williams",
+   "incorrect": [
+    "Billy Crystal",
+    "Adam Sandler",
+    "Jim Carrey"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "In South Park, what is Stan's surname?",
+   "correct": "Marsh",
+   "incorrect": [
+    "Stotch",
+    "Broflovski",
+    "Tweak"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "In \"SpongeBob SquarePants\", what is the name of Sandy Cheek's place of residence?",
+   "correct": "Sandy's Treedome",
+   "incorrect": [
+    "\"The Dome\"",
+    "Sandy's Bubble",
+    "Auquatic Reseach Centre"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "Who created the Cartoon Network series \"Regular Show\"?",
+   "correct": "J. G. Quintel",
+   "incorrect": [
+    "Ben Bocquelet",
+    "Pendleton Ward",
+    "Rebecca Sugar"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "What is Scooby-Doo's real name?",
+   "correct": "Scoobert",
+   "incorrect": [
+    "Scooter",
+    "Scrappy",
+    "Shooby"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "The character White Diamond from Steven Universe, is voiced by who?",
+   "correct": "Christine Ebersole",
+   "incorrect": [
+    "Ellen McLain",
+    "Aly Michalka",
+    "Rihanna"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 4,
+   "question": "Which of the following films was Don Bluth both the writer, director, and producer for?",
+   "correct": "All Dogs Go To Heaven",
+   "incorrect": [
+    "Titan A.E.",
+    "Anastasia",
+    "The Land Before Time"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "In \"The Simpsons\", where did Homer and Marge first meet?",
+   "correct": "At Summer Camp",
+   "incorrect": [
+    "At High School",
+    "At Church",
+    "At 742 Evergreen Terrace"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 4,
+   "question": "In \"Rick and Morty\", from which dimension do Rick and Morty originate from?",
+   "correct": "C-137",
+   "incorrect": [
+    "J1977",
+    "C-136",
+    "C500-a"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "Before becoming the Autobot leader, Optimus Prime was known by what name on Cybertron?",
+   "correct": "Orion Pax",
+   "incorrect": [
+    "Long Haul",
+    "P-138",
+    "Teletran-1"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "What animated internet character is known to answer emails with his boxing gloves?",
+   "correct": "Strong Bad",
+   "incorrect": [
+    "Strong Sad",
+    "Strong Mad",
+    "Strong Glad"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 5,
+   "question": "In \"Gravity Falls\", the character Bill Cipher remarks that \"the universe is what?\"",
+   "correct": "A hologram",
+   "incorrect": [
+    "An illusion",
+    "A simulation",
+    "Corrupting"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 2,
+   "question": "Which 'Family Guy' character got his own spin-off show in 2009?",
+   "correct": "Cleveland Brown",
+   "incorrect": [
+    "Glenn Quagmire",
+    "Joe Swanson",
+    "The Greased-up Deaf Guy"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "Which \"Toy Story\" character was voiced by Don Rickles?",
+   "correct": "Mr. Potato Head",
+   "incorrect": [
+    "Slinky Dog",
+    "Hamm",
+    "Rex"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 4,
+   "question": "In \"Gravity Falls\", what does Quentin Trembley do when he is driven out from the White House?",
+   "correct": "Eat a salamander and jump out the window.",
+   "incorrect": [
+    "Leave in peace.",
+    "Jump out the window.",
+    "Release 1,000 captive salamanders into the white house."
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 2,
+   "question": "What is the name of the creatures that the protagonists of the webshow RWBY fight against?",
+   "correct": "Grimm",
+   "incorrect": [
+    "Reavers",
+    "Heartless",
+    "Dark Ones"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "Which of the following did not feature in the cartoon 'Wacky Races'?",
+   "correct": "The Dragon Wagon",
+   "incorrect": [
+    "The Bouldermobile",
+    "The Crimson Haybailer",
+    "The Compact Pussycat"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "In the show \"Fat Albert and the Cosby Kids\", what is the name of the characters' fictional gang?",
+   "correct": "The Junkyard Gang",
+   "incorrect": [
+    "The Trash Troupe",
+    "The Scrapyard Seven",
+    "The Rotten Posse"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "Nickelodeon is owned by what parent company?",
+   "correct": "Viacom",
+   "incorrect": [
+    "CBS",
+    "FOX",
+    "ABC"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "What is Everest's favorite food in the Nickelodeon/Nick Jr. series \"PAW Patrol\"?",
+   "correct": "Liver",
+   "incorrect": [
+    "Chicken",
+    "Steak",
+    "Caribou"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 2,
+   "question": "Who is the only voice actor to have a speaking part in all of the Disney Pixar feature films?",
+   "correct": "John Ratzenberger",
+   "incorrect": [
+    "Tom Hanks",
+    "Dave Foley",
+    "Geoffrey Rush"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 4,
+   "question": "What town was \"Springfield\" from \"The Simpsons\" originally named after?",
+   "correct": "Springfield, Oregon",
+   "incorrect": [
+    "Springfield, Missouri",
+    "Springfield, Illinois",
+    "Springfield, Massachusetts"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "Who voiced Finn in Adventure Time?",
+   "correct": "Jeremy Shada",
+   "incorrect": [
+    "Nolan North",
+    "John DiMaggio",
+    "Tom Kenny"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 4,
+   "question": "Who voice acted the character Hiccup in the movie \"How to Train Your Dragon\"?",
+   "correct": "Jay Baruchel",
+   "incorrect": [
+    "Jack Brauchel",
+    "John Powell",
+    "Gerard Butler"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "What is Dipper's real name from \"Gravity Falls\"?",
+   "correct": "Mason Pines",
+   "incorrect": [
+    "Mable Pines",
+    "Jason Pines",
+    "Mark Pines"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "What ability does Princess Sofia the First have from her amulet that allows her to breathe underwater?",
+   "correct": "Mermaid Transformation",
+   "incorrect": [
+    "Artificial Gills",
+    "Bubble Head",
+    "Bubble Shield"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "Who voices for Ruby in the animated series RWBY?",
+   "correct": "Lindsay Jones",
+   "incorrect": [
+    "Tara Strong",
+    "Jessica Nigri",
+    "Hayden Panettiere"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "In what year did the anime adaptation of \"March Comes In Like A Lion\" air?",
+   "correct": "2016",
+   "incorrect": [
+    "2017",
+    "2018",
+    "2015"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 5,
+   "question": "Who played Stan's dog in the South Park episode \"Big Gay Al's Big Gay Boat Ride\"?",
+   "correct": "George Clooney",
+   "incorrect": [
+    "Jay Leno",
+    "Matt Stone",
+    "Robert Smith"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "What was the name of the sea witch in the 1989 Disney film \"The Little Mermaid\"?",
+   "correct": "Ursula",
+   "incorrect": [
+    "Madam Mim",
+    "Maleficent",
+    "Lady Tremaine"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "When did the last episode of \"Futurama\" air before returning in 2023?",
+   "correct": "September 4, 2013",
+   "incorrect": [
+    "December 25, 2010",
+    "March 28, 1999",
+    "November 4, 2021"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "Who was the villain of ''The Lion King''?",
+   "correct": "Scar",
+   "incorrect": [
+    "Fred",
+    "Jafar",
+    "Vada"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "What is the standard frame rate for animation?",
+   "correct": "24 FPS",
+   "incorrect": [
+    "12 FPS",
+    "30 FPS",
+    "60 FPS"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 2,
+   "question": "Butters Stotch, Pip Pirrup, and Wendy Testaburger are all characters in which long running animated TV series?",
+   "correct": "South Park",
+   "incorrect": [
+    "The Simpsons",
+    "Family Guy",
+    "Bob's Burgers"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "Which singer provided the voice of Metroid's Mother Brain in the animated series \"Captain N: The Game Master\"?",
+   "correct": "Levi Stubbs",
+   "incorrect": [
+    "Freddie Mercury",
+    "Janet Jackson",
+    "Joan Jett"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "Which of these characters live in a pineapple under the sea in the cartoon \"SpongeBob SquarePants\".",
+   "correct": "SpongeBob SquarePants",
+   "incorrect": [
+    "Patrick Star",
+    "Squidward Tentacles",
+    "Mr. Krabs"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "Which episode from The Amazing World Of Gumball won the Childrens Choice Award at the British Animation Awards in 2016?",
+   "correct": "The Shell",
+   "incorrect": [
+    "The Limit",
+    "The Kids",
+    "The Gripes"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "Which Sanrio character was introduced in 1996?",
+   "correct": "Pompompurin",
+   "incorrect": [
+    "My Melody",
+    "Badtz-Maru",
+    "Kerropi"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 4,
+   "question": "Which of these cartoon girlfriends of popular characters first appeared before their boyfriends?",
+   "correct": "Olive Oyl",
+   "incorrect": [
+    "Minnie Mouse",
+    "Lola Bunny",
+    "Daisy Duck"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 5,
+   "question": "What was the name of Jonny's pet dog in The Adventures of Jonny Quest?",
+   "correct": "Bandit",
+   "incorrect": [
+    "Lucky",
+    "Rocky",
+    "Max"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "Which of these is not a real character in the cartoon series My Little Pony: Friendship is Magic?",
+   "correct": "Rose Marene",
+   "incorrect": [
+    "Pinkie Pie",
+    "Maud Pie",
+    "Rainbow Dash"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "What is the name of the city that The Flintstones is based in?",
+   "correct": "Bedrock",
+   "incorrect": [
+    "Stoneville",
+    "Rockhampton",
+    "Boulder City"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "The song 'Little April Shower' features in which Disney cartoon film?",
+   "correct": "Bambi",
+   "incorrect": [
+    "Cinderella",
+    "Pinocchio",
+    "The Jungle Book"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 4,
+   "question": "Benny, Brain, Fancy-Fancy, Spook and Choo-Choo were known associates of what Hanna Barbera cartoon character?",
+   "correct": "Top Cat",
+   "incorrect": [
+    "Yogi Bear",
+    "Snagglepuss",
+    "Scooby-Doo"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "In the Pixar film, \"Toy Story\" what was the name of the child who owned the toys?",
+   "correct": "Andy",
+   "incorrect": [
+    "Edward",
+    "Danny",
+    "Matt"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 2,
+   "question": "Which of these is NOT a catchphrase used by Rick Sanchez in the TV show \"Rick and Morty\"?",
+   "correct": "Slam dunk, nothing but net!",
+   "incorrect": [
+    "Hit the sack, Jack!",
+    "Rikki-Tikki-Tavi, biatch!",
+    "Wubba-lubba-dub-dub!"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 4,
+   "question": "What is Scooby Doo's full name?",
+   "correct": "Scoobert Doo",
+   "incorrect": [
+    "Scooter Doo",
+    "Scooby Dooby Doo",
+    "Scoobity Doo"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "In the Dreamworks animated movie \"Madagascar,\" who voices Maurice the lemur?",
+   "correct": "Cedric the Entertainer",
+   "incorrect": [
+    "Jack Black",
+    "Sacha Baron Cohen",
+    "Chris Rock"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 2,
+   "question": "In the show \"Steven Universe\", who are the main two employees of The Big Donut?",
+   "correct": "Sadie and Lars",
+   "incorrect": [
+    "Steven and James",
+    "Erik and Julie",
+    "Bob and May"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "Which of these cartoons had a character named Heinz Doofenshmirtz?",
+   "correct": "Phineas & Ferb",
+   "incorrect": [
+    "Ren & Stimpy",
+    "Ben 10",
+    "Batman: The Animated Series"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 5,
+   "question": "In the TV show \"Rick and Morty\", Rick uses the catchphrase \"Wubba Lubba Dub Dub\", which means what in Birdperson?",
+   "correct": "I am in great pain, please help me.",
+   "incorrect": [
+    "I pray that my life ends soon.",
+    "Lets get this party started!",
+    "I am suffering, please help me."
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "In \"The Amazing World of Gumball\", who is the principal of Elmore Junior High?",
+   "correct": "Principal Brown",
+   "incorrect": [
+    "Principal Small",
+    "Principal Brawn",
+    "Principal Simeon"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "In \"My Little Pony: Friendship is Magic\", which of these ponies represents the quality of honesty?",
+   "correct": "Applejack",
+   "incorrect": [
+    "Twilight Sparkle",
+    "Pinkie Pie",
+    "Rarity"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 4,
+   "question": "What was Maggie Simpson's first canonical word, not including the Tracey Ullman shorts?",
+   "correct": "Daddy.",
+   "incorrect": [
+    "Sequel?",
+    "Ja!",
+    "Rusty!"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "What is the name of Ruby Rose's weapon from RWBY?",
+   "correct": "Crescent Rose",
+   "incorrect": [
+    "Thorned Rosebud",
+    "Magnhild",
+    "Crooked Scythe"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 4,
+   "question": "In \"Gravity Falls\", how much does Waddles weigh when Mable wins him in \"The Time Traveler's Pig\"?",
+   "correct": "15 pounds",
+   "incorrect": [
+    "20 pounds",
+    "10 pounds",
+    "30 pounds"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "What is the name of the Alligator that The Simpsons \"killed\" in the episode \"Kill The Alligator and Run\"?",
+   "correct": "Captain Jack",
+   "incorrect": [
+    "Captain Jake",
+    "Captain Hector",
+    "Captain Flynn"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 5,
+   "question": "In the 1969 Cartoon show \"Dastardly and Muttley in Their Flying Machines\", which were NOT one of the lyrics in the opening theme?",
+   "correct": "Stab him",
+   "incorrect": [
+    "Nab him",
+    "Jab him",
+    "Tab him"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 5,
+   "question": "In the \"Star Wars\" universe, what species is Grand Admiral Thrawn?",
+   "correct": "Chiss",
+   "incorrect": [
+    "Gungans",
+    "Pantorans",
+    "Twi'lek"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "What Cartoon Network show aired its first episode on November 4th, 2013?",
+   "correct": "Steven Universe",
+   "incorrect": [
+    "Regular Show",
+    "Adventure Time",
+    "The Amazing World of Gumball"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 4,
+   "question": "In the web-comic Homestuck, what is the name of the game the 4 kids play?",
+   "correct": "Sburb",
+   "incorrect": [
+    "Homesick",
+    "Husslie",
+    "Hiveswap"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "In the animated series RWBY, what is the name of the weapon used by Weiss Schnee?",
+   "correct": "Myrtenaster",
+   "incorrect": [
+    "Gambol Shroud",
+    "Crescent Rose",
+    "Ember Celica"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "In \"Avatar: The Last Airbender\", which element does Aang begin to learn after being defrosted?",
+   "correct": "Water",
+   "incorrect": [
+    "Air",
+    "Earth",
+    "Fire"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "Who is the \"dumb blonde\" character in Nickelodeon's \"The Loud House\"?",
+   "correct": "Leni",
+   "incorrect": [
+    "Luan",
+    "Luna",
+    "Lincoln"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 3,
+   "question": "What is the cartoon character, Andy Capp, known as in Germany?",
+   "correct": "Willi Wakker",
+   "incorrect": [
+    "Dick Tingeler",
+    "Helmut Schmacker",
+    "Rod Tapper"
+   ]
+  },
+  {
+   "category": "television",
+   "difficulty": 1,
+   "question": "In My Little Pony, what is the name of Applejack's younger sister?",
+   "correct": "Apple Bloom",
+   "incorrect": [
+    "Red Delicious",
+    "Apple Sweets",
+    "Apple Fritter"
+   ]
+  }
+ ]
+}

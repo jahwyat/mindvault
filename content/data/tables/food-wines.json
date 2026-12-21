@@ -1,0 +1,28 @@
+{
+ "category": "food-drink",
+ "name": "wine",
+ "templates": [
+  { "key": "grape", "q": "Which grape is the main variety in {wine} wine?", "answer": "grape", "explain": "{Wine}, from {country}, is made mainly from {grape}.", "shift": 1 },
+  { "key": "country", "q": "{Wine} wine comes from which country?", "answer": "country", "explain": "{Wine} is a {country} wine, made mainly from {grape}." }
+ ],
+ "rows": [
+  {"wine":"Chianti","grape":"Sangiovese","country":"Italy","fame":2},
+  {"wine":"Brunello di Montalcino","grape":"Sangiovese","country":"Italy","fame":3},
+  {"wine":"Barolo","grape":"Nebbiolo","country":"Italy","fame":2,"note":"It's often called 'the king of wines'."},
+  {"wine":"Amarone","grape":"Corvina","country":"Italy","fame":3,"note":"It's made from grapes dried for months before pressing."},
+  {"wine":"Prosecco","grape":"Glera","country":"Italy","fame":2},
+  {"wine":"Rioja","grape":"Tempranillo","country":"Spain","fame":2},
+  {"wine":"Ribera del Duero","grape":"Tempranillo","country":"Spain","fame":3},
+  {"wine":"Sancerre","grape":"Sauvignon Blanc","country":"France","fame":3},
+  {"wine":"Chablis","grape":"Chardonnay","country":"France","fame":2},
+  {"wine":"Beaujolais","grape":"Gamay","country":"France","fame":2},
+  {"wine":"Châteauneuf-du-Pape","grape":"Grenache","country":"France","fame":3},
+  {"wine":"Vouvray","grape":"Chenin Blanc","country":"France","fame":3},
+  {"wine":"Mosel","grape":"Riesling","country":"Germany","fame":3},
+  {"wine":"Tokaji Aszú","grape":"Furmint","country":"Hungary","fame":3},
+  {"wine":"Vinho Verde","grape":"Alvarinho","country":"Portugal","fame":3},
+  {"wine":"Barossa Valley Shiraz","grape":"Shiraz","country":"Australia","fame":3},
+  {"wine":"Mendoza Malbec","grape":"Malbec","country":"Argentina","fame":2},
+  {"wine":"Marlborough Sauvignon Blanc","grape":"Sauvignon Blanc","country":"New Zealand","fame":3}
+ ]
+}

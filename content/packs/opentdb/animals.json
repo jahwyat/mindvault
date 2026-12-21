@@ -1,0 +1,767 @@
+{
+ "pack": "opentdb",
+ "category": "animals",
+ "status": "approved",
+ "attribution": "Open Trivia Database (opentdb.com), CC BY-SA 4.0",
+ "questions": [
+  {
+   "category": "animals",
+   "difficulty": 4,
+   "question": "What is the collective noun for vultures?",
+   "correct": "Wake",
+   "incorrect": [
+    "Ambush",
+    "Building",
+    "Gaze"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 4,
+   "question": "What is the average amount of chinchillas born into a single litter?",
+   "correct": "2-3",
+   "incorrect": [
+    "10-15",
+    "5-8",
+    "15-18"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 1,
+   "question": "How many teeth does an adult rabbit have?",
+   "correct": "28",
+   "incorrect": [
+    "30",
+    "26",
+    "24"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 4,
+   "question": "What is the Gray Wolf's scientific name?",
+   "correct": "Canis Lupus",
+   "incorrect": [
+    "Canis Aureus",
+    "Canis Latrans",
+    "Canis Lupus Lycaon"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 3,
+   "question": "\"Decapods\" are an order of ten-footed crustaceans.  Which of these are NOT decapods?",
+   "correct": "Krill",
+   "incorrect": [
+    "Lobsters",
+    "Shrimp",
+    "Crabs"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 4,
+   "question": "To which biological phylum do all mammals, birds and reptiles belong?",
+   "correct": "Chordata",
+   "incorrect": [
+    "Echinodermata",
+    "Annelida",
+    "Placazoa"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 2,
+   "question": "What do you call a baby bat?",
+   "correct": "Pup",
+   "incorrect": [
+    "Cub",
+    "Chick",
+    "Kid"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 3,
+   "question": "What are rhino's horn made of?",
+   "correct": "Keratin",
+   "incorrect": [
+    "Bone",
+    "Ivory",
+    "Skin"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 3,
+   "question": "The now extinct species \"Thylacine\" was native to where?",
+   "correct": "Tasmania, Australia",
+   "incorrect": [
+    "Baluchistan, Pakistan",
+    "Wallachia, Romania",
+    "Oregon, United States"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 4,
+   "question": "What bird is born with claws on its wing digits?",
+   "correct": "Hoatzin",
+   "incorrect": [
+    "Cormorant",
+    "Cassowary",
+    "Secretary bird"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 5,
+   "question": "Which species is a \"mountain chicken\"?",
+   "correct": "Frog",
+   "incorrect": [
+    "Chicken",
+    "Horse",
+    "Fly"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 3,
+   "question": "About how much of their body weight in food do sea otters eat every day?",
+   "correct": "25%",
+   "incorrect": [
+    "10%",
+    "80%",
+    "45%"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 4,
+   "question": "Which species of Brown Bear is not extinct?",
+   "correct": "Syrian Brown Bear",
+   "incorrect": [
+    "California Grizzly Bear",
+    "Atlas Bear",
+    "Mexican Grizzly Bear"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 2,
+   "question": "By definition, where does an abyssopelagic animal live?",
+   "correct": "At the bottom of the ocean",
+   "incorrect": [
+    "In the desert",
+    "On top of a mountain",
+    "Inside a tree"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 4,
+   "question": "What scientific family does the Aardwolf belong to?",
+   "correct": "Hyaenidae",
+   "incorrect": [
+    "Canidae",
+    "Felidae",
+    "Eupleridae"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 3,
+   "question": "What is the collective noun for bears?",
+   "correct": "Sloth",
+   "incorrect": [
+    "Drove",
+    "Tribe",
+    "Husk"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 5,
+   "question": "What was the name of the Ethiopian Wolf before they knew it was related to wolves?",
+   "correct": "Simien Jackel",
+   "incorrect": [
+    "Ethiopian Coyote",
+    "Amharic Fox",
+    "Canis Simiensis"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 3,
+   "question": "What is the name of the family that the domestic cat is a member of?",
+   "correct": "Felidae",
+   "incorrect": [
+    "Felinae",
+    "Felis",
+    "Cat"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 3,
+   "question": "What does \"hippopotamus\" mean and in what langauge?",
+   "correct": "River Horse (Greek)",
+   "incorrect": [
+    "River Horse (Latin)",
+    "Fat Pig (Greek)",
+    "Fat Pig (Latin)"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 3,
+   "question": "What is the average lifespan of a domestic rabbit?",
+   "correct": "8-12 years",
+   "incorrect": [
+    "1-2 years",
+    "4-7 years",
+    "14-20 years"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 3,
+   "question": "What is the name for a male bee that comes from an unfertilized egg?",
+   "correct": "Drone",
+   "incorrect": [
+    "Soldier",
+    "Worker",
+    "Male"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 3,
+   "question": "What color/colour is a polar bear's skin?",
+   "correct": "Black",
+   "incorrect": [
+    "White",
+    "Pink",
+    "Green"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 3,
+   "question": "What is the world's longest venomous snake?",
+   "correct": "King Cobra",
+   "incorrect": [
+    "Green Anaconda",
+    "Inland Taipan",
+    "Yellow Bellied Sea Snake"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 4,
+   "question": "Chronic Wasting Disease (CWD) exclusively infects members of which family of animals?",
+   "correct": "Cervids",
+   "incorrect": [
+    "Hominids",
+    "Felids",
+    "Canids"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 3,
+   "question": "Which of the following is NOT a venomous snake?",
+   "correct": "Reticulated python",
+   "incorrect": [
+    "Malayan Krait",
+    "Yellow bellied sea snake",
+    "Black mamba"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 5,
+   "question": "What is the scientific name of the Budgerigar?",
+   "correct": "Melopsittacus undulatus",
+   "incorrect": [
+    "Nymphicus hollandicus",
+    "Pyrrhura molinae",
+    "Ara macao"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 3,
+   "question": "For what reason would a spotted hyena \"laugh\"?",
+   "correct": "Nervousness",
+   "incorrect": [
+    "Excitement",
+    "Aggression",
+    "Exhaustion"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 4,
+   "question": "What scientific suborder does the family Hyaenidae belong to?",
+   "correct": "Feliformia",
+   "incorrect": [
+    "Haplorhini",
+    "Caniformia",
+    "Ciconiiformes"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 3,
+   "question": "What is the scientific name for the \"Polar Bear\"?",
+   "correct": "Ursus Maritimus",
+   "incorrect": [
+    "Polar Bear",
+    "Ursus Spelaeus",
+    "Ursus Arctos"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 5,
+   "question": "What is the name of the copper-rich protein that creates the blue blood in the Antarctic octopus?",
+   "correct": "Hemocyanin",
+   "incorrect": [
+    "Cytochrome",
+    "Iron",
+    "Methionine"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 2,
+   "question": "Wombats are native to which Country?",
+   "correct": "Australia",
+   "incorrect": [
+    "New Zealand",
+    "Papua New Guinea",
+    "Palau"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 2,
+   "question": "What is the collective noun for a group of crows?",
+   "correct": "Murder",
+   "incorrect": [
+    "Pack",
+    "Gaggle",
+    "Herd"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 3,
+   "question": "What type of animal is a natterjack?",
+   "correct": "Toad",
+   "incorrect": [
+    "Bird",
+    "Fish",
+    "Insect"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 2,
+   "question": "Which is the national animal of India?",
+   "correct": "Tiger",
+   "incorrect": [
+    "Lion",
+    "Horse",
+    "Camel"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 3,
+   "question": "What is the collective noun for rats?",
+   "correct": "Mischief",
+   "incorrect": [
+    "Pack",
+    "Race",
+    "Drift"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 2,
+   "question": "What color is a Steller's Jay?",
+   "correct": "blue and black",
+   "incorrect": [
+    "blue and grey",
+    "blue and white",
+    "grey and black"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 3,
+   "question": "What is the common term for bovine spongiform encephalopathy (BSE)?",
+   "correct": "Mad Cow disease",
+   "incorrect": [
+    "Weil's disease",
+    "Milk fever",
+    "Foot-and-mouth disease"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 4,
+   "question": "Which of these animals is NOT a lizard?",
+   "correct": "Tuatara",
+   "incorrect": [
+    "Komodo Dragon",
+    "Gila Monster",
+    "Green Iguana"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 3,
+   "question": "The dish Fugu, is made from what family of fish?",
+   "correct": "Pufferfish",
+   "incorrect": [
+    "Bass",
+    "Salmon",
+    "Mackerel"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 3,
+   "question": "Cashmere is the wool from which kind of animal?",
+   "correct": "Goat",
+   "incorrect": [
+    "Sheep",
+    "Camel",
+    "Llama"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 2,
+   "question": "What colour is the female blackbird?",
+   "correct": "Brown",
+   "incorrect": [
+    "Black",
+    "White",
+    "Yellow"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 3,
+   "question": "Which of the following is true when alligators are behaving territorially?",
+   "correct": "They bellow while showing their tail and neck",
+   "incorrect": [
+    "Open their jaws while making a clicking noise",
+    "They run full force at the threat",
+    "Slap their tails on the ground"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 2,
+   "question": "What is the name of a rabbit's abode?",
+   "correct": "Burrow",
+   "incorrect": [
+    "Nest",
+    "Den",
+    "Dray"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 4,
+   "question": "Which of the following is another name for the \"Poecilotheria Metallica Tarantula\"?",
+   "correct": "Gooty",
+   "incorrect": [
+    "Hopper",
+    "Silver Stripe",
+    "Woebegone"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 2,
+   "question": "What is the fastest  land animal?",
+   "correct": "Cheetah",
+   "incorrect": [
+    "Lion",
+    "Thomson’s Gazelle",
+    "Pronghorn Antelope"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 3,
+   "question": "What dog breed is one of the oldest breeds of dog and has flourished since before 400 BCE.",
+   "correct": "Pugs",
+   "incorrect": [
+    "Bulldogs",
+    "Boxers",
+    "Chihuahua"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 3,
+   "question": "What is the national bird of Bahrain?",
+   "correct": "Bulbul",
+   "incorrect": [
+    "Hummingbird",
+    "Falcon",
+    "Sparrow"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 3,
+   "question": "Which animal was part of an Russian domestication experiment in 1959?",
+   "correct": "Foxes",
+   "incorrect": [
+    "Pigeons",
+    "Bears",
+    "Alligators"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 4,
+   "question": "What type of creature is a Bonobo?",
+   "correct": "Ape",
+   "incorrect": [
+    "Lion",
+    "Parrot",
+    "Wildcat"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 2,
+   "question": "The Kākāpō is a large, flightless, nocturnal parrot native to which country?",
+   "correct": "New Zealand",
+   "incorrect": [
+    "South Africa",
+    "Australia",
+    "Madagascar"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 5,
+   "question": "What is the scientific name for the Bald Eagle?",
+   "correct": "Haliaeetus Leucocephalus",
+   "incorrect": [
+    "Tyto Alba",
+    "Cyanocitta Cristata",
+    "Aquila Chrysaetos"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 1,
+   "question": "Hippocampus is the Latin name for which marine creature?",
+   "correct": "Seahorse",
+   "incorrect": [
+    "Dolphin",
+    "Whale",
+    "Octopus"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 1,
+   "question": "Which of these animals are not real?",
+   "correct": "Nemean Lion",
+   "incorrect": [
+    "Sea Dragon",
+    "Tasmanian Devil",
+    "Giant Squid"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 3,
+   "question": "What is the scientific name of the Common Chimpanzee?",
+   "correct": "Pan troglodytes",
+   "incorrect": [
+    "Gorilla gorilla",
+    "Pan paniscus",
+    "Panthera leo"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 3,
+   "question": "What are the scales on all snakes and most lizards are made of?",
+   "correct": "Keratin",
+   "incorrect": [
+    "Ecdysis",
+    "Epidermis",
+    "Ankyloglossia"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 3,
+   "question": "Which dog breed is named after a region in Croatia",
+   "correct": "Dalmatian",
+   "incorrect": [
+    "Pekingnese",
+    "Chihuahua",
+    "Pomeranian"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 3,
+   "question": "Which of these species is not extinct?",
+   "correct": "Komodo dragon",
+   "incorrect": [
+    "Japanese sea lion",
+    "Tasmanian tiger",
+    "Saudi gazelle"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 4,
+   "question": "How many known living species of hyenas are there?",
+   "correct": "4",
+   "incorrect": [
+    "8",
+    "2",
+    "6"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 4,
+   "question": "What is the scientific name of the cheetah?",
+   "correct": "Acinonyx jubatus",
+   "incorrect": [
+    "Panthera onca",
+    "Lynx rufus",
+    "Felis catus"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 4,
+   "question": "Unlike on most salamanders, this part of a newt is flat?",
+   "correct": "Tail",
+   "incorrect": [
+    "Head",
+    "Teeth",
+    "Feet"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 5,
+   "question": "Which of these is a colony of polyps and not a jellyfish?",
+   "correct": "Portuguese Man-of-War",
+   "incorrect": [
+    "Sea Wasp",
+    "Irukandji",
+    "Sea Nettle"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 3,
+   "question": "What is the fastest animal?",
+   "correct": "Peregrine Falcon",
+   "incorrect": [
+    "Golden Eagle",
+    "Cheetah",
+    "Horsefly"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 2,
+   "question": "Which class of animals are newts members of?",
+   "correct": "Amphibian",
+   "incorrect": [
+    "Fish",
+    "Reptiles",
+    "Mammals"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 1,
+   "question": "What is Grumpy Cat's real name?",
+   "correct": "Tardar Sauce",
+   "incorrect": [
+    "Sauce",
+    "Minnie",
+    "Broccoli"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 1,
+   "question": "What is the scientific name for modern day humans?",
+   "correct": "Homo Sapiens",
+   "incorrect": [
+    "Homo Ergaster",
+    "Homo Erectus",
+    "Homo Neanderthalensis"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 1,
+   "question": "How many legs do butterflies have?",
+   "correct": "6",
+   "incorrect": [
+    "2",
+    "4",
+    "0"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 2,
+   "question": "Which breed of dog is traditionally associated with firefighters?",
+   "correct": "Dalmatians",
+   "incorrect": [
+    "German Shepard",
+    "Great Dane",
+    "Mastiff"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 3,
+   "question": "A carnivorous animal eats flesh, what does a nucivorous animal eat?",
+   "correct": "Nuts",
+   "incorrect": [
+    "Nothing",
+    "Fruit",
+    "Seaweed"
+   ]
+  },
+  {
+   "category": "animals",
+   "difficulty": 1,
+   "question": "Snakes and lizards are known to flick their tongue, this behavior is to?",
+   "correct": "Capture scent particles",
+   "incorrect": [
+    "Taste the sweet air",
+    "Threaten other species",
+    "Attract female mates"
+   ]
+  }
+ ]
+}

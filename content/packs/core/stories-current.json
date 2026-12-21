@@ -1,0 +1,347 @@
+{
+ "pack": "stories",
+ "category": "current-events",
+ "questions": [
+  {
+   "difficulty": 1,
+   "question": "Which pop star flew to the edge of space on Blue Origin's all-female flight in April 2025?",
+   "correct": "Katy Perry",
+   "incorrect": [
+    "Taylor Swift",
+    "Lady Gaga",
+    "Dua Lipa"
+   ],
+   "explanation": "The crew of six included Gayle King and Lauren Sánchez; Perry sang 'What a Wonderful World' in zero gravity."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which video-calling app did Microsoft shut down in May 2025, moving users to Teams?",
+   "correct": "Skype",
+   "incorrect": [
+    "Zoom",
+    "FaceTime",
+    "Google Meet"
+   ],
+   "explanation": "Skype launched in 2003 and Microsoft bought it in 2011 for $8.5 billion."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which two countries lost nearly all their power in a giant blackout on April 28, 2025?",
+   "correct": "Spain and Portugal",
+   "incorrect": [
+    "France and Belgium",
+    "Italy and Greece",
+    "Germany and Austria"
+   ],
+   "explanation": "Trains stopped, traffic lights died and phones went dark across the Iberian Peninsula for most of a day."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which coin did the US Mint stop making for circulation in November 2025?",
+   "correct": "The penny",
+   "incorrect": [
+    "The nickel",
+    "The dime",
+    "The half-dollar"
+   ],
+   "explanation": "Each penny cost almost 4 cents to make; the last ones were struck in Philadelphia."
+  },
+  {
+   "difficulty": 2,
+   "question": "The US government shutdown that began on October 1, 2025 became the longest ever. About how long did it last?",
+   "correct": "43 days",
+   "incorrect": [
+    "16 days",
+    "35 days",
+    "60 days"
+   ],
+   "explanation": "It beat the 35-day record set in 2018–19 and ended on November 12, 2025."
+  },
+  {
+   "difficulty": 2,
+   "question": "In August 2025, Donald Trump met Vladimir Putin for a summit in which US state?",
+   "correct": "Alaska",
+   "incorrect": [
+    "Hawaii",
+    "Florida",
+    "Texas"
+   ],
+   "explanation": "They met at a military base in Anchorage; no deal on the war in Ukraine came out of it."
+  },
+  {
+   "difficulty": 2,
+   "question": "In January 2025, Donald Trump ordered the US government to rename Denali, North America's highest peak, back to what?",
+   "correct": "Mount McKinley",
+   "incorrect": [
+    "Mount Washington",
+    "Mount Lincoln",
+    "Mount Liberty"
+   ],
+   "explanation": "Alaska's own state government still uses Denali, the Koyukon name meaning 'the high one'."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which cyclist won the 2025 Tour de France, his fourth title?",
+   "correct": "Tadej Pogačar",
+   "incorrect": [
+    "Jonas Vingegaard",
+    "Remco Evenepoel",
+    "Primož Roglič"
+   ],
+   "explanation": "The Slovenian also won in 2020, 2021 and 2024."
+  },
+  {
+   "difficulty": 2,
+   "question": "The viral 'Dubai chocolate' bar is filled with pistachio cream and what crunchy ingredient?",
+   "correct": "Shredded kataifi pastry",
+   "incorrect": [
+    "Crushed pretzels",
+    "Puffed rice",
+    "Toasted coconut"
+   ],
+   "explanation": "A Dubai shop, Fix Dessert Chocolatier, made it; a TikTok video in 2023 sent it worldwide."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which nonsense phrase, shouted by kids everywhere, was Dictionary.com's 2025 Word of the Year?",
+   "correct": "6-7",
+   "incorrect": [
+    "Skibidi",
+    "Rizz",
+    "Delulu"
+   ],
+   "explanation": "It came from the song 'Doot Doot (6 7)' by Skrilla and basketball highlight videos; it doesn't really mean anything."
+  },
+  {
+   "difficulty": 2,
+   "question": "In September 2025, the US Department of Defense was given which second, older name?",
+   "correct": "The Department of War",
+   "incorrect": [
+    "The Department of the Army",
+    "The Department of Security",
+    "The War Office"
+   ],
+   "explanation": "It was called the War Department until 1947; changing the official name fully needs Congress."
+  },
+  {
+   "difficulty": 2,
+   "question": "In October 2025, which part of the White House was torn down to make room for a ballroom?",
+   "correct": "The East Wing",
+   "incorrect": [
+    "The West Wing",
+    "The Rose Garden",
+    "The Oval Office"
+   ],
+   "explanation": "The East Wing, home to the First Lady's offices, dated from 1902 and was expanded in 1942."
+  },
+  {
+   "difficulty": 3,
+   "question": "Which word did Oxford choose as its 2025 Word of the Year?",
+   "correct": "Rage bait",
+   "incorrect": [
+    "Brain rot",
+    "Aura farming",
+    "Slop"
+   ],
+   "explanation": "It means online content designed to make you angry so you'll engage; 'brain rot' was the 2024 pick."
+  },
+  {
+   "difficulty": 3,
+   "question": "What did Collins Dictionary name its 2025 Word of the Year?",
+   "correct": "Vibe coding",
+   "incorrect": [
+    "Clanker",
+    "Agentic",
+    "Rage bait"
+   ],
+   "explanation": "It means building software by describing what you want to an AI and accepting what it writes."
+  },
+  {
+   "difficulty": 3,
+   "question": "What slang word, borrowed from Star Wars, spread in 2025 as an insult for robots and AI?",
+   "correct": "Clanker",
+   "incorrect": [
+    "Bucket",
+    "Toaster",
+    "Droidling"
+   ],
+   "explanation": "Clone troopers used it for battle droids in 'The Clone Wars'."
+  },
+  {
+   "difficulty": 3,
+   "question": "In the 2025 'Italian brainrot' meme craze, what is Tralalero Tralala?",
+   "correct": "A shark wearing sneakers",
+   "incorrect": [
+    "A crocodile airplane",
+    "A ballerina with a cappuccino head",
+    "A wooden log with a bat"
+   ],
+   "explanation": "The others are fellow brainrot characters: Bombardiro Crocodilo, Ballerina Cappuccina and Tung Tung Tung Sahur."
+  },
+  {
+   "difficulty": 3,
+   "question": "Iga Świątek won the 2025 Wimbledon final by what score?",
+   "correct": "6–0, 6–0",
+   "incorrect": [
+    "6–1, 6–1",
+    "7–6, 7–6",
+    "6–4, 3–6, 6–3"
+   ],
+   "explanation": "It was the first 'double bagel' in a Wimbledon women's final since 1911; she beat Amanda Anisimova."
+  },
+  {
+   "difficulty": 3,
+   "question": "Gen Z protests that began over water and power cuts ended with the military taking power in October 2025 in which country?",
+   "correct": "Madagascar",
+   "incorrect": [
+    "Kenya",
+    "Mozambique",
+    "Morocco"
+   ],
+   "explanation": "President Andry Rajoelina fled, and a colonel from an elite army unit was sworn in."
+  },
+  {
+   "difficulty": 3,
+   "question": "In October 2025, world leaders met at which Egyptian resort to back the Gaza ceasefire deal?",
+   "correct": "Sharm el-Sheikh",
+   "incorrect": [
+    "Hurghada",
+    "Alexandria",
+    "Luxor"
+   ],
+   "explanation": "The ceasefire followed a US peace plan; the remaining living Israeli hostages were freed the same day."
+  },
+  {
+   "difficulty": 3,
+   "question": "In July 2025, one of the strongest earthquakes ever recorded, a magnitude 8.8, struck off which Russian peninsula?",
+   "correct": "Kamchatka",
+   "incorrect": [
+    "Crimea",
+    "Kola",
+    "Yamal"
+   ],
+   "explanation": "Tsunami warnings went out across the Pacific, from Japan to Hawaii and Chile."
+  },
+  {
+   "difficulty": 3,
+   "question": "In June 2025, Tesla began offering robotaxi rides in which city?",
+   "correct": "Austin",
+   "incorrect": [
+    "San Francisco",
+    "Phoenix",
+    "Las Vegas"
+   ],
+   "explanation": "The first rides used Model Y cars with a safety monitor in the passenger seat."
+  },
+  {
+   "difficulty": 3,
+   "question": "What is OpenAI's TikTok-style app for AI-generated videos, launched in 2025, called?",
+   "correct": "Sora",
+   "incorrect": [
+    "Muse",
+    "Vidu",
+    "Veo"
+   ],
+   "explanation": "Its 'cameo' feature lets you put yourself, or friends who allow it, into AI videos."
+  },
+  {
+   "difficulty": 3,
+   "question": "Whom did Time name its 2025 Person of the Year?",
+   "correct": "The Architects of AI",
+   "incorrect": [
+    "Pope Leo XIV",
+    "Donald Trump",
+    "Taylor Swift"
+   ],
+   "explanation": "The pick honored the tech leaders building AI, such as Nvidia's Jensen Huang and OpenAI's Sam Altman."
+  },
+  {
+   "difficulty": 3,
+   "question": "Which shooter game, set in the near future, launched in October 2025 and broke its series' sales records?",
+   "correct": "Battlefield 6",
+   "incorrect": [
+    "Call of Duty: Black Ops 7",
+    "Halo Infinite 2",
+    "Rainbow Six Siege X"
+   ],
+   "explanation": "EA said it was the biggest launch in Battlefield history; Black Ops 7 followed a month later."
+  },
+  {
+   "difficulty": 4,
+   "question": "What did India call its May 2025 missile strikes on Pakistan after a terror attack in Kashmir?",
+   "correct": "Operation Sindoor",
+   "incorrect": [
+    "Operation Vijay",
+    "Operation Shakti",
+    "Operation Meghdoot"
+   ],
+   "explanation": "Sindoor is the red powder married Hindu women wear; many of the attack victims were newlywed men. A ceasefire came three days later."
+  },
+  {
+   "difficulty": 4,
+   "question": "Which Canadian Conservative leader lost his own seat in the April 2025 election?",
+   "correct": "Pierre Poilievre",
+   "incorrect": [
+    "Erin O'Toole",
+    "Andrew Scheer",
+    "Jagmeet Singh"
+   ],
+   "explanation": "He returned to Parliament through an Alberta by-election that August."
+  },
+  {
+   "difficulty": 4,
+   "question": "Which French prime minister lost a confidence vote in September 2025?",
+   "correct": "François Bayrou",
+   "incorrect": [
+    "Michel Barnier",
+    "Gabriel Attal",
+    "Élisabeth Borne"
+   ],
+   "explanation": "Bayrou called the vote himself over his budget cuts and lost; Sébastien Lecornu replaced him."
+  },
+  {
+   "difficulty": 4,
+   "question": "Merriam-Webster's 2025 Word of the Year described low-quality AI-generated content. What was it?",
+   "correct": "Slop",
+   "incorrect": [
+    "Spam",
+    "Junk",
+    "Glitch"
+   ],
+   "explanation": "It picked up the meaning of mass-produced AI posts, images and videos flooding feeds."
+  },
+  {
+   "difficulty": 4,
+   "question": "Who won the 2025 Nobel Prize in Literature?",
+   "correct": "László Krasznahorkai",
+   "incorrect": [
+    "Haruki Murakami",
+    "Can Xue",
+    "Salman Rushdie"
+   ],
+   "explanation": "The Hungarian novelist is known for very long sentences; 'Satantango' was made into a 7-hour film."
+  },
+  {
+   "difficulty": 5,
+   "question": "The 2025 Nobel Prize in Chemistry went for creating which porous materials?",
+   "correct": "Metal-organic frameworks",
+   "incorrect": [
+    "Carbon nanotubes",
+    "Quantum dots",
+    "Graphene aerogels"
+   ],
+   "explanation": "Susumu Kitagawa, Richard Robson and Omar Yaghi built crystals full of holes that can trap gases like CO₂ or pull water from desert air."
+  },
+  {
+   "difficulty": 5,
+   "question": "The 2025 Nobel Prize in Physics honored experiments showing what at the scale of an electrical circuit?",
+   "correct": "Quantum tunneling",
+   "incorrect": [
+    "Dark matter",
+    "Gravitational waves",
+    "Superfluid helium"
+   ],
+   "explanation": "John Clarke, Michel Devoret and John Martinis did it in the 1980s; it laid groundwork for quantum computers."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+  "pack": "current-2026",
+  "category": "current-events",
+  "questions": [
+    { "difficulty": 1, "question": "Which country won the 2026 FIFA World Cup?", "correct": "Spain", "incorrect": ["Argentina", "France", "Brazil"], "explanation": "Spain beat Argentina 1–0 after extra time on 19 July 2026, their second title after 2010." },
+    { "difficulty": 1, "question": "Which country hosted the 2026 Winter Olympics?", "correct": "Italy", "incorrect": ["Switzerland", "France", "Austria"], "explanation": "The Games were held across Milan and Cortina d'Ampezzo in February 2026." },
+    { "difficulty": 1, "question": "On 4 July 2026, the United States celebrated which anniversary of the Declaration of Independence?", "correct": "250th", "incorrect": ["200th", "225th", "300th"], "explanation": "The Declaration was adopted on 4 July 1776, making 2026 its semiquincentennial." },
+    { "difficulty": 2, "question": "Which country topped the medal table at the 2026 Milano Cortina Winter Olympics?", "correct": "Norway", "incorrect": ["United States", "Germany", "Italy"], "explanation": "Norway won 18 golds and 41 medals, a record for gold at a single Winter Games." },
+    { "difficulty": 2, "question": "Which team won Super Bowl LX in February 2026?", "correct": "Seattle Seahawks", "incorrect": ["New England Patriots", "Kansas City Chiefs", "Philadelphia Eagles"], "explanation": "Seattle beat New England 29–13 at Levi's Stadium in Santa Clara." },
+    { "difficulty": 2, "question": "Which team won the 2026 NBA Finals?", "correct": "New York Knicks", "incorrect": ["San Antonio Spurs", "Oklahoma City Thunder", "Boston Celtics"], "explanation": "The Knicks beat the Spurs 4–1 for their first title since 1973; Jalen Brunson was Finals MVP." },
+    { "difficulty": 2, "question": "Which NASA mission flew four astronauts around the Moon in April 2026?", "correct": "Artemis II", "incorrect": ["Artemis I", "Artemis III", "Apollo 18"], "explanation": "Launched 1 April 2026, it was the first crewed flight beyond low Earth orbit since Apollo 17 in 1972." },
+    { "difficulty": 2, "question": "Which film won Best Animated Feature at the 2026 Academy Awards?", "correct": "KPop Demon Hunters", "incorrect": ["Zootopia 2", "Elio", "The Bad Guys 2"], "explanation": "The Netflix musical about a K-pop girl group who secretly hunt demons became a global hit." },
+    { "difficulty": 3, "question": "Which film won Best Picture at the 98th Academy Awards in 2026?", "correct": "One Battle After Another", "incorrect": ["Sinners", "Hamnet", "Sentimental Value"], "explanation": "Paul Thomas Anderson also won Best Director, while 'Sinners' set a record with 16 nominations." },
+    { "difficulty": 3, "question": "Artemis II's Jeremy Hansen became the first non-American to fly around the Moon. Which country is he from?", "correct": "Canada", "incorrect": ["United Kingdom", "Japan", "Germany"], "explanation": "Hansen flew for the Canadian Space Agency alongside NASA's Wiseman, Glover and Koch." },
+    { "difficulty": 3, "question": "In which stadium was the 2026 FIFA World Cup final played?", "correct": "MetLife Stadium", "incorrect": ["SoFi Stadium", "AT&T Stadium", "Estadio Azteca"], "explanation": "The final was held in East Rutherford, New Jersey, near New York City." },
+    { "difficulty": 4, "question": "Who scored the extra-time winner in the 2026 FIFA World Cup final?", "correct": "Ferran Torres", "incorrect": ["Lamine Yamal", "Mikel Oyarzabal", "Dani Olmo"], "explanation": "His goal in the 106th minute settled a tight final against Argentina." },
+    { "difficulty": 4, "question": "Who was named MVP of Super Bowl LX?", "correct": "Kenneth Walker III", "incorrect": ["Sam Darnold", "Drake Maye", "Jaxon Smith-Njigba"], "explanation": "The Seahawks running back ran for 135 yards, the first running back to win the award in nearly three decades." }
+  ]
+}

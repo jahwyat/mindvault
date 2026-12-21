@@ -1,0 +1,1260 @@
+{
+ "pack": "core-easy",
+ "category": "history",
+ "questions": [
+  {
+   "difficulty": 1,
+   "question": "What did colonists dump into Boston Harbor in 1773 to protest British taxes?",
+   "correct": "Tea",
+   "incorrect": [
+    "Coffee",
+    "Sugar",
+    "Tobacco"
+   ],
+   "explanation": "The Boston Tea Party destroyed 342 chests of East India Company tea over 'taxation without representation.'"
+  },
+  {
+   "difficulty": 1,
+   "question": "Which silversmith made a famous midnight ride in 1775 to warn that British troops were coming?",
+   "correct": "Paul Revere",
+   "incorrect": [
+    "Samuel Adams",
+    "John Hancock",
+    "Patrick Henry"
+   ],
+   "explanation": "Revere rode from Boston toward Lexington on April 18, 1775, the night before the first battles of the Revolution."
+  },
+  {
+   "difficulty": 1,
+   "question": "Who wrote the words to \"The Star-Spangled Banner\"?",
+   "correct": "Francis Scott Key",
+   "incorrect": [
+    "Thomas Jefferson",
+    "Paul Revere",
+    "John Philip Sousa"
+   ],
+   "explanation": "Key wrote it in 1814 after watching the British bombard Fort McHenry in Baltimore."
+  },
+  {
+   "difficulty": 1,
+   "question": "In which city is the Liberty Bell displayed?",
+   "correct": "Philadelphia",
+   "incorrect": [
+    "Boston",
+    "Washington, D.C.",
+    "New York City"
+   ],
+   "explanation": "The cracked bell hangs near Independence Hall, where the Declaration of Independence was signed."
+  },
+  {
+   "difficulty": 1,
+   "question": "What was the Underground Railroad?",
+   "correct": "A secret network that helped enslaved people escape",
+   "incorrect": [
+    "The first subway in New York",
+    "A railroad built through the Rocky Mountains",
+    "A Civil War supply line"
+   ],
+   "explanation": "It wasn't a real railroad: safe houses and guides helped thousands reach free states and Canada."
+  },
+  {
+   "difficulty": 1,
+   "question": "In which state did the Salem witch trials take place in 1692?",
+   "correct": "Massachusetts",
+   "incorrect": [
+    "Virginia",
+    "Connecticut",
+    "Pennsylvania"
+   ],
+   "explanation": "Twenty people were executed in and around Salem, Massachusetts, after a wave of accusations."
+  },
+  {
+   "difficulty": 1,
+   "question": "Ellis Island was the main entry point for immigrants arriving in which city?",
+   "correct": "New York City",
+   "incorrect": [
+    "Boston",
+    "Philadelphia",
+    "Baltimore"
+   ],
+   "explanation": "About 12 million immigrants passed through Ellis Island between 1892 and 1954."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which American city was devastated by a huge earthquake and fire in 1906?",
+   "correct": "San Francisco",
+   "incorrect": [
+    "Los Angeles",
+    "Seattle",
+    "Chicago"
+   ],
+   "explanation": "The quake and the fires after it destroyed about 80% of the city."
+  },
+  {
+   "difficulty": 1,
+   "question": "What was the Pony Express famous for carrying?",
+   "correct": "Mail",
+   "incorrect": [
+    "Gold",
+    "Soldiers",
+    "Newspapers only"
+   ],
+   "explanation": "In 1860–61, relay riders carried mail about 1,900 miles from Missouri to California in around ten days."
+  },
+  {
+   "difficulty": 1,
+   "question": "What kind of aircraft was the Hindenburg, which burst into flames in 1937?",
+   "correct": "An airship",
+   "incorrect": [
+    "A jet airliner",
+    "A seaplane",
+    "A helicopter"
+   ],
+   "explanation": "The hydrogen-filled German zeppelin caught fire while landing in New Jersey."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which frontiersman, known for his coonskin cap, died at the Alamo in 1836?",
+   "correct": "Davy Crockett",
+   "incorrect": [
+    "Daniel Boone",
+    "Kit Carson",
+    "Buffalo Bill"
+   ],
+   "explanation": "The former Tennessee congressman died with the other Alamo defenders fighting Mexican forces."
+  },
+  {
+   "difficulty": 1,
+   "question": "What did Johnny Appleseed famously plant across the American frontier?",
+   "correct": "Apple trees",
+   "incorrect": [
+    "Corn",
+    "Oak trees",
+    "Sunflowers"
+   ],
+   "explanation": "John Chapman planted apple nurseries across Ohio, Indiana and Illinois in the early 1800s."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which canal, opened in 1914, links the Atlantic and Pacific Oceans?",
+   "correct": "The Panama Canal",
+   "incorrect": [
+    "The Suez Canal",
+    "The Erie Canal",
+    "The Kiel Canal"
+   ],
+   "explanation": "It saved ships the long trip around the southern tip of South America."
+  },
+  {
+   "difficulty": 1,
+   "question": "What was the name of the first artificial satellite, launched in 1957?",
+   "correct": "Sputnik",
+   "incorrect": [
+    "Explorer",
+    "Vostok",
+    "Telstar"
+   ],
+   "explanation": "The Soviet Union's Sputnik 1 kicked off the Space Race."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Italian dictator was allied with Hitler in World War II?",
+   "correct": "Benito Mussolini",
+   "incorrect": [
+    "Francisco Franco",
+    "Victor Emmanuel III",
+    "Giuseppe Garibaldi"
+   ],
+   "explanation": "Mussolini ruled Italy from 1922 and joined the war on Germany's side in 1940."
+  },
+  {
+   "difficulty": 1,
+   "question": "What were German submarines in the World Wars commonly called?",
+   "correct": "U-boats",
+   "incorrect": [
+    "Panzers",
+    "Zeppelins",
+    "Stukas"
+   ],
+   "explanation": "From the German Unterseeboot, meaning 'undersea boat.'"
+  },
+  {
+   "difficulty": 1,
+   "question": "What did V-E Day in May 1945 celebrate?",
+   "correct": "Victory in Europe",
+   "incorrect": [
+    "Victory over Japan",
+    "The end of World War I",
+    "The D-Day landings"
+   ],
+   "explanation": "Germany surrendered on May 8, 1945; V-J Day (victory over Japan) came later that year."
+  },
+  {
+   "difficulty": 1,
+   "question": "The Battle of Britain in 1940 was fought mostly where?",
+   "correct": "In the air",
+   "incorrect": [
+    "On the beaches",
+    "At sea",
+    "In the streets of London"
+   ],
+   "explanation": "The Royal Air Force fought off the German Luftwaffe, which stopped Hitler's planned invasion."
+  },
+  {
+   "difficulty": 1,
+   "question": "What was the name of the German machine used to send coded messages in World War II?",
+   "correct": "Enigma",
+   "incorrect": [
+    "Colossus",
+    "Ultra",
+    "Lorenz"
+   ],
+   "explanation": "Codebreakers at Britain's Bletchley Park cracked it, which helped shorten the war."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which British mathematician helped crack the Enigma code at Bletchley Park?",
+   "correct": "Alan Turing",
+   "incorrect": [
+    "Isaac Newton",
+    "Charles Babbage",
+    "Stephen Hawking"
+   ],
+   "explanation": "Turing designed the Bombe machine that sped up codebreaking; he's also a father of computer science."
+  },
+  {
+   "difficulty": 1,
+   "question": "In 1997, Britain handed Hong Kong back to which country?",
+   "correct": "China",
+   "incorrect": [
+    "Japan",
+    "Taiwan",
+    "Singapore"
+   ],
+   "explanation": "Britain had ruled Hong Kong for about 150 years."
+  },
+  {
+   "difficulty": 1,
+   "question": "In 1588, England defeated a huge fleet sent by which country?",
+   "correct": "Spain",
+   "incorrect": [
+    "France",
+    "Portugal",
+    "The Netherlands"
+   ],
+   "explanation": "The Spanish Armada was beaten by English ships and wrecked by storms."
+  },
+  {
+   "difficulty": 1,
+   "question": "Who invented the printing press with movable metal type around 1440?",
+   "correct": "Johannes Gutenberg",
+   "incorrect": [
+    "Leonardo da Vinci",
+    "Galileo Galilei",
+    "Martin Luther"
+   ],
+   "explanation": "His press made books far cheaper and helped spread the Renaissance and the Reformation."
+  },
+  {
+   "difficulty": 1,
+   "question": "Who painted the Mona Lisa?",
+   "correct": "Leonardo da Vinci",
+   "incorrect": [
+    "Michelangelo",
+    "Raphael",
+    "Vincent van Gogh"
+   ],
+   "explanation": "He worked on it in the early 1500s; it hangs in the Louvre in Paris."
+  },
+  {
+   "difficulty": 1,
+   "question": "Who painted the ceiling of the Sistine Chapel?",
+   "correct": "Michelangelo",
+   "incorrect": [
+    "Leonardo da Vinci",
+    "Raphael",
+    "Donatello"
+   ],
+   "explanation": "He painted it between 1508 and 1512, mostly standing on scaffolding."
+  },
+  {
+   "difficulty": 1,
+   "question": "What was the name of the 'rebirth' of art and learning in Europe from the 1300s to the 1600s?",
+   "correct": "The Renaissance",
+   "incorrect": [
+    "The Enlightenment",
+    "The Reformation",
+    "The Middle Ages"
+   ],
+   "explanation": "It began in Italy, with figures like Leonardo da Vinci and Michelangelo."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which German monk started the Protestant Reformation with his 95 Theses in 1517?",
+   "correct": "Martin Luther",
+   "incorrect": [
+    "John Calvin",
+    "Johannes Gutenberg",
+    "Thomas More"
+   ],
+   "explanation": "Luther attacked the sale of indulgences by the Catholic Church."
+  },
+  {
+   "difficulty": 1,
+   "question": "What were the medieval wars fought by European Christians for control of the Holy Land called?",
+   "correct": "The Crusades",
+   "incorrect": [
+    "The Hundred Years' War",
+    "The Wars of the Roses",
+    "The Reconquista"
+   ],
+   "explanation": "There were several major Crusades between 1096 and 1291."
+  },
+  {
+   "difficulty": 1,
+   "question": "Who won the Battle of Hastings in 1066 and became King of England?",
+   "correct": "William the Conqueror",
+   "incorrect": [
+    "Richard the Lionheart",
+    "Alfred the Great",
+    "Harald Hardrada"
+   ],
+   "explanation": "The Duke of Normandy defeated King Harold II and was crowned on Christmas Day 1066."
+  },
+  {
+   "difficulty": 1,
+   "question": "In legend, Robin Hood and his Merry Men lived in which forest?",
+   "correct": "Sherwood Forest",
+   "incorrect": [
+    "Black Forest",
+    "Forest of Dean",
+    "Epping Forest"
+   ],
+   "explanation": "Sherwood is in Nottinghamshire, home of Robin Hood's enemy, the Sheriff of Nottingham."
+  },
+  {
+   "difficulty": 1,
+   "question": "The Vikings came from which part of Europe?",
+   "correct": "Scandinavia",
+   "incorrect": [
+    "The Balkans",
+    "Iberia",
+    "The British Isles"
+   ],
+   "explanation": "They sailed from what is now Norway, Denmark and Sweden, raiding and trading from about 793 to 1066."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which empire in Peru did Francisco Pizarro conquer?",
+   "correct": "The Inca Empire",
+   "incorrect": [
+    "The Aztec Empire",
+    "The Maya",
+    "The Olmec"
+   ],
+   "explanation": "Pizarro captured the Inca ruler Atahualpa in 1532."
+  },
+  {
+   "difficulty": 1,
+   "question": "Who wrote \"On the Origin of Species\" in 1859?",
+   "correct": "Charles Darwin",
+   "incorrect": [
+    "Gregor Mendel",
+    "Isaac Newton",
+    "Alfred Russel Wallace"
+   ],
+   "explanation": "It laid out his theory of evolution by natural selection."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Russian monk had huge influence over the family of Tsar Nicholas II?",
+   "correct": "Rasputin",
+   "incorrect": [
+    "Trotsky",
+    "Lenin",
+    "Tolstoy"
+   ],
+   "explanation": "Grigori Rasputin seemed to ease the young heir's hemophilia; nobles murdered him in 1916."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Paris fortress and prison was stormed on July 14, 1789?",
+   "correct": "The Bastille",
+   "incorrect": [
+    "The Louvre",
+    "Versailles",
+    "Notre-Dame"
+   ],
+   "explanation": "The storming of the Bastille is celebrated as France's national day."
+  },
+  {
+   "difficulty": 1,
+   "question": "What device was used to execute thousands during the French Revolution?",
+   "correct": "The guillotine",
+   "incorrect": [
+    "The gallows",
+    "The firing squad",
+    "The electric chair"
+   ],
+   "explanation": "It was promoted as a quicker, more humane method; Louis XVI and Marie Antoinette both died by it."
+  },
+  {
+   "difficulty": 1,
+   "question": "Who led the Bolsheviks in the Russian Revolution of 1917?",
+   "correct": "Vladimir Lenin",
+   "incorrect": [
+    "Joseph Stalin",
+    "Leon Trotsky",
+    "Nicholas II"
+   ],
+   "explanation": "Lenin founded the Soviet state and led it until his death in 1924."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which country did Mexico win its independence from in 1821?",
+   "correct": "Spain",
+   "incorrect": [
+    "France",
+    "Portugal",
+    "The United States"
+   ],
+   "explanation": "The war for independence began in 1810 with Father Miguel Hidalgo's call to revolt."
+  },
+  {
+   "difficulty": 1,
+   "question": "Who led the first expedition to reach the summit of Mount Everest in 1953?",
+   "correct": "Edmund Hillary and Tenzing Norgay",
+   "incorrect": [
+    "George Mallory and Andrew Irvine",
+    "Reinhold Messner and Peter Habeler",
+    "Roald Amundsen and Robert Scott"
+   ],
+   "explanation": "The New Zealand beekeeper and the Sherpa mountaineer reached the top on May 29, 1953."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which 1969 music festival drew about 400,000 people to a farm in New York?",
+   "correct": "Woodstock",
+   "incorrect": [
+    "Coachella",
+    "Lollapalooza",
+    "Monterey Pop"
+   ],
+   "explanation": "Jimi Hendrix, Janis Joplin and The Who were among the performers."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which band led the 'British Invasion' of American music in 1964?",
+   "correct": "The Beatles",
+   "incorrect": [
+    "The Rolling Stones",
+    "The Who",
+    "Queen"
+   ],
+   "explanation": "About 73 million Americans watched them on The Ed Sullivan Show in February 1964."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which boxing champion refused to be drafted into the Vietnam War?",
+   "correct": "Muhammad Ali",
+   "incorrect": [
+    "Joe Frazier",
+    "George Foreman",
+    "Sonny Liston"
+   ],
+   "explanation": "He was stripped of his title in 1967; the Supreme Court overturned his conviction in 1971."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which British princess died in a car crash in Paris in 1997?",
+   "correct": "Princess Diana",
+   "incorrect": [
+    "Princess Margaret",
+    "Princess Anne",
+    "Princess Grace"
+   ],
+   "explanation": "Diana, Princess of Wales, was 36."
+  },
+  {
+   "difficulty": 1,
+   "question": "What was the 'Y2K bug' that people feared at the end of 1999?",
+   "correct": "Computers mistaking 2000 for 1900",
+   "incorrect": [
+    "A deadly new flu virus",
+    "A stock market crash",
+    "A comet hitting Earth"
+   ],
+   "explanation": "Old software stored years as two digits; billions were spent fixing it and little went wrong."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which U.S. state became the 50th state in 1959?",
+   "correct": "Hawaii",
+   "incorrect": [
+    "Alaska",
+    "Puerto Rico",
+    "Arizona"
+   ],
+   "explanation": "Alaska became the 49th state earlier that same year."
+  },
+  {
+   "difficulty": 1,
+   "question": "Legend blames which animal for starting the Great Chicago Fire of 1871?",
+   "correct": "A cow",
+   "incorrect": [
+    "A horse",
+    "A dog",
+    "A goat"
+   ],
+   "explanation": "The story says Mrs. O'Leary's cow kicked over a lantern; a reporter later admitted making it up."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which British explorer died with his team returning from the South Pole in 1912?",
+   "correct": "Robert Falcon Scott",
+   "incorrect": [
+    "Ernest Shackleton",
+    "James Cook",
+    "David Livingstone"
+   ],
+   "explanation": "Scott's party found Amundsen's tent at the pole and died on the way back."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which British explorer mapped the east coast of Australia in 1770?",
+   "correct": "James Cook",
+   "incorrect": [
+    "Francis Drake",
+    "Abel Tasman",
+    "Walter Raleigh"
+   ],
+   "explanation": "Cook sailed HMS Endeavour and claimed the coast for Britain."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which ship carried Charles Darwin around the world from 1831 to 1836?",
+   "correct": "HMS Beagle",
+   "incorrect": [
+    "HMS Victory",
+    "HMS Endeavour",
+    "HMS Bounty"
+   ],
+   "explanation": "What he saw on the voyage, especially in the Galápagos, shaped his theory of evolution."
+  },
+  {
+   "difficulty": 2,
+   "question": "Who wrote \"Uncle Tom's Cabin,\" the 1852 novel that turned many Americans against slavery?",
+   "correct": "Harriet Beecher Stowe",
+   "incorrect": [
+    "Louisa May Alcott",
+    "Harriet Tubman",
+    "Emily Dickinson"
+   ],
+   "explanation": "It was the best-selling novel of the 1800s."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which amendment to the U.S. Constitution abolished slavery?",
+   "correct": "The 13th Amendment",
+   "incorrect": [
+    "The 1st Amendment",
+    "The 15th Amendment",
+    "The 19th Amendment"
+   ],
+   "explanation": "It was ratified in December 1865, after the Civil War."
+  },
+  {
+   "difficulty": 2,
+   "question": "Who founded the American Red Cross in 1881?",
+   "correct": "Clara Barton",
+   "incorrect": [
+    "Florence Nightingale",
+    "Susan B. Anthony",
+    "Dorothea Dix"
+   ],
+   "explanation": "She was a Civil War nurse known as the 'Angel of the Battlefield.'"
+  },
+  {
+   "difficulty": 2,
+   "question": "The first transcontinental railroad was completed in 1869 at Promontory Summit in which state?",
+   "correct": "Utah",
+   "incorrect": [
+    "Nebraska",
+    "Nevada",
+    "Wyoming"
+   ],
+   "explanation": "A golden spike joined the Union Pacific and Central Pacific lines."
+  },
+  {
+   "difficulty": 2,
+   "question": "Who was the president of the Confederate States during the Civil War?",
+   "correct": "Jefferson Davis",
+   "incorrect": [
+    "Robert E. Lee",
+    "Stonewall Jackson",
+    "Alexander Stephens"
+   ],
+   "explanation": "Davis was a former U.S. senator and secretary of war."
+  },
+  {
+   "difficulty": 2,
+   "question": "What city was the capital of the Confederacy for most of the Civil War?",
+   "correct": "Richmond",
+   "incorrect": [
+    "Atlanta",
+    "Charleston",
+    "New Orleans"
+   ],
+   "explanation": "Montgomery, Alabama, was the first capital; it moved to Richmond, Virginia, in 1861."
+  },
+  {
+   "difficulty": 2,
+   "question": "Where did Robert E. Lee surrender to Ulysses S. Grant in 1865?",
+   "correct": "Appomattox Court House",
+   "incorrect": [
+    "Gettysburg",
+    "Richmond",
+    "Fort Sumter"
+   ],
+   "explanation": "The surrender in Virginia on April 9, 1865, effectively ended the Civil War."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Union general led the 'March to the Sea' through Georgia in 1864?",
+   "correct": "William T. Sherman",
+   "incorrect": [
+    "George McClellan",
+    "Ulysses S. Grant",
+    "George Meade"
+   ],
+   "explanation": "His army destroyed railroads and supplies from Atlanta to Savannah."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which French nobleman became a general for George Washington in the American Revolution?",
+   "correct": "The Marquis de Lafayette",
+   "incorrect": [
+    "Napoleon Bonaparte",
+    "Cardinal Richelieu",
+    "The Duke of Orleans"
+   ],
+   "explanation": "He joined the cause at 19 and later helped win the Siege of Yorktown."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which frontiersman blazed the Wilderness Road into Kentucky?",
+   "correct": "Daniel Boone",
+   "incorrect": [
+    "Davy Crockett",
+    "Kit Carson",
+    "Jim Bowie"
+   ],
+   "explanation": "In 1775 he led settlers through the Cumberland Gap and founded Boonesborough."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which outlaw was shot in 1882 by Robert Ford, a member of his own gang?",
+   "correct": "Jesse James",
+   "incorrect": [
+    "Billy the Kid",
+    "Butch Cassidy",
+    "Doc Holliday"
+   ],
+   "explanation": "Ford shot him from behind for the reward money."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which famous 1881 gunfight took place in Tombstone, Arizona?",
+   "correct": "The Gunfight at the O.K. Corral",
+   "incorrect": [
+    "The Battle of the Alamo",
+    "The Johnson County War",
+    "The Lincoln County War"
+   ],
+   "explanation": "It lasted about 30 seconds; Wyatt Earp, his brothers and Doc Holliday fought the Clantons and McLaurys."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Apache leader was one of the last to surrender to the U.S. Army, in 1886?",
+   "correct": "Geronimo",
+   "incorrect": [
+    "Sitting Bull",
+    "Crazy Horse",
+    "Cochise"
+   ],
+   "explanation": "He later appeared at the 1904 World's Fair and rode in Theodore Roosevelt's inaugural parade."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Lakota chief led his people at the Battle of Little Bighorn alongside Crazy Horse?",
+   "correct": "Sitting Bull",
+   "incorrect": [
+    "Geronimo",
+    "Red Cloud",
+    "Chief Joseph"
+   ],
+   "explanation": "Custer's 7th Cavalry was wiped out on June 25, 1876."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Norse explorer reached North America around the year 1000?",
+   "correct": "Leif Erikson",
+   "incorrect": [
+    "Erik the Red",
+    "Ragnar Lothbrok",
+    "Harald Hardrada"
+   ],
+   "explanation": "Remains of a Norse settlement were found at L'Anse aux Meadows in Newfoundland."
+  },
+  {
+   "difficulty": 2,
+   "question": "What was the capital of the Byzantine Empire?",
+   "correct": "Constantinople",
+   "incorrect": [
+    "Rome",
+    "Athens",
+    "Alexandria"
+   ],
+   "explanation": "Today the city is Istanbul, Turkey."
+  },
+  {
+   "difficulty": 2,
+   "question": "Who captured Constantinople in 1453, ending the Byzantine Empire?",
+   "correct": "The Ottoman Turks",
+   "incorrect": [
+    "The Mongols",
+    "The Venetians",
+    "The Crusaders"
+   ],
+   "explanation": "Sultan Mehmed II used giant cannons to break through the city walls."
+  },
+  {
+   "difficulty": 2,
+   "question": "Who was crowned the first Holy Roman Emperor on Christmas Day in the year 800?",
+   "correct": "Charlemagne",
+   "incorrect": [
+    "Otto the Great",
+    "Constantine",
+    "Frederick Barbarossa"
+   ],
+   "explanation": "Pope Leo III crowned the Frankish king in Rome."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Scottish inventor greatly improved the steam engine in the 1760s and 1770s?",
+   "correct": "James Watt",
+   "incorrect": [
+    "George Stephenson",
+    "Robert Fulton",
+    "Thomas Newcomen"
+   ],
+   "explanation": "The watt, a unit of power, is named after him."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Russian tsar founded St. Petersburg in 1703?",
+   "correct": "Peter the Great",
+   "incorrect": [
+    "Ivan the Terrible",
+    "Nicholas II",
+    "Alexander I"
+   ],
+   "explanation": "He built it as a 'window to Europe' and made it Russia's capital."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which German-born empress ruled Russia from 1762 to 1796?",
+   "correct": "Catherine the Great",
+   "incorrect": [
+    "Elizabeth of Russia",
+    "Anna of Russia",
+    "Maria Theresa"
+   ],
+   "explanation": "She took power after her husband, Peter III, was overthrown."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which British admiral was killed winning the Battle of Trafalgar in 1805?",
+   "correct": "Horatio Nelson",
+   "incorrect": [
+    "Francis Drake",
+    "Duke of Wellington",
+    "Walter Raleigh"
+   ],
+   "explanation": "Nelson's statue stands on top of Nelson's Column in London's Trafalgar Square."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which British general defeated Napoleon at Waterloo in 1815?",
+   "correct": "The Duke of Wellington",
+   "incorrect": [
+    "Horatio Nelson",
+    "John Churchill",
+    "Lord Cornwallis"
+   ],
+   "explanation": "Arthur Wellesley later became British prime minister; Wellington boots are named after him."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Prussian statesman unified Germany in 1871?",
+   "correct": "Otto von Bismarck",
+   "incorrect": [
+    "Kaiser Wilhelm II",
+    "Frederick the Great",
+    "Paul von Hindenburg"
+   ],
+   "explanation": "Known as the 'Iron Chancellor,' he united the German states after three short wars."
+  },
+  {
+   "difficulty": 2,
+   "question": "What was the name of Charles Lindbergh's plane on his 1927 solo flight across the Atlantic?",
+   "correct": "Spirit of St. Louis",
+   "incorrect": [
+    "Enola Gay",
+    "Kitty Hawk",
+    "Memphis Belle"
+   ],
+   "explanation": "He flew 33.5 hours nonstop from New York to Paris."
+  },
+  {
+   "difficulty": 2,
+   "question": "In which city did the 1955 bus boycott sparked by Rosa Parks take place?",
+   "correct": "Montgomery, Alabama",
+   "incorrect": [
+    "Birmingham, Alabama",
+    "Atlanta, Georgia",
+    "Selma, Alabama"
+   ],
+   "explanation": "The boycott lasted 381 days and made Martin Luther King Jr. a national figure."
+  },
+  {
+   "difficulty": 2,
+   "question": "Who became the first Black justice of the U.S. Supreme Court, in 1967?",
+   "correct": "Thurgood Marshall",
+   "incorrect": [
+    "Clarence Thomas",
+    "Frederick Douglass",
+    "W. E. B. Du Bois"
+   ],
+   "explanation": "As a lawyer, he had won Brown v. Board of Education before the same court."
+  },
+  {
+   "difficulty": 2,
+   "question": "What happened at Three Mile Island in Pennsylvania in 1979?",
+   "correct": "A nuclear power plant accident",
+   "incorrect": [
+    "A massive oil spill",
+    "A coal mine collapse",
+    "A dam failure"
+   ],
+   "explanation": "A reactor partly melted down; it was the worst nuclear accident in U.S. history."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which oil tanker caused a huge spill off the coast of Alaska in 1989?",
+   "correct": "Exxon Valdez",
+   "incorrect": [
+    "Deepwater Horizon",
+    "Torrey Canyon",
+    "Amoco Cadiz"
+   ],
+   "explanation": "It spilled about 11 million gallons into Prince William Sound."
+  },
+  {
+   "difficulty": 2,
+   "question": "In what year did the Soviet Union break up?",
+   "correct": "1991",
+   "incorrect": [
+    "1985",
+    "1989",
+    "1993"
+   ],
+   "explanation": "It dissolved in December 1991 into 15 independent countries."
+  },
+  {
+   "difficulty": 2,
+   "question": "Who was the leader of the Soviet Union during the Cuban Missile Crisis?",
+   "correct": "Nikita Khrushchev",
+   "incorrect": [
+    "Joseph Stalin",
+    "Leonid Brezhnev",
+    "Mikhail Gorbachev"
+   ],
+   "explanation": "Khrushchev agreed to remove the missiles from Cuba in October 1962."
+  },
+  {
+   "difficulty": 2,
+   "question": "What was the name of the Soviet dog that orbited Earth in 1957?",
+   "correct": "Laika",
+   "incorrect": [
+    "Belka",
+    "Strelka",
+    "Sputnik"
+   ],
+   "explanation": "She was the first animal to orbit Earth, aboard Sputnik 2."
+  },
+  {
+   "difficulty": 2,
+   "question": "Who was the first woman to serve as prime minister of India?",
+   "correct": "Indira Gandhi",
+   "incorrect": [
+    "Sonia Gandhi",
+    "Benazir Bhutto",
+    "Pratibha Patil"
+   ],
+   "explanation": "She led India from 1966 to 1977 and again from 1980 until her assassination in 1984."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which German general was nicknamed the 'Desert Fox'?",
+   "correct": "Erwin Rommel",
+   "incorrect": [
+    "Heinz Guderian",
+    "Hermann Göring",
+    "Erich von Manstein"
+   ],
+   "explanation": "He commanded German forces in North Africa."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which American general promised \"I shall return\" when forced out of the Philippines in 1942?",
+   "correct": "Douglas MacArthur",
+   "incorrect": [
+    "George S. Patton",
+    "Dwight D. Eisenhower",
+    "Omar Bradley"
+   ],
+   "explanation": "He did return in 1944 and later oversaw the occupation of Japan."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which empire, centered in today's Turkey, collapsed after World War I?",
+   "correct": "The Ottoman Empire",
+   "incorrect": [
+    "The Persian Empire",
+    "The Byzantine Empire",
+    "The Mughal Empire"
+   ],
+   "explanation": "It had lasted over 600 years; modern Turkey was founded in 1923."
+  },
+  {
+   "difficulty": 2,
+   "question": "Who founded the modern Republic of Turkey in 1923?",
+   "correct": "Mustafa Kemal Atatürk",
+   "incorrect": [
+    "Suleiman the Magnificent",
+    "Mehmed II",
+    "Enver Pasha"
+   ],
+   "explanation": "Atatürk means 'Father of the Turks.'"
+  },
+  {
+   "difficulty": 2,
+   "question": "Which country was ruled by a shah until its 1979 revolution?",
+   "correct": "Iran",
+   "incorrect": [
+    "Iraq",
+    "Saudi Arabia",
+    "Egypt"
+   ],
+   "explanation": "Shah Mohammad Reza Pahlavi fled, and Ayatollah Khomeini came to power."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which name did Britain's royal family take in 1917, replacing a German one?",
+   "correct": "Windsor",
+   "incorrect": [
+    "Tudor",
+    "Stuart",
+    "York"
+   ],
+   "explanation": "King George V dropped Saxe-Coburg and Gotha during World War I."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which country was split at the 38th parallel after World War II?",
+   "correct": "Korea",
+   "incorrect": [
+    "Vietnam",
+    "Germany",
+    "China"
+   ],
+   "explanation": "The Soviets occupied the north and the Americans the south."
+  },
+  {
+   "difficulty": 2,
+   "question": "Who led much of South America to independence from Spain and is called 'The Liberator'?",
+   "correct": "Simón Bolívar",
+   "incorrect": [
+    "José de San Martín",
+    "Bernardo O'Higgins",
+    "Che Guevara"
+   ],
+   "explanation": "Bolivia is named after him."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Argentine first lady was nicknamed 'Evita'?",
+   "correct": "Eva Perón",
+   "incorrect": [
+    "Isabel Perón",
+    "Cristina Kirchner",
+    "Frida Kahlo"
+   ],
+   "explanation": "She was hugely popular with the working class and died in 1952 at 33."
+  },
+  {
+   "difficulty": 2,
+   "question": "The Suez Canal connects the Mediterranean Sea to which sea?",
+   "correct": "The Red Sea",
+   "incorrect": [
+    "The Black Sea",
+    "The Arabian Sea",
+    "The Caspian Sea"
+   ],
+   "explanation": "It opened in 1869 and lets ships skip the trip around Africa."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which English engineer built the Rocket, an early steam locomotive, in 1829?",
+   "correct": "George Stephenson",
+   "incorrect": [
+    "James Watt",
+    "Isambard Kingdom Brunel",
+    "Richard Trevithick"
+   ],
+   "explanation": "He and his son Robert built the Rocket; he's called the 'Father of Railways.'"
+  },
+  {
+   "difficulty": 2,
+   "question": "Which tribe joined the Pilgrims for the harvest feast of 1621 often called the first Thanksgiving?",
+   "correct": "The Wampanoag",
+   "incorrect": [
+    "The Cherokee",
+    "The Iroquois",
+    "The Sioux"
+   ],
+   "explanation": "Their leader, Massasoit, came with about 90 men."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which young American spy said \"I only regret that I have but one life to lose for my country\"?",
+   "correct": "Nathan Hale",
+   "incorrect": [
+    "Paul Revere",
+    "Benedict Arnold",
+    "Patrick Henry"
+   ],
+   "explanation": "The British hanged him in 1776, when he was 21."
+  },
+  {
+   "difficulty": 2,
+   "question": "In Boston's Old North Church, how many lanterns meant the British were coming 'by sea'?",
+   "correct": "Two",
+   "incorrect": [
+    "One",
+    "Three",
+    "Four"
+   ],
+   "explanation": "\"One if by land, and two if by sea\": two lanterns showed troops crossing the Charles River by boat."
+  },
+  {
+   "difficulty": 2,
+   "question": "What were the German soldiers that Britain hired to fight in the American Revolution called?",
+   "correct": "Hessians",
+   "incorrect": [
+    "Redcoats",
+    "Loyalists",
+    "Grenadiers"
+   ],
+   "explanation": "Many came from the German state of Hesse-Kassel; Washington surprised them at Trenton in 1776."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which sharpshooter starred in Buffalo Bill's Wild West show?",
+   "correct": "Annie Oakley",
+   "incorrect": [
+    "Calamity Jane",
+    "Belle Starr",
+    "Martha Jane Cannary"
+   ],
+   "explanation": "She could split a playing card edge-on with a bullet from 90 feet."
+  },
+  {
+   "difficulty": 1,
+   "question": "What was the main goal of the 1960s Space Race between the U.S. and the Soviet Union?",
+   "correct": "Reaching the Moon first",
+   "incorrect": [
+    "Building the tallest rocket",
+    "Finding life on Mars",
+    "Launching the first space station"
+   ],
+   "explanation": "The U.S. won when Apollo 11 landed in July 1969."
+  },
+  {
+   "difficulty": 1,
+   "question": "What did office workers throw from windows during New York's famous ticker-tape parades?",
+   "correct": "Paper strips",
+   "incorrect": [
+    "Flower petals",
+    "Wrapped candy",
+    "Bird feathers"
+   ],
+   "explanation": "Ticker tape was the paper strip that printed stock prices; office workers tossed it out the windows."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which shipping company owned the Titanic?",
+   "correct": "White Star Line",
+   "incorrect": [
+    "Cunard Line",
+    "Hamburg America Line",
+    "P&O"
+   ],
+   "explanation": "The Belfast shipyard Harland & Wolff built it for the White Star Line; White Star later merged with its rival Cunard."
+  },
+  {
+   "difficulty": 1,
+   "question": "During the Gold Rush, what did prospectors swirl water and gravel in to find gold?",
+   "correct": "A pan",
+   "incorrect": [
+    "A pickaxe",
+    "A lantern",
+    "A saddlebag"
+   ],
+   "explanation": "Swirling water and gravel in a pan let the heavy gold settle to the bottom."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which famous ship rescued survivors of the Titanic?",
+   "correct": "RMS Carpathia",
+   "incorrect": [
+    "RMS Lusitania",
+    "RMS Olympic",
+    "SS Californian"
+   ],
+   "explanation": "The Carpathia raced through the ice field and picked up 705 survivors."
+  },
+  {
+   "difficulty": 1,
+   "question": "The Great Wall of China was mainly built to keep out what?",
+   "correct": "Invaders from the north",
+   "incorrect": [
+    "Floods",
+    "Wild animals",
+    "Sandstorms"
+   ],
+   "explanation": "Most of the wall standing today was built during the Ming dynasty against Mongol raids."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which leader's 'Long March' in 1934–35 helped the Chinese Communists survive?",
+   "correct": "Mao Zedong's",
+   "incorrect": [
+    "Chiang Kai-shek's",
+    "Sun Yat-sen's",
+    "Deng Xiaoping's"
+   ],
+   "explanation": "The Red Army retreated about 6,000 miles; fewer than one in ten finished."
+  },
+  {
+   "difficulty": 1,
+   "question": "In 1989, a lone man famously stood in front of a column of tanks in which Chinese city?",
+   "correct": "Beijing",
+   "incorrect": [
+    "Shanghai",
+    "Hong Kong",
+    "Guangzhou"
+   ],
+   "explanation": "The 'Tank Man' photo was taken the day after the Tiananmen Square crackdown."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which 1863 battle in Mississippi gave the Union control of the Mississippi River?",
+   "correct": "Vicksburg",
+   "incorrect": [
+    "Shiloh",
+    "Antietam",
+    "Chickamauga"
+   ],
+   "explanation": "The city surrendered to Grant on July 4, 1863, the day after Gettysburg ended."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Confederate general earned the nickname 'Stonewall'?",
+   "correct": "Thomas Jackson",
+   "incorrect": [
+    "James Longstreet",
+    "J. E. B. Stuart",
+    "Robert E. Lee"
+   ],
+   "explanation": "At the First Battle of Bull Run, an officer said he stood 'like a stone wall.'"
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Civil War nurse and spy was the first woman to receive a Medal of Honor?",
+   "correct": "Mary Edwards Walker",
+   "incorrect": [
+    "Clara Barton",
+    "Harriet Tubman",
+    "Dorothea Dix"
+   ],
+   "explanation": "She was a surgeon who was captured as a spy; she received the medal in 1865."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which former Pony Express rider and Army scout went on to run a famous Wild West show?",
+   "correct": "Buffalo Bill",
+   "incorrect": [
+    "Billy the Kid",
+    "Jesse James",
+    "Wild Bill Hickok"
+   ],
+   "explanation": "William F. Cody, known as Buffalo Bill, toured the U.S. and Europe with his show for 30 years."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which American social worker founded Chicago's Hull House and won the Nobel Peace Prize?",
+   "correct": "Jane Addams",
+   "incorrect": [
+    "Clara Barton",
+    "Eleanor Roosevelt",
+    "Susan B. Anthony"
+   ],
+   "explanation": "She was the first American woman to win the Nobel Peace Prize, in 1931."
+  },
+  {
+   "difficulty": 2,
+   "question": "The Wright brothers' first flight in 1903 took place at Kitty Hawk in which state?",
+   "correct": "North Carolina",
+   "incorrect": [
+    "Ohio",
+    "Virginia",
+    "South Carolina"
+   ],
+   "explanation": "The Wright brothers came from Dayton, Ohio, but chose Kitty Hawk for its steady winds and soft sand."
+  },
+  {
+   "difficulty": 1,
+   "question": "What did people in the 1950s build in their backyards, fearing a nuclear attack?",
+   "correct": "Fallout shelters",
+   "incorrect": [
+    "Bomb towers",
+    "Missile silos",
+    "Moats"
+   ],
+   "explanation": "Schools also ran 'duck and cover' drills during the Cold War."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which famous code of the Navajo helped U.S. Marines in World War II?",
+   "correct": "Their language, used as an unbreakable code",
+   "incorrect": [
+    "Smoke signals",
+    "Drum messages",
+    "A secret alphabet of knots"
+   ],
+   "explanation": "The Navajo Code Talkers sent messages the Japanese never cracked."
+  }
+ ]
+}

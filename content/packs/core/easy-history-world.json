@@ -1,0 +1,1436 @@
+{
+ "pack": "core-easy",
+ "category": "history",
+ "questions": [
+  {
+   "difficulty": 1,
+   "question": "Which French queen is wrongly said to have said, \"Let them eat cake\"?",
+   "correct": "Marie Antoinette",
+   "incorrect": [
+    "Catherine de' Medici",
+    "Josephine",
+    "Eleanor of Aquitaine"
+   ],
+   "explanation": "There's no evidence she ever said it."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which device was used to behead people during the French Revolution?",
+   "correct": "The guillotine",
+   "incorrect": [
+    "The gallows",
+    "The rack",
+    "The executioner's axe"
+   ],
+   "explanation": "Louis XVI and Marie Antoinette were both executed with it in 1793."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which French king was executed during the French Revolution?",
+   "correct": "Louis XVI",
+   "incorrect": [
+    "Louis XIV",
+    "Louis XV",
+    "Charles X"
+   ],
+   "explanation": "He was guillotined in January 1793."
+  },
+  {
+   "difficulty": 1,
+   "question": "What was the bloody period of mass executions during the French Revolution called?",
+   "correct": "The Reign of Terror",
+   "incorrect": [
+    "The Great Fear",
+    "The Red Terror",
+    "The Purge"
+   ],
+   "explanation": "About 17,000 people were officially executed in 1793–94."
+  },
+  {
+   "difficulty": 1,
+   "question": "What was the French Revolution's famous motto?",
+   "correct": "\"Liberty, Equality, Fraternity\"",
+   "incorrect": [
+    "\"Life, Liberty, Happiness\"",
+    "\"God, King, Country\"",
+    "\"Peace, Land, Bread\""
+   ],
+   "explanation": "It's still France's national motto."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which French king, the 'Sun King,' built the Palace of Versailles?",
+   "correct": "Louis XIV",
+   "incorrect": [
+    "Louis XVI",
+    "Henry IV",
+    "Francis I"
+   ],
+   "explanation": "He ruled for 72 years, from 1643 to 1715, the longest of any European monarch."
+  },
+  {
+   "difficulty": 1,
+   "question": "At which 1815 battle was Napoleon finally defeated?",
+   "correct": "Waterloo",
+   "incorrect": [
+    "Austerlitz",
+    "Trafalgar",
+    "Leipzig"
+   ],
+   "explanation": "It was fought near Brussels, in today's Belgium."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which British commander beat Napoleon at Waterloo?",
+   "correct": "The Duke of Wellington",
+   "incorrect": [
+    "Admiral Nelson",
+    "Winston Churchill",
+    "Oliver Cromwell"
+   ],
+   "explanation": "Prussian troops under Blücher arrived just in time to help."
+  },
+  {
+   "difficulty": 1,
+   "question": "On which Mediterranean island was Napoleon born?",
+   "correct": "Corsica",
+   "incorrect": [
+    "Sicily",
+    "Sardinia",
+    "Malta"
+   ],
+   "explanation": "France had taken Corsica just a year before he was born, in 1769."
+  },
+  {
+   "difficulty": 1,
+   "question": "To which remote Atlantic island was Napoleon finally exiled?",
+   "correct": "Saint Helena",
+   "incorrect": [
+    "Elba",
+    "Corsica",
+    "Alcatraz"
+   ],
+   "explanation": "He died there in 1821. His first exile, in 1814, was to Elba."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which disastrous 1812 campaign destroyed most of Napoleon's army?",
+   "correct": "The invasion of Russia",
+   "incorrect": [
+    "The invasion of Egypt",
+    "The invasion of Spain",
+    "The invasion of Britain"
+   ],
+   "explanation": "Of about 600,000 men, fewer than 100,000 made it back."
+  },
+  {
+   "difficulty": 1,
+   "question": "In which country did the Industrial Revolution begin?",
+   "correct": "Britain",
+   "incorrect": [
+    "The United States",
+    "Germany",
+    "France"
+   ],
+   "explanation": "It began around 1760 with textile mills and steam power."
+  },
+  {
+   "difficulty": 1,
+   "question": "Who invented the telephone in 1876?",
+   "correct": "Alexander Graham Bell",
+   "incorrect": [
+    "Thomas Edison",
+    "Nikola Tesla",
+    "Guglielmo Marconi"
+   ],
+   "explanation": "His first words on it were \"Mr. Watson, come here, I want to see you.\""
+  },
+  {
+   "difficulty": 1,
+   "question": "Which British naturalist wrote \"On the Origin of Species\"?",
+   "correct": "Charles Darwin",
+   "incorrect": [
+    "Isaac Newton",
+    "Alfred Wallace",
+    "Gregor Mendel"
+   ],
+   "explanation": "His voyage on the Beagle took him to the Galápagos Islands."
+  },
+  {
+   "difficulty": 1,
+   "question": "According to legend, what fell on Isaac Newton's head and inspired his theory of gravity?",
+   "correct": "An apple",
+   "incorrect": [
+    "A pear",
+    "A coconut",
+    "A pinecone"
+   ],
+   "explanation": "He said watching an apple fall inspired him; it probably didn't hit his head."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which British queen ruled for 63 years in the 1800s?",
+   "correct": "Queen Victoria",
+   "incorrect": [
+    "Queen Elizabeth I",
+    "Queen Anne",
+    "Queen Mary"
+   ],
+   "explanation": "She reigned from 1837 to 1901; the era is named after her."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which British nurse was called 'the Lady with the Lamp'?",
+   "correct": "Florence Nightingale",
+   "incorrect": [
+    "Edith Cavell",
+    "Clara Barton",
+    "Mary Seacole"
+   ],
+   "explanation": "She nursed soldiers in the Crimean War."
+  },
+  {
+   "difficulty": 1,
+   "question": "What was the empire that 'the sun never set on' in the 1800s and early 1900s?",
+   "correct": "The British Empire",
+   "incorrect": [
+    "The Spanish Empire",
+    "The Roman Empire",
+    "The French Empire"
+   ],
+   "explanation": "At its peak it ruled about a quarter of the world's land."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Indian leader led a nonviolent movement for independence from Britain?",
+   "correct": "Mahatma Gandhi",
+   "incorrect": [
+    "Jawaharlal Nehru",
+    "Indira Gandhi",
+    "Subhas Chandra Bose"
+   ],
+   "explanation": "India became independent in 1947."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which 1917 revolution brought the Communists to power in Russia?",
+   "correct": "The Russian Revolution",
+   "incorrect": [
+    "The French Revolution",
+    "The Velvet Revolution",
+    "The Cultural Revolution"
+   ],
+   "explanation": "Vladimir Lenin led the Bolsheviks."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which German thinker co-wrote \"The Communist Manifesto\"?",
+   "correct": "Karl Marx",
+   "incorrect": [
+    "Vladimir Lenin",
+    "Friedrich Nietzsche",
+    "Max Weber"
+   ],
+   "explanation": "He wrote it with Friedrich Engels in 1848."
+  },
+  {
+   "difficulty": 1,
+   "question": "What was the last royal family of Russia called?",
+   "correct": "The Romanovs",
+   "incorrect": [
+    "The Habsburgs",
+    "The Tudors",
+    "The Bourbons"
+   ],
+   "explanation": "They ruled for over 300 years, until 1917."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Romanov daughter was long rumored to have survived her family's execution?",
+   "correct": "Anastasia",
+   "incorrect": [
+    "Olga",
+    "Tatiana",
+    "Maria"
+   ],
+   "explanation": "DNA tests in 2007 confirmed she died with her family."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which mystic monk had great influence over Russia's last royal family?",
+   "correct": "Rasputin",
+   "incorrect": [
+    "Trotsky",
+    "Tolstoy",
+    "Lenin"
+   ],
+   "explanation": "Nobles murdered him in 1916."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Russian tsar built St. Petersburg and was called 'the Great'?",
+   "correct": "Peter",
+   "incorrect": [
+    "Ivan",
+    "Nicholas",
+    "Alexander"
+   ],
+   "explanation": "He founded the city in 1703 to be Russia's 'window to Europe.'"
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Russian empress, born in Germany, was called 'the Great'?",
+   "correct": "Catherine",
+   "incorrect": [
+    "Elizabeth",
+    "Anna",
+    "Alexandra"
+   ],
+   "explanation": "She ruled from 1762 to 1796."
+  },
+  {
+   "difficulty": 1,
+   "question": "Who led the Communist revolution in China in 1949?",
+   "correct": "Mao Zedong",
+   "incorrect": [
+    "Chiang Kai-shek",
+    "Sun Yat-sen",
+    "Deng Xiaoping"
+   ],
+   "explanation": "He founded the People's Republic of China."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Beijing square saw a deadly crackdown on student protesters in 1989?",
+   "correct": "Tiananmen Square",
+   "incorrect": [
+    "Red Square",
+    "Trafalgar Square",
+    "Times Square"
+   ],
+   "explanation": "A photo of a man blocking a line of tanks became famous worldwide."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which wall divided a German city from 1961 to 1989?",
+   "correct": "The Berlin Wall",
+   "incorrect": [
+    "Hadrian's Wall",
+    "The Great Wall",
+    "The Western Wall"
+   ],
+   "explanation": "It fell on November 9, 1989."
+  },
+  {
+   "difficulty": 1,
+   "question": "What term did Churchill use for the line dividing Communist and Western Europe?",
+   "correct": "The Iron Curtain",
+   "incorrect": [
+    "The Red Line",
+    "The Berlin Wall",
+    "The Cold Front"
+   ],
+   "explanation": "He used it in a 1946 speech in Fulton, Missouri."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which 1962 standoff over Soviet missiles brought the world close to nuclear war?",
+   "correct": "The Cuban Missile Crisis",
+   "incorrect": [
+    "The Bay of Pigs",
+    "The Berlin Crisis",
+    "The Suez Crisis"
+   ],
+   "explanation": "It lasted 13 days in October 1962."
+  },
+  {
+   "difficulty": 1,
+   "question": "Who was the Communist leader of Cuba from 1959 to 2008?",
+   "correct": "Fidel Castro",
+   "incorrect": [
+    "Che Guevara",
+    "Fulgencio Batista",
+    "Hugo Chávez"
+   ],
+   "explanation": "His brother Raúl took over after him."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Argentine revolutionary fought alongside Castro and became a famous T-shirt image?",
+   "correct": "Che Guevara",
+   "incorrect": [
+    "Simón Bolívar",
+    "Emiliano Zapata",
+    "Pancho Villa"
+   ],
+   "explanation": "He was captured and killed in Bolivia in 1967."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which mission landed the first people on the Moon?",
+   "correct": "Apollo 11",
+   "incorrect": [
+    "Apollo 13",
+    "Gemini 4",
+    "Apollo 1"
+   ],
+   "explanation": "Armstrong and Aldrin landed while Michael Collins orbited above."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which war saw the U.S. fight Communist forces in Southeast Asia from the 1950s to 1975?",
+   "correct": "The Vietnam War",
+   "incorrect": [
+    "The Korean War",
+    "The Gulf War",
+    "World War II"
+   ],
+   "explanation": "North Vietnam took Saigon in 1975."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which peninsula was split into North and South after a 1950–53 war?",
+   "correct": "Korea",
+   "incorrect": [
+    "Vietnam",
+    "Italy",
+    "Crimea"
+   ],
+   "explanation": "The war ended in an armistice, never a peace treaty."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which South African leader spent 27 years in prison before becoming president?",
+   "correct": "Nelson Mandela",
+   "incorrect": [
+    "Desmond Tutu",
+    "F. W. de Klerk",
+    "Steve Biko"
+   ],
+   "explanation": "He became South Africa's first Black president in 1994."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Soviet leader's reforms, glasnost and perestroika, helped end the Cold War?",
+   "correct": "Mikhail Gorbachev",
+   "incorrect": [
+    "Boris Yeltsin",
+    "Leonid Brezhnev",
+    "Vladimir Putin"
+   ],
+   "explanation": "He won the Nobel Peace Prize in 1990."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Ukrainian nuclear plant exploded in 1986?",
+   "correct": "Chernobyl",
+   "incorrect": [
+    "Fukushima",
+    "Three Mile Island",
+    "Sellafield"
+   ],
+   "explanation": "It's the worst nuclear disaster in history."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which 'unsinkable' ship sank on its first voyage in 1912?",
+   "correct": "The Titanic",
+   "incorrect": [
+    "The Lusitania",
+    "The Britannic",
+    "The Queen Mary"
+   ],
+   "explanation": "More than 1,500 people died."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which 'Iron Lady' was Britain's first female prime minister?",
+   "correct": "Margaret Thatcher",
+   "incorrect": [
+    "Theresa May",
+    "Queen Elizabeth II",
+    "Indira Gandhi"
+   ],
+   "explanation": "She served from 1979 to 1990."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which South American leader is called 'the Liberator' for freeing several countries from Spain?",
+   "correct": "Simón Bolívar",
+   "incorrect": [
+    "José de San Martín",
+    "Che Guevara",
+    "Bernardo O'Higgins"
+   ],
+   "explanation": "Bolivia is named after him."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which 1910 revolution featured leaders Pancho Villa and Emiliano Zapata?",
+   "correct": "The Mexican Revolution",
+   "incorrect": [
+    "The Cuban Revolution",
+    "The Texas Revolution",
+    "The Russian Revolution"
+   ],
+   "explanation": "It lasted about ten years."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which waterway, opened in 1914, connected the Atlantic and Pacific oceans?",
+   "correct": "The Panama Canal",
+   "incorrect": [
+    "The Suez Canal",
+    "The Erie Canal",
+    "The Kiel Canal"
+   ],
+   "explanation": "It saved ships a trip around South America."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which canal, opened in 1869, connected the Mediterranean and the Red Sea?",
+   "correct": "The Suez Canal",
+   "incorrect": [
+    "The Panama Canal",
+    "The Corinth Canal",
+    "The Kiel Canal"
+   ],
+   "explanation": "It's in Egypt."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Japanese warriors' era ended with the Meiji Restoration of 1868?",
+   "correct": "The samurai",
+   "incorrect": [
+    "The ninja",
+    "The kamikaze",
+    "The ronin"
+   ],
+   "explanation": "Japan modernized quickly and banned samurai privileges."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which two climbers were the first to reach the top of Mount Everest, in 1953?",
+   "correct": "Edmund Hillary and Tenzing Norgay",
+   "incorrect": [
+    "George Mallory and Andrew Irvine",
+    "Reinhold Messner and Peter Habeler",
+    "Jim Whittaker and Nawang Gombu"
+   ],
+   "explanation": "Hillary was from New Zealand; Tenzing was a Sherpa from Nepal."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which British explorer mapped Australia's east coast and Hawaii in the 1700s?",
+   "correct": "Captain James Cook",
+   "incorrect": [
+    "Francis Drake",
+    "Walter Raleigh",
+    "Abel Tasman"
+   ],
+   "explanation": "He was killed in Hawaii in 1779."
+  },
+  {
+   "difficulty": 1,
+   "question": "What was the long war between Britain and its American colonies called?",
+   "correct": "The American Revolution",
+   "incorrect": [
+    "The War of 1812",
+    "The Seven Years' War",
+    "The Civil War"
+   ],
+   "explanation": "It lasted from 1775 to 1783."
+  },
+  {
+   "difficulty": 1,
+   "question": "What was the mass killing of Armenians by the Ottoman Empire starting in 1915 called?",
+   "correct": "The Armenian genocide",
+   "incorrect": [
+    "The Holocaust",
+    "The Great Purge",
+    "The Partition"
+   ],
+   "explanation": "Up to 1.5 million Armenians were killed."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which African country was never colonized, beating Italy at Adwa in 1896?",
+   "correct": "Ethiopia",
+   "incorrect": [
+    "Kenya",
+    "Nigeria",
+    "Egypt"
+   ],
+   "explanation": "Italy occupied it from 1936 to 1941, but it was never a colony in the usual sense."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Cambodian regime killed about 2 million people in the 1970s?",
+   "correct": "The Khmer Rouge",
+   "incorrect": [
+    "The Viet Cong",
+    "The Taliban",
+    "The Red Guards"
+   ],
+   "explanation": "Its leader was Pol Pot."
+  },
+  {
+   "difficulty": 1,
+   "question": "In which country did a genocide kill about 800,000 people in 100 days in 1994?",
+   "correct": "Rwanda",
+   "incorrect": [
+    "Sudan",
+    "Somalia",
+    "Congo"
+   ],
+   "explanation": "Hutu extremists targeted the Tutsi minority."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which European city was the center of the 'Velvet Revolution' of 1989?",
+   "correct": "Prague",
+   "incorrect": [
+    "Warsaw",
+    "Budapest",
+    "Berlin"
+   ],
+   "explanation": "Czechoslovakia's Communist government fell without bloodshed."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Communist leader of China launched the Cultural Revolution in 1966?",
+   "correct": "Mao Zedong",
+   "incorrect": [
+    "Deng Xiaoping",
+    "Zhou Enlai",
+    "Xi Jinping"
+   ],
+   "explanation": "Young Red Guards attacked teachers, officials and old traditions."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which city was returned from Britain to China in 1997?",
+   "correct": "Hong Kong",
+   "incorrect": [
+    "Macau",
+    "Singapore",
+    "Shanghai"
+   ],
+   "explanation": "Britain had held it since 1842."
+  },
+  {
+   "difficulty": 1,
+   "question": "What did Europeans call the slave trade route across the Atlantic?",
+   "correct": "The Middle Passage",
+   "incorrect": [
+    "The Silk Road",
+    "The Northwest Passage",
+    "The Spice Route"
+   ],
+   "explanation": "About 12.5 million Africans were shipped across it."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Austrian composer was a child prodigy who wrote over 600 works before dying at 35?",
+   "correct": "Wolfgang Amadeus Mozart",
+   "incorrect": [
+    "Ludwig van Beethoven",
+    "Johann Sebastian Bach",
+    "Franz Schubert"
+   ],
+   "explanation": "He died in Vienna in 1791."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Dutch painter cut off part of his own ear?",
+   "correct": "Vincent van Gogh",
+   "incorrect": [
+    "Rembrandt",
+    "Johannes Vermeer",
+    "Piet Mondrian"
+   ],
+   "explanation": "He sold only a handful of paintings while he was alive."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which scientist came up with the theory of relativity?",
+   "correct": "Albert Einstein",
+   "incorrect": [
+    "Isaac Newton",
+    "Stephen Hawking",
+    "Niels Bohr"
+   ],
+   "explanation": "E = mc² comes from his 1905 work."
+  },
+  {
+   "difficulty": 1,
+   "question": "Who was the first woman to win a Nobel Prize, and the only person to win in two sciences?",
+   "correct": "Marie Curie",
+   "incorrect": [
+    "Rosalind Franklin",
+    "Ada Lovelace",
+    "Lise Meitner"
+   ],
+   "explanation": "She won in physics in 1903 and chemistry in 1911."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which European empire ruled much of the Middle East for about 600 years until 1922?",
+   "correct": "The Ottoman Empire",
+   "incorrect": [
+    "The Persian Empire",
+    "The British Empire",
+    "The Byzantine Empire"
+   ],
+   "explanation": "Its capital was Constantinople, which it renamed Istanbul."
+  },
+  {
+   "difficulty": 1,
+   "question": "In what year did East and West Germany reunite?",
+   "correct": "1990",
+   "incorrect": [
+    "1989",
+    "1945",
+    "2000"
+   ],
+   "explanation": "Reunification came on October 3, 1990, less than a year after the Wall fell."
+  },
+  {
+   "difficulty": 1,
+   "question": "What did the European Union introduce as a shared currency in 1999?",
+   "correct": "The euro",
+   "incorrect": [
+    "The franc",
+    "The ecu",
+    "The mark"
+   ],
+   "explanation": "Coins and notes went into circulation in 2002."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which country voted to leave the European Union in 2016?",
+   "correct": "The United Kingdom",
+   "incorrect": [
+    "Greece",
+    "France",
+    "Norway"
+   ],
+   "explanation": "The vote was nicknamed 'Brexit'; the UK left in 2020."
+  },
+  {
+   "difficulty": 1,
+   "question": "What was the deadliest natural disaster of 2004, triggered by an earthquake in the Indian Ocean?",
+   "correct": "A tsunami",
+   "incorrect": [
+    "A hurricane",
+    "A volcanic eruption",
+    "A flood"
+   ],
+   "explanation": "It killed about 230,000 people in 14 countries."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which French Revolution leader led the Reign of Terror and was then guillotined himself?",
+   "correct": "Maximilien Robespierre",
+   "incorrect": [
+    "Georges Danton",
+    "Jean-Paul Marat",
+    "Napoleon Bonaparte"
+   ],
+   "explanation": "He was executed in July 1794."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which French Revolution leader was stabbed to death in his bath in 1793?",
+   "correct": "Jean-Paul Marat",
+   "incorrect": [
+    "Robespierre",
+    "Danton",
+    "Lafayette"
+   ],
+   "explanation": "Charlotte Corday killed him; Jacques-Louis David painted the scene."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which 1805 battle is called Napoleon's greatest victory?",
+   "correct": "Austerlitz",
+   "incorrect": [
+    "Waterloo",
+    "Borodino",
+    "Jena"
+   ],
+   "explanation": "He beat the Russian and Austrian emperors at once."
+  },
+  {
+   "difficulty": 2,
+   "question": "To which Mediterranean island was Napoleon first exiled in 1814?",
+   "correct": "Elba",
+   "incorrect": [
+    "Saint Helena",
+    "Corsica",
+    "Malta"
+   ],
+   "explanation": "He escaped after about ten months and ruled again for 100 days."
+  },
+  {
+   "difficulty": 2,
+   "question": "What was Napoleon's code of civil law, still the basis of many legal systems, called?",
+   "correct": "The Napoleonic Code",
+   "incorrect": [
+    "The Bonaparte Charter",
+    "The Code of Paris",
+    "The Imperial Code"
+   ],
+   "explanation": "It was introduced in 1804."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which 1815 meeting redrew Europe's map after Napoleon?",
+   "correct": "The Congress of Vienna",
+   "incorrect": [
+    "The Treaty of Versailles",
+    "The Congress of Berlin",
+    "The Peace of Paris"
+   ],
+   "explanation": "It created a balance of power that mostly kept peace for decades."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which German chancellor unified Germany in 1871?",
+   "correct": "Otto von Bismarck",
+   "incorrect": [
+    "Kaiser Wilhelm II",
+    "Frederick the Great",
+    "Konrad Adenauer"
+   ],
+   "explanation": "He was called the 'Iron Chancellor.'"
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Italian general led the Redshirts in the unification of Italy?",
+   "correct": "Giuseppe Garibaldi",
+   "incorrect": [
+    "Giuseppe Mazzini",
+    "Count Cavour",
+    "Victor Emmanuel II"
+   ],
+   "explanation": "He conquered Sicily and Naples with about 1,000 volunteers in 1860."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Prussian king was known as 'the Great' and played the flute?",
+   "correct": "Frederick II",
+   "incorrect": [
+    "Wilhelm I",
+    "Frederick William I",
+    "Otto I"
+   ],
+   "explanation": "He ruled from 1740 to 1786."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Austrian empress was the mother of Marie Antoinette?",
+   "correct": "Maria Theresa",
+   "incorrect": [
+    "Elisabeth",
+    "Catherine the Great",
+    "Isabella"
+   ],
+   "explanation": "She had 16 children."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which family ruled Austria and much of Europe for over 600 years?",
+   "correct": "The Habsburgs",
+   "incorrect": [
+    "The Romanovs",
+    "The Bourbons",
+    "The Tudors"
+   ],
+   "explanation": "Their rule ended with World War I in 1918."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which 1848 wave of uprisings swept Europe?",
+   "correct": "The Revolutions of 1848",
+   "incorrect": [
+    "The July Revolution of 1830",
+    "The Paris Commune",
+    "The Decembrist Revolt"
+   ],
+   "explanation": "Revolutions broke out in France, Germany, Austria and Italy."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Irish disaster of the 1840s killed about a million people?",
+   "correct": "The Great Famine",
+   "incorrect": [
+    "The Black Death",
+    "The Spanish flu",
+    "The Great Fire"
+   ],
+   "explanation": "Potato blight destroyed the main food crop, and about a million people emigrated."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which 1916 rebellion in Dublin fought for Irish independence?",
+   "correct": "The Easter Rising",
+   "incorrect": [
+    "The Troubles",
+    "The Bloody Sunday Revolt",
+    "The Fenian Rising"
+   ],
+   "explanation": "The British executed its leaders, turning many Irish people against British rule."
+  },
+  {
+   "difficulty": 2,
+   "question": "What was the period of violence in Northern Ireland from the 1960s to 1998 called?",
+   "correct": "The Troubles",
+   "incorrect": [
+    "The Easter Rising",
+    "The Emergency",
+    "The Partition"
+   ],
+   "explanation": "It ended with the Good Friday Agreement."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which 1857 uprising led Britain to take direct control of India?",
+   "correct": "The Indian Rebellion",
+   "incorrect": [
+    "The Salt March",
+    "The Boxer Rebellion",
+    "The Opium War"
+   ],
+   "explanation": "Rule by the British East India Company ended in 1858."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which drug did Britain fight China over in two wars in the 1800s?",
+   "correct": "Opium",
+   "incorrect": [
+    "Tea",
+    "Tobacco",
+    "Coffee"
+   ],
+   "explanation": "China lost and had to give Hong Kong to Britain."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which 1900 uprising in China attacked foreigners and Christians?",
+   "correct": "The Boxer Rebellion",
+   "incorrect": [
+    "The Taiping Rebellion",
+    "The Cultural Revolution",
+    "The Opium War"
+   ],
+   "explanation": "Its members practiced martial arts, so Westerners called them 'Boxers.'"
+  },
+  {
+   "difficulty": 2,
+   "question": "Which 6,000-mile retreat by Chinese Communists in 1934–35 made Mao their leader?",
+   "correct": "The Long March",
+   "incorrect": [
+    "The Great Leap Forward",
+    "The Bataan March",
+    "The Northern Expedition"
+   ],
+   "explanation": "Fewer than 10% of those who started finished."
+  },
+  {
+   "difficulty": 2,
+   "question": "What was Mao's 1958 economic plan that caused a famine killing tens of millions?",
+   "correct": "The Great Leap Forward",
+   "incorrect": [
+    "The Long March",
+    "The Cultural Revolution",
+    "The Hundred Flowers"
+   ],
+   "explanation": "Perhaps 30 million or more people died."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which leader opened China's economy to the world after Mao died?",
+   "correct": "Deng Xiaoping",
+   "incorrect": [
+    "Zhou Enlai",
+    "Jiang Zemin",
+    "Hua Guofeng"
+   ],
+   "explanation": "He said, \"It doesn't matter whether a cat is black or white, as long as it catches mice.\""
+  },
+  {
+   "difficulty": 2,
+   "question": "Who was India's first prime minister?",
+   "correct": "Jawaharlal Nehru",
+   "incorrect": [
+    "Mahatma Gandhi",
+    "Indira Gandhi",
+    "Sardar Patel"
+   ],
+   "explanation": "He served from 1947 until he died in 1964."
+  },
+  {
+   "difficulty": 2,
+   "question": "What was the split of British India into India and Pakistan in 1947 called?",
+   "correct": "The Partition",
+   "incorrect": [
+    "The Division",
+    "The Raj",
+    "The Separation"
+   ],
+   "explanation": "Up to 15 million people were displaced and up to 2 million died."
+  },
+  {
+   "difficulty": 2,
+   "question": "Who was India's first female prime minister?",
+   "correct": "Indira Gandhi",
+   "incorrect": [
+    "Sonia Gandhi",
+    "Benazir Bhutto",
+    "Pratibha Patil"
+   ],
+   "explanation": "She was Nehru's daughter and was assassinated in 1984."
+  },
+  {
+   "difficulty": 2,
+   "question": "Who became the first woman to lead a Muslim-majority country, in 1988?",
+   "correct": "Benazir Bhutto",
+   "incorrect": [
+    "Indira Gandhi",
+    "Golda Meir",
+    "Sheikh Hasina"
+   ],
+   "explanation": "She was Pakistan's prime minister and was assassinated in 2007."
+  },
+  {
+   "difficulty": 2,
+   "question": "Who was Israel's first prime minister?",
+   "correct": "David Ben-Gurion",
+   "incorrect": [
+    "Golda Meir",
+    "Yitzhak Rabin",
+    "Menachem Begin"
+   ],
+   "explanation": "He declared Israel's independence in 1948."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which 1967 war saw Israel defeat Egypt, Jordan and Syria in less than a week?",
+   "correct": "The Six-Day War",
+   "incorrect": [
+    "The Yom Kippur War",
+    "The Suez Crisis",
+    "The Gulf War"
+   ],
+   "explanation": "Israel took the West Bank, Gaza, the Sinai and the Golan Heights."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which 1979 revolution turned Iran into an Islamic republic?",
+   "correct": "The Iranian Revolution",
+   "incorrect": [
+    "The Arab Spring",
+    "The Green Revolution",
+    "The White Revolution"
+   ],
+   "explanation": "Ayatollah Khomeini replaced the shah."
+  },
+  {
+   "difficulty": 2,
+   "question": "What was the wave of protests across the Arab world starting in 2010 called?",
+   "correct": "The Arab Spring",
+   "incorrect": [
+    "The Jasmine Summer",
+    "The Cedar Revolution",
+    "The Green Movement"
+   ],
+   "explanation": "It began in Tunisia and toppled leaders in Egypt, Libya and Yemen."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Iraqi dictator was overthrown in 2003?",
+   "correct": "Saddam Hussein",
+   "incorrect": [
+    "Muammar Gaddafi",
+    "Bashar al-Assad",
+    "Hosni Mubarak"
+   ],
+   "explanation": "He was captured in December 2003 and executed in 2006."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Libyan dictator ruled for 42 years until 2011?",
+   "correct": "Muammar Gaddafi",
+   "incorrect": [
+    "Saddam Hussein",
+    "Hosni Mubarak",
+    "Idi Amin"
+   ],
+   "explanation": "He was killed by rebels during the Arab Spring."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Ugandan dictator of the 1970s was known as the 'Butcher of Uganda'?",
+   "correct": "Idi Amin",
+   "incorrect": [
+    "Robert Mugabe",
+    "Mobutu Sese Seko",
+    "Charles Taylor"
+   ],
+   "explanation": "Up to 300,000 people were killed under his rule."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Spanish dictator ruled from 1939 until his death in 1975?",
+   "correct": "Francisco Franco",
+   "incorrect": [
+    "Benito Mussolini",
+    "António Salazar",
+    "Miguel Primo de Rivera"
+   ],
+   "explanation": "He won the Spanish Civil War."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Picasso painting shows the 1937 bombing of a Spanish town?",
+   "correct": "Guernica",
+   "incorrect": [
+    "The Weeping Woman",
+    "Les Demoiselles d'Avignon",
+    "The Old Guitarist"
+   ],
+   "explanation": "German and Italian planes bombed the town for Franco."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Chilean general seized power in a 1973 coup?",
+   "correct": "Augusto Pinochet",
+   "incorrect": [
+    "Salvador Allende",
+    "Juan Perón",
+    "Manuel Noriega"
+   ],
+   "explanation": "He ruled until 1990."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Argentine first lady, called 'Evita,' became a beloved icon?",
+   "correct": "Eva Perón",
+   "incorrect": [
+    "Isabel Perón",
+    "Cristina Kirchner",
+    "Frida Kahlo"
+   ],
+   "explanation": "She died of cancer at 33 in 1952; the musical \"Evita\" tells her story."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Soviet leader banged his shoe on a desk at the United Nations, according to a famous story?",
+   "correct": "Nikita Khrushchev",
+   "incorrect": [
+    "Joseph Stalin",
+    "Leonid Brezhnev",
+    "Mikhail Gorbachev"
+   ],
+   "explanation": "It reportedly happened in 1960; he also told the West, \"We will bury you.\""
+  },
+  {
+   "difficulty": 2,
+   "question": "Who was Russia's first democratically elected president, in 1991?",
+   "correct": "Boris Yeltsin",
+   "incorrect": [
+    "Mikhail Gorbachev",
+    "Vladimir Putin",
+    "Dmitry Medvedev"
+   ],
+   "explanation": "He famously stood on a tank to oppose a coup that year."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which 1956 crisis saw Britain, France and Israel invade Egypt over a canal?",
+   "correct": "The Suez Crisis",
+   "incorrect": [
+    "The Six-Day War",
+    "The Yom Kippur War",
+    "The Aswan Crisis"
+   ],
+   "explanation": "U.S. pressure forced them to withdraw."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Polish pope helped inspire the fall of communism in Eastern Europe?",
+   "correct": "John Paul II",
+   "incorrect": [
+    "Benedict XVI",
+    "Pius XII",
+    "John XXIII"
+   ],
+   "explanation": "He was pope from 1978 to 2005."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which 1990s wars broke up Yugoslavia?",
+   "correct": "The Yugoslav Wars",
+   "incorrect": [
+    "The Balkan Wars of 1912",
+    "The Crimean Wars",
+    "The Bosnian Uprising"
+   ],
+   "explanation": "They included the siege of Sarajevo and the Srebrenica massacre."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which communist leader ruled Yugoslavia from 1945 to 1980?",
+   "correct": "Josip Broz Tito",
+   "incorrect": [
+    "Slobodan Milošević",
+    "Enver Hoxha",
+    "Nicolae Ceaușescu"
+   ],
+   "explanation": "He broke with Stalin in 1948."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Romanian dictator was overthrown and executed on Christmas Day 1989?",
+   "correct": "Nicolae Ceaușescu",
+   "incorrect": [
+    "Josip Broz Tito",
+    "Erich Honecker",
+    "Todor Zhivkov"
+   ],
+   "explanation": "He and his wife were shot after a quick trial."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Ethiopian emperor was worshipped by Rastafarians?",
+   "correct": "Haile Selassie",
+   "incorrect": [
+    "Menelik II",
+    "Tewodros II",
+    "Mengistu"
+   ],
+   "explanation": "He ruled from 1930 to 1974."
+  },
+  {
+   "difficulty": 2,
+   "question": "Who was the first prime minister of independent Ghana, the first sub-Saharan colony to win independence?",
+   "correct": "Kwame Nkrumah",
+   "incorrect": [
+    "Jomo Kenyatta",
+    "Julius Nyerere",
+    "Patrice Lumumba"
+   ],
+   "explanation": "Ghana became independent in 1957."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which 1884–85 meeting in Germany split Africa among European powers?",
+   "correct": "The Berlin Conference",
+   "incorrect": [
+    "The Congress of Vienna",
+    "The Paris Peace Conference",
+    "The Yalta Conference"
+   ],
+   "explanation": "No Africans were invited."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Belgian king ran the Congo as his personal property, causing millions of deaths?",
+   "correct": "Leopold II",
+   "incorrect": [
+    "Albert I",
+    "Baudouin",
+    "Leopold I"
+   ],
+   "explanation": "International outrage forced him to hand it to Belgium in 1908."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Welsh-born explorer found the missing missionary David Livingstone in Africa?",
+   "correct": "Henry Morton Stanley",
+   "incorrect": [
+    "Richard Burton",
+    "John Speke",
+    "Mungo Park"
+   ],
+   "explanation": "He supposedly greeted him: \"Dr. Livingstone, I presume?\""
+  },
+  {
+   "difficulty": 2,
+   "question": "Which 1899–1902 war did Britain fight against Dutch-descended settlers in southern Africa?",
+   "correct": "The Boer War",
+   "incorrect": [
+    "The Zulu War",
+    "The Crimean War",
+    "The Sudan War"
+   ],
+   "explanation": "The British put Boer families in concentration camps."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Mexican holiday celebrates the victory over France at Puebla in 1862?",
+   "correct": "Cinco de Mayo",
+   "incorrect": [
+    "Día de los Muertos",
+    "Mexican Independence Day",
+    "Día de la Raza"
+   ],
+   "explanation": "Mexican Independence Day is actually September 16."
+  },
+  {
+   "difficulty": 2,
+   "question": "Who was the first emperor of Brazil after it broke from Portugal in 1822?",
+   "correct": "Pedro I",
+   "incorrect": [
+    "João VI",
+    "Pedro II",
+    "Getúlio Vargas"
+   ],
+   "explanation": "He was the son of Portugal's king."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Haitian leader declared Haiti independent in 1804?",
+   "correct": "Jean-Jacques Dessalines",
+   "incorrect": [
+    "Toussaint Louverture",
+    "Henri Christophe",
+    "François Duvalier"
+   ],
+   "explanation": "He took over after Toussaint Louverture was captured."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which English leader ruled as 'Lord Protector' after King Charles I was executed?",
+   "correct": "Oliver Cromwell",
+   "incorrect": [
+    "Thomas Cromwell",
+    "William of Orange",
+    "John Pym"
+   ],
+   "explanation": "He ruled from 1653 until he died in 1658."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which English king was beheaded in 1649?",
+   "correct": "Charles I",
+   "incorrect": [
+    "James I",
+    "Charles II",
+    "Henry VI"
+   ],
+   "explanation": "He lost the English Civil War to Parliament."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which 1688 event brought William and Mary to England's throne?",
+   "correct": "The Glorious Revolution",
+   "incorrect": [
+    "The Restoration",
+    "The English Civil War",
+    "The Act of Union"
+   ],
+   "explanation": "King James II fled to France with almost no fighting."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which disease, spread by dirty water, caused deadly epidemics in 1800s London?",
+   "correct": "Cholera",
+   "incorrect": [
+    "Malaria",
+    "Smallpox",
+    "The plague"
+   ],
+   "explanation": "Dr. John Snow traced an 1854 outbreak to a water pump."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which English doctor created the first vaccine, against smallpox, in 1796?",
+   "correct": "Edward Jenner",
+   "incorrect": [
+    "Louis Pasteur",
+    "Joseph Lister",
+    "Alexander Fleming"
+   ],
+   "explanation": "He used material from cowpox sores."
+  },
+  {
+   "difficulty": 2,
+   "question": "What were the English workers who smashed factory machines in the 1810s called?",
+   "correct": "Luddites",
+   "incorrect": [
+    "Chartists",
+    "Levellers",
+    "Diggers"
+   ],
+   "explanation": "The word now means someone who resists new technology."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which British activist led the suffragettes in their fight for women's votes?",
+   "correct": "Emmeline Pankhurst",
+   "incorrect": [
+    "Florence Nightingale",
+    "Mary Wollstonecraft",
+    "Virginia Woolf"
+   ],
+   "explanation": "British women over 30 got the vote in 1918."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which country became the first to give women the vote nationally, in 1893?",
+   "correct": "New Zealand",
+   "incorrect": [
+    "The United States",
+    "Britain",
+    "Australia"
+   ],
+   "explanation": "Kate Sheppard led the campaign."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Polish trade union leader became president of Poland in 1990?",
+   "correct": "Lech Wałęsa",
+   "incorrect": [
+    "Pope John Paul II",
+    "Wojciech Jaruzelski",
+    "Václav Havel"
+   ],
+   "explanation": "He was an electrician at the Gdańsk shipyard."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which playwright became president of Czechoslovakia after the Velvet Revolution?",
+   "correct": "Václav Havel",
+   "incorrect": [
+    "Lech Wałęsa",
+    "Alexander Dubček",
+    "Milan Kundera"
+   ],
+   "explanation": "He had been jailed for his writing under the Communists."
+  },
+  {
+   "difficulty": 2,
+   "question": "Who was the first Black president of the United States?",
+   "correct": "Barack Obama",
+   "incorrect": [
+    "Colin Powell",
+    "Jesse Jackson",
+    "Kamala Harris"
+   ],
+   "explanation": "He was elected in 2008."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which 2008 event triggered the worst financial crisis since the Great Depression?",
+   "correct": "The collapse of Lehman Brothers",
+   "incorrect": [
+    "The fall of Enron",
+    "The dot-com crash",
+    "Black Monday"
+   ],
+   "explanation": "The investment bank went bankrupt in September 2008."
+  }
+ ]
+}

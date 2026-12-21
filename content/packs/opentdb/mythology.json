@@ -1,0 +1,646 @@
+{
+ "pack": "opentdb",
+ "category": "mythology",
+ "status": "approved",
+ "attribution": "Open Trivia Database (opentdb.com), CC BY-SA 4.0",
+ "questions": [
+  {
+   "category": "mythology",
+   "difficulty": 4,
+   "question": "Talos, the mythical giant bronze man, was the protector of which island?",
+   "correct": "Crete",
+   "incorrect": [
+    "Sardinia",
+    "Sicily",
+    "Cyprus"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 5,
+   "question": "Who did Hippomenes defeat in a footrace?",
+   "correct": "Atalanta",
+   "incorrect": [
+    "Peleus",
+    "Theseus",
+    "Jason"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 3,
+   "question": "Who was the Roman god of fire?",
+   "correct": "Vulcan",
+   "incorrect": [
+    "Apollo",
+    "Jupiter",
+    "Mercury"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 1,
+   "question": "Which of these mythological creatures is said to be half-man and half-horse?",
+   "correct": "Centaur",
+   "incorrect": [
+    "Minotaur",
+    "Pegasus",
+    "Gorgon"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 3,
+   "question": "What is the name of the wildman that Gilgamesh befriends and goes on adventures with?",
+   "correct": "Enkidu",
+   "incorrect": [
+    "Ishtar",
+    "Inanna",
+    "Agga"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 2,
+   "question": "Who was the King of Gods in Ancient Greek mythology?",
+   "correct": "Zeus",
+   "incorrect": [
+    "Apollo",
+    "Hermes",
+    "Poseidon"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 3,
+   "question": "Hera is god of...",
+   "correct": "Marriage",
+   "incorrect": [
+    "Agriculture",
+    "Sea",
+    "War"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 3,
+   "question": "In Greek mythology, Persephone must return to the underworld because she had eaten what kind of seeds?",
+   "correct": "Pomegranate",
+   "incorrect": [
+    "Sunflower",
+    "Orange",
+    "Fig"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 4,
+   "question": "In Greek Mythology, who was the daughter of King Minos?",
+   "correct": "Ariadne",
+   "incorrect": [
+    "Athena",
+    "Ariel",
+    "Alana"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 5,
+   "question": "Nidhogg is a mythical creature from what mythology?",
+   "correct": "Norse",
+   "incorrect": [
+    "Egyptian",
+    "Greek",
+    "Hindu"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 4,
+   "question": "Which of the following is NOT a god in Norse Mythology.",
+   "correct": "Jens",
+   "incorrect": [
+    "Loki",
+    "Tyr",
+    "Snotra"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 3,
+   "question": "The Maori hold that which island nation was founded by Kupe, who discovered it under a long white cloud?",
+   "correct": "New Zealand",
+   "incorrect": [
+    "Vanuatu",
+    "Fiji",
+    "Hawaii"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 2,
+   "question": "What mytological creatures have women's faces and vultures' bodies?",
+   "correct": "Harpies",
+   "incorrect": [
+    "Mermaids",
+    "Nymph",
+    "Lilith"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 2,
+   "question": "The Nike apparel and footwear brand takes it's name from the Greek goddess of what?",
+   "correct": "Victory",
+   "incorrect": [
+    "Courage",
+    "Strength",
+    "Honor"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 3,
+   "question": "In Greek Mythology, who killed Achilles?",
+   "correct": "Paris",
+   "incorrect": [
+    "Hector",
+    "Helen",
+    "Pericles"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 4,
+   "question": "What immense structure is referred to in Norse Mythology as the Yggdrasil.",
+   "correct": "Tree",
+   "incorrect": [
+    "Mountain",
+    "Temple",
+    "Castle"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 2,
+   "question": "In Greek mythology, who is the god of wine?",
+   "correct": "Dionysus",
+   "incorrect": [
+    "Hephaestus",
+    "Demeter",
+    "Apollo"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 3,
+   "question": "Who is the God Loki's son?",
+   "correct": "Fenrir",
+   "incorrect": [
+    "Odin",
+    "Hel",
+    "Sigyn"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 1,
+   "question": "In most traditions, who was the wife of Zeus?",
+   "correct": "Hera",
+   "incorrect": [
+    "Aphrodite",
+    "Athena",
+    "Hestia"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 3,
+   "question": "Who is the god of war in Polynesian mythology?",
+   "correct": "'Oro",
+   "incorrect": [
+    "Hina",
+    "Kohara",
+    "Māui"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 5,
+   "question": "What was the punishment for Sysiphus's craftiness?",
+   "correct": "Cursed to roll a boulder up a hill for eternity.",
+   "incorrect": [
+    "Tied to a boulder for eternity, being pecked by birds.",
+    "Standing in a lake filled with water he could not drink.",
+    "To fell a tree that regenerated after every axe swing."
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 3,
+   "question": "What is the name of the Greek god of peaceful deaths?",
+   "correct": "Thanatos",
+   "incorrect": [
+    "Tartarus",
+    "Hades",
+    "Moros"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 5,
+   "question": "In Norse mythology, what is the name of the serpent which eats the roots of the ash tree Yggdrasil?",
+   "correct": "Nidhogg",
+   "incorrect": [
+    "Bragi",
+    "Odin",
+    "Ymir"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 3,
+   "question": "Which greek god/goddess tossed a golden apple with the words \"for the fairest\" into the middle of the feast of the gods?",
+   "correct": "Eris",
+   "incorrect": [
+    "Hades",
+    "Ares",
+    "Artemis"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 3,
+   "question": "According to Japanese folklore, what is the favorite food of the Kappa.",
+   "correct": "Cucumbers",
+   "incorrect": [
+    "Kabocha",
+    "Nasu",
+    "Soba"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 2,
+   "question": "Which of the following is not true about the life of Tiresias?",
+   "correct": "Sailed with the Argonauts to find the golden fleece",
+   "incorrect": [
+    "Athena turned him into a woman, and then years later back into a man",
+    "Hera blinded him after he agreed with Zeus in an argument",
+    "Revealed to Oedipus that Oedipus had married his own mother"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 3,
+   "question": "What animal did Queen Pasipahe sleep with before she gave birth to the Minotaur in Greek Mythology?",
+   "correct": "Bull",
+   "incorrect": [
+    "Pig",
+    "Ox",
+    "Horse"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 3,
+   "question": "Hel was the daughter of which Norse Mythological figure?",
+   "correct": "Loki",
+   "incorrect": [
+    "Thor",
+    "Odin",
+    "Balder"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 1,
+   "question": "Who in Greek mythology, who led the Argonauts in search of the Golden Fleece?",
+   "correct": "Jason",
+   "incorrect": [
+    "Castor",
+    "Daedalus",
+    "Odysseus"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 3,
+   "question": "The Hippogriff, not to be confused with the Griffon, is a magical creature with the front half of an eagle, and the back half of what?",
+   "correct": "A Horse",
+   "incorrect": [
+    "A Dragon",
+    "A Tiger",
+    "A Lion"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 1,
+   "question": "Which figure from Greek mythology traveled to the underworld to return his wife Eurydice to the land of the living?",
+   "correct": "Orpheus",
+   "incorrect": [
+    "Hercules",
+    "Perseus",
+    "Daedalus"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 3,
+   "question": "According to the Egyptian Myth of Osiris, who murdered Osiris?",
+   "correct": "Set",
+   "incorrect": [
+    "Horus",
+    "Ra",
+    "Anhur"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 3,
+   "question": "In African mythology, Anansi is a trickster and storyteller who takes the shape of which animal?",
+   "correct": "Spider",
+   "incorrect": [
+    "Wild dog",
+    "Monkey",
+    "Crocodile"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 1,
+   "question": "Who was the only god from Greece who did not get a name change in Rome?",
+   "correct": "Apollo",
+   "incorrect": [
+    "Demeter",
+    "Zeus",
+    "Athena"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 3,
+   "question": "A minotaur is half human half what?",
+   "correct": "Bull",
+   "incorrect": [
+    "Cow",
+    "Horse",
+    "Eagle"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 3,
+   "question": "Which of these Roman gods doesn't have a counterpart in Greek mythology?",
+   "correct": "Janus",
+   "incorrect": [
+    "Vulcan",
+    "Juno",
+    "Mars"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 3,
+   "question": "Which of the following is not one of the Greek Fates?",
+   "correct": "Narcissus",
+   "incorrect": [
+    "Clotho",
+    "Atropos",
+    "Lachesis"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 3,
+   "question": "Which of the following Mesopotamian mythological figures was NOT a deity?",
+   "correct": "Enkidu",
+   "incorrect": [
+    "Enki",
+    "Enlil",
+    "Enkimdu"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 5,
+   "question": "Which Norse God has a horse named Sleipnir?",
+   "correct": "Odin",
+   "incorrect": [
+    "Thor",
+    "Frigg",
+    "Balder"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 3,
+   "question": "Neptune's greek name was...",
+   "correct": "Poseidon",
+   "incorrect": [
+    "Ares",
+    "Zeus",
+    "Apollo"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 2,
+   "question": "How many heads does Cerberus have?",
+   "correct": "3",
+   "incorrect": [
+    "2",
+    "1",
+    "5"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 3,
+   "question": "Who is the father of Icarus, who flew too close to the sun?",
+   "correct": "Daedalus",
+   "incorrect": [
+    "Minos",
+    "Perseus",
+    "Zeus"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 1,
+   "question": "The ancient Roman god of war was commonly known as which of the following?",
+   "correct": "Mars",
+   "incorrect": [
+    "Jupiter",
+    "Juno",
+    "Ares"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 3,
+   "question": "This Greek mythological figure is the god/goddess of battle strategy (among other things).",
+   "correct": "Athena",
+   "incorrect": [
+    "Ares",
+    "Artemis",
+    "Apollo"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 3,
+   "question": "In Norse Mythology, what is the name of the symbol commonly referred to as the \"Tree of Life\"?",
+   "correct": "Yggdrasil",
+   "incorrect": [
+    "Ymir",
+    "Tree of the Earth",
+    "Odin's Roots"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 4,
+   "question": "According to Algonquian folklore, how does one transform into a Wendigo?",
+   "correct": "Participating in cannibalism.",
+   "incorrect": [
+    "Excessive mutilation of animal corpses.",
+    "Performing a ritual involving murder.",
+    "Drinking the blood of many slain animals."
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 1,
+   "question": "What weakpoint of Achilles was expoited by the Trojan prince, Paris?",
+   "correct": "Heel",
+   "incorrect": [
+    "Neck",
+    "Back",
+    "Calf"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 3,
+   "question": "The Norse god Odin has two pet crows named \"Huginn\" and \"Muninn\".  What do their names mean?",
+   "correct": "Thought & Memory",
+   "incorrect": [
+    "Power & Peace",
+    "War & Learning",
+    "Sleeping & Waking"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 1,
+   "question": "This Greek goddess's name was chosen for the dwarf planet responsible for discord on Pluto's classification amongst astronomers.",
+   "correct": "Eris",
+   "incorrect": [
+    "Charon",
+    "Ceres",
+    "Dysnomia"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 2,
+   "question": "Which Greek & Roman god was known as the god of music, truth and prophecy, healing, the sun and light, plague, poetry, and more?",
+   "correct": "Apollo",
+   "incorrect": [
+    "Aphrodite",
+    "Artemis",
+    "Athena"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 3,
+   "question": "In Norse Mythology, Baldr was killed by Loki with a magical spear made from what plant?",
+   "correct": "Mistletoe",
+   "incorrect": [
+    "Wolf's Bane",
+    "Buckthorn",
+    "Hemlock"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 3,
+   "question": "What is the name of the first human being in Norse mythology?",
+   "correct": "Ask",
+   "incorrect": [
+    "Asmund",
+    "Ake",
+    "Asger"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 2,
+   "question": "An Ankh is the Egyptian Hieroglyph for what?",
+   "correct": "Life",
+   "incorrect": [
+    "Love",
+    "Hatred",
+    "Poison"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 3,
+   "question": "What is the name of the Greek god of blacksmiths?",
+   "correct": "Hephaestus",
+   "incorrect": [
+    "Dyntos",
+    "Vulcan",
+    "Artagatus"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 4,
+   "question": "Who is a minor god that is protector and creator of various arts, such as cheese making and bee keeping.",
+   "correct": "Aristaeus",
+   "incorrect": [
+    "Autonoe",
+    "Carme",
+    "Cephisso"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 2,
+   "question": "The greek god Poseidon was the god of what?",
+   "correct": "The Sea",
+   "incorrect": [
+    "War",
+    "Sun",
+    "Fire"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 2,
+   "question": "What mythology did the god \"Apollo\" come from?",
+   "correct": "Greek and Roman",
+   "incorrect": [
+    "Roman and Spanish",
+    "Greek and Chinese",
+    "Greek, Roman and Norse"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 4,
+   "question": "Who is the Egyptian god of reproduction and lettuce?",
+   "correct": "Min",
+   "incorrect": [
+    "Menu",
+    "Mut",
+    "Meret"
+   ]
+  }
+ ]
+}

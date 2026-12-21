@@ -1,0 +1,19 @@
+[
+ {"name":"Ra","domain":"sun god who sails across the sky each day","fame":1,"note":"He was often shown with a falcon's head topped by a sun disk."},
+ {"name":"Osiris","domain":"god of the afterlife and judge of the dead","fame":1,"note":"He was murdered by his brother Set and brought back to life by Isis."},
+ {"name":"Isis","domain":"goddess of magic and motherhood","fame":1,"note":"She reassembled Osiris and was the mother of Horus."},
+ {"name":"Horus","domain":"falcon-headed god of the sky and kingship","fame":1,"note":"The Eye of Horus was a symbol of protection."},
+ {"name":"Anubis","domain":"jackal-headed god of embalming and the dead","fame":1,"note":"He weighed hearts against the feather of truth."},
+ {"name":"Set","domain":"god of chaos, storms and the desert","fame":2,"note":"He killed his brother Osiris."},
+ {"name":"Thoth","domain":"ibis-headed god of writing and wisdom","fame":2,"note":"He was credited with inventing hieroglyphs."},
+ {"name":"Bastet","domain":"cat goddess of the home and protection","fame":2,"note":"Her cult centre at Bubastis held thousands of mummified cats."},
+ {"name":"Hathor","domain":"cow goddess of love, music and joy","fame":2,"note":"She was often shown with cow horns holding a sun disk."},
+ {"name":"Sekhmet","domain":"lioness goddess of war and healing","fame":3,"note":"Ra sent her to punish humanity; she was stopped by being tricked into drinking beer dyed red."},
+ {"name":"Ptah","domain":"creator god and patron of craftsmen","fame":3,"note":"He was the chief god of Memphis."},
+ {"name":"Sobek","domain":"crocodile god of the Nile","fame":3,"note":"Live crocodiles were kept in his temples."},
+ {"name":"Ma'at","domain":"goddess of truth, justice and cosmic order","fame":3,"note":"Her feather was weighed against the hearts of the dead."},
+ {"name":"Amun","domain":"hidden god who merged with Ra to become king of the gods","fame":3,"note":"As Amun-Ra he was worshipped at the vast temple complex of Karnak."},
+ {"name":"Khnum","domain":"ram-headed god who shaped humans on a potter's wheel","fame":3,"note":"He was linked with the source of the Nile."},
+ {"name":"Geb","domain":"god of the earth","fame":3,"note":"His laughter was said to cause earthquakes."},
+ {"name":"Nut","domain":"goddess of the sky who swallows the sun each evening","fame":3,"note":"She was shown arching over the earth god Geb."}
+]

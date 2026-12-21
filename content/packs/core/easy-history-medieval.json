@@ -1,0 +1,1326 @@
+{
+ "pack": "core-easy",
+ "category": "history",
+ "questions": [
+  {
+   "difficulty": 1,
+   "question": "What were armored warriors on horseback in medieval Europe called?",
+   "correct": "Knights",
+   "incorrect": [
+    "Samurai",
+    "Gladiators",
+    "Vikings"
+   ],
+   "explanation": "Boys trained for years as pages and squires before becoming knights."
+  },
+  {
+   "difficulty": 1,
+   "question": "What was the water-filled ditch around a castle called?",
+   "correct": "A moat",
+   "incorrect": [
+    "A keep",
+    "A rampart",
+    "A turret"
+   ],
+   "explanation": "It made it harder for attackers to reach or tunnel under the walls."
+  },
+  {
+   "difficulty": 1,
+   "question": "What was the deadly plague that swept Europe in the 1340s called?",
+   "correct": "The Black Death",
+   "incorrect": [
+    "The Great Fever",
+    "The Red Death",
+    "The Sweating Sickness"
+   ],
+   "explanation": "It killed around a third to half of Europe's people."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Scandinavian seafarers raided Europe's coasts from about 793 to 1066?",
+   "correct": "The Vikings",
+   "incorrect": [
+    "The Normans",
+    "The Saxons",
+    "The Celts"
+   ],
+   "explanation": "Their first famous raid hit the monastery at Lindisfarne in England."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Viking explorer reached North America about 500 years before Columbus?",
+   "correct": "Leif Erikson",
+   "incorrect": [
+    "Erik the Red",
+    "Ragnar Lothbrok",
+    "Harald Hardrada"
+   ],
+   "explanation": "He landed around the year 1000; a Viking site was found in Newfoundland."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Mongol leader built the largest land empire in history?",
+   "correct": "Genghis Khan",
+   "incorrect": [
+    "Attila the Hun",
+    "Kublai Khan",
+    "Tamerlane"
+   ],
+   "explanation": "His empire, at its peak after his death, stretched from Korea to Hungary."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Venetian traveler wrote about his years at Kublai Khan's court?",
+   "correct": "Marco Polo",
+   "incorrect": [
+    "Christopher Columbus",
+    "Ibn Battuta",
+    "Vasco da Gama"
+   ],
+   "explanation": "He was away for 24 years, returning to Venice in 1295."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which legendary outlaw of Sherwood Forest stole from the rich to give to the poor?",
+   "correct": "Robin Hood",
+   "incorrect": [
+    "King Arthur",
+    "William Tell",
+    "Dick Turpin"
+   ],
+   "explanation": "Stories about him go back to at least the 1300s."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which legendary British king had the Knights of the Round Table?",
+   "correct": "King Arthur",
+   "incorrect": [
+    "King Alfred",
+    "King Richard",
+    "King Harold"
+   ],
+   "explanation": "His sword was Excalibur and his wizard was Merlin."
+  },
+  {
+   "difficulty": 1,
+   "question": "What were the medieval Christian wars to win the Holy Land called?",
+   "correct": "The Crusades",
+   "incorrect": [
+    "The Reconquista",
+    "The Inquisition",
+    "The Reformation"
+   ],
+   "explanation": "The first one began in 1096; Jerusalem was taken in 1099."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which city was the main goal of the Crusades?",
+   "correct": "Jerusalem",
+   "incorrect": [
+    "Rome",
+    "Mecca",
+    "Constantinople"
+   ],
+   "explanation": "It is holy to Christians, Jews and Muslims."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which English king was nicknamed 'the Lionheart'?",
+   "correct": "Richard I",
+   "incorrect": [
+    "Henry VIII",
+    "William I",
+    "Edward I"
+   ],
+   "explanation": "He spent only about six months of his 10-year reign in England."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which long embroidered cloth tells the story of the Norman Conquest?",
+   "correct": "The Bayeux Tapestry",
+   "incorrect": [
+    "The Lady and the Unicorn",
+    "The Book of Kells",
+    "The Domesday Book"
+   ],
+   "explanation": "It's about 230 feet long and is in Bayeux, France."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which 1215 document limited the power of England's King John?",
+   "correct": "Magna Carta",
+   "incorrect": [
+    "The Bill of Rights",
+    "The Domesday Book",
+    "The Petition of Right"
+   ],
+   "explanation": "Its name is Latin for 'Great Charter.'"
+  },
+  {
+   "difficulty": 1,
+   "question": "In the feudal system, what were the poor farm workers tied to a lord's land called?",
+   "correct": "Serfs",
+   "incorrect": [
+    "Knights",
+    "Barons",
+    "Squires"
+   ],
+   "explanation": "They couldn't leave the land without permission."
+  },
+  {
+   "difficulty": 1,
+   "question": "Who printed the first major book in Europe with movable type?",
+   "correct": "Johannes Gutenberg",
+   "incorrect": [
+    "William Caxton",
+    "Martin Luther",
+    "Leonardo da Vinci"
+   ],
+   "explanation": "His Bible appeared around 1455 in Mainz, Germany."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Italian city was the birthplace of the Renaissance?",
+   "correct": "Florence",
+   "incorrect": [
+    "Rome",
+    "Venice",
+    "Milan"
+   ],
+   "explanation": "The wealthy Medici family paid artists like Botticelli and Michelangelo."
+  },
+  {
+   "difficulty": 1,
+   "question": "What does the word 'Renaissance' mean?",
+   "correct": "Rebirth",
+   "incorrect": [
+    "Revolution",
+    "Discovery",
+    "Golden age"
+   ],
+   "explanation": "It refers to the revival of ancient Greek and Roman learning."
+  },
+  {
+   "difficulty": 1,
+   "question": "In 1492, which explorer sailed west from Spain and reached the Americas?",
+   "correct": "Christopher Columbus",
+   "incorrect": [
+    "Ferdinand Magellan",
+    "Amerigo Vespucci",
+    "Vasco da Gama"
+   ],
+   "explanation": "He thought he had reached Asia."
+  },
+  {
+   "difficulty": 1,
+   "question": "What were the names of Columbus's three ships in 1492?",
+   "correct": "Niña, Pinta and Santa María",
+   "incorrect": [
+    "Mayflower, Speedwell and Discovery",
+    "Victoria, Trinidad and Concepción",
+    "Endeavour, Resolution and Adventure"
+   ],
+   "explanation": "The Santa María ran aground on Christmas Day 1492."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Spanish monarchs paid for Columbus's first voyage?",
+   "correct": "Ferdinand and Isabella",
+   "incorrect": [
+    "Philip and Mary",
+    "Charles and Joanna",
+    "William and Mary"
+   ],
+   "explanation": "They had just finished conquering Granada that same year."
+  },
+  {
+   "difficulty": 1,
+   "question": "Whose expedition was the first to sail all the way around the world?",
+   "correct": "Ferdinand Magellan's",
+   "incorrect": [
+    "Christopher Columbus's",
+    "James Cook's",
+    "Francis Drake's"
+   ],
+   "explanation": "Magellan was killed in the Philippines; Juan Sebastián Elcano finished the voyage in 1522."
+  },
+  {
+   "difficulty": 1,
+   "question": "The Americas were named after which Italian explorer?",
+   "correct": "Amerigo Vespucci",
+   "incorrect": [
+    "Christopher Columbus",
+    "John Cabot",
+    "Giovanni da Verrazzano"
+   ],
+   "explanation": "He argued the lands were a 'New World,' not Asia."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which queen ruled England when the Spanish Armada was defeated?",
+   "correct": "Elizabeth I",
+   "incorrect": [
+    "Mary I",
+    "Victoria",
+    "Anne"
+   ],
+   "explanation": "The Armada sailed against England in 1588."
+  },
+  {
+   "difficulty": 1,
+   "question": "What was the London theater where many of Shakespeare's plays were performed?",
+   "correct": "The Globe",
+   "incorrect": [
+    "The Rose",
+    "The Old Vic",
+    "The Palladium"
+   ],
+   "explanation": "It burned down in 1613 when a cannon set fire to the thatched roof."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Italian astronomer was put on trial for saying Earth goes around the Sun?",
+   "correct": "Galileo Galilei",
+   "incorrect": [
+    "Copernicus",
+    "Johannes Kepler",
+    "Isaac Newton"
+   ],
+   "explanation": "The Church forced him to take it back in 1633 and kept him under house arrest."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which empire captured Constantinople in 1453?",
+   "correct": "The Ottoman Empire",
+   "incorrect": [
+    "The Mongol Empire",
+    "The Persian Empire",
+    "The Holy Roman Empire"
+   ],
+   "explanation": "Sultan Mehmed II used giant cannons to break the walls."
+  },
+  {
+   "difficulty": 1,
+   "question": "What were Japan's warrior class called?",
+   "correct": "Samurai",
+   "incorrect": [
+    "Ninja",
+    "Shogun",
+    "Daimyo"
+   ],
+   "explanation": "They followed a code of honor called bushido."
+  },
+  {
+   "difficulty": 1,
+   "question": "What was the title of Japan's military rulers, who held the real power for centuries?",
+   "correct": "Shogun",
+   "incorrect": [
+    "Emperor",
+    "Daimyo",
+    "Samurai"
+   ],
+   "explanation": "Shoguns ruled Japan from 1192 to 1867."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Mongol emperor's fleets tried to invade Japan but were wrecked by storms?",
+   "correct": "Kublai Khan",
+   "incorrect": [
+    "Genghis Khan",
+    "Ögedei Khan",
+    "Tamerlane"
+   ],
+   "explanation": "The Japanese called the storms kamikaze, 'divine wind.'"
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Chinese dynasty built most of the Great Wall we see today?",
+   "correct": "The Ming dynasty",
+   "incorrect": [
+    "The Qin dynasty",
+    "The Han dynasty",
+    "The Qing dynasty"
+   ],
+   "explanation": "The Ming rebuilt it in brick and stone from the 1300s to 1600s."
+  },
+  {
+   "difficulty": 1,
+   "question": "What is Beijing's huge imperial palace complex called?",
+   "correct": "The Forbidden City",
+   "incorrect": [
+    "The Summer Palace",
+    "The Temple of Heaven",
+    "The Jade Palace"
+   ],
+   "explanation": "Ordinary people couldn't enter it for about 500 years."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Chinese invention, first used for fireworks, changed warfare forever?",
+   "correct": "Gunpowder",
+   "incorrect": [
+    "The crossbow",
+    "The compass",
+    "Paper"
+   ],
+   "explanation": "Chinese alchemists discovered it around the 800s, possibly while seeking a life potion."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Chinese invention helped sailors find direction at sea?",
+   "correct": "The compass",
+   "incorrect": [
+    "The telescope",
+    "The sextant",
+    "The astrolabe"
+   ],
+   "explanation": "Early compasses used a magnetized needle or lodestone."
+  },
+  {
+   "difficulty": 1,
+   "question": "What was the name of the famous medieval book of Irish illuminated gospels?",
+   "correct": "The Book of Kells",
+   "incorrect": [
+    "The Domesday Book",
+    "The Lindisfarne Gospels",
+    "The Book of Hours"
+   ],
+   "explanation": "It was made by monks around 800 and is at Trinity College Dublin."
+  },
+  {
+   "difficulty": 1,
+   "question": "What is the Old English epic poem about a hero who fights the monster Grendel?",
+   "correct": "Beowulf",
+   "incorrect": [
+    "The Canterbury Tales",
+    "Sir Gawain",
+    "The Song of Roland"
+   ],
+   "explanation": "It survives in one manuscript from around 1000."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Italian poet wrote the \"Divine Comedy,\" a journey through Hell, Purgatory and Heaven?",
+   "correct": "Dante Alighieri",
+   "incorrect": [
+    "Petrarch",
+    "Boccaccio",
+    "Virgil"
+   ],
+   "explanation": "He finished it shortly before he died in 1321."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which famous Paris cathedral was nearly destroyed by fire in 2019?",
+   "correct": "Notre-Dame",
+   "incorrect": [
+    "Sacré-Cœur",
+    "Chartres",
+    "Sainte-Chapelle"
+   ],
+   "explanation": "Built mostly between 1163 and 1260, it reopened in December 2024."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which English king was killed by an arrow at the Battle of Hastings, according to legend?",
+   "correct": "Harold II",
+   "incorrect": [
+    "William I",
+    "Edward the Confessor",
+    "Alfred the Great"
+   ],
+   "explanation": "The Bayeux Tapestry seems to show him with an arrow in his eye."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Anglo-Saxon king is the only English king called 'the Great'?",
+   "correct": "Alfred",
+   "incorrect": [
+    "Edward",
+    "Æthelred",
+    "Harold"
+   ],
+   "explanation": "He fought off the Vikings in the 800s; legend says he burned some cakes."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Frankish king was crowned emperor by the pope on Christmas Day 800?",
+   "correct": "Charlemagne",
+   "incorrect": [
+    "Clovis",
+    "Otto the Great",
+    "Charles Martel"
+   ],
+   "explanation": "His name means 'Charles the Great.'"
+  },
+  {
+   "difficulty": 1,
+   "question": "What was the long war between England and France from 1337 to 1453 called?",
+   "correct": "The Hundred Years' War",
+   "incorrect": [
+    "The Thirty Years' War",
+    "The Seven Years' War",
+    "The Wars of the Roses"
+   ],
+   "explanation": "It actually lasted 116 years."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which weapon helped English archers win at Crécy and Agincourt?",
+   "correct": "The longbow",
+   "incorrect": [
+    "The crossbow",
+    "The musket",
+    "The catapult"
+   ],
+   "explanation": "A skilled archer could shoot 10 or more arrows a minute."
+  },
+  {
+   "difficulty": 1,
+   "question": "What were the giant medieval catapult-like siege weapons called?",
+   "correct": "Trebuchets",
+   "incorrect": [
+    "Ballistas",
+    "Cannons",
+    "Battering rams"
+   ],
+   "explanation": "They used a counterweight to hurl stones over castle walls."
+  },
+  {
+   "difficulty": 1,
+   "question": "What was the tallest, strongest tower inside a castle called?",
+   "correct": "The keep",
+   "incorrect": [
+    "The moat",
+    "The bailey",
+    "The portcullis"
+   ],
+   "explanation": "It was the last place to retreat during a siege."
+  },
+  {
+   "difficulty": 1,
+   "question": "What were Spanish soldiers who conquered the Americas called?",
+   "correct": "Conquistadors",
+   "incorrect": [
+    "Musketeers",
+    "Crusaders",
+    "Corsairs"
+   ],
+   "explanation": "The word means 'conquerors' in Spanish."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which English sea captain was the first Englishman to sail around the world?",
+   "correct": "Sir Francis Drake",
+   "incorrect": [
+    "Sir Walter Raleigh",
+    "Captain James Cook",
+    "Henry Hudson"
+   ],
+   "explanation": "He finished the voyage in 1580; the Spanish called him a pirate."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Italian city built on canals was a great trading power?",
+   "correct": "Venice",
+   "incorrect": [
+    "Florence",
+    "Genoa",
+    "Naples"
+   ],
+   "explanation": "The Republic of Venice lasted over 1,000 years, until 1797."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which powerful banking family ruled Florence during the Renaissance?",
+   "correct": "The Medici",
+   "incorrect": [
+    "The Borgias",
+    "The Sforzas",
+    "The Habsburgs"
+   ],
+   "explanation": "Four popes and two queens of France came from the family."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Renaissance artist made the famous marble statue of David?",
+   "correct": "Michelangelo",
+   "incorrect": [
+    "Donatello",
+    "Bernini",
+    "Raphael"
+   ],
+   "explanation": "He carved it between 1501 and 1504, when he was in his twenties."
+  },
+  {
+   "difficulty": 1,
+   "question": "Who painted \"The Last Supper\" on a wall in Milan?",
+   "correct": "Leonardo da Vinci",
+   "incorrect": [
+    "Michelangelo",
+    "Titian",
+    "Caravaggio"
+   ],
+   "explanation": "He used an experimental technique, so it began flaking within decades."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Polish astronomer said the Earth goes around the Sun?",
+   "correct": "Nicolaus Copernicus",
+   "incorrect": [
+    "Galileo Galilei",
+    "Tycho Brahe",
+    "Ptolemy"
+   ],
+   "explanation": "His book was published in 1543, the year he died."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which great African empire was famous for its gold and the city of Timbuktu?",
+   "correct": "The Mali Empire",
+   "incorrect": [
+    "The Zulu Kingdom",
+    "The Kingdom of Kush",
+    "The Ashanti Empire"
+   ],
+   "explanation": "Its emperor Mansa Musa may have been the richest person ever."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Islamic prophet founded the religion of Islam in the 600s?",
+   "correct": "Muhammad",
+   "incorrect": [
+    "Abraham",
+    "Ali",
+    "Saladin"
+   ],
+   "explanation": "He was born in Mecca around 570."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Muslim sultan recaptured Jerusalem from the Crusaders in 1187?",
+   "correct": "Saladin",
+   "incorrect": [
+    "Suleiman",
+    "Mehmed II",
+    "Baibars"
+   ],
+   "explanation": "Even his enemies admired his fairness."
+  },
+  {
+   "difficulty": 1,
+   "question": "What were the 'Dark Ages' a nickname for?",
+   "correct": "The early Middle Ages",
+   "incorrect": [
+    "The Stone Age",
+    "The time of the Black Death only",
+    "The years after World War I"
+   ],
+   "explanation": "Historians now mostly avoid the term, since learning continued."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which ruthless Romanian prince inspired the Dracula legend?",
+   "correct": "Vlad the Impaler",
+   "incorrect": [
+    "Ivan the Terrible",
+    "Attila the Hun",
+    "Elizabeth Báthory"
+   ],
+   "explanation": "Vlad III ruled Wallachia in the 1400s and killed enemies on stakes."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Russian ruler was nicknamed 'the Terrible'?",
+   "correct": "Ivan IV",
+   "incorrect": [
+    "Peter I",
+    "Nicholas II",
+    "Alexander II"
+   ],
+   "explanation": "He was the first ruler crowned 'Tsar of All Russia,' in 1547."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which medieval sport had knights charge at each other on horseback with lances?",
+   "correct": "Jousting",
+   "incorrect": [
+    "Fencing",
+    "Polo",
+    "Archery"
+   ],
+   "explanation": "Jousts were held at festivals called tournaments."
+  },
+  {
+   "difficulty": 1,
+   "question": "What did medieval alchemists try to turn ordinary metals into?",
+   "correct": "Gold",
+   "incorrect": [
+    "Silver coins",
+    "Diamonds",
+    "Steel"
+   ],
+   "explanation": "They searched for the 'philosopher's stone' to do it."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which English monarch was the 'Virgin Queen'?",
+   "correct": "Elizabeth I",
+   "incorrect": [
+    "Mary I",
+    "Anne",
+    "Victoria"
+   ],
+   "explanation": "Virginia was named after her."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which queen of England was nicknamed 'Bloody Mary'?",
+   "correct": "Mary I",
+   "incorrect": [
+    "Mary, Queen of Scots",
+    "Elizabeth I",
+    "Anne Boleyn"
+   ],
+   "explanation": "She had about 280 Protestants burned at the stake."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which of Henry VIII's wives was the mother of Elizabeth I?",
+   "correct": "Anne Boleyn",
+   "incorrect": [
+    "Catherine of Aragon",
+    "Jane Seymour",
+    "Catherine Parr"
+   ],
+   "explanation": "She was beheaded in 1536."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Scottish hero fought the English and is the subject of \"Braveheart\"?",
+   "correct": "William Wallace",
+   "incorrect": [
+    "Robert the Bruce",
+    "Rob Roy",
+    "Bonnie Prince Charlie"
+   ],
+   "explanation": "He won at Stirling Bridge in 1297 and was executed in 1305."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Scottish king beat the English at Bannockburn in 1314?",
+   "correct": "Robert the Bruce",
+   "incorrect": [
+    "William Wallace",
+    "James IV",
+    "Macbeth"
+   ],
+   "explanation": "Legend says a spider spinning its web inspired him to keep trying."
+  },
+  {
+   "difficulty": 2,
+   "question": "What did William the Conqueror order made in 1086 to record land and property?",
+   "correct": "The Domesday Book",
+   "incorrect": [
+    "Magna Carta",
+    "The Bayeux Tapestry",
+    "The Doom Book"
+   ],
+   "explanation": "It surveyed over 13,000 places in England."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which archbishop of Canterbury was murdered in his cathedral in 1170?",
+   "correct": "Thomas Becket",
+   "incorrect": [
+    "Thomas Cranmer",
+    "Thomas More",
+    "Anselm"
+   ],
+   "explanation": "Knights killed him after King Henry II said, roughly, \"Will no one rid me of this turbulent priest?\""
+  },
+  {
+   "difficulty": 2,
+   "question": "Which writer and statesman was executed for refusing to accept Henry VIII as head of the Church?",
+   "correct": "Thomas More",
+   "incorrect": [
+    "Thomas Cromwell",
+    "Thomas Wolsey",
+    "Thomas Cranmer"
+   ],
+   "explanation": "He also wrote \"Utopia\" in 1516."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Venetian-born explorer sailing for England reached Newfoundland in 1497?",
+   "correct": "John Cabot",
+   "incorrect": [
+    "Henry Hudson",
+    "Jacques Cartier",
+    "Martin Frobisher"
+   ],
+   "explanation": "His Italian name was Giovanni Caboto."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which French explorer claimed Canada for France in the 1530s?",
+   "correct": "Jacques Cartier",
+   "incorrect": [
+    "Samuel de Champlain",
+    "La Salle",
+    "Henry Hudson"
+   ],
+   "explanation": "He sailed up the St. Lawrence River and gave Canada its name, from a word for village."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Portuguese explorer was the first European to sail around Africa's southern tip, in 1488?",
+   "correct": "Bartolomeu Dias",
+   "incorrect": [
+    "Vasco da Gama",
+    "Pedro Cabral",
+    "Henry the Navigator"
+   ],
+   "explanation": "He called it the Cape of Storms; the king renamed it the Cape of Good Hope."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Portuguese prince sponsored voyages along Africa's coast and was called 'the Navigator'?",
+   "correct": "Prince Henry",
+   "incorrect": [
+    "Prince John",
+    "Prince Manuel",
+    "Prince Afonso"
+   ],
+   "explanation": "He rarely sailed himself."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Spanish explorer was the first European to see the Pacific from the Americas, in 1513?",
+   "correct": "Vasco Núñez de Balboa",
+   "incorrect": [
+    "Hernán Cortés",
+    "Francisco Pizarro",
+    "Juan Ponce de León"
+   ],
+   "explanation": "He crossed Panama and claimed the whole ocean for Spain."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Moroccan traveler journeyed about 75,000 miles across the Islamic world in the 1300s?",
+   "correct": "Ibn Battuta",
+   "incorrect": [
+    "Ibn Sina",
+    "Ibn Khaldun",
+    "Al-Idrisi"
+   ],
+   "explanation": "He traveled for nearly 30 years, as far as China."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Chinese admiral led huge treasure fleets to Africa in the early 1400s?",
+   "correct": "Zheng He",
+   "incorrect": [
+    "Kublai Khan",
+    "Sun Yat-sen",
+    "Li Bai"
+   ],
+   "explanation": "His biggest ships may have been over 400 feet long."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Spanish kingdom, the last Muslim state in Spain, fell in 1492?",
+   "correct": "Granada",
+   "incorrect": [
+    "Córdoba",
+    "Seville",
+    "Toledo"
+   ],
+   "explanation": "The palace of the Alhambra was its crown jewel."
+  },
+  {
+   "difficulty": 2,
+   "question": "What is the famous Moorish palace and fortress in Granada called?",
+   "correct": "The Alhambra",
+   "incorrect": [
+    "The Alcázar",
+    "El Escorial",
+    "The Mezquita"
+   ],
+   "explanation": "Its name comes from Arabic for 'the red one.'"
+  },
+  {
+   "difficulty": 2,
+   "question": "Which famous Ottoman sultan was called 'the Magnificent'?",
+   "correct": "Suleiman",
+   "incorrect": [
+    "Mehmed II",
+    "Selim I",
+    "Osman I"
+   ],
+   "explanation": "He ruled from 1520 to 1566, when the Ottoman Empire was at its height."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which European capital did Ottoman armies besiege in 1529 and again in 1683?",
+   "correct": "Vienna",
+   "incorrect": [
+    "Rome",
+    "Budapest",
+    "Prague"
+   ],
+   "explanation": "Both sieges failed; the second ended Ottoman expansion in Europe."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Mongol conqueror of the late 1300s built pyramids of skulls?",
+   "correct": "Tamerlane",
+   "incorrect": [
+    "Genghis Khan",
+    "Kublai Khan",
+    "Batu Khan"
+   ],
+   "explanation": "Also called Timur, he ruled from Samarkand."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Italian city-state was the rival of Venice and home of Columbus?",
+   "correct": "Genoa",
+   "incorrect": [
+    "Naples",
+    "Pisa",
+    "Florence"
+   ],
+   "explanation": "The two republics fought several wars over trade."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Renaissance painter made \"The Birth of Venus\"?",
+   "correct": "Sandro Botticelli",
+   "incorrect": [
+    "Raphael",
+    "Titian",
+    "Leonardo da Vinci"
+   ],
+   "explanation": "It shows the goddess arriving on a giant seashell."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Renaissance artist painted \"The School of Athens\" in the Vatican?",
+   "correct": "Raphael",
+   "incorrect": [
+    "Michelangelo",
+    "Botticelli",
+    "Titian"
+   ],
+   "explanation": "Plato and Aristotle stand at its center."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Italian writer's book \"The Prince\" advised rulers to be feared rather than loved?",
+   "correct": "Niccolò Machiavelli",
+   "incorrect": [
+    "Dante Alighieri",
+    "Baldassare Castiglione",
+    "Giovanni Boccaccio"
+   ],
+   "explanation": "He wrote it in 1513; 'Machiavellian' now means cunning and ruthless."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Florentine architect built the giant dome on Florence Cathedral?",
+   "correct": "Filippo Brunelleschi",
+   "incorrect": [
+    "Leon Battista Alberti",
+    "Donato Bramante",
+    "Michelangelo"
+   ],
+   "explanation": "Finished in 1436, it's still the largest brick dome ever built."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Dutch scholar was the most famous humanist of the Renaissance?",
+   "correct": "Erasmus",
+   "incorrect": [
+    "Rembrandt",
+    "Spinoza",
+    "Grotius"
+   ],
+   "explanation": "He published a new Greek New Testament in 1516."
+  },
+  {
+   "difficulty": 2,
+   "question": "What was the Spanish Church court set up in 1478 to punish heresy?",
+   "correct": "The Inquisition",
+   "incorrect": [
+    "The Reconquista",
+    "The Council of Trent",
+    "The Star Chamber"
+   ],
+   "explanation": "Its first grand inquisitor was Tomás de Torquemada."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which French reformer led the Protestant Reformation in Geneva?",
+   "correct": "John Calvin",
+   "incorrect": [
+    "Martin Luther",
+    "John Knox",
+    "Ulrich Zwingli"
+   ],
+   "explanation": "His ideas spread to the Puritans and Presbyterians."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Catholic religious order founded by Ignatius of Loyola became known as the Jesuits?",
+   "correct": "The Society of Jesus",
+   "incorrect": [
+    "The Franciscans",
+    "The Dominicans",
+    "The Benedictines"
+   ],
+   "explanation": "Founded in 1540, it became famous for its schools and missionaries."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Danish astronomer made precise star measurements without a telescope?",
+   "correct": "Tycho Brahe",
+   "incorrect": [
+    "Johannes Kepler",
+    "Ole Rømer",
+    "Copernicus"
+   ],
+   "explanation": "He lost part of his nose in a sword duel and wore a metal replacement."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Holy Roman emperor ruled Spain, the Netherlands, Austria and much of the Americas?",
+   "correct": "Charles V",
+   "incorrect": [
+    "Philip II",
+    "Maximilian I",
+    "Ferdinand I"
+   ],
+   "explanation": "People said the sun never set on his empire."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Spanish king sent the Armada against England?",
+   "correct": "Philip II",
+   "incorrect": [
+    "Charles V",
+    "Ferdinand II",
+    "Philip IV"
+   ],
+   "explanation": "He had once been married to Queen Mary I of England."
+  },
+  {
+   "difficulty": 2,
+   "question": "What wrecked much of the Spanish Armada as it fled around Scotland and Ireland?",
+   "correct": "Storms",
+   "incorrect": [
+    "Pirates",
+    "Disease",
+    "A volcanic eruption"
+   ],
+   "explanation": "Around a third of the ships never made it home."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which French queen of Italian birth was blamed for the St. Bartholomew's Day Massacre?",
+   "correct": "Catherine de' Medici",
+   "incorrect": [
+    "Marie Antoinette",
+    "Anne of Austria",
+    "Eleanor of Aquitaine"
+   ],
+   "explanation": "Thousands of Protestants were killed in Paris in 1572."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which queen was married to the kings of both France and England in the 1100s?",
+   "correct": "Eleanor of Aquitaine",
+   "incorrect": [
+    "Matilda",
+    "Isabella of France",
+    "Margaret of Anjou"
+   ],
+   "explanation": "Two of her sons, Richard and John, became kings of England."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which group of German trading cities dominated Baltic trade in the Middle Ages?",
+   "correct": "The Hanseatic League",
+   "incorrect": [
+    "The Lombard League",
+    "The Swiss Confederacy",
+    "The Teutonic Order"
+   ],
+   "explanation": "Lübeck, Hamburg and Bremen were leading members."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which order of monk-knights was crushed by the French king in 1307 and is linked to many legends?",
+   "correct": "The Knights Templar",
+   "incorrect": [
+    "The Knights Hospitaller",
+    "The Teutonic Knights",
+    "The Knights of Malta"
+   ],
+   "explanation": "Many members were arrested on Friday, October 13, 1307."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which medieval holy war drove Muslims from Spain over nearly 800 years?",
+   "correct": "The Reconquista",
+   "incorrect": [
+    "The Crusades",
+    "The Inquisition",
+    "The Albigensian Crusade"
+   ],
+   "explanation": "It ended in 1492 with the fall of Granada."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Viking king of Denmark and England told the tide to stop, according to legend?",
+   "correct": "Cnut",
+   "incorrect": [
+    "Harald Bluetooth",
+    "Sweyn Forkbeard",
+    "Eric Bloodaxe"
+   ],
+   "explanation": "The story says he did it to show his courtiers that even a king can't control nature."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Danish king's nickname is now the name of a wireless technology?",
+   "correct": "Harald Bluetooth",
+   "incorrect": [
+    "Sweyn Forkbeard",
+    "Cnut the Great",
+    "Eric the Red"
+   ],
+   "explanation": "He united Denmark and Norway, as the technology unites devices."
+  },
+  {
+   "difficulty": 2,
+   "question": "Who founded the first Norse settlement in Greenland?",
+   "correct": "Erik the Red",
+   "incorrect": [
+    "Leif Erikson",
+    "Harald Hardrada",
+    "Ragnar Lothbrok"
+   ],
+   "explanation": "He gave it an appealing name to attract settlers, around 985."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Norwegian king's death at Stamford Bridge in 1066 is called the end of the Viking Age?",
+   "correct": "Harald Hardrada",
+   "incorrect": [
+    "Harald Bluetooth",
+    "Olaf Tryggvason",
+    "Cnut"
+   ],
+   "explanation": "England's King Harold beat him, then had to rush south to face William."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Russian prince defeated the Teutonic Knights on a frozen lake in 1242?",
+   "correct": "Alexander Nevsky",
+   "incorrect": [
+    "Ivan the Terrible",
+    "Dmitry Donskoy",
+    "Yaroslav the Wise"
+   ],
+   "explanation": "The Battle on the Ice was on Lake Peipus."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which great West African empire's city of Djenné is famous for its mud mosque?",
+   "correct": "Mali",
+   "incorrect": [
+    "Songhai",
+    "Ghana",
+    "Benin"
+   ],
+   "explanation": "The Great Mosque, the largest mud-brick building in the world, is replastered every year."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which southern African kingdom built a stone city whose ruins gave a modern country its name?",
+   "correct": "Great Zimbabwe",
+   "incorrect": [
+    "Kongo",
+    "Mapungubwe",
+    "Mutapa"
+   ],
+   "explanation": "Its walls, built without mortar, rose in the 1200s–1400s."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Cambodian temple, the largest religious monument in the world, was built by the Khmer Empire?",
+   "correct": "Angkor Wat",
+   "incorrect": [
+    "Borobudur",
+    "The Bayon",
+    "Wat Arun"
+   ],
+   "explanation": "Built in the 1100s, it's on Cambodia's flag."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Turkish-Mongol conqueror founded the Mughal Empire in India in 1526?",
+   "correct": "Babur",
+   "incorrect": [
+    "Akbar",
+    "Tamerlane",
+    "Humayun"
+   ],
+   "explanation": "He was descended from both Tamerlane and Genghis Khan."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Aztec emperor met Cortés in 1519?",
+   "correct": "Moctezuma II",
+   "incorrect": [
+    "Cuauhtémoc",
+    "Atahualpa",
+    "Pachacuti"
+   ],
+   "explanation": "He welcomed the Spanish into Tenochtitlan, then became their prisoner."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Inca emperor offered to fill a room with gold to free himself from Pizarro?",
+   "correct": "Atahualpa",
+   "incorrect": [
+    "Moctezuma",
+    "Pachacuti",
+    "Huáscar"
+   ],
+   "explanation": "The ransom was paid, and the Spanish executed him anyway in 1533."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which disease did Europeans bring that devastated the Aztecs in 1520?",
+   "correct": "Smallpox",
+   "incorrect": [
+    "Malaria",
+    "The plague",
+    "Cholera"
+   ],
+   "explanation": "It killed much of Tenochtitlan's population during the Spanish siege."
+  },
+  {
+   "difficulty": 2,
+   "question": "Who was the English printer who set up the first press in England, in 1476?",
+   "correct": "William Caxton",
+   "incorrect": [
+    "Johannes Gutenberg",
+    "Wynkyn de Worde",
+    "William Tyndale"
+   ],
+   "explanation": "One of his first books was \"The Canterbury Tales.\""
+  },
+  {
+   "difficulty": 2,
+   "question": "Which English king was killed at Bosworth, ending the Plantagenet line?",
+   "correct": "Richard III",
+   "incorrect": [
+    "Henry VI",
+    "Edward V",
+    "Richard II"
+   ],
+   "explanation": "His bones were found under a Leicester parking lot in 2012."
+  },
+  {
+   "difficulty": 2,
+   "question": "What happened to the 'Princes in the Tower' in 1483?",
+   "correct": "They disappeared",
+   "incorrect": [
+    "They became kings",
+    "They escaped to France",
+    "They became monks"
+   ],
+   "explanation": "Edward V and his brother vanished from the Tower of London; many blame Richard III."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which 1381 uprising in England protested a poll tax?",
+   "correct": "The Peasants' Revolt",
+   "incorrect": [
+    "The Pilgrimage of Grace",
+    "Jack Cade's Rebellion",
+    "The Barons' War"
+   ],
+   "explanation": "Rebels marched on London and met the 14-year-old King Richard II."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which church council in AD 325 helped define Christian belief?",
+   "correct": "The Council of Nicaea",
+   "incorrect": [
+    "The Council of Trent",
+    "The Diet of Worms",
+    "The Council of Constance"
+   ],
+   "explanation": "It produced the Nicene Creed."
+  },
+  {
+   "difficulty": 2,
+   "question": "What was the 1054 split between the Catholic and Orthodox churches called?",
+   "correct": "The Great Schism",
+   "incorrect": [
+    "The Reformation",
+    "The Great Divide",
+    "The Investiture Controversy"
+   ],
+   "explanation": "Rome and Constantinople excommunicated each other."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Italian saint founded an order of friars and is linked with animals?",
+   "correct": "Francis of Assisi",
+   "incorrect": [
+    "Anthony of Padua",
+    "Benedict of Nursia",
+    "Thomas Aquinas"
+   ],
+   "explanation": "He's said to have preached to birds."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which medieval Arab-Persian scholar wrote \"The Canon of Medicine,\" used in Europe for centuries?",
+   "correct": "Avicenna",
+   "incorrect": [
+    "Averroes",
+    "Al-Khwarizmi",
+    "Rumi"
+   ],
+   "explanation": "His Arabic name was Ibn Sina; he died in 1037."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Persian mathematician's name gave us the word 'algorithm'?",
+   "correct": "Al-Khwarizmi",
+   "incorrect": [
+    "Omar Khayyam",
+    "Avicenna",
+    "Al-Biruni"
+   ],
+   "explanation": "His book on equations also gave us the word 'algebra.'"
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Persian poet and mathematician wrote the \"Rubaiyat\"?",
+   "correct": "Omar Khayyam",
+   "incorrect": [
+    "Rumi",
+    "Hafez",
+    "Ferdowsi"
+   ],
+   "explanation": "He also helped make a very accurate calendar in the 1000s."
+  }
+ ]
+}

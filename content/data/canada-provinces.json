@@ -1,0 +1,15 @@
+[
+ {"name":"Alberta","capital":"Edmonton","largest":"Calgary","fame":2},
+ {"name":"British Columbia","capital":"Victoria","largest":"Vancouver","fame":2,"note":"Victoria is on Vancouver Island, not in the city of Vancouver."},
+ {"name":"Manitoba","capital":"Winnipeg","fame":2},
+ {"name":"New Brunswick","capital":"Fredericton","largest":"Moncton","fame":3},
+ {"name":"Newfoundland and Labrador","capital":"St. John's","fame":3,"note":"St. John's is one of the oldest European-founded cities in North America."},
+ {"name":"Nova Scotia","capital":"Halifax","fame":2},
+ {"name":"Ontario","capital":"Toronto","fame":1,"note":"Toronto is Ontario's capital; Canada's national capital, Ottawa, is also in Ontario."},
+ {"name":"Prince Edward Island","capital":"Charlottetown","fame":3},
+ {"name":"Quebec","capital":"Quebec City","largest":"Montreal","fame":1},
+ {"name":"Saskatchewan","capital":"Regina","largest":"Saskatoon","fame":3},
+ {"name":"the Northwest Territories","capital":"Yellowknife","fame":3},
+ {"name":"Nunavut","capital":"Iqaluit","fame":3},
+ {"name":"Yukon","capital":"Whitehorse","fame":3}
+]

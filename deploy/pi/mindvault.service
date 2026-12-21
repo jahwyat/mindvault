@@ -1,0 +1,21 @@
+[Unit]
+Description=Mindvault trivia game
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=pi
+WorkingDirectory=/home/pi/mindvault/app
+Environment=NODE_ENV=production
+Environment=HOST=0.0.0.0
+Environment=PORT=3001
+Environment=PUBLIC_URL=http://example.com:3001
+# Player data lives outside the app folder so deploys never touch it.
+Environment=MINDVAULT_DB=/home/pi/mindvault/data/mindvault.db
+ExecStart=/usr/bin/node --import tsx server/index.ts
+Restart=always
+RestartSec=3
+MemoryMax=300M
+
+[Install]
+WantedBy=multi-user.target

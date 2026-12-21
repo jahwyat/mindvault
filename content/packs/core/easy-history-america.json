@@ -1,0 +1,1227 @@
+{
+ "pack": "core-easy",
+ "category": "history",
+ "questions": [
+  {
+   "difficulty": 1,
+   "question": "Which Native American woman is famous for befriending the Jamestown colonists?",
+   "correct": "Pocahontas",
+   "incorrect": [
+    "Sacagawea",
+    "Squanto",
+    "Tecumseh"
+   ],
+   "explanation": "She married colonist John Rolfe and visited England, where she died in 1617."
+  },
+  {
+   "difficulty": 1,
+   "question": "How many original colonies became the first United States?",
+   "correct": "13",
+   "incorrect": [
+    "10",
+    "12",
+    "15"
+   ],
+   "explanation": "The flag's 13 stripes stand for them."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which colonial slogan protested British taxes without a vote in Parliament?",
+   "correct": "\"No taxation without representation\"",
+   "incorrect": [
+    "\"Don't tread on me\"",
+    "\"Give me liberty\"",
+    "\"Remember the Alamo\""
+   ],
+   "explanation": "Colonists had no members in the British Parliament."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which silversmith rode at night in 1775 to warn that 'the British are coming'?",
+   "correct": "Paul Revere",
+   "incorrect": [
+    "Samuel Adams",
+    "John Hancock",
+    "Nathan Hale"
+   ],
+   "explanation": "He rode from Boston toward Lexington on April 18, 1775."
+  },
+  {
+   "difficulty": 1,
+   "question": "In which city was the Declaration of Independence signed?",
+   "correct": "Philadelphia",
+   "incorrect": [
+    "Boston",
+    "New York",
+    "Washington, D.C."
+   ],
+   "explanation": "It was approved at what's now called Independence Hall."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which famous bell in Philadelphia has a large crack?",
+   "correct": "The Liberty Bell",
+   "incorrect": [
+    "The Freedom Bell",
+    "Big Ben",
+    "The Union Bell"
+   ],
+   "explanation": "It cracked sometime in the 1840s."
+  },
+  {
+   "difficulty": 1,
+   "question": "Who commanded the Continental Army in the Revolutionary War?",
+   "correct": "George Washington",
+   "incorrect": [
+    "Benedict Arnold",
+    "John Adams",
+    "Alexander Hamilton"
+   ],
+   "explanation": "He took command in 1775."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which American general's name became a word for 'traitor'?",
+   "correct": "Benedict Arnold",
+   "incorrect": [
+    "Aaron Burr",
+    "Charles Lee",
+    "Horatio Gates"
+   ],
+   "explanation": "In 1780 he plotted to hand West Point to the British."
+  },
+  {
+   "difficulty": 1,
+   "question": "Where did Washington's army spend a brutal winter in 1777–78?",
+   "correct": "Valley Forge",
+   "incorrect": [
+    "Yorktown",
+    "Bunker Hill",
+    "Gettysburg"
+   ],
+   "explanation": "About 2,000 soldiers died of disease and cold."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which river did Washington famously cross on Christmas night 1776?",
+   "correct": "The Delaware",
+   "incorrect": [
+    "The Potomac",
+    "The Hudson",
+    "The Mississippi"
+   ],
+   "explanation": "He surprised Hessian troops at Trenton the next morning."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which country was America's most important ally in the Revolutionary War?",
+   "correct": "France",
+   "incorrect": [
+    "Spain",
+    "Russia",
+    "the Netherlands"
+   ],
+   "explanation": "French troops and ships were key at Yorktown."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which founding father appears on the $100 bill?",
+   "correct": "Benjamin Franklin",
+   "incorrect": [
+    "Alexander Hamilton",
+    "George Washington",
+    "John Adams"
+   ],
+   "explanation": "He was never president."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which founding father is on the $10 bill?",
+   "correct": "Alexander Hamilton",
+   "incorrect": [
+    "Benjamin Franklin",
+    "John Jay",
+    "James Madison"
+   ],
+   "explanation": "He was the first secretary of the Treasury."
+  },
+  {
+   "difficulty": 1,
+   "question": "Who killed Alexander Hamilton in a duel in 1804?",
+   "correct": "Aaron Burr",
+   "incorrect": [
+    "Thomas Jefferson",
+    "John Adams",
+    "James Monroe"
+   ],
+   "explanation": "Burr was the sitting vice president."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which three words open the U.S. Constitution?",
+   "correct": "\"We the People\"",
+   "incorrect": [
+    "\"When in the course\"",
+    "\"Four score and\"",
+    "\"In God we trust\""
+   ],
+   "explanation": "The Preamble begins: \"We the People of the United States.\""
+  },
+  {
+   "difficulty": 1,
+   "question": "Which two explorers led the journey to the Pacific Northwest from 1804 to 1806?",
+   "correct": "Lewis and Clark",
+   "incorrect": [
+    "Daniel Boone and Davy Crockett",
+    "Marquette and Joliet",
+    "Pike and Frémont"
+   ],
+   "explanation": "Jefferson sent them to explore the Louisiana Purchase."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Shoshone woman guided and translated for Lewis and Clark?",
+   "correct": "Sacagawea",
+   "incorrect": [
+    "Pocahontas",
+    "Squanto",
+    "Sitting Bull"
+   ],
+   "explanation": "She made the journey while carrying her baby son."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which song did Francis Scott Key write during the War of 1812?",
+   "correct": "\"The Star-Spangled Banner\"",
+   "incorrect": [
+    "\"America the Beautiful\"",
+    "\"Yankee Doodle\"",
+    "\"God Bless America\""
+   ],
+   "explanation": "He watched the British bomb Fort McHenry in Baltimore in 1814."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which building did British troops burn in Washington in 1814?",
+   "correct": "The White House",
+   "incorrect": [
+    "Independence Hall",
+    "Mount Vernon",
+    "Faneuil Hall"
+   ],
+   "explanation": "First Lady Dolley Madison saved a portrait of George Washington."
+  },
+  {
+   "difficulty": 1,
+   "question": "What brought thousands of people rushing to California in 1849?",
+   "correct": "Gold",
+   "incorrect": [
+    "Oil",
+    "Silver",
+    "Free land"
+   ],
+   "explanation": "The gold seekers were called '49ers.'"
+  },
+  {
+   "difficulty": 1,
+   "question": "What was the network of safe houses that helped enslaved people escape north called?",
+   "correct": "The Underground Railroad",
+   "incorrect": [
+    "The Freedom Trail",
+    "The Trail of Tears",
+    "The Northern Route"
+   ],
+   "explanation": "Helpers were called 'conductors' and hiding places 'stations.'"
+  },
+  {
+   "difficulty": 1,
+   "question": "Which escaped slave led about 70 people to freedom on the Underground Railroad?",
+   "correct": "Harriet Tubman",
+   "incorrect": [
+    "Sojourner Truth",
+    "Rosa Parks",
+    "Phillis Wheatley"
+   ],
+   "explanation": "She later served as a scout and spy for the Union Army."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which 1852 novel by Harriet Beecher Stowe turned many against slavery?",
+   "correct": "\"Uncle Tom's Cabin\"",
+   "incorrect": [
+    "\"Little Women\"",
+    "\"Huckleberry Finn\"",
+    "\"The Scarlet Letter\""
+   ],
+   "explanation": "It was the bestselling novel of the 1800s."
+  },
+  {
+   "difficulty": 1,
+   "question": "What were the two sides in the American Civil War?",
+   "correct": "The Union and the Confederacy",
+   "incorrect": [
+    "The Patriots and the Loyalists",
+    "The Federalists and the Republicans",
+    "The Yankees and the Tories"
+   ],
+   "explanation": "Eleven Southern states formed the Confederacy."
+  },
+  {
+   "difficulty": 1,
+   "question": "Who was the president of the Confederacy?",
+   "correct": "Jefferson Davis",
+   "incorrect": [
+    "Robert E. Lee",
+    "Stonewall Jackson",
+    "Andrew Johnson"
+   ],
+   "explanation": "He was a former U.S. senator from Mississippi."
+  },
+  {
+   "difficulty": 1,
+   "question": "Where did the Civil War begin, with an attack on a fort in 1861?",
+   "correct": "Fort Sumter",
+   "incorrect": [
+    "Fort McHenry",
+    "Fort Knox",
+    "The Alamo"
+   ],
+   "explanation": "Confederates fired on the fort in Charleston Harbor, South Carolina."
+  },
+  {
+   "difficulty": 1,
+   "question": "In which Virginia village did Lee surrender to Grant in 1865?",
+   "correct": "Appomattox Court House",
+   "incorrect": [
+    "Richmond",
+    "Gettysburg",
+    "Yorktown"
+   ],
+   "explanation": "The surrender was signed in the parlor of a private house."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Confederate general was nicknamed 'Stonewall'?",
+   "correct": "Thomas Jackson",
+   "incorrect": [
+    "Robert E. Lee",
+    "J.E.B. Stuart",
+    "James Longstreet"
+   ],
+   "explanation": "Another general said he stood 'like a stone wall' at Bull Run."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which amendment ended slavery in the United States?",
+   "correct": "The 13th",
+   "incorrect": [
+    "The 1st",
+    "The 19th",
+    "The 15th"
+   ],
+   "explanation": "It was ratified in December 1865."
+  },
+  {
+   "difficulty": 1,
+   "question": "Who shot Abraham Lincoln?",
+   "correct": "John Wilkes Booth",
+   "incorrect": [
+    "Lee Harvey Oswald",
+    "Charles Guiteau",
+    "Leon Czolgosz"
+   ],
+   "explanation": "Booth was a famous actor and Confederate sympathizer."
+  },
+  {
+   "difficulty": 1,
+   "question": "What was completed in Utah in 1869 with a golden spike?",
+   "correct": "The first transcontinental railroad",
+   "incorrect": [
+    "The Erie Canal",
+    "The first telegraph line",
+    "The Pony Express route"
+   ],
+   "explanation": "The tracks met at Promontory Summit."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which mail service used riders on fast horses from Missouri to California?",
+   "correct": "The Pony Express",
+   "incorrect": [
+    "Wells Fargo",
+    "The Overland Mail",
+    "The Butterfield Stage"
+   ],
+   "explanation": "It ran for only about 18 months, until the telegraph replaced it in 1861."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Lakota leader helped defeat Custer at Little Bighorn?",
+   "correct": "Sitting Bull",
+   "incorrect": [
+    "Geronimo",
+    "Tecumseh",
+    "Chief Joseph"
+   ],
+   "explanation": "He later toured with Buffalo Bill's Wild West show."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which U.S. Army officer was killed with all his men at Little Bighorn in 1876?",
+   "correct": "George Armstrong Custer",
+   "incorrect": [
+    "Ulysses S. Grant",
+    "William T. Sherman",
+    "Kit Carson"
+   ],
+   "explanation": "It's often called 'Custer's Last Stand.'"
+  },
+  {
+   "difficulty": 1,
+   "question": "Which famous Wild West lawman fought at the O.K. Corral?",
+   "correct": "Wyatt Earp",
+   "incorrect": [
+    "Billy the Kid",
+    "Jesse James",
+    "Butch Cassidy"
+   ],
+   "explanation": "The 30-second gunfight happened in Tombstone, Arizona, in 1881."
+  },
+  {
+   "difficulty": 1,
+   "question": "In which Arizona town was the Gunfight at the O.K. Corral?",
+   "correct": "Tombstone",
+   "incorrect": [
+    "Dodge City",
+    "Deadwood",
+    "Abilene"
+   ],
+   "explanation": "It was a booming silver mining town."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which young outlaw, born Henry McCarty, was shot by Sheriff Pat Garrett?",
+   "correct": "Billy the Kid",
+   "incorrect": [
+    "Jesse James",
+    "Butch Cassidy",
+    "Wild Bill Hickok"
+   ],
+   "explanation": "He was about 21 when he was killed in 1881."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which island in New York Harbor processed millions of immigrants?",
+   "correct": "Ellis Island",
+   "incorrect": [
+    "Liberty Island",
+    "Staten Island",
+    "Rikers Island"
+   ],
+   "explanation": "About 12 million people passed through from 1892 to 1954."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which bridge connecting Manhattan and Brooklyn opened in 1883?",
+   "correct": "The Brooklyn Bridge",
+   "incorrect": [
+    "The Golden Gate Bridge",
+    "The George Washington Bridge",
+    "The Manhattan Bridge"
+   ],
+   "explanation": "It was the world's longest suspension bridge when it opened."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which great disaster struck Chicago in 1871?",
+   "correct": "A huge fire",
+   "incorrect": [
+    "An earthquake",
+    "A flood",
+    "A tornado"
+   ],
+   "explanation": "Legend blames Mrs. O'Leary's cow for kicking over a lantern."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which carmaker's assembly line made cars cheap enough for ordinary families?",
+   "correct": "Henry Ford's",
+   "incorrect": [
+    "Walter Chrysler's",
+    "Karl Benz's",
+    "Ransom Olds's"
+   ],
+   "explanation": "The Model T's price fell from $850 in 1908 to about $260 in the 1920s."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which inventor of the light bulb was called the 'Wizard of Menlo Park'?",
+   "correct": "Thomas Edison",
+   "incorrect": [
+    "Nikola Tesla",
+    "Alexander Graham Bell",
+    "George Westinghouse"
+   ],
+   "explanation": "He held 1,093 U.S. patents."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which amendment gave American women the right to vote?",
+   "correct": "The 19th",
+   "incorrect": [
+    "The 13th",
+    "The 21st",
+    "The 1st"
+   ],
+   "explanation": "It was ratified in 1920."
+  },
+  {
+   "difficulty": 1,
+   "question": "What was banned in the United States during Prohibition?",
+   "correct": "Alcohol",
+   "incorrect": [
+    "Gambling",
+    "Tobacco",
+    "Jazz music"
+   ],
+   "explanation": "Prohibition ran from 1920 to 1933."
+  },
+  {
+   "difficulty": 1,
+   "question": "What were illegal bars during Prohibition called?",
+   "correct": "Speakeasies",
+   "incorrect": [
+    "Saloons",
+    "Juke joints",
+    "Taverns"
+   ],
+   "explanation": "Customers had to speak quietly, or 'easy,' about them."
+  },
+  {
+   "difficulty": 1,
+   "question": "What nickname was given to the 1920s, a time of jazz and big parties?",
+   "correct": "The Roaring Twenties",
+   "incorrect": [
+    "The Gilded Age",
+    "The Swinging Twenties",
+    "The Golden Twenties"
+   ],
+   "explanation": "It ended with the stock market crash of 1929."
+  },
+  {
+   "difficulty": 1,
+   "question": "What were young women of the 1920s with short hair and short dresses called?",
+   "correct": "Flappers",
+   "incorrect": [
+    "Hippies",
+    "Bobby-soxers",
+    "Suffragettes"
+   ],
+   "explanation": "They shocked older people by dancing the Charleston."
+  },
+  {
+   "difficulty": 1,
+   "question": "What was the severe economic slump of the 1930s called?",
+   "correct": "The Great Depression",
+   "incorrect": [
+    "The Great Recession",
+    "The Panic of 1907",
+    "The Long Depression"
+   ],
+   "explanation": "At its worst, about a quarter of American workers were unemployed."
+  },
+  {
+   "difficulty": 1,
+   "question": "What was Franklin D. Roosevelt's program to fight the Great Depression called?",
+   "correct": "The New Deal",
+   "incorrect": [
+    "The Square Deal",
+    "The Fair Deal",
+    "The Great Society"
+   ],
+   "explanation": "It created jobs, Social Security and banking rules."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Hawaiian naval base did Japan attack on December 7, 1941?",
+   "correct": "Pearl Harbor",
+   "incorrect": [
+    "Midway",
+    "Guam",
+    "Wake Island"
+   ],
+   "explanation": "Roosevelt called it 'a date which will live in infamy.'"
+  },
+  {
+   "difficulty": 1,
+   "question": "Which six-year-old girl integrated a New Orleans elementary school in 1960?",
+   "correct": "Ruby Bridges",
+   "incorrect": [
+    "Rosa Parks",
+    "Linda Brown",
+    "Elizabeth Eckford"
+   ],
+   "explanation": "Federal marshals walked her to class past angry crowds."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which political scandal led to Richard Nixon's resignation?",
+   "correct": "Watergate",
+   "incorrect": [
+    "Teapot Dome",
+    "Iran-Contra",
+    "Whitewater"
+   ],
+   "explanation": "It began with a break-in at Democratic offices in 1972."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which space shuttle broke apart shortly after launch in 1986?",
+   "correct": "Challenger",
+   "incorrect": [
+    "Columbia",
+    "Discovery",
+    "Atlantis"
+   ],
+   "explanation": "Teacher Christa McAuliffe was among the seven astronauts killed."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which two New York towers were destroyed on September 11, 2001?",
+   "correct": "The World Trade Center towers",
+   "incorrect": [
+    "The Empire State and Chrysler buildings",
+    "The Trump towers",
+    "The Rockefeller towers"
+   ],
+   "explanation": "Nearly 3,000 people were killed in the attacks that day."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which hurricane flooded New Orleans in 2005?",
+   "correct": "Hurricane Katrina",
+   "incorrect": [
+    "Hurricane Sandy",
+    "Hurricane Andrew",
+    "Hurricane Harvey"
+   ],
+   "explanation": "About 80% of the city flooded when levees failed."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which state did the U.S. buy from Russia in 1867?",
+   "correct": "Alaska",
+   "incorrect": [
+    "Hawaii",
+    "Oregon",
+    "Washington"
+   ],
+   "explanation": "It became the 49th state in 1959."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which holiday celebrates the Pilgrims' 1621 harvest feast with the Wampanoag?",
+   "correct": "Thanksgiving",
+   "incorrect": [
+    "Independence Day",
+    "Labor Day",
+    "Columbus Day"
+   ],
+   "explanation": "About 50 Pilgrims and 90 Wampanoag ate together for three days."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which Native American man helped the Pilgrims survive by teaching them to grow corn?",
+   "correct": "Squanto",
+   "incorrect": [
+    "Massasoit",
+    "Powhatan",
+    "Pontiac"
+   ],
+   "explanation": "He spoke English because he'd been kidnapped and taken to Europe years earlier."
+  },
+  {
+   "difficulty": 1,
+   "question": "What is celebrated in the U.S. on July 4?",
+   "correct": "The Declaration of Independence",
+   "incorrect": [
+    "The end of the Civil War",
+    "The signing of the Constitution",
+    "The first Thanksgiving"
+   ],
+   "explanation": "Congress approved the Declaration on July 4, 1776."
+  },
+  {
+   "difficulty": 1,
+   "question": "Which mountain in South Dakota has the faces of four presidents carved into it?",
+   "correct": "Mount Rushmore",
+   "incorrect": [
+    "Stone Mountain",
+    "Mount Hood",
+    "Pikes Peak"
+   ],
+   "explanation": "Washington, Jefferson, Theodore Roosevelt and Lincoln."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which 1692 Massachusetts trials sent 19 people to hang?",
+   "correct": "The Salem witch trials",
+   "incorrect": [
+    "The Boston witch trials",
+    "The Plymouth heresy trials",
+    "The Scopes trial"
+   ],
+   "explanation": "Hysteria began when some girls had fits and blamed local women."
+  },
+  {
+   "difficulty": 2,
+   "question": "What were Americans who stayed loyal to Britain during the Revolution called?",
+   "correct": "Loyalists",
+   "incorrect": [
+    "Patriots",
+    "Minutemen",
+    "Federalists"
+   ],
+   "explanation": "Many moved to Canada after the war."
+  },
+  {
+   "difficulty": 2,
+   "question": "What were colonial militia who could be ready to fight at a moment's notice called?",
+   "correct": "Minutemen",
+   "incorrect": [
+    "Redcoats",
+    "Rangers",
+    "Hessians"
+   ],
+   "explanation": "They fought at Lexington and Concord in 1775."
+  },
+  {
+   "difficulty": 2,
+   "question": "What were British soldiers called because of their uniforms?",
+   "correct": "Redcoats",
+   "incorrect": [
+    "Bluecoats",
+    "Minutemen",
+    "Hessians"
+   ],
+   "explanation": "Colonists also called them 'lobsterbacks.'"
+  },
+  {
+   "difficulty": 2,
+   "question": "Which 1770 clash saw British soldiers kill five colonists?",
+   "correct": "The Boston Massacre",
+   "incorrect": [
+    "The Boston Tea Party",
+    "The Battle of Bunker Hill",
+    "The Battle of Lexington"
+   ],
+   "explanation": "John Adams defended the soldiers in court."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which pamphlet by Thomas Paine pushed colonists toward independence in 1776?",
+   "correct": "\"Common Sense\"",
+   "incorrect": [
+    "\"The Federalist\"",
+    "\"Poor Richard's Almanack\"",
+    "\"The Rights of Man\""
+   ],
+   "explanation": "It sold about 500,000 copies when the colonies had 2.5 million people."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which naval hero said, \"I have not yet begun to fight!\"?",
+   "correct": "John Paul Jones",
+   "incorrect": [
+    "Oliver Hazard Perry",
+    "Stephen Decatur",
+    "David Farragut"
+   ],
+   "explanation": "He said it in 1779 when the British asked if he would surrender."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which young French nobleman became a major general under George Washington?",
+   "correct": "The Marquis de Lafayette",
+   "incorrect": [
+    "Napoleon Bonaparte",
+    "Comte de Rochambeau",
+    "Baron von Steuben"
+   ],
+   "explanation": "He was only 19 when he joined the cause in 1777."
+  },
+  {
+   "difficulty": 2,
+   "question": "What was the first U.S. constitution, replaced in 1789, called?",
+   "correct": "The Articles of Confederation",
+   "incorrect": [
+    "The Bill of Rights",
+    "The Mayflower Compact",
+    "The Federalist Papers"
+   ],
+   "explanation": "It made the national government too weak to tax or keep an army."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which founding father is called the 'father of the Constitution'?",
+   "correct": "James Madison",
+   "incorrect": [
+    "Thomas Jefferson",
+    "Benjamin Franklin",
+    "Alexander Hamilton"
+   ],
+   "explanation": "He also wrote most of the Bill of Rights."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which city was the first capital of the United States under the Constitution?",
+   "correct": "New York City",
+   "incorrect": [
+    "Philadelphia",
+    "Washington, D.C.",
+    "Boston"
+   ],
+   "explanation": "Washington was inaugurated there in 1789; Philadelphia was capital from 1790 to 1800."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which canal, opened in 1825, linked the Great Lakes to the Hudson River?",
+   "correct": "The Erie Canal",
+   "incorrect": [
+    "The Panama Canal",
+    "The Suez Canal",
+    "The Chesapeake Canal"
+   ],
+   "explanation": "It made New York City America's busiest port."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which 1823 policy warned Europe not to colonize the Americas?",
+   "correct": "The Monroe Doctrine",
+   "incorrect": [
+    "Manifest Destiny",
+    "The Truman Doctrine",
+    "The Open Door Policy"
+   ],
+   "explanation": "President James Monroe announced it to Congress."
+  },
+  {
+   "difficulty": 2,
+   "question": "What was the 1800s belief that the U.S. was meant to expand across the continent called?",
+   "correct": "Manifest Destiny",
+   "incorrect": [
+    "The Monroe Doctrine",
+    "The Frontier Thesis",
+    "The American Dream"
+   ],
+   "explanation": "A journalist coined the phrase in 1845."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which trail did pioneers follow by wagon from Missouri to the Pacific Northwest?",
+   "correct": "The Oregon Trail",
+   "incorrect": [
+    "The Santa Fe Trail",
+    "The Chisholm Trail",
+    "The Natchez Trace"
+   ],
+   "explanation": "About 400,000 settlers took the 2,000-mile route."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which group of pioneers got trapped by snow in the Sierra Nevada in 1846?",
+   "correct": "The Donner Party",
+   "incorrect": [
+    "The Mormon Battalion",
+    "The Bidwell Party",
+    "The Stephens Party"
+   ],
+   "explanation": "Some survivors resorted to cannibalism."
+  },
+  {
+   "difficulty": 2,
+   "question": "Who led the Mormon pioneers to the Salt Lake Valley in 1847?",
+   "correct": "Brigham Young",
+   "incorrect": [
+    "Joseph Smith",
+    "John Smith",
+    "Samuel Brannan"
+   ],
+   "explanation": "Brigham Young University is named after him."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which 1857 Supreme Court case ruled that enslaved people were not citizens?",
+   "correct": "Dred Scott v. Sandford",
+   "incorrect": [
+    "Plessy v. Ferguson",
+    "Brown v. Board of Education",
+    "Marbury v. Madison"
+   ],
+   "explanation": "It's often called the worst decision in the court's history."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which abolitionist raided the federal armory at Harpers Ferry in 1859?",
+   "correct": "John Brown",
+   "incorrect": [
+    "Nat Turner",
+    "William Lloyd Garrison",
+    "Frederick Douglass"
+   ],
+   "explanation": "He hoped to start a slave uprising and was hanged for treason."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which formerly enslaved woman gave the speech \"Ain't I a Woman?\" in 1851?",
+   "correct": "Sojourner Truth",
+   "incorrect": [
+    "Harriet Tubman",
+    "Phillis Wheatley",
+    "Ida B. Wells"
+   ],
+   "explanation": "She spoke at a women's rights convention in Ohio."
+  },
+  {
+   "difficulty": 2,
+   "question": "What was the bloodiest single day of the Civil War?",
+   "correct": "Antietam",
+   "incorrect": [
+    "Gettysburg",
+    "Shiloh",
+    "Fredericksburg"
+   ],
+   "explanation": "About 23,000 men were killed, wounded or missing on September 17, 1862."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which two ironclad warships fought the first battle between armored ships in 1862?",
+   "correct": "The Monitor and the Merrimack",
+   "incorrect": [
+    "The Constitution and the Guerriere",
+    "The Maine and the Oregon",
+    "The Alabama and the Kearsarge"
+   ],
+   "explanation": "The Confederates had renamed the Merrimack the CSS Virginia."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Union nurse founded the American Red Cross?",
+   "correct": "Clara Barton",
+   "incorrect": [
+    "Florence Nightingale",
+    "Dorothea Dix",
+    "Mary Walker"
+   ],
+   "explanation": "She founded it in 1881."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Mississippi River city surrendered to Grant on July 4, 1863?",
+   "correct": "Vicksburg",
+   "incorrect": [
+    "New Orleans",
+    "Memphis",
+    "Natchez"
+   ],
+   "explanation": "It gave the Union control of the Mississippi."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which national cemetery was created on Robert E. Lee's estate?",
+   "correct": "Arlington National Cemetery",
+   "incorrect": [
+    "Gettysburg National Cemetery",
+    "Andersonville Cemetery",
+    "Antietam National Cemetery"
+   ],
+   "explanation": "The Union began burying soldiers there in 1864."
+  },
+  {
+   "difficulty": 2,
+   "question": "What was the period of rebuilding the South after the Civil War called?",
+   "correct": "Reconstruction",
+   "incorrect": [
+    "The Restoration",
+    "The Gilded Age",
+    "The Redemption"
+   ],
+   "explanation": "It lasted from 1865 to 1877."
+  },
+  {
+   "difficulty": 2,
+   "question": "What was the late-1800s era of huge fortunes and corruption, named by Mark Twain, called?",
+   "correct": "The Gilded Age",
+   "incorrect": [
+    "The Golden Age",
+    "The Progressive Era",
+    "The Roaring Twenties"
+   ],
+   "explanation": "'Gilded' means covered with a thin layer of gold over something cheaper."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which steel tycoon gave away much of his fortune to build libraries?",
+   "correct": "Andrew Carnegie",
+   "incorrect": [
+    "John D. Rockefeller",
+    "J.P. Morgan",
+    "Cornelius Vanderbilt"
+   ],
+   "explanation": "He funded over 2,500 libraries around the world."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which oil tycoon founded Standard Oil?",
+   "correct": "John D. Rockefeller",
+   "incorrect": [
+    "Andrew Carnegie",
+    "J.P. Morgan",
+    "Henry Ford"
+   ],
+   "explanation": "He's often called the richest American ever."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which 1890 massacre of Lakota people ended the Indian Wars?",
+   "correct": "Wounded Knee",
+   "incorrect": [
+    "Sand Creek",
+    "Little Bighorn",
+    "Washita"
+   ],
+   "explanation": "U.S. soldiers killed around 250 Lakota men, women and children."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Lakota war leader is honored by a giant unfinished mountain carving in South Dakota?",
+   "correct": "Crazy Horse",
+   "incorrect": [
+    "Sitting Bull",
+    "Red Cloud",
+    "Geronimo"
+   ],
+   "explanation": "Work on the memorial began in 1948."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Nez Perce leader said, \"I will fight no more forever\"?",
+   "correct": "Chief Joseph",
+   "incorrect": [
+    "Sitting Bull",
+    "Geronimo",
+    "Tecumseh"
+   ],
+   "explanation": "He surrendered in 1877, just 40 miles from Canada."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which 1898 war won the U.S. Puerto Rico, Guam and the Philippines?",
+   "correct": "The Spanish-American War",
+   "incorrect": [
+    "The Mexican-American War",
+    "The War of 1812",
+    "World War I"
+   ],
+   "explanation": "It lasted under four months."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which U.S. warship's explosion in Havana Harbor helped start the Spanish-American War?",
+   "correct": "The USS Maine",
+   "incorrect": [
+    "The USS Arizona",
+    "The USS Constitution",
+    "The USS Missouri"
+   ],
+   "explanation": "'Remember the Maine!' became the rallying cry."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which 1911 New York factory fire killed 146 garment workers?",
+   "correct": "The Triangle Shirtwaist fire",
+   "incorrect": [
+    "The Great Chicago Fire",
+    "The Peshtigo fire",
+    "The Cocoanut Grove fire"
+   ],
+   "explanation": "Locked doors trapped the workers; it led to new safety laws."
+  },
+  {
+   "difficulty": 2,
+   "question": "Who wrote \"The Jungle,\" exposing the meatpacking industry in 1906?",
+   "correct": "Upton Sinclair",
+   "incorrect": [
+    "Jack London",
+    "Sinclair Lewis",
+    "John Steinbeck"
+   ],
+   "explanation": "It led to the first federal food safety laws."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which suffragist was arrested in 1872 for voting?",
+   "correct": "Susan B. Anthony",
+   "incorrect": [
+    "Elizabeth Cady Stanton",
+    "Alice Paul",
+    "Lucretia Mott"
+   ],
+   "explanation": "She was fined $100 and refused to pay."
+  },
+  {
+   "difficulty": 2,
+   "question": "Where was the first women's rights convention held in 1848?",
+   "correct": "Seneca Falls, New York",
+   "incorrect": [
+    "Boston",
+    "Philadelphia",
+    "Washington, D.C."
+   ],
+   "explanation": "It produced the Declaration of Sentiments."
+  },
+  {
+   "difficulty": 2,
+   "question": "What happened on 'Black Tuesday,' October 29, 1929?",
+   "correct": "The stock market crashed",
+   "incorrect": [
+    "A war began",
+    "The banks closed for good",
+    "A hurricane hit New York"
+   ],
+   "explanation": "It helped start the Great Depression."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which female pilot disappeared over the Pacific in 1937?",
+   "correct": "Amelia Earhart",
+   "incorrect": [
+    "Bessie Coleman",
+    "Jacqueline Cochran",
+    "Harriet Quimby"
+   ],
+   "explanation": "She was trying to fly around the world."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which 1925 Tennessee trial was about teaching evolution in schools?",
+   "correct": "The Scopes 'Monkey' Trial",
+   "incorrect": [
+    "The Dred Scott trial",
+    "The Lindbergh trial",
+    "The Sacco and Vanzetti trial"
+   ],
+   "explanation": "Teacher John Scopes was fined $100."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which 1960s civil rights march went from Selma to which city?",
+   "correct": "Montgomery",
+   "incorrect": [
+    "Birmingham",
+    "Atlanta",
+    "Memphis"
+   ],
+   "explanation": "Police attacked marchers on 'Bloody Sunday,' March 7, 1965."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which Black nationalist leader was assassinated in New York in 1965?",
+   "correct": "Malcolm X",
+   "incorrect": [
+    "Medgar Evers",
+    "Huey Newton",
+    "Stokely Carmichael"
+   ],
+   "explanation": "He was born Malcolm Little."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which group of students integrated Central High School in Little Rock in 1957?",
+   "correct": "The Little Rock Nine",
+   "incorrect": [
+    "The Freedom Riders",
+    "The Greensboro Four",
+    "The Scottsboro Boys"
+   ],
+   "explanation": "President Eisenhower sent the 101st Airborne to protect them."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which 1960s farmworker leader co-founded the United Farm Workers?",
+   "correct": "César Chávez",
+   "incorrect": [
+    "Emiliano Zapata",
+    "Pancho Villa",
+    "Jimmy Hoffa"
+   ],
+   "explanation": "He co-founded it with Dolores Huerta."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which 1969 New York riots launched the modern gay rights movement?",
+   "correct": "The Stonewall riots",
+   "incorrect": [
+    "The Harlem riots",
+    "The Watts riots",
+    "The Haymarket riot"
+   ],
+   "explanation": "They began after a police raid on the Stonewall Inn."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which 1970 shooting killed four students at an Ohio university during a protest?",
+   "correct": "Kent State",
+   "incorrect": [
+    "Jackson State",
+    "Ohio State",
+    "Berkeley"
+   ],
+   "explanation": "National Guard soldiers fired on students protesting the Vietnam War."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which 1979 accident was the worst at a U.S. nuclear power plant?",
+   "correct": "Three Mile Island",
+   "incorrect": [
+    "Chernobyl",
+    "Fukushima",
+    "Hanford"
+   ],
+   "explanation": "The partial meltdown in Pennsylvania released only small amounts of radiation."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which 1995 attack destroyed a federal building in Oklahoma City?",
+   "correct": "A truck bombing",
+   "incorrect": [
+    "A plane crash",
+    "A gas explosion",
+    "A tornado"
+   ],
+   "explanation": "Timothy McVeigh's bomb killed 168 people."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which oil tanker spilled millions of gallons off Alaska in 1989?",
+   "correct": "The Exxon Valdez",
+   "incorrect": [
+    "Deepwater Horizon",
+    "The Torrey Canyon",
+    "The Amoco Cadiz"
+   ],
+   "explanation": "It hit a reef in Prince William Sound."
+  },
+  {
+   "difficulty": 2,
+   "question": "Which oil rig explosion caused a huge spill in the Gulf of Mexico in 2010?",
+   "correct": "Deepwater Horizon",
+   "incorrect": [
+    "Exxon Valdez",
+    "Piper Alpha",
+    "Ixtoc I"
+   ],
+   "explanation": "Oil gushed for 87 days."
+  }
+ ]
+}

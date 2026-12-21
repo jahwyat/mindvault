@@ -1,0 +1,2956 @@
+{
+ "pack": "opentdb",
+ "category": "movies",
+ "status": "approved",
+ "attribution": "Open Trivia Database (opentdb.com), CC BY-SA 4.0",
+ "questions": [
+  {
+   "category": "movies",
+   "difficulty": 1,
+   "question": "Who directed Marvel's Avengers Endgame?",
+   "correct": "The Russo Brothers",
+   "incorrect": [
+    "Zack Synder",
+    "Josh Whedon",
+    "Kevin Feige"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Who is revealed to be the villain at the end of the first live action Scooby Doo movie?",
+   "correct": "Scrappy Doo",
+   "incorrect": [
+    "Old Man Mason",
+    "The Local News Team",
+    "Fred"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Who played Batman in the 1997 film \"Batman and Robin\"?",
+   "correct": "George Clooney",
+   "incorrect": [
+    "Michael Keaton",
+    "Val Kilmer",
+    "Christian Bale"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 1,
+   "question": "In the movie \"Cast Away\" the main protagonist's best friend while on the island is named",
+   "correct": "Wilson",
+   "incorrect": [
+    "Carson",
+    "Jackson",
+    "Willy"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 1,
+   "question": "What is the name of the island that \"Jurassic Park\" is built on?",
+   "correct": "Isla Nublar",
+   "incorrect": [
+    "Isla Sorna",
+    "Isla Muerta",
+    "Isla Pena"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "After India, which country produces the second most movies per year?",
+   "correct": "Nigeria",
+   "incorrect": [
+    "United States",
+    "China",
+    "France"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 2,
+   "question": "The 2002 film \"28 Days Later\" is mainly set in which European country?",
+   "correct": "United Kingdom",
+   "incorrect": [
+    "France",
+    "Italy",
+    "Germany"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 1,
+   "question": "In \"ALF\", what was ALF's real name?",
+   "correct": "Gordon Shumway",
+   "incorrect": [
+    "Gordon Milipp",
+    "Gordon Foster",
+    "Gordon von Gam"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 2,
+   "question": "Which film has been critically regarded as the best film of all time?",
+   "correct": "Citizen Kane",
+   "incorrect": [
+    "Avatar",
+    "The Godfather Part II",
+    "The Room"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Mark Wahlberg played the titular character of which 2008 video-game adaptation?",
+   "correct": "Max Payne",
+   "incorrect": [
+    "Alan Wake",
+    "Hitman",
+    "God Of War"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "In the \"Jurassic Park\" universe, what is the name of the island that contains InGen's Site B?",
+   "correct": "Isla Sorna",
+   "incorrect": [
+    "Isla Nublar",
+    "Isla Pena",
+    "Isla Muerta"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Which actor and martial artist starred as Colonel Guile in the 1994 action film adaptation of Street Fighter?",
+   "correct": "Jean-Claude Van Damme",
+   "incorrect": [
+    "Chuck Norris",
+    "Steven Seagal",
+    "Scott Adkins"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Which musical artist had a prominent role in the 2017 film \"Kingsman: The Golden Circle\"?",
+   "correct": "Elton John",
+   "incorrect": [
+    "Lady Gaga",
+    "Rihanna",
+    "Justin Bieber"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 5,
+   "question": "In the Friday The 13th series, what year did Jason drown in?",
+   "correct": "1957",
+   "incorrect": [
+    "1955",
+    "1953",
+    "1959"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 1,
+   "question": "This movie contains the quote, \"Nobody puts Baby in a corner.\"",
+   "correct": "Dirty Dancing",
+   "incorrect": [
+    "Three Men and a Baby",
+    "Ferris Bueller's Day Off",
+    "Pretty in Pink"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "What is the name of the robot in the 1951 science fiction film classic 'The Day the Earth Stood Still'?",
+   "correct": "Gort",
+   "incorrect": [
+    "Robby",
+    "Colossus",
+    "Box"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Which of these Disney classics was released in 1970?",
+   "correct": "The Aristocats",
+   "incorrect": [
+    "One Hundred and One Dalmatians",
+    "The Fox and the Hound",
+    "The Little Mermaid"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 5,
+   "question": "Which sci-fi cult films plot concerns aliens attempting to prevent humans from creating a doomsday weapon?",
+   "correct": "Plan 9 from Outer Space",
+   "incorrect": [
+    "The Man from Planet X",
+    "It Came from Outer Space",
+    "The Day The Earth Stood Still"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 1,
+   "question": "In the 1986 film \"The Wraith\", what concept car is used for the Turbo Interceptor?",
+   "correct": "Dodge M4S",
+   "incorrect": [
+    "Pontiac Banshee",
+    "General Motors Firebird",
+    "Dodge Copperhead"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 5,
+   "question": "Who Voices the Devil on Devil's Flight in Final Destination 3?",
+   "correct": "Tony Todd",
+   "incorrect": [
+    "Wendy Christensen",
+    "Ian McKinley",
+    "Kevin Fischer"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "What does TIE stand for in reference to the TIE Fighter in \"Star Wars\"?",
+   "correct": "Twin Ion Engine",
+   "incorrect": [
+    "Twin Iron Engine",
+    "Twin Intercepter Engine",
+    "Twin Inception Engine"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "What is the name of the queen's pet in A Bug's Life?",
+   "correct": "Aphie",
+   "incorrect": [
+    "Flik",
+    "Hopper",
+    "Dot"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 5,
+   "question": "In \"Star Trek Nemesis\", why was Praetor Shinzon created?",
+   "correct": "To replace Picard as a Romulan Agent",
+   "incorrect": [
+    "To destroy the Enterprise",
+    "To become Picard's friend",
+    "To steal the Enterprise"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Which actor played the main character in the 1990 film \"Edward Scissorhands\"?",
+   "correct": "Johnny Depp",
+   "incorrect": [
+    "Clint Eastwood",
+    "Leonardo DiCaprio",
+    "Ben Stiller"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 5,
+   "question": "What was the name of the actor who played Leatherface in the 1974 horror film, The Texas Chainsaw Massacre?",
+   "correct": "Gunnar Hansen",
+   "incorrect": [
+    "Edwin Neal",
+    "John Dugan",
+    "Joe Bill Hogan"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 4,
+   "question": "What is the name of the supercomputer located in the control room in \"Jurassic Park\" (1993)?",
+   "correct": "Thinking Machines CM-5",
+   "incorrect": [
+    "Cray X-MP",
+    "Cray XK7",
+    "IBM Blue Gene/Q"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 2,
+   "question": "The 2016 Disney animated film 'Moana' is based on which culture?",
+   "correct": "Polynesian",
+   "incorrect": [
+    "Native American",
+    "Japanese",
+    "Nordic"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Johnny Depp made his big-screen acting debut in which film?",
+   "correct": "A Nightmare on Elm Street",
+   "incorrect": [
+    "My Bloody Valentine",
+    "Halloween",
+    "Friday the 13th"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Which actor plays the role of the main antagonist in the 2011 movie \"Tower Heist?\"",
+   "correct": "Alan Alda",
+   "incorrect": [
+    "Eddie Murphy",
+    "Alec Baldwin",
+    "Kevin Nealon"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Which 1958 movie starred Kirk Douglas and Tony Curtis as half-brothers Einar and Eric?",
+   "correct": "The Vikings",
+   "incorrect": [
+    "The Long Ships",
+    "Prince Valiant",
+    "Spartacus"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Who is the director of the 1991 film \"Silence of the Lambs\"?",
+   "correct": "Jonathan Demme",
+   "incorrect": [
+    "Stanley Kubrick",
+    "Frank Darabont",
+    "Michael Bay"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Who directed the movie \"Alien\"?",
+   "correct": "Ridley Scott",
+   "incorrect": [
+    "Christopher Nolan",
+    "Michael Bay",
+    "James Cameron"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 4,
+   "question": "What was the first superhero film James Gunn was involved with?",
+   "correct": "The Specials",
+   "incorrect": [
+    "Super",
+    "Guardians of the Galaxy",
+    "Brightburn"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "What is the make and model of the tour vehicles in \"Jurassic Park\" (1993)?",
+   "correct": "1992 Ford Explorer XLT",
+   "incorrect": [
+    "1992 Toyota Land Cruiser",
+    "1992 Jeep Wrangler YJ Sahar",
+    "Mercedes M-Class"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 2,
+   "question": "In Big Hero 6, what fictional city is the Big Hero 6 from?",
+   "correct": "San Fransokyo",
+   "incorrect": [
+    "San Tokyo",
+    "Tokysisco",
+    "Sankyo"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 4,
+   "question": "What did the first moving picture depict?",
+   "correct": "A galloping horse",
+   "incorrect": [
+    "A woman in a dress",
+    "A man walking",
+    "A crackling fire"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 5,
+   "question": "Which movie did NOT feature the late actor John Candy?",
+   "correct": "Ghostbusters",
+   "incorrect": [
+    "Little Shop Of Horrors",
+    "Home Alone",
+    "Planes Trains and Automobiles"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 4,
+   "question": "Which actors made up the trio in \"The Good, the Bad, and the Ugly\"?",
+   "correct": "Clint Eastwood, Eli Wallach, and Lee Van Cleef",
+   "incorrect": [
+    "Sergio Leone, Ennio Morricone, and Tonino Delli Colli",
+    "Yul Brynner, Steve McQueen, and Charles Bronson",
+    "Aldo Giuffrè, Mario Brega, and Luigi Pistilli"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 4,
+   "question": "In 2012, which movie won every category in the 32nd \"Golden Raspberry Awards\"?",
+   "correct": "Jack and Jill",
+   "incorrect": [
+    "The Girl with the Dragon Tattoo",
+    "Thor",
+    "The King's Speech"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 2,
+   "question": "In Avengers: Infinity War, the Reality Stone (aka the Aether) was kept under safe possession by who?",
+   "correct": "The Collector",
+   "incorrect": [
+    "Doctor Strange",
+    "The Grandmaster",
+    "Scarlet Witch"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 2,
+   "question": "Where does the original Friday The 13th movie take place?",
+   "correct": "Camp Crystal Lake",
+   "incorrect": [
+    "Packanack",
+    "Higgins Haven",
+    "Camp Forest Green"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Who provided a majority of the songs and lyrics for \"Spirit: Stallion of the Cimarron\"?",
+   "correct": "Bryan Adams",
+   "incorrect": [
+    "Smash Mouth",
+    "Oasis",
+    "Air Supply"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 1,
+   "question": "In the movie \"V for Vendetta,\" what is the date that masked vigilante \"V\" urges people to remember?",
+   "correct": "November 5th",
+   "incorrect": [
+    "November 6th",
+    "November 4th",
+    "September 5th"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 2,
+   "question": "This movie contains the quote, \"I feel the need ... the need for speed!\"",
+   "correct": "Top Gun",
+   "incorrect": [
+    "Days of Thunder",
+    "The Color of Money",
+    "Cocktail"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "What American actor directed and co-starred alongside Emily Blunt in 2018's horror film \"A Quiet Place\"?",
+   "correct": "John Krasinski",
+   "incorrect": [
+    "Keanu Reeves",
+    "Willem Dafoe",
+    "Josh Brolin"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 5,
+   "question": "What did Alfred Hitchcock use as blood in the film \"Psycho\"?",
+   "correct": "Chocolate syrup",
+   "incorrect": [
+    "Ketchup",
+    "Red food coloring",
+    "Maple syrup"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 2,
+   "question": "In which film does Humphrey Bogart say the famous line, \"Here's looking at you, kid\"?",
+   "correct": "Casablanca",
+   "incorrect": [
+    "The Maltese Falcon",
+    "The Treasure of the Sierra Madre",
+    "Citizen Kane"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Which of the following films was NOT directed by Quentin Tarantino?",
+   "correct": "From Dusk till Dawn",
+   "incorrect": [
+    "Jackie Brown",
+    "Pulp Fiction",
+    "Reservoir Dogs"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "The 1939 movie \"The Wizard of Oz\" contained a horse that changed color, what material did they use to achieve this effect?",
+   "correct": "Gelatin",
+   "incorrect": [
+    "Dye",
+    "Paint",
+    "CGI Effect"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 4,
+   "question": "Which was the first of Alfred Hitchcock's movies to be filmed in colour?",
+   "correct": "Rope",
+   "incorrect": [
+    "Psycho",
+    "Vertigo",
+    "Rebecca"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 1,
+   "question": "When does \"Rogue One: A Star Wars Story\" take place chronologically in the series?",
+   "correct": "Between Episode 3 and 4",
+   "incorrect": [
+    "After Episode 6",
+    "Before Episode 1",
+    "Between Episode 4 and 5"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "In the 1971 film \"Willy Wonka & the Chocolate Factory\", who played Willy Wonka?",
+   "correct": "Gene Wilder",
+   "incorrect": [
+    "Shia LeBouf",
+    "Peter Ostrum",
+    "Johnny Depp"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 1,
+   "question": "In \"Mean Girls\", who has breasts that tell when it's raining?",
+   "correct": "Karen Smith",
+   "incorrect": [
+    "Gretchen Weiners",
+    "Janice Ian",
+    "Cady Heron"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "In Back to the Future Part II, Marty and Dr. Emmett Brown go to which future date?",
+   "correct": "October 21, 2015",
+   "incorrect": [
+    "August 28, 2015",
+    "July 20, 2015",
+    "January 25, 2015"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 2,
+   "question": "Which of these movies did Jeff Bridges not star in?",
+   "correct": "The Hateful Eight",
+   "incorrect": [
+    "Tron: Legacy",
+    "The Giver",
+    "True Grit"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 1,
+   "question": "Which of the following actors has only been in a Quentin Tarantino directed film once?",
+   "correct": "John Travolta",
+   "incorrect": [
+    "Christoph Waltz",
+    "Harvey Keitel",
+    "Samuel L. Jackson"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 4,
+   "question": "What was the last Marx Brothers film to feature Zeppo?",
+   "correct": "Duck Soup",
+   "incorrect": [
+    "A Night at the Opera",
+    "A Day at the Races",
+    "Monkey Business"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 2,
+   "question": "Which of the following is not the name of a \"Bond Girl\"?",
+   "correct": "Vanessa Kensington",
+   "incorrect": [
+    "Pam Bouvier",
+    "Mary Goodnight",
+    "Wai Lin"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "In the 1979 British film \"Quadrophenia\" what is the name of the seaside city the mods are visiting?",
+   "correct": "Brighton",
+   "incorrect": [
+    "Eastbourne",
+    "Mousehole",
+    "Bridlington"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 2,
+   "question": "7-Eleven stores were temporarily converted into Kwik E-marts to promote the release of what movie?",
+   "correct": "The Simpsons Movie",
+   "incorrect": [
+    "Spider-Man 3",
+    "Shrek the Third",
+    "Ratatouille"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "In Mulan (1998), who is the leader of the Huns?",
+   "correct": "Shan Yu",
+   "incorrect": [
+    "Chien-Po",
+    "Li Shang",
+    "Fa Zhou"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 2,
+   "question": "In the Lord of the Rings: The Two Towers, where are the party of orcs taking the hobbits?",
+   "correct": "Isengard",
+   "incorrect": [
+    "Rivendell",
+    "Mordor",
+    "Moria"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Who played Baron Victor Frankestein in the 1957 Hammer horror film \"The Curse of Frankenstein\"?",
+   "correct": "Peter Cushing",
+   "incorrect": [
+    "Boris Karloff",
+    "Vincent Price",
+    "Lon Chaney Jr."
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "In which movie does Robin Williams' character have to disguise themselves into a woman?",
+   "correct": "Mrs. Doubtfire",
+   "incorrect": [
+    "Old Dogs",
+    "Jumanji",
+    "Awakenings"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "What was another suggested name for, the 1985 film, Back to the Future?",
+   "correct": "Spaceman From Pluto",
+   "incorrect": [
+    "Hill Valley Time Travelers",
+    "The Time Travelers",
+    "The Lucky Man"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "In the 2002 film \"Kung Pow! Enter the Fist\", why was Wimp Lo purposely trained wrong?",
+   "correct": "As a joke",
+   "incorrect": [
+    "For cheating",
+    "Revenge",
+    "To test him"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 1,
+   "question": "Who directed the movies \"Pulp Fiction\", \"Reservoir Dogs\" and \"Django Unchained\"?",
+   "correct": "Quentin Tarantino",
+   "incorrect": [
+    "Martin Scorcese",
+    "Steven Spielberg",
+    "James Cameron"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "In the 1999 movie Fight Club, which of these is not a rule of the \"fight club\"?",
+   "correct": "Always wear a shirt",
+   "incorrect": [
+    "You do not talk about FIGHT CLUB",
+    "Only two guys to a fight",
+    "Fights will go on as long as they have to"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "In \"Jurassic World\", which company purchases InGen and creates Jurassic World?",
+   "correct": "Masrani Global Corporation",
+   "incorrect": [
+    "Biology Synthetics Technologies",
+    "International Genetics Incorporated",
+    "International Genetic Technologies"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Which DC superhero was NOT included in the 2017 movie \"Justice League\"?",
+   "correct": "Green Arrow",
+   "incorrect": [
+    "Batman",
+    "Cyborg",
+    "Wonder Woman"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Who plays \"Bruce Wayne\" in the 2008 movie \"The Dark Knight\"?",
+   "correct": "Christian Bale",
+   "incorrect": [
+    "Michael Caine",
+    "Ron Dean",
+    "Heath Ledger"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 2,
+   "question": "At the end of the 2001 film \"Rat Race\", whose concert do the contestants crash?",
+   "correct": "Smash Mouth",
+   "incorrect": [
+    "Bowling for Soup",
+    "Sum 41",
+    "Linkin Park"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 2,
+   "question": "Which of these actors/actresses is NOT a part of the cast for the 2016 movie \"Suicide Squad\"?",
+   "correct": "Scarlett Johansson",
+   "incorrect": [
+    "Jared Leto",
+    "Will Smith",
+    "Margot Robbie"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "About how much money did it cost for Tommy Wiseau to make his masterpiece \"The Room\" (2003)?",
+   "correct": "$6 Million",
+   "incorrect": [
+    "$20,000",
+    "$1 Million",
+    "$10 Million"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 4,
+   "question": "What is the name of the assassin in the first \"Hellboy\" movie?",
+   "correct": "Karl Ruprecht Kroenen",
+   "incorrect": [
+    "Klaus Werner von Krupt",
+    "Grigori Efimovich Rasputin",
+    "Ilsa Haupstein"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 5,
+   "question": "Which 1994 film did Roger Ebert famously despise, saying \"I hated hated hated hated hated this movie\".",
+   "correct": "North",
+   "incorrect": [
+    "3 Ninjas Kick Back",
+    "The Santa Clause",
+    "Richie Rich"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 1,
+   "question": "Which James Bond film had the theme song written and performed by English singer-songwriter Adele?",
+   "correct": "Skyfall",
+   "incorrect": [
+    "Casino Royale",
+    "Quantum Solace",
+    "Spectre"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 1,
+   "question": "Who plays Alice in the Resident Evil movies?",
+   "correct": "Milla Jovovich",
+   "incorrect": [
+    "Madison Derpe",
+    "Milla Johnson",
+    "Kim Demp"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Leonardo Di Caprio won his first Best Actor Oscar for his performance in which film?",
+   "correct": "The Revenant",
+   "incorrect": [
+    "The Wolf Of Wall Street",
+    "Shutter Island",
+    "Inception"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Which retired American football quarterback played himself in 'Ace Ventura: Pet Detective' and 'Little Nicky'?",
+   "correct": "Dan Marino",
+   "incorrect": [
+    "John Elway",
+    "Tom Brady",
+    "Joe Montana"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "What city did the monster attack in the film, \"Cloverfield\"?",
+   "correct": "New York, New York",
+   "incorrect": [
+    "Las Vegas, Nevada",
+    "Chicago, Illinois",
+    "Orlando, Florida"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "What is the correct spelling of the protagonist of the book in The NeverEnding Story (1984)?",
+   "correct": "Atreyu",
+   "incorrect": [
+    "Atrayu",
+    "Atraiyu",
+    "Atraeyu"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 1,
+   "question": "For the film \"Raiders of The Lost Ark\", what was Harrison Ford sick with during the filming of the Cairo chase?",
+   "correct": "Dysentery",
+   "incorrect": [
+    "Anemia",
+    "Constipation",
+    "Acid Reflux"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 2,
+   "question": "In the 1995 film \"Balto\", who are Steele's accomplices?",
+   "correct": "Kaltag, Nikki, and Star",
+   "incorrect": [
+    "Dusty, Kirby, and Ralph",
+    "Nuk, Yak, and Sumac",
+    "Jenna, Sylvie, and Dixie"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "What is the name of the Artificial Intelligence system in the 1983 film, \"WarGames\"?",
+   "correct": "War Operation Plan Response",
+   "incorrect": [
+    "Self Evolving Thought Helix",
+    "Master Control Program",
+    "West Campus Analog Computer"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 5,
+   "question": "What three movies, in order from release date, make up the \"Dollars Trilogy\"?",
+   "correct": "\"A Fistful of Dollars\", \"For a Few Dollars More\", \"The Good, the Bad, and the Ugly\"",
+   "incorrect": [
+    "\"The Good, the Bad, and the Ugly\", \"For A Few Dollars More\", \"A Fistful of Dollars\"",
+    "\"For a Few Dollars More\", \"The Good, the Bad, and the Ugly\", \"A Fistful of Dollars\"",
+    "\"For a Few Dollars More\", \"A Fistful of Dollars\", \"The Good, the Bad, and the Ugly\""
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 2,
+   "question": "Which Batman villain is Mark Hamill known for having voiced?",
+   "correct": "The Joker",
+   "incorrect": [
+    "Two-Face",
+    "Bane",
+    "Hush"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Who did the score to the original Blade Runner?",
+   "correct": "Vangelis",
+   "incorrect": [
+    "Kitaro",
+    "Yanni",
+    "Enya"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 1,
+   "question": "Which animated movie was first to feature a celebrity as a voice actor?",
+   "correct": "Aladdin",
+   "incorrect": [
+    "Toy Story",
+    "James and the Giant Peach",
+    "The Hunchback of Notre Dame"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "In Star Wars, what's the name of the new Government created after the defeat of the Galactic Empire?",
+   "correct": "The New Republic",
+   "incorrect": [
+    "The Rebel Alliance",
+    "The Crimson Dawn",
+    "The First Order"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "In which African country was the 2006 film 'Blood Diamond' mostly set in?",
+   "correct": "Sierra Leone",
+   "incorrect": [
+    "Liberia",
+    "Burkina Faso",
+    "Central African Republic"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Before getting the shotgun, what did the titular hobo in 'Hobo with a Shotgun' want to purchase?",
+   "correct": "a lawnmower",
+   "incorrect": [
+    "a revolver",
+    "a guitar",
+    "a suit"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 2,
+   "question": "What is the name of the fictional retro-mod band starring Austin Powers as the lead vocalist?",
+   "correct": "Ming Tea",
+   "incorrect": [
+    "Cough Fi",
+    "Spear Mint",
+    "Mister E"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 5,
+   "question": "In order to cut costs, what were most of the extras of Mad Max (1979) paid with?",
+   "correct": "Beer",
+   "incorrect": [
+    "Fast food",
+    "Food stamps",
+    "They weren't paid"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 1,
+   "question": "Who directed the 2015 movie \"The Revenant\"?",
+   "correct": "Alejandro G. Iñárritu",
+   "incorrect": [
+    "Christopher Nolan",
+    "David Fincher",
+    "Wes Anderson"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 1,
+   "question": "Who played Thanos in Avengers: Infinity War and Avengers: End Game?",
+   "correct": "Josh Brolin",
+   "incorrect": [
+    "Tom Hiddleston",
+    "Adam Sandler",
+    "Sean Gunn"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Which actor plays the character \"Tommy Jarvis\" in \"Friday the 13th: The Final Chapter\" (1984)?",
+   "correct": "Corey Feldman",
+   "incorrect": [
+    "Macaulay Culkin",
+    "Mel Gibson",
+    "Mark Hamill"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 4,
+   "question": "According to \"Star Wars\" lore, which planet does Obi-Wan Kenobi come from?",
+   "correct": "Stewjon",
+   "incorrect": [
+    "Alderaan",
+    "Tatooine",
+    "Naboo"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "What is the correct phrase for the Latin saying \"Romanes Eunt Domus\" in Monty Python's Life of Brian?",
+   "correct": "Romani Ite Domum",
+   "incorrect": [
+    "Romans Go Home",
+    "Roxani Ite Domum",
+    "Tomate Ite Domum"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Who played Sgt. Gordon Elias in 'Platoon' (1986)?",
+   "correct": "Willem Dafoe",
+   "incorrect": [
+    "Charlie Sheen",
+    "Matt Damon",
+    "Johnny Depp"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 4,
+   "question": "What was the wifi password given to Stephen Strange in Doctor Strange?",
+   "correct": "Shambala",
+   "incorrect": [
+    "Peace",
+    "Ancient",
+    "Chakra"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 2,
+   "question": "Who wrote and directed the 1986 film 'Platoon'?",
+   "correct": "Oliver Stone",
+   "incorrect": [
+    "Francis Ford Coppola",
+    "Stanley Kubrick",
+    "Michael Cimino"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Darth Vader's famous reveal to Luke is iconic. But which of these is the right one?",
+   "correct": "\"No. I am your father.\"",
+   "incorrect": [
+    "\"Luke, I am your father.\"",
+    "\"You're wrong. I am your father.\"",
+    "\"The truth is that I am your father.\""
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "In The Lord of the Rings: The Fellowship of the Ring, which one of the following characters from the book was left out of the film?",
+   "correct": "Tom Bombadil",
+   "incorrect": [
+    "Strider",
+    "Barliman Butterbur",
+    "Celeborn"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "What were the Chilled Monkey Brains made from during Indiana Jones and the Temple of Doom?",
+   "correct": "Custard and Raspberry Sauce",
+   "incorrect": [
+    "Strawberry Ice Cream",
+    "Cherry Yogurt",
+    "Raspberry Sorbet"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Who voiced the character Draco in the 1996 movie 'DragonHeart'?",
+   "correct": "Sean Connery",
+   "incorrect": [
+    "Dennis Quaid",
+    "Pete Postlethwaite",
+    "Brian Thompson"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Which of these movies is NOT considered to be part of the Marvel Cinematic Universe?",
+   "correct": "Fantastic Four (2015)",
+   "incorrect": [
+    "Spider-Man: Homecoming (2017)",
+    "The Incredible Hulk (2008)",
+    "Captain Marvel (2019)"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "According to the Star Wars lore, what is Han Solo's home planet?",
+   "correct": "Corellia",
+   "incorrect": [
+    "Tatooine",
+    "Naboo",
+    "Coruscant"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 2,
+   "question": "What movie starring Bruce Willis contains the line \"I see dead people\"?",
+   "correct": "The Sixth Sense",
+   "incorrect": [
+    "The Fifth Element",
+    "Die Hard",
+    "Armageddon"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 1,
+   "question": "This movie contains the quote, \"Houston, we have a problem.\"",
+   "correct": "Apollo 13",
+   "incorrect": [
+    "The Right Stuff",
+    "Capricorn One",
+    "Marooned"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "In the film \"Requiem for a Dream\", what drug does Jared Leto's character get addicted to?",
+   "correct": "Heroin",
+   "incorrect": [
+    "Cocaine",
+    "Marijuana",
+    "Oxycodone"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 1,
+   "question": "\"The first rule is: you don't talk about it\" is a reference to which movie?",
+   "correct": "Fight Club",
+   "incorrect": [
+    "The Island",
+    "Unthinkable",
+    "American Pie"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Who voices the main character Blu in the 2011 animated film \"Rio\"?",
+   "correct": "Jesse Eisenberg",
+   "incorrect": [
+    "Michael Cera",
+    "Jonah Hill",
+    "Zach Galifianakis"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "In the Mad Max franchise, what type of car is the Pursuit Special driven by Max?",
+   "correct": "Ford Falcon",
+   "incorrect": [
+    "Holden Monaro",
+    "Chrysler Valiant Charger",
+    "Pontiac Firebird"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 2,
+   "question": "In the 2012 film, \"The Lorax\", who is the antagonist?",
+   "correct": "Aloysius O'Hare",
+   "incorrect": [
+    "Ted Wiggins",
+    "The Once-Ler",
+    "Grammy Norma"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "In the 2010 Nightmare on Elm Street reboot, who played Freddy Kruger?",
+   "correct": "Jackie Earle Haley",
+   "incorrect": [
+    "Tyler Mane",
+    "Derek Mears",
+    "Gunnar Hansen"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Velma Kelly and Roxie Hart are the protagonists of which Oscar winning movie?",
+   "correct": "Chicago",
+   "incorrect": [
+    "Dreamgirls",
+    "Cabaret",
+    "All That Jazz"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 1,
+   "question": "In Avengers: Infinity War, where was the Soul Stone located?",
+   "correct": "Vormir",
+   "incorrect": [
+    "Xandar",
+    "Knowhere",
+    "Asgard"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "What is the name of the character Nicolas Cage plays in the movie \"National Treasure?\"",
+   "correct": "Benjamin Franklin Gates",
+   "incorrect": [
+    "Thomas Jefferson Walker",
+    "George Washington Swanson",
+    "John Quincy Beckett"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Which one of these films are shot entirely in one-take?",
+   "correct": "Russian Ark",
+   "incorrect": [
+    "Good Will Hunting",
+    "Birdman",
+    "Schindler's List"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Which Marvel superhero did Chris Evans play prior to his role as Captain America?",
+   "correct": "Human Torch",
+   "incorrect": [
+    "Cyclops",
+    "Iceman",
+    "Daredevil"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Which town is the setting for the Disney movie The Love Bug (1968)?",
+   "correct": "San Francisco",
+   "incorrect": [
+    "Los Angeles",
+    "Sacramento",
+    "San Jose"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Brendan Fraser starred in the following movies, except which one?",
+   "correct": "Titanic",
+   "incorrect": [
+    "Monkeybone",
+    "Encino Man",
+    "Mrs. Winterbourne"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Which movie sequel had improved box office results compared to its original film?",
+   "correct": "Toy Story 2",
+   "incorrect": [
+    "Sin City: A Dame to Kill For",
+    "Speed 2: Cruise Control",
+    "Son of the Mask"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 1,
+   "question": "In the movie \"Spaceballs\", what are the Spaceballs attempting to steal from Planet Druidia?",
+   "correct": "Air",
+   "incorrect": [
+    "The Schwartz",
+    "Princess Lonestar",
+    "Meatballs"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 1,
+   "question": "What was Dorothy's surname in 'The Wizard Of Oz'?",
+   "correct": "Gale",
+   "incorrect": [
+    "Perkins",
+    "Day",
+    "Parker"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 5,
+   "question": "Which actress portrayed Dr. Grace Augustine in the James Cameron movie \"Avatar\"?",
+   "correct": "Sigourney Weaver",
+   "incorrect": [
+    "Jessica Chastain",
+    "Melissa Beckett",
+    "Alyssa Monroe"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 2,
+   "question": "Who is the main antagonist of Christopher Nolan's 2012 film \"The Dark Knight Rises\"?",
+   "correct": "Bane",
+   "incorrect": [
+    "The Joker",
+    "CIA",
+    "The Riddler"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 1,
+   "question": "Who directed \"E.T. the Extra-Terrestrial\" (1982)?",
+   "correct": "Steven Spielberg",
+   "incorrect": [
+    "Stanley Kubrick",
+    "James Cameron",
+    "Tim Burton"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 2,
+   "question": "What name did Tom Hanks give to his volleyball companion in the film `Cast Away`?",
+   "correct": "Wilson",
+   "incorrect": [
+    "Friday",
+    "Jones",
+    "Billy"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 4,
+   "question": "In what year was the first Indian movie submitted for an Oscar?",
+   "correct": "1957",
+   "incorrect": [
+    "1962",
+    "1938",
+    "1954"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 2,
+   "question": "In the movie Gremlins, after what time of day should you not feed Mogwai?",
+   "correct": "Midnight",
+   "incorrect": [
+    "Evening",
+    "Morning",
+    "Afternoon"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Which star actor was in \"Top Gun\", \"Jerry Maguire\" and \"Born on the Fourth of July\"?",
+   "correct": "Tom Cruise",
+   "incorrect": [
+    "Kelly McGillis",
+    "John Travolta",
+    "George Clooney"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 4,
+   "question": "How old was Laurence Fishburne when Francis Ford Coppola cast him in Apocalypse Now (1979)?",
+   "correct": "14",
+   "incorrect": [
+    "16",
+    "18",
+    "20"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Actress Susan Sarandon caught pneumonia during filming of which movie?",
+   "correct": "The Rocky Horror Picture Show",
+   "incorrect": [
+    "Thelma and Louise",
+    "Dead Man Walking",
+    "Enchanted"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "In what movie does Eddie Murphy swap identities with Dan Aykroyd?",
+   "correct": "Trading Places",
+   "incorrect": [
+    "Ghostbusters",
+    "Coming to America",
+    "The Blues Brothers"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 2,
+   "question": "What was the title of the first Bond movie, released in 1962?",
+   "correct": "Dr. No",
+   "incorrect": [
+    "From Russia with Love",
+    "Goldfinger",
+    "Thunderball"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 1,
+   "question": "Who is the main protagonist in, the 1985 film, Back to the Future?",
+   "correct": "Marty McFly",
+   "incorrect": [
+    "Emmett \"Doc\" Brown",
+    "Biff Tannen",
+    "George McFly"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Which movie of film director Stanley Kubrick is known to be an adaptation of a Stephen King novel?",
+   "correct": "The Shining",
+   "incorrect": [
+    "2001: A Space Odyssey",
+    "Dr. Strangelove",
+    "Eyes Wide Shut"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Which documentary film maker wrote and starred in the film \"My Scientology Movie\" which first debuted in 2015?",
+   "correct": "Louis Theroux",
+   "incorrect": [
+    "Errol Morris",
+    "Joe Berlinger",
+    "Adam Curtis"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "In which 1955 film does Frank Sinatra play Nathan Detroit?",
+   "correct": "Guys and Dolls",
+   "incorrect": [
+    "Anchors Aweigh",
+    "From Here to Eternity",
+    "High Society"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "What is the name of the first \"Star Wars\" film by release order?",
+   "correct": "A New Hope",
+   "incorrect": [
+    "The Phantom Menace",
+    "The Force Awakens",
+    "Revenge of the Sith"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 4,
+   "question": "In the \"Jurassic Park\" universe, when did \"Jurassic Park: San Diego\" begin construction?",
+   "correct": "1985",
+   "incorrect": [
+    "1988",
+    "1986",
+    "1993"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Which of the following is NOT a quote from the 1942 film Casablanca?",
+   "correct": "\"Frankly, my dear, I don't give a damn.\"",
+   "incorrect": [
+    "\"Here's lookin' at you, kid.\"",
+    "“Of all the gin joints, in all the towns, in all the world, she walks into mine…”",
+    "\"Round up the usual suspects.\""
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "What year did the James Cameron film \"Titanic\" come out in theaters?",
+   "correct": "1997",
+   "incorrect": [
+    "1996",
+    "1998",
+    "1999"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "What is the name of the villian in the 2015 Russian-American Sci-Fi Movie \"Hardcore Henry\"?",
+   "correct": "Akan",
+   "incorrect": [
+    "Estelle",
+    "Jimmy",
+    "Henry"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Which former Star Trek actor directed Three Men and a Baby (1987)?",
+   "correct": "Leonard Nimoy",
+   "incorrect": [
+    "William Shatner",
+    "George Takei",
+    "James Doohan"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 1,
+   "question": "What is the orange and white bot's name in \"Star Wars: The Force Awakens\"?",
+   "correct": "BB-8",
+   "incorrect": [
+    "BB-3",
+    "AA-A",
+    "R2-D2"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 1,
+   "question": "In the 1992 film \"Army of Darkness\", what name does Ash give to his double-barreled shotgun?",
+   "correct": "Boomstick",
+   "incorrect": [
+    "Bloomstick",
+    "Blastbranch",
+    "2-Pump Chump"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 1,
+   "question": "Who plays the character of Po in the Kung Fu Panda movies?",
+   "correct": "Jack Black",
+   "incorrect": [
+    "Mirana Jonnes",
+    "McConahey Ramses",
+    "Jim Petersson"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "What year did the movie \"Napoleon Dynamite\" come out?",
+   "correct": "2004",
+   "incorrect": [
+    "2002",
+    "2003",
+    "2005"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 1,
+   "question": "Which of these actors does NOT appear in the 1998 movie \"Saving Private Ryan\"?",
+   "correct": "Ralph Fiennes",
+   "incorrect": [
+    "Tom Hanks",
+    "Vin Diesel",
+    "Matt Damon"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "In the 2014 film \"Birdman\", what is the primary instrument in the score?",
+   "correct": "Drums",
+   "incorrect": [
+    "Saxophone",
+    "Violin",
+    "Actual Live Birds Singing"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "What was Marilyn Monroe`s character's first name in the film \"Some Like It Hot\"?",
+   "correct": "Sugar",
+   "incorrect": [
+    "Honey",
+    "Caramel",
+    "Candy"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 4,
+   "question": "In Youtuber Jerma985's 2014 film \"Rat Movie: Mystery of the Mayan Treasure,\" who is the man who tries to steal the Mayan Treasure?",
+   "correct": "Dick Dastardly Richards",
+   "incorrect": [
+    "Gabe \"The Glue Man\" Degrossi",
+    "Bootleg Duck Dynasty Byeah Batman",
+    "Demon Lord Zeraxos"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 2,
+   "question": "Who in Pulp Fiction says \"No, they got the metric system there, they wouldn't know what the f*** a Quarter Pounder is.\"",
+   "correct": "Vincent Vega",
+   "incorrect": [
+    "Jules Winnfield",
+    "Jimmie Dimmick",
+    "Butch Coolidge"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 1,
+   "question": "Who played the female lead in the 1933 film \"King Kong\"?",
+   "correct": "Fay Wray",
+   "incorrect": [
+    "Jean Harlow",
+    "Vivien Leigh",
+    "Mae West"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 1,
+   "question": "In the Super Mario Bros. Movie (2023), who plays Toad?",
+   "correct": "Keegan-Michael Key",
+   "incorrect": [
+    "Seth Rogan",
+    "Charlie Day",
+    "Jack Black"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 1,
+   "question": "What was the first monster to appear alongside Godzilla?",
+   "correct": "Anguirus",
+   "incorrect": [
+    "King Kong",
+    "Mothra",
+    "King Ghidora"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 4,
+   "question": "In the movie \"Scream\" who is Ghost Face?",
+   "correct": "Billy Loomis and Stu Macher",
+   "incorrect": [
+    "Dewey Riley",
+    "Sidney Prescott",
+    "Archie Prescott and Philip Marv"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 2,
+   "question": "Which of these films is NOT set in Los Angeles?",
+   "correct": "RoboCop",
+   "incorrect": [
+    "Blade Runner",
+    "The Terminator",
+    "Predator 2"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Which actor auditioned for the role of Luke Skywalker?",
+   "correct": "Kurt Russell",
+   "incorrect": [
+    "Christopher Lambert",
+    "Laurence Fishburne",
+    "James Remar"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 4,
+   "question": "What was Humphrey Bogart's middle name?",
+   "correct": "DeForest",
+   "incorrect": [
+    "DeWinter",
+    "Steven",
+    "Bryce"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 4,
+   "question": "Which boxer was famous for striking the gong in the introduction to J. Arthur Rank films?",
+   "correct": "Bombardier Billy Wells",
+   "incorrect": [
+    "Freddie Mills",
+    "Terry Spinks",
+    "Don Cockell"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "What is the birth name of Michael Keaton?",
+   "correct": "Michael Douglas",
+   "incorrect": [
+    "Michael Fox",
+    "Michael Richards",
+    "Michael Kane"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 1,
+   "question": "What is the oldest Disney film?",
+   "correct": "Snow White and the Seven Dwarfs",
+   "incorrect": [
+    "Pinocchio",
+    "Dumbo",
+    "Fantasia"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 1,
+   "question": "What was the first feature-length computer-animated movie?",
+   "correct": "Toy Story",
+   "incorrect": [
+    "Tron",
+    "Lion king",
+    "101 Dalmatians"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "In the 1984 movie \"The Terminator\", what model number is the Terminator portrayed by Arnold Schwarzenegger?",
+   "correct": "T-800",
+   "incorrect": [
+    "I-950",
+    "T-888",
+    "T-1000"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "In the film \"John Wick\" why does John Wick get out of retirement?",
+   "correct": "His puppy is killed and his car was stolen",
+   "incorrect": [
+    "He was punched in the face",
+    "He got mugged",
+    "He needed money"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "How much money did the 2019 Marvel movie \"Avengers: Endgame\" gross for it's record-breaking worldwide opening weekend?",
+   "correct": "1.2 billion USD",
+   "incorrect": [
+    "640 million USD",
+    "456 million USD",
+    "392 million USD"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "What is Lilo's last name from Lilo and Stitch?",
+   "correct": "Pelekai",
+   "incorrect": [
+    "Anoaʻi",
+    "Kealoha",
+    "Kuʻulei"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "In the movie \"Back to the Future,\" what speed does Doc Brown's DeLorean need to reach in order to travel through time?",
+   "correct": "88 mph",
+   "incorrect": [
+    "77 mph",
+    "100 mph",
+    "70 mph"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "This movie contains the quote, \"I love the smell of napalm in the morning!\"",
+   "correct": "Apocalypse Now",
+   "incorrect": [
+    "Platoon",
+    "The Deer Hunter",
+    "Full Metal Jacket"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "What is the birth name of Michael Caine?",
+   "correct": "Maurice Micklewhite",
+   "incorrect": [
+    "Morris Coleman",
+    "Carl Myers",
+    "Martin Michaels"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "In the 2002 film \"Kung Pow! Enter the Fist\", Master Pain changes his name to what?",
+   "correct": "Betty",
+   "incorrect": [
+    "Sally",
+    "Amy",
+    "Kitty"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 1,
+   "question": "In \"Jurassic World\", what is the name of the dinosaur that is a genetic hybrid?",
+   "correct": "Indominus Rex",
+   "incorrect": [
+    "Mosasaurus",
+    "Pteranodon",
+    "Tyrannosaurus Rex"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 5,
+   "question": "In the 1976 film 'Taxi Driver', how many guns did Travis buy from the salesman?",
+   "correct": "4",
+   "incorrect": [
+    "2",
+    "6",
+    "1"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 4,
+   "question": "What is the species of the \"Predator\" in the 1987 movie \"Predator\"?",
+   "correct": "Yautja",
+   "incorrect": [
+    "Xenomorph",
+    "Praetorian",
+    "Phocrex"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 2,
+   "question": "The Queen song `A Kind Of Magic` is featured in which 1986 film?",
+   "correct": "Highlander",
+   "incorrect": [
+    "Flash Gordon",
+    "Labyrinth",
+    "Howard the Duck"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "In \"The Hobbit,\" who was head of the White Council?",
+   "correct": "Saruman",
+   "incorrect": [
+    "Lady Galadriel",
+    "Gandalf",
+    "Elrond"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "The killer in the 1981 film 'My Bloody Valentine' wears what sort of outfit?",
+   "correct": "Mining gear",
+   "incorrect": [
+    "Clown costume",
+    "Santa suit",
+    "Police uniform"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Bela Lugosi was a Hungarian-American actor best known for his starring role of what 1931 horror film?",
+   "correct": "Count Dracula",
+   "incorrect": [
+    "Dr Frankenstein",
+    "Werewolf",
+    "The Creature from the Black Lagoon"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Which iconic character is featured in movies such as \"The Enforcer\", \"Sudden Impact\", and \"The Dead Pool\"?",
+   "correct": "Dirty Harry",
+   "incorrect": [
+    "Indiana Jones",
+    "James Bond",
+    "Harry Potter"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 2,
+   "question": "Who is frozen at the end of the movie \"Goldeneye\"?",
+   "correct": "Boris Grishenko",
+   "incorrect": [
+    "James Bond",
+    "Natalya Simonova",
+    "Alec Travelyan"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 1,
+   "question": "Who is the protagonist of the 2002 film \"Kung Pow! Enter the Fist\"?",
+   "correct": "Chosen One",
+   "incorrect": [
+    "Dragon King",
+    "Iron Monkey",
+    "Master Tang"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 1,
+   "question": "Who plays protagonist Ethan Hunt in the \"Mission: Impossible\" film-series?",
+   "correct": "Tom Cruise",
+   "incorrect": [
+    "Johnny Depp",
+    "Sean Connery",
+    "Pierce Brosnan"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 2,
+   "question": "Which movie released in 2016 features Superman and Batman fighting?",
+   "correct": "Batman v Superman: Dawn of Justice",
+   "incorrect": [
+    "Batman v Superman: Superapocalypse",
+    "Batman v Superman: Black of Knight",
+    "Batman v Superman: Knightfall"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 2,
+   "question": "Who starred in the film 1973 movie \"Enter The Dragon\"?",
+   "correct": "Bruce Lee",
+   "incorrect": [
+    "Jackie Chan",
+    "Jet Li",
+    "Yun-Fat Chow"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 1,
+   "question": "Which year was the first official Youtube Rewind released?",
+   "correct": "2010",
+   "incorrect": [
+    "2012",
+    "2011",
+    "2013"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "In what year was the movie \"Police Academy\" released?",
+   "correct": "1984",
+   "incorrect": [
+    "1986",
+    "1985",
+    "1983"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 1,
+   "question": "What historical time period was the center of the Assassin’s Creed movie (2016)?",
+   "correct": "Spanish Inquisition",
+   "incorrect": [
+    "Victorian England",
+    "French Revolution",
+    "Colonial America"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Which one of these actors is said to be cut from the film 'E.T. the Extra-Terrestrial'?",
+   "correct": "Harrison Ford",
+   "incorrect": [
+    "Michael J. Fox",
+    "Andy Kaufman",
+    "Arnold Schwarzenegger"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Who played the Cenobite called \"Pinhead\" in the original Hellraiser films?",
+   "correct": "Doug Bradley",
+   "incorrect": [
+    "Doug Jones",
+    "Doug Savant",
+    "Doug Benson"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "What Queen song plays during the final fight scene of the film \"Hardcore Henry\"?",
+   "correct": "Don't Stop Me Now",
+   "incorrect": [
+    "Brighton Rock",
+    "Another Bites the Dust",
+    "We Will Rock You"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "In the movie “The Iron Giant,” this character is the protagonist.",
+   "correct": "Hogarth Hughes",
+   "incorrect": [
+    "Kent Mansley",
+    "Dean McCoppin",
+    "Annie Hughes"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Who voiced Metalbeard in \"The Lego Movie\"?",
+   "correct": "Nick Offerman",
+   "incorrect": [
+    "Liam Neeson",
+    "Morgan Freeman",
+    "Will Arnet"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 2,
+   "question": "In the 1951 movie \"The Day The Earth Stood Still\" which US city did the alien spaceship land in?",
+   "correct": "Washington D.C.",
+   "incorrect": [
+    "Los Angeles",
+    "New York",
+    "Philadelphia"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "What type of cheese, loved by Wallace and Gromit, had it's sale prices rise after their successful short films?",
+   "correct": "Wensleydale",
+   "incorrect": [
+    "Cheddar",
+    "Moon Cheese",
+    "Edam"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "This movie contains the quote, \"What we've got here is a failure to communicate.\"",
+   "correct": "Cool Hand Luke",
+   "incorrect": [
+    "Bonnie and Clyde",
+    "The Graduate",
+    "In the Heat of the Night"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 2,
+   "question": "Who plays Jack Burton in the movie \"Big Trouble in Little China?\"",
+   "correct": "Kurt Russell",
+   "incorrect": [
+    "Patrick Swayze",
+    "John Cusack",
+    "Harrison Ford"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 2,
+   "question": "Max Schreck, a famous German silent film actor, plays a famous monster in which 1922 film?",
+   "correct": "Nosferatu",
+   "incorrect": [
+    "Frankenstein",
+    "The Headless Horseman",
+    "Häxan"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 4,
+   "question": "In the 1974 Christmas flick \"The Year Without a Santa Claus,\" what are the names of the two elves who help Mrs. Claus save Christmas?",
+   "correct": "Jingle & Jangle",
+   "incorrect": [
+    "Buddy & Bobby",
+    "Holly & Jolly",
+    "Snowflake & Icicle"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "What character in the Winnie the Pooh films was added by Disney and does not appear in the original books?",
+   "correct": "Gopher",
+   "incorrect": [
+    "Tigger",
+    "Heffalumps",
+    "Rabbit"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 4,
+   "question": "The film Mad Max: Fury Road features the Dies Irae  from which composer's requiem?",
+   "correct": "Verdi",
+   "incorrect": [
+    "Mozart",
+    "Berlioz",
+    "Brahms"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "What is the name of James Dean's character in the 1955 movie \"Rebel Without a Cause\"?",
+   "correct": "Jim Stark",
+   "incorrect": [
+    "Ned Stark",
+    "Jim Kane",
+    "Frank Stark"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Which 90's comedy cult classic features cameos appearances from Meat Loaf, Alice Cooper and Chris Farley?",
+   "correct": "Wayne's World",
+   "incorrect": [
+    "Bill & Ted's Excellent Adventure",
+    "Dumb and Dumber",
+    "Austin Powers: International Man of Mystery"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 1,
+   "question": "What was Bruce Campbell's iconic one-liner after getting a chainsaw hand in Evil Dead 2?",
+   "correct": "Groovy.",
+   "incorrect": [
+    "Gnarly.",
+    "Perfect.",
+    "Nice."
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "What was the name of the protagonist in the movie Commando (1985)?",
+   "correct": "John Matrix",
+   "incorrect": [
+    "Ben Richards",
+    "Douglas Quaid",
+    "Harry Tasker"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 2,
+   "question": "In the movie \"Blade Runner\", what is the term used for human-like androids ?",
+   "correct": "Replicants",
+   "incorrect": [
+    "Cylons",
+    "Synthetics",
+    "Skinjobs"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 2,
+   "question": "Who directed the Kill Bill movies?",
+   "correct": "Quentin Tarantino",
+   "incorrect": [
+    "Arnold Schwarzenegger",
+    "David Lean",
+    "Stanley Kubrick"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Which animated film did Steven Lisberger direct in 1980 before going on to direct Tron?",
+   "correct": "Animalympics",
+   "incorrect": [
+    "The Fox and the Hound",
+    "The Black Cauldron",
+    "The Great Mouse Detecive"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 1,
+   "question": "What was the first James Bond film?",
+   "correct": "Dr. No",
+   "incorrect": [
+    "Goldfinger",
+    "From Russia With Love",
+    "Thunderball"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 2,
+   "question": "When was the movie 'Con Air' released?",
+   "correct": "1997",
+   "incorrect": [
+    "1985",
+    "1999",
+    "1990"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Who plays the Nemesis in the Resident Evil movies?",
+   "correct": "Matthew Taylor",
+   "incorrect": [
+    "Jason Dip",
+    "Eric Mabius",
+    "Jimmy Matts"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 5,
+   "question": "In what year did Clint Eastwood star as Inspector Harry Callahan in the film \"Dirty Harry\"?",
+   "correct": "1971",
+   "incorrect": [
+    "1975",
+    "1983",
+    "1969"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "In the 1979 British film \"Quadrophenia\" what is the name of the main protagonist?",
+   "correct": "Jimmy Cooper",
+   "incorrect": [
+    "Pete Townshend",
+    "Franc Roddam",
+    "Archie Bunker"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 2,
+   "question": "Who portrayed Han Solo in the Star Wars main film series?",
+   "correct": "Harrison Ford",
+   "incorrect": [
+    "Peter Cushing",
+    "Mark Hamill",
+    "Alec Guinness"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 2,
+   "question": "Which of these Movies was NOT released in 1996?",
+   "correct": "Gladiator",
+   "incorrect": [
+    "Independence Day",
+    "The Rock",
+    "Mission: Impossible"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 1,
+   "question": "Which movie includes a giant bunny-like spirit who has magic powers including growing trees?",
+   "correct": "My Neighbor Totoro",
+   "incorrect": [
+    "Hop",
+    "Rise of the Guardians",
+    "Alice in Wonderland"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Which of the following movies was not based on a book?",
+   "correct": "Citizen Kane",
+   "incorrect": [
+    "The Godfather",
+    "Forrest Gump",
+    "Jurassic Park"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "What is the name of the foley artist who designed the famous sounds of Star Wars, including Chewbacca's roar and R2-D2's beeps and whistles?",
+   "correct": "Ben Burtt",
+   "incorrect": [
+    "Ken Burns",
+    "Ralph McQuarrie",
+    "Miranda Keyes"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "In Tron: Legacy, Kevin Flynn wrote a program to create the perfect system. What was the program's name?",
+   "correct": "Clu",
+   "incorrect": [
+    "Tron",
+    "MCP",
+    "Quorra"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Who directed the 1973 film \"American Graffiti\"?",
+   "correct": "George Lucas",
+   "incorrect": [
+    "Ron Howard",
+    "Francis Ford Coppola",
+    "Steven Spielberg"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Which director directed the movie \"Pan's Labyrinth\"?",
+   "correct": "Guillermo Del Toro",
+   "incorrect": [
+    "Alfonso Cuarón",
+    "Alejandro González Iñárritu",
+    "Alejandro Jodorowsky"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Who performed the opening theme song for the James Bond 007 movie \"Goldfinger\"?",
+   "correct": "Shirley Basey",
+   "incorrect": [
+    "Tom Jones",
+    "John Barry",
+    "Sheena Easton"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Which famous singer was portrayed by actor Kevin Spacey in the 2004 biographical film \"Beyond the Sea\"?",
+   "correct": "Bobby Darin",
+   "incorrect": [
+    "Louis Armstrong",
+    "Frank Sinatra",
+    "Dean Martin"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 2,
+   "question": "Which of the following was not one of \"The Magnificent Seven\"?",
+   "correct": "Clint Eastwood",
+   "incorrect": [
+    "Steve McQueen",
+    "Charles Bronson",
+    "Robert Vaughn"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 5,
+   "question": "Before \"Jurassic Park III\" was finalized and the Spinosaurus was chosen, which dinosaur was going to be the star?",
+   "correct": "Baryonyx",
+   "incorrect": [
+    "Tyrannosaurus Rex",
+    "Velociraptor",
+    "Suchomimus"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 5,
+   "question": "In the film \"Harry Potter and the Order of The Phoenix\", why was Harry Potter's scream, after Sirius Black died, muted?",
+   "correct": "Too Agonizing",
+   "incorrect": [
+    "Too Loud",
+    "Too Harsh",
+    "Too Violent"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 1,
+   "question": "Which actress danced the twist with John Travolta in 'Pulp Fiction'?",
+   "correct": "Uma Thurman",
+   "incorrect": [
+    "Kathy Griffin",
+    "Pam Grier",
+    "Bridget Fonda"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 2,
+   "question": "Daniel Radcliffe became a global star in the film industry due to his performance in which film franchise?",
+   "correct": "Harry Potter",
+   "incorrect": [
+    "Ted",
+    "Spy Kids",
+    "Pirates of the Caribbean"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "In the Friday The 13th series, what is Jason's mother's first name?",
+   "correct": "Pamela",
+   "incorrect": [
+    "Mary",
+    "Christine",
+    "Angeline"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 5,
+   "question": "Which of the following films was directed by Ivan Reitman, written by Gary Ross, featured Kevin Kline, and was released in 1993?",
+   "correct": "Dave",
+   "incorrect": [
+    "John",
+    "Will",
+    "Carl"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 1,
+   "question": "What superhero has been played in film by actors Michael Keaton, Val Kilmer, George Clooney and Christian Bale?",
+   "correct": "Batman",
+   "incorrect": [
+    "Superman",
+    "Iron Man",
+    "Spiderman"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "What film did James Cameron's Avatar dethrone as the highest-grossing film ever?",
+   "correct": "Titanic",
+   "incorrect": [
+    "Star Wars",
+    "Gone with the Wind",
+    "Jaws"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Ed Koch, the Mayor of New York in 1984, played himself in which Muppets movie?",
+   "correct": "The Muppets Take Manhattan",
+   "incorrect": [
+    "The Great Muppet Caper",
+    "The Muppet Christmas Carol",
+    "The Muppet Movie"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Who was the director of \"Scott Pilgrim vs. the World (2010)\"?",
+   "correct": "Edgar Wright",
+   "incorrect": [
+    "Phil Lord",
+    "Chris Miller",
+    "Seth Rogan"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 2,
+   "question": "Which movie contains the quote, \"Say hello to my little friend!\"?",
+   "correct": "Scarface",
+   "incorrect": [
+    "Reservoir Dogs",
+    "Heat",
+    "Goodfellas"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 1,
+   "question": "What breed of dog was Marley in the film \"Marley & Me\" (2008)?",
+   "correct": "Labrador Retriever",
+   "incorrect": [
+    "Golden Retriever",
+    "Dalmatian",
+    "Shiba Inu"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 4,
+   "question": "Which one of these films did David Lynch direct, but not write?",
+   "correct": "The Straight Story",
+   "incorrect": [
+    "Inland Empire",
+    "Lost Highway",
+    "Twin Peaks Fire Walk With Me"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 2,
+   "question": "Which actor plays Obi-Wan Kenobi in Star Wars Episodes I-III?",
+   "correct": "Ewan McGregor",
+   "incorrect": [
+    "Alec Guinness",
+    "Hayden Christensen",
+    "Liam Neeson"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 1,
+   "question": "Which of the following movies was not based on a novel by Stephen King?",
+   "correct": "The Thing",
+   "incorrect": [
+    "Carrie",
+    "Misery",
+    "The Green Mile"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 5,
+   "question": "What was the name of the planet in \"Aliens\"?",
+   "correct": "LV-426",
+   "incorrect": [
+    "Weyland Yutani Corporation Base",
+    "FR-838",
+    "DI-621"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Peter Jackson's film series \"The Lord of the Rings\" was shot entirely in which country?",
+   "correct": "New Zealand",
+   "incorrect": [
+    "Scotland",
+    "Canada",
+    "Iceland"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 5,
+   "question": "Which singer is portrayed by Bruce Campbell in the 2002 film 'Bubba Ho-Tep'?",
+   "correct": "Elvis Presley",
+   "incorrect": [
+    "Johnny Cash",
+    "Hank Williams, Sr.",
+    "Buddy Holly"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "In which 1973 film does Yul Brynner play a robotic cowboy who malfunctions and goes on a killing spree?",
+   "correct": "Westworld",
+   "incorrect": [
+    "Runaway",
+    "Android",
+    "The Terminators"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "What mutated animals act as monsters in the movie 'Night of the Lepus'?",
+   "correct": "Rabbits",
+   "incorrect": [
+    "Dogs",
+    "Rats",
+    "Bats"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 4,
+   "question": "In the \"Jurassic Park\" universe, what was the first dinosaur cloned by InGen in 1986?",
+   "correct": "Velociraptor",
+   "incorrect": [
+    "Triceratops",
+    "Troodon",
+    "Brachiosaurus"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 2,
+   "question": "Who starred as Bruce Wayne and Batman in Tim Burton's 1989 movie \"Batman\"?",
+   "correct": "Michael Keaton",
+   "incorrect": [
+    "George Clooney",
+    "Val Kilmer",
+    "Adam West"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 4,
+   "question": "In what Disney movie can you spot the character \"Pac-Man\" in if you look closely enough in some scenes?",
+   "correct": "Tron",
+   "incorrect": [
+    "Big Hero 6",
+    "Fantasia",
+    "Monsters, Inc."
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Which stand-up comedian voiced the talking parrot \"Iago\" in Disney's 1992 adaptation of Aladdin?",
+   "correct": "Gilbert Gottfried",
+   "incorrect": [
+    "Robin Williams",
+    "Pauly Shore",
+    "Jonathan Freeman"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "In Finding Nemo, what was the name of Nemo's mom?",
+   "correct": "Coral",
+   "incorrect": [
+    "Sandy",
+    "Pearl",
+    "Shelly"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 1,
+   "question": "The 1996 film 'Fargo' is primarily set in which US state?",
+   "correct": "Minnesota",
+   "incorrect": [
+    "North Dakota",
+    "South Dakota",
+    "Wisconsin"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "In the 1994 movie \"Speed\", what is the minimum speed the bus must go to prevent to bomb from exploding?",
+   "correct": "50 mph",
+   "incorrect": [
+    "60 mph",
+    "40 mph",
+    "70 mph"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 1,
+   "question": "Who directed the 2017 movie \"The Shape of Water\"?",
+   "correct": "Guillermo del Toro",
+   "incorrect": [
+    "Steven Spielberg",
+    "James Cameron",
+    "Martin Scorsese"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 4,
+   "question": "In what year does Jurassic World open in the \"Jurassic Park\" universe?",
+   "correct": "2005",
+   "incorrect": [
+    "2007",
+    "2015",
+    "2020"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 1,
+   "question": "Which of these actors have NOT played Spiderman in the movies?",
+   "correct": "Michael Cera",
+   "incorrect": [
+    "Tobey Maguire",
+    "Andrew Garfield",
+    "Tom Holland"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 5,
+   "question": "In Big Hero 6, what were Baymax's motions modeled after?",
+   "correct": "Baby penguins",
+   "incorrect": [
+    "Baby monkeys",
+    "Baby ostriches",
+    "Baby bears"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "In what year was the first Transformers movie released?",
+   "correct": "1986",
+   "incorrect": [
+    "2007",
+    "1984",
+    "2009"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Which of the following James Bond villains is not affiliated with the SPECTRE organization?",
+   "correct": "Auric Goldfinger",
+   "incorrect": [
+    "Dr. Julius No",
+    "Rosa Klebb",
+    "Emilio Largo"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Which one of these action movies are shot entirely in one take?",
+   "correct": "Victoria",
+   "incorrect": [
+    "Ip Man 2",
+    "The Bourne Legacy",
+    "Léon: The Professional"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 2,
+   "question": "Who played Deputy Marshal Samuel Gerard in the 1993 film \"The Fugitive\"?",
+   "correct": "Tommy Lee Jones",
+   "incorrect": [
+    "Harrison Ford",
+    "Harvey Keitel",
+    "Martin Landau"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "What is the name of the dog that played Toto in the 1939 film \"The Wizard of Oz\"?",
+   "correct": "Terry",
+   "incorrect": [
+    "Tommy",
+    "Teddy",
+    "Toto"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 4,
+   "question": "What was the first movie to ever use a Wilhelm Scream?",
+   "correct": "Distant Drums",
+   "incorrect": [
+    "Treasure of the Sierra Madre",
+    "The Charge at Feather River",
+    "Indiana Jones"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 4,
+   "question": "In the 1964 film \"Zulu\", what song does the British Army company sing before the final battle?",
+   "correct": "Men of Harlech",
+   "incorrect": [
+    "Scotland the Brave",
+    "Colonel Bogey March",
+    "The British Grenadiers"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "Which of the following actors does not play a role in the movie \"The Usual Suspects?\"",
+   "correct": "Steve Buscemi",
+   "incorrect": [
+    "Kevin Spacey",
+    "Benicio Del Toro",
+    "Gabriel Byrne"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 3,
+   "question": "This trope refers to minor characters that are killed off to show how a monster works.",
+   "correct": "Red Shirt",
+   "incorrect": [
+    "Minions",
+    "Expendables",
+    "Cannon Fodder"
+   ]
+  },
+  {
+   "category": "movies",
+   "difficulty": 4,
+   "question": "In the film \"Interstellar\", how long did they spend on Miller's planet?",
+   "correct": "23 years, 4 months, and 8 days",
+   "incorrect": [
+    "15 years, 2 months, and 15 days",
+    "10 months and 6 days",
+    "26 years, 4 months, and 10 days"
+   ]
+  }
+ ]
+}

@@ -1328,9 +1328,9 @@
    "category": "science",
    "difficulty": 1,
    "question": "What organelle aids in synthesis of DNA in cells?",
-   "correct": "Ribosomes",
+   "correct": "Nuclei",
    "incorrect": [
-    "Nuclei",
+    "Ribosomes",
     "Lysosomes",
     "Mitochondria"
    ]

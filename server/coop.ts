@@ -21,6 +21,7 @@ import type { QuestionView, RunOutcome, RunSummary } from "../shared/types.ts";
 import type { DB } from "./db.ts";
 import { GameError, type AnswerLog } from "./engine.ts";
 import { authenticate, getProfile } from "./profiles.ts";
+import { isBlocked } from "./safety.ts";
 import { shuffle, type QuestionSource, type StoredQuestion } from "./questions.ts";
 import { recordRun } from "./record.ts";
 import { equippedFor } from "./shop.ts";
@@ -103,7 +104,11 @@ class Room {
 
   // ---------- membership ----------
 
+  /** Someone in here and this player have blocked one or the other. */
+  private blockedFrom = (id: string) => !this.members.has(id) && [...this.members.keys()].some((m) => isBlocked(this.db, id, m));
+
   join(profileId: string, socket: WebSocket) {
+    if (this.blockedFrom(profileId)) throw new GameError("You can't join that room.", 403);
     if (this.banned.has(profileId)) throw new GameError("The host removed you from this room.", 403);
     let m = this.members.get(profileId);
     if (!m) {
@@ -143,7 +148,7 @@ class Room {
 
   listing(viewerId: string): RoomListing | null {
     const live = [...this.members.values()].filter((m) => m.sockets.size > 0);
-    if (!live.length) return null;
+    if (!live.length || this.blockedFrom(viewerId)) return null;
     const host = this.members.get(this.hostId) ?? live[0];
     const who = (m: Member) => ({ id: m.id, name: m.name, cosmetics: m.cosmetics });
     return {
@@ -162,7 +167,7 @@ class Room {
   hasMember = (id: string) => this.members.has(id);
 
   requestJoin(profileId: string): JoinRequestStatus {
-    if (this.banned.has(profileId)) throw new GameError("You can't join that room.", 403);
+    if (this.banned.has(profileId) || this.blockedFrom(profileId)) throw new GameError("You can't join that room.", 403);
     if (this.members.has(profileId)) return "accepted";
     if (this.members.size >= MAX_PLAYERS) throw new GameError("That room is full.");
     const profile = getProfile(this.db, profileId);
@@ -173,6 +178,18 @@ class Room {
       this.broadcast();
     }
     return "pending";
+  }
+
+  /** The account was deleted: take them out of this room entirely. */
+  drop(profileId: string) {
+    const m = this.members.get(profileId);
+    this.members.delete(profileId);
+    this.requests.delete(profileId);
+    this.decided.delete(profileId);
+    for (const s of m?.sockets ?? []) s.close();
+    if (this.hostId === profileId) this.hostId = [...this.members.keys()][0] ?? "";
+    if (!this.members.size) this.emptySince = Date.now();
+    this.broadcast();
   }
 
   requestStatus(profileId: string): JoinRequestStatus {
@@ -405,7 +422,7 @@ class Room {
     if (lock) {
       this.members.get(lock.playerId)?.answers.push({ questionId: cur.q.id, categoryId: cur.q.categoryId, correct, timedOut: false, elapsedMs: lock.at });
     }
-    this.reveal = { correctIndex: cur.correctIndex, correct, timedOut, explanation: cur.q.explanation, bonus: bonus.amount, tier: bonus.tier };
+    this.reveal = { correctIndex: cur.correctIndex, correct, timedOut, explanation: cur.q.explanation, pickedNote: lock && !correct ? this.source.note?.(cur.q.id, cur.view.answers[lock.choice]) : undefined, bonus: bonus.amount, tier: bonus.tier };
     if (correct) {
       this.cleared++;
       if (this.cleared === LADDER.length) this.finish("won");
@@ -421,7 +438,7 @@ class Room {
     this.status = "finished";
     this.clearTimer();
     const endedAt = Date.now();
-    for (const m of this.runners()) {
+    for (const m of this.runners().filter((x) => getProfile(this.db, x.id))) {
       // Everyone on the team shares the result: same ladder money, same team speed bonus.
       m.summary = recordRun(this.db, {
         runId: `${this.runId}:${m.id}`,
@@ -580,6 +597,12 @@ export class RoomManager {
     this.invites.get(me)?.delete(code.toUpperCase());
   }
 
+  drop(profileId: string) {
+    this.invites.delete(profileId);
+    for (const to of this.invites.values()) for (const [code, inv] of to) if (inv.fromId === profileId) to.delete(code);
+    for (const r of this.rooms.values()) r.drop(profileId);
+  }
+
   /** Rooms with someone in them, for the open-rooms list. */
   list(viewerId: string): RoomListing[] {
     const out: RoomListing[] = [];
@@ -606,7 +629,16 @@ export class RoomManager {
     let profileId: string | null = null;
     const send = (msg: ServerMessage) => socket.readyState === socket.OPEN && socket.send(JSON.stringify(msg));
 
+    // No hello, no seat. And nobody honest sends dozens of messages in a few seconds.
+    const hello = setTimeout(() => !room && socket.close(), 10_000);
+    hello.unref();
+    socket.on("close", () => clearTimeout(hello));
+    let since = Date.now();
+    let count = 0;
+
     socket.on("message", (raw) => {
+      if (Date.now() - since > 10_000) (since = Date.now()), (count = 0);
+      if (++count > 60) return socket.close();
       let msg: ClientMessage;
       try {
         msg = JSON.parse(String(raw));
@@ -617,10 +649,10 @@ export class RoomManager {
         if (!room) {
           if (msg.type !== "hello") return;
           profileId = authenticate(this.db, msg.id, msg.token);
-          if (!profileId) return send({ type: "error", message: "unknown profile", fatal: true });
+          if (!profileId) return send({ type: "error", message: "unknown profile", fatal: true }), socket.close();
           const code = String(msg.room ?? "").toUpperCase();
           const found = this.rooms.get(code);
-          if (!found) return send({ type: "error", message: `room ${code || "?"} doesn't exist (it may have closed)`, fatal: true });
+          if (!found) return send({ type: "error", message: `room ${code || "?"} doesn't exist (it may have closed)`, fatal: true }), socket.close();
           found.join(profileId, socket);
           room = found;
           return;
@@ -628,6 +660,7 @@ export class RoomManager {
         room.handle(profileId!, msg);
       } catch (e) {
         send({ type: "error", message: e instanceof Error ? e.message : "something went wrong", fatal: !room });
+        if (!room) socket.close();
       }
     });
     socket.on("close", () => {

@@ -1,0 +1,339 @@
+{
+ "sports-802b61aac1": {
+  "why": "Rollins won the match at Chase Field in Phoenix by last eliminating Braun Strowman.",
+  "wrong": {
+   "Braun Strowman": "He was the last wrestler eliminated, finishing as runner-up."
+  }
+ },
+ "sports-73308145d2": {
+  "why": "The Nordiques played in Quebec City, first in the World Hockey Association and then in the NHL until 1995.",
+  "wrong": {
+   "Montreal": "Montreal's NHL team is the Canadiens.",
+   "New York": "New York's NHL team in the city is the Rangers."
+  }
+ },
+ "sports-edce26c270": {
+  "why": "The fastball, distinguished by its high speed, is the pitch thrown most often in both baseball and softball.",
+  "wrong": {
+   "Screwball": "A comparatively rare pitch that breaks opposite to a curveball.",
+   "Palmball": "A rarely used type of off-speed pitch."
+  }
+ },
+ "sports-4bc14c4dd4": {
+  "why": "The franchise began in 1972 as the Atlanta Flames and moved to Calgary in 1980.",
+  "wrong": {
+   "St. Louis Blues": "Began in St. Louis as a 1967 expansion team.",
+   "Minnesota Wild": "Began play in Minnesota as a 2000 expansion team.",
+   "Vancouver Canucks": "Joined the NHL in Vancouver in 1970."
+  }
+ },
+ "sports-e99a982fdc": {
+  "why": "Ohio State beat Oregon 42–20 in January 2015 to win the first College Football Playoff title.",
+  "wrong": {
+   "Alabama Crimson Tide": "Lost to Ohio State in the semifinal at the Sugar Bowl.",
+   "Clemson Tigers": "Did not make that season's four-team playoff.",
+   "Wisconsin Badgers": "Lost the Big Ten Championship Game to Ohio State that season."
+  }
+ },
+ "sports-5f406b36ca": {
+  "why": "Leicester City, nicknamed the Foxes, features a fox on its club crest and won the Premier League in 2015–16.",
+  "wrong": {
+   "Northampton Town": "Nicknamed the Cobblers.",
+   "Bradford City": "Nicknamed the Bantams.",
+   "West Bromwich Albion": "Nicknamed the Baggies."
+  }
+ },
+ "sports-e1241098d7": {
+  "why": "Federer's elegant, seemingly effortless style and mastery of the game earned him the nickname \"Maestro.\"",
+  "wrong": {
+   "Bill Tilden": "His well-known nickname was \"Big Bill.\"",
+   "Boris Becker": "He was famously nicknamed \"Boom Boom.\"",
+   "Pete Sampras": "He was famously nicknamed \"Pistol Pete.\""
+  }
+ },
+ "sports-1ae7c0f09a": {
+  "why": "In that Packers game against the Boston Yanks, an official threw a flag to mark a foul, replacing earlier signalling methods.",
+  "wrong": {
+   "It was the first NFL game to be on radio.": "NFL games were broadcast on radio well before 1948.",
+   "It was the first time a NFL game that went into overtime.": "Regular-season NFL overtime did not exist until 1974."
+  }
+ },
+ "sports-9615f54ee5": {
+  "why": "Tokyo staged the Games from 23 July to 8 August 2021, after a pandemic postponement.",
+  "wrong": {
+   "China": "Beijing hosted the Summer Games in 2008.",
+   "Australia": "Hosted in Melbourne in 1956 and Sydney in 2000.",
+   "Germany": "Hosted Summer Games in Berlin 1936 and Munich 1972."
+  }
+ },
+ "sports-60f8b82de6": {
+  "why": "Louis took the title from Braddock on June 22, 1937, at Comiskey Park in Chicago.",
+  "wrong": {
+   "Jack Dempsey": "Lost the heavyweight title to Gene Tunney in 1926",
+   "Jess Willard": "Lost the title to Jack Dempsey in 1919",
+   "Max Baer": "Lost the title to Braddock in 1935"
+  }
+ },
+ "sports-7ea3471445": {
+  "why": "The team is based in Greater Boston and plays its home games at Gillette Stadium in Foxborough, Massachusetts.",
+  "wrong": {
+   "Chiefs": "Based in Kansas City",
+   "Dolphins": "Based in Miami",
+   "49ers": "Based in the San Francisco Bay Area"
+  }
+ },
+ "sports-1531df11a9": {
+  "why": "Arsenal's \"Invincibles\" finished the league season with 26 wins, 12 draws and no defeats.",
+  "wrong": {
+   "49": "This is the total unbeaten league run, which spanned more than one season."
+  }
+ },
+ "sports-2ea22654fc": {
+  "why": "Cherry, a former player and coach, co-hosted the Coach's Corner segment with Ron MacLean from 1986 to 2019.",
+  "wrong": {
+   "Don McKellar": "He is a Canadian actor, writer and filmmaker, not a hockey commentator.",
+   "Donald Sutherland": "He was a Canadian actor, not a sportscaster."
+  }
+ },
+ "sports-d26204cea7": {
+  "why": "Duane Thomas was held to 95 rushing yards in Dallas's Super Bowl VI win.",
+  "wrong": {
+   "Larry Csonka": "He topped 100 yards in both Super Bowl VII and VIII.",
+   "Ottis Anderson": "He rushed for 102 yards in Super Bowl XXV.",
+   "John Riggins": "He rushed for 166 yards in Super Bowl XVII."
+  }
+ },
+ "sports-6b85984d08": {
+  "why": "Germany routed host nation Brazil 7–1 in the semi-final, leaving Brazil to play for third place.",
+  "wrong": {}
+ },
+ "sports-0cde5fb5c0": {
+  "why": "Marino spent all 17 of his NFL seasons with Miami, beginning with his 1983 rookie year.",
+  "wrong": {}
+ },
+ "sports-a226a8e5c6": {
+  "why": "Seattle Sounders beat Toronto FC on penalties after a scoreless MLS Cup final in Toronto.",
+  "wrong": {
+   "Toronto FC": "Hosted the 2016 final but lost it on penalties.",
+   "Colorado Rapids": "Lost to Seattle in the 2016 Western Conference final.",
+   "Montreal Impact": "Lost to Toronto in the 2016 Eastern Conference final."
+  }
+ },
+ "sports-680199f086": {
+  "why": "Bill Mazeroski's walk-off home run in Game 7 beat the New York Yankees in 1960.",
+  "wrong": {}
+ },
+ "sports-224334de1b": {
+  "why": "Pelé, Cafu and Roberto Carlos all won the World Cup playing for Brazil.",
+  "wrong": {
+   "Argentina": "Its stars include Diego Maradona and Lionel Messi.",
+   "Portugal": "Its stars include Eusébio and Cristiano Ronaldo."
+  }
+ },
+ "sports-fb0a2c2d65": {
+  "why": "The Games were held in the Russian city of Sochi in February 2014.",
+  "wrong": {
+   "Canada": "Canada hosted the previous Winter Olympics, in Vancouver in 2010.",
+   "United States": "The United States last hosted the Winter Olympics in 2002, in Salt Lake City.",
+   "Germany": "Germany last hosted the Winter Olympics in 1936."
+  }
+ },
+ "sports-4d373cb53a": {
+  "why": "Churandy Martina and Wallace Spearmon were disqualified for stepping out of their lanes.",
+  "wrong": {}
+ },
+ "sports-013425db2c": {
+  "why": "Pete Rose, baseball's all-time hits leader with 4,256, reached 200 hits in ten different seasons.",
+  "wrong": {
+   "Ty Cobb": "He had nine 200-hit seasons.",
+   "Willie Keeler": "He had eight 200-hit seasons.",
+   "Wade Boggs": "He had seven 200-hit seasons."
+  }
+ },
+ "sports-0435935190": {
+  "why": "Spencer Heywood joined the ABA's Denver Rockets in 1969, and that franchise was later renamed the Nuggets.",
+  "wrong": {}
+ },
+ "sports-468de79b1a": {
+  "why": "Botvinnik, the sixth World Chess Champion, was known for deep opponent preparation and also worked as an electrical engineer.",
+  "wrong": {
+   "Paul Keres": "An Estonian grandmaster who never became World Champion.",
+   "Tigran Petrosian": "World Champion known for defensive play, not an engineering career.",
+   "Mikhail Tal": "Latvian champion famed for daring attacks, not an engineering career."
+  }
+ },
+ "sports-ea292cf0cf": {
+  "why": "Dark green and purple are the club colours of the All England Lawn Tennis Club, which hosts Wimbledon.",
+  "wrong": {}
+ },
+ "sports-aeebc24fc8": {
+  "why": "Trampolining made its Olympic debut at Sydney 2000, after both artistic and rhythmic gymnastics.",
+  "wrong": {
+   "rhythmic gymnastics": "Joined the Olympics in 1984, before trampolining.",
+   "artistic gymnastics": "Has been contested since the 1896 Games.",
+   "They all became Olympic disciplines in the same year.": "Their debuts came in different years."
+  }
+ },
+ "sports-7fad5cd020": {
+  "why": "Desmond Mason played his college basketball at Oklahoma State.",
+  "wrong": {
+   "Loren Woods": "Played at Arizona after starting at Wake Forest.",
+   "Mike Bibby": "Won the 1997 national championship with Arizona.",
+   "Michael Dickerson": "Was part of Arizona's 1997 championship team."
+  }
+ },
+ "sports-f640427793": {
+  "why": "Lillehammer's 1994 Winter Games came early so that Winter and Summer Olympics would alternate every two years.",
+  "wrong": {
+   "Atlanta": "Hosted the Summer Games in 1996.",
+   "Albertville": "Hosted the previous Winter Games, in 1992.",
+   "Barcelona": "Hosted the Summer Games in 1992."
+  }
+ },
+ "sports-7b3d88c040": {
+  "why": "Washington scored 34 goals for Atlético Paranaense in the 2004 Brazilian championship.",
+  "wrong": {
+   "Edmundo": "His famous scoring record came earlier, in 1997.",
+   "Pele": "He had retired from playing decades before 2004."
+  }
+ },
+ "sports-aadb7f239e": {
+  "why": "Dennis Johnson of the Seattle SuperSonics was named MVP of the 1979 championship series against Washington.",
+  "wrong": {
+   "JoJo White": "He won Finals MVP with Boston in 1976.",
+   "Bill Walton": "He won Finals MVP with Portland in 1977.",
+   "Wes Unseld": "He won Finals MVP with Washington in 1978."
+  }
+ },
+ "sports-ce4bc0acb3": {
+  "why": "Walton starred for Portland when the Trail Blazers won the 1977 NBA championship.",
+  "wrong": {
+   "Utah Jazz": "Walton never played for them.",
+   "San Antonio Spurs": "Walton never played for them.",
+   "Houston Rockets": "Walton never played for them."
+  }
+ },
+ "sports-3358cdd4d1": {
+  "why": "The Yankees shared the Polo Grounds with the Giants until Yankee Stadium opened in 1923.",
+  "wrong": {
+   "Shea Stadium-the home of the New York Mets": "Shea opened in 1964, after Yankee Stadium."
+  }
+ },
+ "sports-8e279ccbd4": {
+  "why": "A handball team fields six outfield players and one goalkeeper.",
+  "wrong": {
+   "5": "Five per side is basketball's number.",
+   "6": "That counts only the outfield players, leaving out the goalkeeper."
+  }
+ },
+ "sports-d1f79e6557": {
+  "why": "Southern Hills Country Club in Tulsa hosted the 2007 PGA Championship, which Tiger Woods won.",
+  "wrong": {
+   "Sahalee, Redmond Washington": "Sahalee hosted the 1998 PGA Championship, not the 2007 one.",
+   "Inverness, Toledo Ohio": "Inverness dates to the early 1900s, well before 1936.",
+   "Crooked Stick, Carmel Indiana": "Crooked Stick was established in the 1960s and hosted the 1991 PGA Championship."
+  }
+ },
+ "sports-91fc697738": {
+  "why": "Yogi Berra, a longtime Yankees catcher, led the 1973 Mets to the National League pennant.",
+  "wrong": {
+   "Gil Hodges": "Hodges managed the Mets earlier but died in 1972.",
+   "Joe Frazier": "Frazier managed the Mets later, beginning in 1976.",
+   "Wes Westrum": "Westrum managed the Mets in the 1960s."
+  }
+ },
+ "sports-f30b985a8c": {
+  "why": "The Laws of the Game let a goalkeeper leave the area, but outside it they are treated like any outfield player regarding handling.",
+  "wrong": {
+   "He gets a red card.": "Simply leaving the penalty area is not an offence.",
+   "His team is penalized by a free kick.": "A free kick results from an offence, not merely from leaving the area."
+  }
+ },
+ "sports-9013356dcb": {
+  "why": "Filipino star Efren Reyes, nicknamed \"the Magician\", counts the 1999 WPA World Nine-ball Championship among his titles.",
+  "wrong": {
+   "Dyango Bustamante": "A Filipino pool great, but \"the Magician\" is Reyes's nickname.",
+   "Alex Pagulayan": "A Filipino-born pool champion nicknamed \"The Lion\"."
+  }
+ },
+ "sports-309a33c469": {
+  "why": "Rizzuto, the Yankees shortstop nicknamed \"the Scooter,\" was a small-ball player known for skilled bunting and fielding.",
+  "wrong": {
+   "Hitting home runs": "He hit fewer than 40 home runs in his major league career."
+  }
+ },
+ "sports-44db8cec8a": {
+  "why": "Under Osborne, Nebraska won national championships for the 1994, 1995 and 1997 seasons.",
+  "wrong": {
+   "Tennessee": "It won one title in the 1990s, for 1998.",
+   "Florida": "It won one title in the 1990s, for 1996.",
+   "Florida State": "It won two titles in the 1990s, one fewer than Nebraska."
+  }
+ },
+ "sports-dace1da698": {
+  "why": "Edwards largely funded himself and finished last in both ski jumping events at the 1988 Calgary Olympics, becoming a popular hero.",
+  "wrong": {
+   "He has won the most medals at the Olympics.": "He won no Olympic medals."
+  }
+ },
+ "sports-3d0366acf8": {
+  "why": "Dale Earnhardt, Jr. won that Richmond night race driving the No. 8 Budweiser Chevrolet.",
+  "wrong": {}
+ },
+ "sports-0d7381a0e8": {
+  "why": "Tiger Woods and Elin Nordegren named their daughter, born in 2007, Sam Alexis Woods.",
+  "wrong": {
+   "Elin": "Elin Nordegren is the child's mother."
+  }
+ },
+ "sports-5a448eef85": {
+  "why": "Greenberg, nicknamed \"Hammerin' Hank,\" played primarily for the Tigers as a first baseman in the 1930s and 1940s.",
+  "wrong": {
+   "Alan Trammel": "He was a Tigers shortstop.",
+   "Denny McLain": "He was a Tigers pitcher.",
+   "Al Kaline": "He was mainly a Tigers right fielder."
+  }
+ },
+ "sports-6df9842c6e": {
+  "why": "Taveras, a Dominican shortstop, joined the Mets from the Pittsburgh Pirates during the 1979 season.",
+  "wrong": {
+   "Mike Phillips": "An American-born infielder, born in Texas.",
+   "Ray Sadecki": "An American pitcher, not a shortstop."
+  }
+ },
+ "sports-4d5881191e": {
+  "why": "The decathlon's throwing events are the shot put, discus and javelin.",
+  "wrong": {
+   "Pole vault": "Pole vault is contested on the decathlon's second day.",
+   "Long jump": "Long jump is contested on the decathlon's first day.",
+   "Shot put": "Shot put is contested on the decathlon's first day."
+  }
+ },
+ "sports-62b25f961b": {
+  "why": "Manchester United's FA Cup wins in this period stretched from 1909 to 2004, totalling eleven, one more than Arsenal.",
+  "wrong": {
+   "Arsenal": "Had ten FA Cup wins by 2005, one short.",
+   "Liverpool": "Did not win its first FA Cup until 1965."
+  }
+ },
+ "sports-4151667026": {
+  "why": "Penn State's 1986 team beat Miami in the Fiesta Bowl, adding to the national title it had won for the 1982 season.",
+  "wrong": {
+   "First": "The first title came with the 1982 season."
+  }
+ },
+ "sports-814d978648": {
+  "why": "Morgan played second base for Cincinnati's \"Big Red Machine\" and was later inducted into the Hall of Fame.",
+  "wrong": {
+   "Catcher": "Johnny Bench was the Reds' star catcher.",
+   "Third Base": "Pete Rose famously moved to third base for those Reds."
+  }
+ },
+ "sports-b134af0c99": {
+  "why": "Myles Brand, a philosopher by training, left the Indiana University presidency to become the NCAA's fourth president.",
+  "wrong": {
+   "Sean McManus": "He is known as a CBS Sports executive.",
+   "David Hill": "He is known as a Fox Sports television executive."
+  }
+ }
+}

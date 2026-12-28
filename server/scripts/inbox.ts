@@ -5,7 +5,7 @@ import { execFileSync } from "node:child_process";
 import { mkdirSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
 
-const PI = process.env.PI ?? "pi@raspberrypi.local";
+const PI = process.env.PI ?? "jahwyat@192.168.1.162";
 const OUT = resolve("inbox/questions");
 
 interface Row {
@@ -21,7 +21,7 @@ interface Row {
   author: string;
 }
 
-const json = execFileSync("ssh", [PI, "cd ~/mindvault/app && MINDVAULT_DB=/home/pi/mindvault/data/mindvault.db node --import tsx server/scripts/admin.ts export-submissions"], { encoding: "utf8" });
+const json = execFileSync("ssh", [PI, "cd ~/mindvault/app && MINDVAULT_DB=/home/jahwyat/mindvault/data/mindvault.db node --import tsx server/scripts/admin.ts export-submissions"], { encoding: "utf8" });
 const rows = JSON.parse(json) as Row[];
 mkdirSync(OUT, { recursive: true });
 

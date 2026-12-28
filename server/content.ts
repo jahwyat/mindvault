@@ -45,6 +45,7 @@ export interface QuestionRecord {
   correct: string;
   incorrect: string[];
   explanation: string;
+  wrongNotes: string;
   status: "approved" | "draft" | "retired";
   pack: string;
   normKey: string;
@@ -160,15 +161,20 @@ function listJson(dir: string): string[] {
     .sort();
 }
 
-/** content/explanations/*.json: { "<question id>": "explanation", ... } */
-function loadExplanations(dir: string, issues: Issue[]): Map<string, string> {
-  const map = new Map<string, string>();
+/**
+ * content/explanations/*.json: { "<question id>": "why it's right" } or
+ * { "<question id>": { "why": "…", "wrong": { "<wrong answer>": "why not" } } }. These win over a pack's own text.
+ */
+type Written = { why: string; wrong: Record<string, string> };
+function loadExplanations(dir: string, issues: Issue[]): Map<string, Written> {
+  const map = new Map<string, Written>();
   for (const file of listJson(join(dir, "explanations"))) {
     const rel = relative(dir, file).replaceAll("\\", "/");
     try {
       const data = JSON.parse(readFileSync(file, "utf8")) as Record<string, unknown>;
-      for (const [id, text] of Object.entries(data)) {
-        if (typeof text === "string" && text.trim().length >= 10) map.set(id, text.trim());
+      for (const [id, entry] of Object.entries(data)) {
+        const { why: text, wrong = {} } = (typeof entry === "string" ? { why: entry } : (entry ?? {})) as Partial<Written>;
+        if (typeof text === "string" && text.trim().length >= 10) map.set(id, { why: text.trim(), wrong });
         else issues.push({ level: "warning", source: rel, message: `explanation for ${id} is missing or too short` });
       }
     } catch (e) {
@@ -235,14 +241,17 @@ export function loadContent(dir = CONTENT_DIR): LoadedContent {
         incorrect: q.incorrect.map(americanize),
         // Packs we don't author (e.g. Open Trivia DB) get explanations from content/explanations/,
         // so re-downloading a pack never wipes them.
-        explanation: americanize(q.explanation ?? overlay.get(id) ?? ""),
+        explanation: americanize(overlay.get(id)?.why ?? q.explanation ?? ""),
+        wrongNotes: overlay.has(id) && Object.keys(overlay.get(id)!.wrong).length
+          ? JSON.stringify(Object.fromEntries(Object.entries(overlay.get(id)!.wrong).map(([a, n]) => [americanize(a), americanize(n)])))
+          : "",
         status: q.status ?? pack.status,
         pack: pack.pack,
         normKey,
         contentHash: "",
         source,
       };
-      record.contentHash = sha(JSON.stringify([id, category, record.difficulty, record.question, record.correct, record.incorrect, record.explanation, record.status, pack.pack]));
+      record.contentHash = sha(JSON.stringify([id, category, record.difficulty, record.question, record.correct, record.incorrect, record.explanation, record.status, pack.pack, ...(record.wrongNotes ? [record.wrongNotes] : [])]));
 
       const dupe = byNorm.get(normKey);
       if (dupe) return err(`duplicate of ${dupe.source}`);
@@ -317,11 +326,11 @@ export function importContent(db: DB, content: LoadedContent): ImportReport {
     );
     const normOwner = new Map([...existing.values()].map((r) => [r.norm_key, r.id]));
     const insert = db.prepare(
-      `INSERT INTO questions (id, category_id, difficulty, text, correct, incorrect, explanation, status, pack, norm_key, content_hash, created_at, updated_at)
-       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+      `INSERT INTO questions (id, category_id, difficulty, text, correct, incorrect, explanation, status, pack, norm_key, content_hash, wrong_notes, created_at, updated_at)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
     );
     const update = db.prepare(
-      `UPDATE questions SET category_id = ?, difficulty = ?, text = ?, correct = ?, incorrect = ?, explanation = ?, status = ?, pack = ?, norm_key = ?, content_hash = ?, updated_at = ?
+      `UPDATE questions SET category_id = ?, difficulty = ?, text = ?, correct = ?, incorrect = ?, explanation = ?, status = ?, pack = ?, norm_key = ?, content_hash = ?, wrong_notes = ?, updated_at = ?
        WHERE id = ?`,
     );
     const seen = new Set<string>();
@@ -334,7 +343,7 @@ export function importContent(db: DB, content: LoadedContent): ImportReport {
         db.prepare("UPDATE questions SET status = 'retired', norm_key = norm_key || ':' || id WHERE id = ?").run(owner);
         normOwner.delete(q.normKey);
       }
-      const args = [q.category, q.difficulty, q.question, q.correct, JSON.stringify(q.incorrect), q.explanation, q.status, q.pack, q.normKey, q.contentHash] as const;
+      const args = [q.category, q.difficulty, q.question, q.correct, JSON.stringify(q.incorrect), q.explanation, q.status, q.pack, q.normKey, q.contentHash, q.wrongNotes] as const;
       if (!prev) {
         insert.run(q.id, ...args, now, now);
         report.inserted++;

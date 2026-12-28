@@ -1108,9 +1108,9 @@
    "category": "geography",
    "difficulty": 3,
    "question": "Which of these countries is the smallest by population?",
-   "correct": "Norway",
+   "correct": "Slovakia",
    "incorrect": [
-    "Slovakia",
+    "Norway",
     "Finland",
     "Hong Kong"
    ]

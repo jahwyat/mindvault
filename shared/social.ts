@@ -84,6 +84,7 @@ export interface VsAnswerResult {
   timedOut: boolean;
   correctIndex: number;
   explanation: string;
+  pickedNote?: string;
   points: number;
   totalPoints: number;
   done: boolean;

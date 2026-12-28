@@ -1,4 +1,5 @@
 // All sound is synthesized at runtime with Web Audio — no asset files, no licensing, instant start.
+import { buzz } from "./native.ts";
 import { load, save } from "./storage.ts";
 
 type Wave = OscillatorType;
@@ -111,6 +112,7 @@ class Sfx {
 
   /** Rising arpeggio; `step` (correct answers in a row) raises it a note each time. */
   correct(step = 0) {
+    buzz(true);
     const shift = Math.pow(2, (Math.min(step, 10) * 2) / 12);
     const notes = [523.25, 659.25, 783.99, 1046.5];
     notes.forEach((f, i) => {
@@ -121,6 +123,7 @@ class Sfx {
 
   /** `big` = the final question: slower, lower, heavier. */
   wrong(big = false) {
+    buzz(false);
     const k = big ? 0.6 : 1;
     const d = big ? 1.6 : 0.55;
     this.tone(330 * k, d, { type: "sawtooth", vol: 0.12, slide: 98 * k });

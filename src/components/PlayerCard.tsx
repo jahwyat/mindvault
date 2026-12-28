@@ -75,6 +75,7 @@ export function PlayerCardHost({ me }: { me: string | null }) {
   const [card, setCard] = useState<Card | null>(null);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const [safety, setSafety] = useState<"closed" | "open" | "reported" | "blocked">("closed");
   const ref = useRef<HTMLDivElement>(null);
   const [pos, setPos] = useState<{ left: number; top: number } | null>(null);
 
@@ -89,6 +90,7 @@ export function PlayerCardHost({ me }: { me: string | null }) {
   // Load the card (a short cache keeps hovering around a list snappy).
   useEffect(() => {
     setError(null);
+    setSafety("closed");
     if (!open) return setCard(null);
     const hit = cache.get(open.id);
     if (hit && Date.now() - hit.at < 30_000) return setCard(hit.card);
@@ -115,7 +117,7 @@ export function PlayerCardHost({ me }: { me: string | null }) {
     const below = a.bottom + 8;
     const top = below + height > window.innerHeight - 8 && a.top - height - 8 > 8 ? a.top - height - 8 : Math.min(below, window.innerHeight - height - 8);
     setPos({ left, top: Math.max(8, top) });
-  }, [open, card]);
+  }, [open, card, safety]);
 
   // Scrolling, Escape, or tapping elsewhere closes it.
   useEffect(() => {
@@ -148,6 +150,17 @@ export function PlayerCardHost({ me }: { me: string | null }) {
       setError(e instanceof Error ? e.message : "Couldn't send that.");
     } finally {
       setBusy(false);
+    }
+  };
+
+  const safely = async (fn: () => Promise<unknown>, next: "reported" | "blocked") => {
+    setError(null);
+    try {
+      await fn();
+      cache.delete(open.id);
+      setSafety(next);
+    } catch (e) {
+      setError(e instanceof Error ? e.message : "Couldn't do that.");
     }
   };
 
@@ -209,6 +222,25 @@ export function PlayerCardHost({ me }: { me: string | null }) {
               {a.label}
             </button>
           ))}
+          {card.relation !== "self" &&
+            (safety === "closed" ? (
+              <button className="pcard-action" onClick={() => setSafety("open")}>Report or block</button>
+            ) : safety === "blocked" ? (
+              <p className="pcard-since">Blocked. Undo this in Settings.</p>
+            ) : (
+              <>
+                {safety === "reported" ? (
+                  <p className="pcard-since">Report sent.</p>
+                ) : (
+                  ["Name", "Picture", "Behavior"].map((r) => (
+                    <button key={r} className="pcard-action" onClick={() => safely(() => api.reportPlayer(card.id, r), "reported")}>
+                      Report {r.toLowerCase()}
+                    </button>
+                  ))
+                )}
+                <button className="pcard-action danger" onClick={() => safely(() => api.block(card.id), "blocked")}>Block player</button>
+              </>
+            ))}
           {error && <p className="pcard-error">{error}</p>}
         </>
       )}

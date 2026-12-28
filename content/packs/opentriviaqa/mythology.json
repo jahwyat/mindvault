@@ -1,0 +1,459 @@
+{
+ "pack": "opentriviaqa",
+ "category": "mythology",
+ "status": "approved",
+ "attribution": "OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0",
+ "questions": [
+  {
+   "category": "mythology",
+   "difficulty": 3,
+   "question": "Who had Solomons wisdom, Hercules strength, Atlas stamina, Zeus power, Achilles courage, and Mercurys speed?",
+   "correct": "Captain Marvel",
+   "incorrect": [
+    "Captain America",
+    "The Hulk",
+    "Superman"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 2,
+   "question": "This Greek goddess, daughter of Zeus and Metis, is the virgin patron of Athens. The Parthenon was built as her temple.",
+   "correct": "Athena",
+   "incorrect": [
+    "Aphrodite",
+    "Hera",
+    "Venus"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 3,
+   "question": "Who killed the Nemean Lion, one of the most vicious monsters in Greek mythology?",
+   "correct": "Heracles",
+   "incorrect": [
+    "Zeus",
+    "Cronus",
+    "King Eurystheus"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 4,
+   "question": "The Roman god of war Mars corresponds to which god from the Greek mythology?",
+   "correct": "Ares",
+   "incorrect": [
+    "Zeus",
+    "Hades",
+    "Hermes"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 4,
+   "question": "This constellation was named after a creature from the Greek mythology which is a combination between a human and a horse. Such creatures were of violent nature but there was one exception - Chiron, who was the tutor of Hercules.",
+   "correct": "Centaur",
+   "incorrect": [
+    "Eridanus",
+    "Auriga",
+    "Delphinus"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 2,
+   "question": "Norse mythology associates the aurora with this beautiful goddess.",
+   "correct": "Freya",
+   "incorrect": [
+    "Frigg",
+    "Elli",
+    "Eir"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 2,
+   "question": "He was the first man, according to Norse mythology.",
+   "correct": "Ask",
+   "incorrect": [
+    "Annar",
+    "Arvak",
+    "Aud"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 3,
+   "question": "Hermes is the Greek god of shepards, land travel, weights and measures, oratory, literature, merchants and athletics. His Roman equivalent however, is usually considered to be just the god of trade, profit and travel. Who is the Roman god in question?",
+   "correct": "Mercury",
+   "incorrect": [
+    "Juno",
+    "Saturn",
+    "Mars"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 4,
+   "question": "Dionysus is the Greek god of wine. Who is the Roman god of wine?",
+   "correct": "Bacchus",
+   "incorrect": [
+    "Mars",
+    "Cacius",
+    "Aurora"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 3,
+   "question": "Hephaestus is the Greek God of fire and the patron of blacksmiths. Who is the Roman god of fire and craftsmanship?",
+   "correct": "Vulcan",
+   "incorrect": [
+    "Vitrus",
+    "Spock",
+    "Theia"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 4,
+   "question": "Poseidon, the Greek god of the sea, was very popular and powerful among Greek sailors. His Roman equivalent was inferior in power and popularity. Who was the Roman god of the sea?",
+   "correct": "Neptune",
+   "incorrect": [
+    "Orion",
+    "Mars",
+    "Saturn"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 4,
+   "question": "In Greek mythology, a minotaur was made up of what two creatures?",
+   "correct": "man and bull",
+   "incorrect": [
+    "man and horse",
+    "man and woman",
+    "man and lion"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 3,
+   "question": "In Norse mythology, what kind of animals are Odins two companions that kept him informed of various events?",
+   "correct": "ravens",
+   "incorrect": [
+    "eagles",
+    "wolves",
+    "bears"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 4,
+   "question": "According to Greek mythology, Lycaon, king of Arcadia, was turned into a werewolf-like creature because he served Zeus a dish of which of the following?",
+   "correct": "Lycaons child",
+   "incorrect": [
+    "A wolf",
+    "A dog",
+    "Lycaons servant"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 3,
+   "question": "Hugin and Munin are Odins two companion birds in Norse mythology. They are these bird species.",
+   "correct": "Ravens",
+   "incorrect": [
+    "Hawks",
+    "Doves",
+    "Eagles"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 4,
+   "question": "What is the name of the nymph that transformed herself into a goat in order to feed Zeus when he was a baby?",
+   "correct": "Amaltheia",
+   "incorrect": [
+    "Harmonia",
+    "Cassiopeia",
+    "Penelope"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 3,
+   "question": "According to a mythological story, Zeus was cheating on his wife Hera with a nymph called Io. Just before Hera caught them, Zeus transformed Io into what animal to hide her true identity?",
+   "correct": "cow",
+   "incorrect": [
+    "peacock",
+    "snake",
+    "sheep"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 2,
+   "question": "This talkative nymph was trying to protect her nymph friends from being caught with Zeus, so she tried to distract Hera while the others escaped. She talked and talked, and Hera got sick of it so she cursed the nymph to repeat everything everybody else said. What is the name of this nymph?",
+   "correct": "Echo",
+   "incorrect": [
+    "Whisper",
+    "Marea",
+    "Creusa"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 3,
+   "question": "Calypso was a mythological nymph who lived by herself on an island. Once a hero came to her land by mistake, and she entertained him while he stayed there. Who was this hero?",
+   "correct": "Odysseus",
+   "incorrect": [
+    "Theseus",
+    "Achilles",
+    "Heracles"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 3,
+   "question": "Aegina was one of the many nymphs seduced by Zeus, but unlike some others, this nymph didnt get away with it. Which king caught Aegina and Zeus?",
+   "correct": "Sisyphus",
+   "incorrect": [
+    "Midas",
+    "Procrustes",
+    "Polydectes"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 3,
+   "question": "In what form was the nymph who suckled Zeus in the cave?",
+   "correct": "goat",
+   "incorrect": [
+    "bear",
+    "human",
+    "ape"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 2,
+   "question": "According to Greek myths, when Zeus grew up, what did he use to retrieve his brothers and sisters?",
+   "correct": "a bitter drink",
+   "incorrect": [
+    "a steel weapon",
+    "a deadly poison",
+    "a rattlesnake"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 2,
+   "question": "Who was the long-suffering wife of the Greek god Zeus?",
+   "correct": "Hera",
+   "incorrect": [
+    "Juno",
+    "Aphrodite",
+    "Athena"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 4,
+   "question": "According to Greek mythology, Helen of Troy was a daughter of this Greek deity.",
+   "correct": "Zeus",
+   "incorrect": [
+    "Athena",
+    "Hera",
+    "Aphrodite"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 3,
+   "question": "This Greek god is the son of Zeus and Leto, and Artemiss twin.",
+   "correct": "Apollo",
+   "incorrect": [
+    "Hades",
+    "Hera",
+    "Poseidon"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 3,
+   "question": "Hercules (Heracles) was forced to perform twelve great tasks, called The Twelve Labours of Hercules (Heracles), as a penance for what crime?",
+   "correct": "The murder of his own wife and children",
+   "incorrect": [
+    "The attempted murder of Creon, the king of Thebes",
+    "The attempted murder of Eyrystheus, the king of Tiryns",
+    "The murder of his parents"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 3,
+   "question": "Hercules is the Roman name of the greatest Greek hero:",
+   "correct": "Heracles",
+   "incorrect": [
+    "Pegasus",
+    "Jason",
+    "Odysseus"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 2,
+   "question": "Who is considered to be the most beautiful goddess in Norse mythology?",
+   "correct": "Freya",
+   "incorrect": [
+    "Alvis",
+    "Gna",
+    "Edda"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 3,
+   "question": "Built in honor of the Greek goddess Artemis, the Temple of Artemis was an enormous architectural construction for its time. In Greek mythology, Artemis is the goddes of what?",
+   "correct": "Hunt and the moon",
+   "incorrect": [
+    "Wisdom, strategy, and war",
+    "Beauty and Love",
+    "Plague, beauty, light, healing, colonists, medicine"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 4,
+   "question": "Which classical Greek sculptor designed the magnificent Statue of Zeus?",
+   "correct": "Phidias",
+   "incorrect": [
+    "Myron",
+    "Praxiteles",
+    "Isocrates"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 3,
+   "question": "To which Greek goddess was the Temple at Ephesus dedicated?",
+   "correct": "Artemis",
+   "incorrect": [
+    "Athena",
+    "Hera",
+    "Hebe"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 3,
+   "question": "Where was the great Statue of Zeus located?",
+   "correct": "Olympia",
+   "incorrect": [
+    "Athens",
+    "Sparta",
+    "Cornith"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 3,
+   "question": "Christmas is believed to have originated from a pagan Roman festival. It lasted 7 days and included the winter solstice, which at that time fell on December 25. Which Roman god did this festival honor?",
+   "correct": "Saturn",
+   "incorrect": [
+    "Jupiter",
+    "Apolon",
+    "Mars"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 3,
+   "question": "According to the myth, what do the children on Santas bad list often receive, instead of presents?",
+   "correct": "A piece of coal",
+   "incorrect": [
+    "A book with proverbs and morals",
+    "A box of rocks",
+    "Rotten fruit"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 3,
+   "question": "The myth of Santa Claus was inspired by the story of which real person?",
+   "correct": "Saint Nicholas",
+   "incorrect": [
+    "Saint Louis",
+    "Saint Joseph",
+    "Saint Paul"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 3,
+   "question": "This Roman god, usually depicted with two faces looking away from each other, gives the name of one of the months of the year and is a symbol of change and transition.",
+   "correct": "Janus",
+   "incorrect": [
+    "Jupiter",
+    "Mars",
+    "Juno"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 3,
+   "question": "This building inspired the Biblical myth of the Tower of Babel. It was a gigantic seven-stage multicolored pyramidal tower, over 300 feet high. However, only the ground plan and traces of the three stairs leading up to it have been preserved.",
+   "correct": "The Ziggurat of Marduk",
+   "incorrect": [
+    "The fortifications at Khattusas",
+    "Troy",
+    "The Parthenon"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 3,
+   "question": "Here, at what legend says Zeus called the navel of the world, Apollo killed a winged snake whose blood gave prophetic visions to those who inhaled its fumes. By what better name do we know the seer, Pythia?",
+   "correct": "The Oracle of Delphi",
+   "incorrect": [
+    "Bridge of Sighs",
+    "The Rose of Sharon",
+    "Cassandra Stone"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 3,
+   "question": "In Roman mythology, Cupid is the god of desire, affection and erotic love. Who is his Greek counterpart?",
+   "correct": "Eros",
+   "incorrect": [
+    "Apolllo",
+    "Aphrodite",
+    "Dionysus"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 3,
+   "question": "What mountain was regarded as the home of the gods in Greek mythology?",
+   "correct": "Mount Olympus",
+   "incorrect": [
+    "Mount Agrafa",
+    "Mount Pelion",
+    "Mount Helicon"
+   ]
+  },
+  {
+   "category": "mythology",
+   "difficulty": 2,
+   "question": "In Greek Mythology Athos was the name of which of the following?",
+   "correct": "a giant",
+   "incorrect": [
+    "a goddess",
+    "a Greek god",
+    "a mermaid"
+   ]
+  }
+ ]
+}

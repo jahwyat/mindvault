@@ -2,6 +2,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import type { ClientMessage, RoomState, ServerMessage } from "../../shared/coop.ts";
 import { getCreds } from "./api.ts";
+import { SERVER } from "./native.ts";
 
 export interface RoomConnection {
   state: RoomState | null;
@@ -29,7 +30,7 @@ export function useRoom(code: string): RoomConnection {
     const connect = () => {
       const creds = getCreds();
       if (!creds) return setFatal("no profile on this device");
-      const ws = new WebSocket(`${location.protocol === "https:" ? "wss" : "ws"}://${location.host}/api/ws`);
+      const ws = new WebSocket(`${(SERVER || location.origin).replace(/^http/, "ws")}/api/ws`);
       wsRef.current = ws;
       ws.onopen = () => {
         attempt = 0;

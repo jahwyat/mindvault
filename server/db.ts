@@ -386,6 +386,31 @@ const MIGRATIONS: string[] = [
     last_day INTEGER NOT NULL      -- trail day number (week * 7 + day) of the last leg finished
   );
   `,
+  `
+  -- Per wrong answer: why it isn't right, as JSON {answer: note}.
+  ALTER TABLE questions ADD COLUMN wrong_notes TEXT NOT NULL DEFAULT '';
+  CREATE INDEX idx_questions_answer ON questions(category_id, correct);
+  `,
+  `
+  CREATE TABLE blocks (
+    blocker TEXT NOT NULL REFERENCES profiles(id),
+    blocked TEXT NOT NULL REFERENCES profiles(id),
+    PRIMARY KEY (blocker, blocked)
+  );
+  CREATE TABLE player_reports (
+    reporter TEXT NOT NULL REFERENCES profiles(id),
+    reported TEXT NOT NULL REFERENCES profiles(id),
+    reason TEXT NOT NULL,
+    name_then TEXT NOT NULL,   -- names can be changed afterwards
+    created_at INTEGER NOT NULL,
+    PRIMARY KEY (reporter, reported, reason)
+  );
+  `,
+  `ALTER TABLE profiles ADD COLUMN banned_at INTEGER;`,
+  `CREATE TABLE apple_ids (sub TEXT PRIMARY KEY, profile_id TEXT NOT NULL UNIQUE REFERENCES profiles(id), created_at INTEGER NOT NULL);`,
+  // The owner is flagged by row, not by name: a freed-up name must not inherit the job.
+  // (The column is left over from an old sign-in design, so reset it.)
+  `UPDATE profiles SET is_admin = (name = 'Jah' COLLATE NOCASE);`,
 ];
 
 export function openDb(file = process.env.MINDVAULT_DB ?? resolve("data/mindvault.db")): DB {

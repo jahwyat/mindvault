@@ -1,0 +1,481 @@
+{
+ "science-d8b068fce3": {
+  "why": "The radio source Sagittarius A*, at the Milky Way's core, is a supermassive black hole.",
+  "wrong": {
+   "A wormhole": "Wormholes are theoretical and none has ever been observed.",
+   "A supernova": "A supernova is a temporary stellar explosion, not a lasting central object.",
+   "A quasar": "Quasars are extremely bright active galactic nuclei; our galaxy's center is not one."
+  }
+ },
+ "science-802f4692b1": {
+  "why": "Uranium-238 makes up more than 99 percent of natural uranium.",
+  "wrong": {
+   "233": "Uranium-233 is mainly produced artificially from thorium.",
+   "235": "This fissile isotope is under one percent of natural uranium."
+  }
+ },
+ "science-ec730df066": {
+  "why": "Eukaryotic cells keep their DNA inside a membrane-bound nucleus, while prokaryotic cells have no nucleus.",
+  "wrong": {
+   "The overall size": "Eukaryotic cells are usually larger, but size is not the defining difference.",
+   "The presence or absence of certain organelles": "The nucleus is the specific organelle that defines the division.",
+   "The mode of reproduction": "Reproduction differs, but the classification rests on the nucleus."
+  }
+ },
+ "science-2a50a30471": {
+  "why": "Nicotine is a stimulant alkaloid that makes up about 0.6–3% of dry tobacco leaf.",
+  "wrong": {
+   "Cathinone": "This stimulant is found in the khat plant.",
+   "Ephedrine": "This stimulant is associated with Ephedra plants.",
+   "Glaucine": "This alkaloid comes from plants such as the yellow horned poppy."
+  }
+ },
+ "science-42e4facb8a": {
+  "why": "Diamond is a crystalline form of pure carbon, in which each atom bonds to four others in a rigid lattice.",
+  "wrong": {
+   "Nitrogen": "A gas that makes up most of the air, not what diamond is made of.",
+   "Oxygen": "Diamond is pure carbon, not oxygen.",
+   "Hydrogen": "Diamond is pure carbon, not hydrogen."
+  }
+ },
+ "science-687b81db7f": {
+  "why": "Chlorophyll in chloroplasts absorbs mainly violet-blue and orange-red light and absorbs green poorly, so leaves look green.",
+  "wrong": {
+   "UV radiation": "Ultraviolet light is invisible and is not a leaf pigment."
+  }
+ },
+ "science-785759c754": {
+  "why": "Water covers about 71% of Earth's surface, and seas and oceans hold about 96.5% of its volume.",
+  "wrong": {
+   "Continents": "All land together covers only about 29% of the surface.",
+   "Deserts": "Deserts are only part of the land, which totals about 29%.",
+   "Forests": "Forests are only part of the land, which totals about 29%."
+  }
+ },
+ "science-64f966856d": {
+  "why": "Mendel, an Augustinian friar, bred pea plants and tracked how traits passed between generations, founding the science of genetics.",
+  "wrong": {}
+ },
+ "science-a82ba89845": {
+  "why": "Mitochondria use aerobic respiration to generate ATP, the cell's source of chemical energy.",
+  "wrong": {
+   "Nucleus": "It houses the cell's DNA rather than producing most ATP.",
+   "Chloroplast": "It carries out photosynthesis and is not found in animal cells.",
+   "Endoplasmic Reticulum": "It mainly handles protein and lipid production."
+  }
+ },
+ "science-50b8436ed2": {
+  "why": "Polaris, also designated Alpha Ursae Minoris, is closely aligned with Earth's northern axis of rotation.",
+  "wrong": {
+   "Eridanus": "It is a constellation, not a star.",
+   "Gamma Cephei": "It is due to become a pole star only in the distant future.",
+   "Iota Cephei": "It lies much farther from the north celestial pole than Polaris."
+  }
+ },
+ "science-759ba97900": {
+  "why": "DNA is a polymer of two polynucleotide chains coiled into a double helix, and its sugar is deoxyribose.",
+  "wrong": {}
+ },
+ "science-f599016a14": {
+  "why": "Apollo 11 landed in July 1969, when Neil Armstrong and Buzz Aldrin walked on the Moon.",
+  "wrong": {
+   "Apollo 10": "Rehearsed the landing in lunar orbit without touching down.",
+   "Apollo 9": "Tested the lunar module in Earth orbit.",
+   "Apollo 13": "Its landing was aborted after an oxygen tank exploded."
+  }
+ },
+ "science-4231f2bd5f": {
+  "why": "A water molecule, H2O, has two hydrogen atoms and one oxygen atom, which the systematic-sounding name describes.",
+  "wrong": {
+   "Methane": "Methane is CH4, containing carbon and no oxygen.",
+   "Ammonia": "Ammonia is NH3, a nitrogen compound.",
+   "Laughing Gas": "Laughing gas is nitrous oxide, N2O."
+  }
+ },
+ "science-aa49b4e10d": {
+  "why": "\"Joey\" is the common term for the young of marsupials such as kangaroos, koalas and wombats.",
+  "wrong": {
+   "Calf": "Used for young cattle, elephants and whales.",
+   "Pup": "Used for young dogs and seals, among others.",
+   "Cub": "Used for young bears, lions and similar carnivores."
+  }
+ },
+ "science-16d21ee185": {
+  "why": "The pulmonary arteries carry deoxygenated blood from the right side of the heart to the lungs.",
+  "wrong": {
+   "Pulmonary Vein": "Returns oxygenated blood from the lungs to the heart.",
+   "Aorta": "Carries oxygenated blood from the left ventricle to the body.",
+   "Coronary Artery": "Supplies oxygenated blood to the heart muscle."
+  }
+ },
+ "science-92562c1d36": {
+  "why": "Umbilicus is the anatomical term for the navel, the scar left where the umbilical cord was attached.",
+  "wrong": {
+   "Nevus": "A nevus is a mole or birthmark.",
+   "Nares": "Nares are the nostrils."
+  }
+ },
+ "science-a6d24d269a": {
+  "why": "The radius is one of the two bones of the forearm, on the thumb side.",
+  "wrong": {
+   "Patella": "The kneecap, which is part of the leg.",
+   "Tibia": "The shinbone, in the lower leg.",
+   "Fibula": "The thinner bone beside the tibia in the lower leg."
+  }
+ },
+ "science-db6a1bf161": {
+  "why": "Pluto's known moons are Charon, Styx, Nix, Kerberos and Hydra.",
+  "wrong": {}
+ },
+ "science-4160f6bd84": {
+  "why": "The speed of light in a vacuum is exactly 299,792,458 m/s, a value used to define the metre.",
+  "wrong": {}
+ },
+ "science-8284d42814": {
+  "why": "Schrödinger imagined a cat sealed in a box, seemingly both alive and dead until observed, to highlight a puzzle in quantum theory.",
+  "wrong": {}
+ },
+ "science-1f115f1b25": {
+  "why": "The kelvin is one of the seven SI base units and measures thermodynamic temperature.",
+  "wrong": {
+   "Fahrenheit": "A scale used mainly in the United States, not an SI unit.",
+   "Celsius": "Degree Celsius is an SI derived unit, but kelvin is the base unit.",
+   "Rankine": "An absolute scale using Fahrenheit-sized degrees, outside the SI."
+  }
+ },
+ "science-70994271fa": {
+  "why": "The symbol Hg comes from hydrargyrum, the Latin name for mercury.",
+  "wrong": {
+   "Mc": "This is the symbol for moscovium."
+  }
+ },
+ "science-697ade95ef": {
+  "why": "Carbon stays solid to higher temperatures than any other element, subliming rather than melting at normal atmospheric pressure.",
+  "wrong": {
+   "Tungsten": "Has the highest melting point of any metal, but carbon's is higher.",
+   "Platinum": "Melts well below tungsten and carbon.",
+   "Osmium": "Very dense, but melts at a lower temperature than tungsten."
+  }
+ },
+ "science-a412013d50": {
+  "why": "Carbon-12, by far the most abundant carbon isotope, gives the element an atomic mass of about 12.",
+  "wrong": {
+   "14": "The mass number of radioactive carbon-14, a trace isotope.",
+   "16": "The approximate atomic mass of oxygen."
+  }
+ },
+ "science-734b72482f": {
+  "why": "The International Astronomical Union's 2006 definition of a planet left eight, with Pluto reclassified as a dwarf planet.",
+  "wrong": {
+   "Nine": "This count included Pluto, reclassified as a dwarf planet in 2006."
+  }
+ },
+ "science-51fa532377": {
+  "why": "Metamorphic rock forms when existing rock is transformed by heat and pressure without fully melting.",
+  "wrong": {
+   "Igneous": "Igneous rock forms when magma or lava cools and solidifies.",
+   "Sedimentary": "Sedimentary rock forms from deposited material that is compacted and cemented.",
+   "Diamond": "Diamond is a mineral, not a type of rock."
+  }
+ },
+ "science-eb2a07e9f7": {
+  "why": "The kilogram is the SI base unit of mass, equal to one thousand grams.",
+  "wrong": {
+   "Gram": "The gram is one thousandth of the kilogram, the base unit.",
+   "Tonne": "A tonne is 1,000 kilograms and is not the SI base unit.",
+   "Pound": "The pound is an imperial and US customary unit."
+  }
+ },
+ "science-f70b746589": {
+  "why": "The metre is the SI base unit of length, defined by how far light travels in vacuum in a set time.",
+  "wrong": {
+   "Foot": "The foot is an imperial and US customary unit.",
+   "Angstrom": "The angstrom is a tiny non-SI unit of length.",
+   "Fathom": "The fathom is a non-SI unit mainly used for water depth."
+  }
+ },
+ "science-b37a99a607": {
+  "why": "The blue whale, a baleen whale, is the largest animal alive and can weigh well over 100 tonnes.",
+  "wrong": {
+   "Orca": "Orcas are far smaller than blue whales.",
+   "Colossal Squid": "It is a huge invertebrate, but far smaller than a blue whale.",
+   "Giraffe": "It is the tallest living animal, not the largest."
+  }
+ },
+ "science-862c5a182d": {
+  "why": "Fluorine is a single element, atomic number 9, which belongs to the halogen group.",
+  "wrong": {
+   "Alkali Metals": "This is group 1 of the periodic table.",
+   "Halogens": "This is group 17 of the periodic table.",
+   "Noble Gases": "This is group 18 of the periodic table."
+  }
+ },
+ "science-a5f8eca999": {
+  "why": "Pregnancy hormones halt menstruation, so a missed period is often the first noticeable clue.",
+  "wrong": {
+   "Swollen Feet": "Swelling is typically more noticeable later in pregnancy.",
+   "Hair loss": "Hair shedding is more commonly noticed after childbirth.",
+   "Waddling": "A waddling gait typically appears late in pregnancy."
+  }
+ },
+ "science-c8ea5ce62a": {
+  "why": "The crust is Earth's rocky outer shell, making up less than one percent of the planet's radius.",
+  "wrong": {
+   "Exosphere": "This is the outermost layer of the atmosphere, not solid Earth.",
+   "Mantle": "The thick layer lying beneath the crust.",
+   "Outer Core": "A liquid layer deep beneath the mantle."
+  }
+ },
+ "science-3db2a5515c": {
+  "why": "A laser produces light through optical amplification based on the stimulated emission of electromagnetic radiation, hence the acronym.",
+  "wrong": {}
+ },
+ "science-2a8c089dd3": {
+  "why": "Newton formulated the law of universal gravitation, stating that attraction depends on the masses and the inverse square of distance.",
+  "wrong": {
+   "Galileo Galilei": "He studied falling bodies but did not formulate universal gravitation.",
+   "Charles Darwin": "He is known for the theory of evolution by natural selection.",
+   "Albert Einstein": "His general relativity came long after Newton's law."
+  }
+ },
+ "science-e1969af396": {
+  "why": "Alzheimer's is a neurodegenerative disease that damages nerve cells, causing memory loss and cognitive decline.",
+  "wrong": {
+   "Lungs": "Diseases such as emphysema primarily affect the lungs.",
+   "Skin": "Conditions such as eczema primarily affect the skin.",
+   "Heart": "Conditions such as coronary artery disease affect the heart."
+  }
+ },
+ "science-2717c3e79b": {
+  "why": "Cholera is an intestinal infection caused by certain strains of the bacterium Vibrio cholerae.",
+  "wrong": {
+   "Measles": "Caused by a virus",
+   "AIDS": "Caused by HIV, a virus",
+   "Ringworm": "A fungal infection, despite its name"
+  }
+ },
+ "science-a763a70019": {
+  "why": "Stars fuse hydrogen into helium, the second element in the periodic table.",
+  "wrong": {}
+ },
+ "science-2d72892603": {
+  "why": "Nitrogen exists in the air mainly as N2, a fairly unreactive molecule that makes up most of the atmosphere.",
+  "wrong": {
+   "Oxygen": "Makes up about 21% of the atmosphere.",
+   "Argon": "Makes up just under 1% of the atmosphere.",
+   "Carbon Dioxide": "Makes up well under 1% of the atmosphere."
+  }
+ },
+ "science-37d72f3b9d": {
+  "why": "Helium has atomic number 2 and sits at the top of group 18 in the periodic table.",
+  "wrong": {
+   "Neon": "Its atomic number is 10.",
+   "Argon": "Its atomic number is 18.",
+   "Krypton": "Its atomic number is 36."
+  }
+ },
+ "science-782b601cda": {
+  "why": "The thigh bone is thick and built to bear body weight, so breaking it usually takes great force.",
+  "wrong": {
+   "Tibia": "The shinbone is one of the more commonly fractured long bones."
+  }
+ },
+ "science-ee9366e338": {
+  "why": "The breed takes its name from the Mexican state of Chihuahua.",
+  "wrong": {}
+ },
+ "science-65b81ebeb9": {
+  "why": "Kary Mullis shared the 1993 Nobel Prize in Chemistry for inventing the polymerase chain reaction.",
+  "wrong": {
+   "HCV": "This abbreviation usually refers to the hepatitis C virus.",
+   "ATP": "Adenosine triphosphate is a molecule that carries energy in cells."
+  }
+ },
+ "science-956371a305": {
+  "why": "Conductivity is the property that lets a muscle fiber propagate an electrical impulse along its membrane.",
+  "wrong": {
+   "Irritability": "This is the ability to respond to a stimulus.",
+   "Extensibility": "This is the ability to be stretched.",
+   "Elasticity": "This is the ability to return to original length after stretching."
+  }
+ },
+ "science-0c00420554": {
+  "why": "The accepted set is the zeroth, first, second and third laws, making four.",
+  "wrong": {
+   "Three": "This count leaves out the zeroth law."
+  }
+ },
+ "science-afc451593e": {
+  "why": "Lithium compounds are used in psychiatry as mood stabilisers, particularly for bipolar disorder and hard-to-treat depression.",
+  "wrong": {}
+ },
+ "science-2118635dbb": {
+  "why": "Sunflower seeds are one of the richest food sources of vitamin E.",
+  "wrong": {
+   "Liver": "Known mainly for vitamin A, B12 and iron.",
+   "Eggs": "Contain only modest amounts of vitamin E.",
+   "Peas": "Contain very little vitamin E."
+  }
+ },
+ "science-58aebab9c3": {
+  "why": "Eisenhower signed the National Aeronautics and Space Act in 1958, creating NASA.",
+  "wrong": {
+   "Harry Truman": "His presidency ended in January 1953.",
+   "John Kennedy": "Did not take office until 1961.",
+   "Lyndon Johnson": "Became president in 1963."
+  }
+ },
+ "science-1a9c8cf2bc": {
+  "why": "Alchemy developed a Chinese branch, closely tied to Taoism and the search for elixirs of immortality.",
+  "wrong": {}
+ },
+ "science-b0f3bdfb09": {
+  "why": "Pierre Wantzel proved in 1837 that compass and straightedge cannot trisect an arbitrary angle.",
+  "wrong": {
+   "Euclid": "Euclid's Elements shows how to bisect an angle, not trisect any angle."
+  }
+ },
+ "science-38f4e2c637": {
+  "why": "Androgens are steroid hormones that regulate the development and maintenance of male characteristics by binding to androgen receptors.",
+  "wrong": {
+   "epididymis": "Stores and matures sperm.",
+   "vas deferens": "Carries sperm from the epididymis.",
+   "testes": "They produce androgens, but the hormones themselves maintain the characteristics."
+  }
+ },
+ "science-7fb0c32c0e": {
+  "why": "The CIE 1931 color spaces mathematically define the relationship between the visible spectrum and human color vision.",
+  "wrong": {}
+ },
+ "science-dca1c60d88": {
+  "why": "Head lice are insects with six legs adapted for gripping hair, and they cannot jump.",
+  "wrong": {
+   "It cant fly.": "This is true: head lice are wingless.",
+   "It has two antennae on its head.": "This is true of head lice.",
+   "It feeds on blood.": "This is true: head lice feed on blood from the scalp."
+  }
+ },
+ "science-943ac8e6eb": {
+  "why": "Oily fish from cold waters, such as salmon, mackerel and herring, are rich sources of the omega-3s EPA and DHA.",
+  "wrong": {
+   "Marine fish": "Too broad, since many sea fish are lean and low in omega-3s.",
+   "Bony fish": "This huge group includes many species with little omega-3.",
+   "Cartilaginous fish": "This group of sharks and rays is not the usual omega-3 source."
+  }
+ },
+ "science-332f3097be": {
+  "why": "The suffix \"-megaly\" means enlargement, so joining it to \"adreno\" describes enlarged adrenal glands.",
+  "wrong": {
+   "Adrenalitis": "The suffix \"-itis\" means inflammation.",
+   "Adrenotoxin": "A toxin affecting the adrenal glands.",
+   "Adrenopathy": "The suffix \"-pathy\" means disease in general."
+  }
+ },
+ "science-c987269619": {
+  "why": "Epiglottitis causes swelling of the flap above the windpipe, which can rapidly block the airway.",
+  "wrong": {
+   "Mononucleosis": "A viral illness that usually resolves with supportive care.",
+   "Quinsy": "An abscess beside the tonsil, typically treated by drainage and antibiotics.",
+   "Peri-tonsillar Abscess": "Typically treated by drainage and antibiotics."
+  }
+ },
+ "science-b5b868675e": {
+  "why": "A light-year is the distance light travels in vacuum in one year, about 5.88 trillion miles.",
+  "wrong": {
+   "1 AU": "An astronomical unit is roughly the Earth-Sun distance.",
+   "105.40 Earth-years": "Earth-years measure time, while a light-year measures distance.",
+   "501.2 Million Miles": "Far too short; a light-year is trillions of miles."
+  }
+ },
+ "science-abb6d25447": {
+  "why": "Water's bent shape and oxygen's stronger pull on electrons give the oxygen end a partial negative charge and the hydrogen ends partial positive charges.",
+  "wrong": {
+   "Diatomic": "Diatomic molecules have two atoms; water has three.",
+   "Nonpolar": "Water's charge is unevenly distributed, so it is not nonpolar.",
+   "Covalent": "Covalent describes water's bonds, but the uneven sharing makes the molecule polar."
+  }
+ },
+ "science-386ba97ab1": {
+  "why": "Babies are born with more bones, many of which fuse during growth, typically leaving 206 in adults.",
+  "wrong": {}
+ },
+ "science-ad90930c1f": {
+  "why": "Named after cognitive scientist Roger Shepard, it layers octave-spaced sine waves so the pitch seems to climb endlessly.",
+  "wrong": {
+   "McGurck Effect": "The McGurk effect is where seen lip movements change the speech sound heard."
+  }
+ },
+ "science-bf8b46e06c": {
+  "why": "The hippocampus plays an important role in consolidating information from short-term memory into long-term memory.",
+  "wrong": {
+   "subthalamus": "Lies beneath the thalamus and is mainly involved in movement control.",
+   "amygladala": "The amygdala is chiefly associated with emotion, especially fear.",
+   "hypothalamus": "Sits below the thalamus and regulates hormones, hunger and body temperature."
+  }
+ },
+ "science-d67ba712ad": {
+  "why": "Einstein's home at 112 Mercer Street in Princeton was his residence from 1935 until his death in 1955.",
+  "wrong": {
+   "Cambridge, Massachusetts": "Home to Harvard and MIT, but not where Einstein settled."
+  }
+ },
+ "science-348a659d62": {
+  "why": "Hydrogen makes up roughly three quarters of the Sun's mass, and helium nearly all the rest.",
+  "wrong": {}
+ },
+ "science-271f9650ff": {
+  "why": "The .de ending is the country code for Germany, where German is the main language.",
+  "wrong": {}
+ },
+ "science-8d2059c5c9": {
+  "why": "Cacti typically have enlarged, fleshy stems that store water, so shrinking stem volume would work against them.",
+  "wrong": {
+   "A waxy coating on the surface of the plant": "The waxy layer helps cacti limit water loss.",
+   "Reduced surface area": "Spines instead of broad leaves reduce the area losing water."
+  }
+ },
+ "science-7ce920b855": {
+  "why": "Becquerel shared the 1903 Nobel Prize in Physics with Marie and Pierre Curie for work on radioactivity.",
+  "wrong": {
+   "Wilhelm Conrad Rontgen": "Discovered X-rays and won the 1901 physics prize.",
+   "Niels Bohr": "Won the 1922 physics prize for work on atomic structure."
+  }
+ },
+ "science-f07121621e": {
+  "why": "Acids can donate a hydrogen ion, and their formulas are conventionally written with H first, as in HCl.",
+  "wrong": {
+   "base": "Common bases are often written ending in OH, such as NaOH.",
+   "indicator": "Indicators are substances that change colour to signal acidity or basicity."
+  }
+ },
+ "science-b4dabca3e4": {
+  "why": "Petrology is the branch of geology that studies rocks, with its name coming from the Greek \"petra\", meaning rock.",
+  "wrong": {
+   "petroleum": "Studied in petroleum geology, despite the similar-sounding name.",
+   "microbes": "Studied in microbiology."
+  }
+ },
+ "science-6d3c03f080": {
+  "why": "Bipolar disorder, once called manic depression, involves periods of depression and abnormally elevated mood.",
+  "wrong": {
+   "Schizophrenia": "Classified as a psychotic disorder.",
+   "Schizotypal Personality Disorder": "Classified as a personality disorder.",
+   "Narcissism": "A personality trait; its disorder form is a personality disorder."
+  }
+ },
+ "science-bc7fc8053d": {
+  "why": "The Plague of Athens struck in 430 BC, early in the war between the Athenian-led and Spartan-led leagues.",
+  "wrong": {
+   "The Punic Wars": "Rome and Carthage fought these beginning in 264 BC.",
+   "The Persian Wars": "These Greek-Persian conflicts had ended before 430 BC.",
+   "The Trojan War": "A legendary conflict set centuries before 430 BC."
+  }
+ },
+ "science-32ccd85b44": {
+  "why": "Scurvy results from a lack of vitamin C and can cause weakness, gum disease and bleeding.",
+  "wrong": {
+   "Influenza": "It is caused by a virus.",
+   "Meningitis": "It is inflammation of the membranes around the brain and spinal cord."
+  }
+ }
+}

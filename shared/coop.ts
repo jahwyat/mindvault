@@ -60,6 +60,7 @@ export interface RoomReveal {
   correct: boolean;
   timedOut: boolean;
   explanation: string;
+  pickedNote?: string;
   /** Team speed bonus earned on this question (everyone gets it). */
   bonus: number;
   tier: SpeedTier;

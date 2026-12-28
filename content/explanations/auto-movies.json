@@ -1,0 +1,335 @@
+{
+ "movies-d3993d8c13": {
+  "why": "The Thing is based on John W. Campbell's novella \"Who Goes There?\", not on anything by Stephen King.",
+  "wrong": {
+   "Carrie": "Based on King's first published novel.",
+   "Misery": "Based on King's novel about writer Paul Sheldon and Annie Wilkes.",
+   "The Green Mile": "Based on King's serialized novel set on death row."
+  }
+ },
+ "movies-01e4082791": {
+  "why": "Milla Jovovich stars as Alice, a character created specifically for the film series.",
+  "wrong": {}
+ },
+ "movies-e230180146": {
+  "why": "L. Frank Baum's heroine is Dorothy Gale, a surname that suits a girl carried off to Oz by a cyclone.",
+  "wrong": {}
+ },
+ "movies-25f16ddfc0": {
+  "why": "Released in 1937, Snow White and the Seven Dwarfs was Disney's first animated feature film.",
+  "wrong": {
+   "Pinocchio": "It was released in 1940, after Snow White.",
+   "Fantasia": "It was released in 1940, after Snow White.",
+   "Dumbo": "It was released in 1941, after Snow White."
+  }
+ },
+ "movies-aeb6145b87": {
+  "why": "The Dodge M4S, a mid-engine prototype built as a technology demonstrator, served as the Turbo Interceptor in the film.",
+  "wrong": {}
+ },
+ "movies-cc49af00a8": {
+  "why": "Steve Oedekerk plays the Chosen One, a martial artist seeking revenge against the villain Master Pain.",
+  "wrong": {}
+ },
+ "movies-66e9c0f8a1": {
+  "why": "McGregor played the younger Obi-Wan in the prequel trilogy and returned for the 2022 series Obi-Wan Kenobi.",
+  "wrong": {
+   "Alec Guinness": "Played the older Obi-Wan in the original trilogy",
+   "Hayden Christensen": "Played Anakin Skywalker",
+   "Liam Neeson": "Played Qui-Gon Jinn, Obi-Wan's master"
+  }
+ },
+ "movies-27764330f6": {
+  "why": "Anthony and Joe Russo also directed Endgame's direct predecessor, Avengers: Infinity War.",
+  "wrong": {
+   "Josh Whedon": "Directed The Avengers and Avengers: Age of Ultron",
+   "Kevin Feige": "Marvel Studios president and producer, not the director"
+  }
+ },
+ "movies-1ecd670374": {
+  "why": "The date recalls the Gunpowder Plot of 5 November 1605, Guy Fawkes's attempt to blow up the House of Lords.",
+  "wrong": {}
+ },
+ "movies-fdf833bf78": {
+  "why": "Indominus Rex was engineered in the film's laboratory by combining DNA from several species.",
+  "wrong": {
+   "Mosasaurus": "It appears in the film as a marine reptile, not the featured hybrid.",
+   "Pteranodon": "A real prehistoric flying reptile, not an invented hybrid.",
+   "Tyrannosaurus Rex": "A real dinosaur species, not an invented hybrid."
+  }
+ },
+ "movies-c7d5051c1f": {
+  "why": "Thomas Lennon provided the voice of Eddie, the relentlessly cheerful shipboard computer of the Heart of Gold.",
+  "wrong": {
+   "Marvin": "Warwick Davis wore the suit and Alan Rickman supplied the voice.",
+   "Questular Rontok": "Anna Chancellor played this role.",
+   "The Whale": "Bill Bailey voiced the whale."
+  }
+ },
+ "movies-77188c6a12": {
+  "why": "Benjamin Buford Blue goes by Bubba and dreams of going into the shrimping business.",
+  "wrong": {}
+ },
+ "movies-0b833dd229": {
+  "why": "The film ends with the couple dying in a hail of gunfire during a police ambush.",
+  "wrong": {
+   "They get arrested.": "Officers ambush them and open fire rather than taking them into custody."
+  }
+ },
+ "movies-c34f91db68": {
+  "why": "Totoro, the large forest spirit in Hayao Miyazaki's 1988 film, makes planted seeds sprout into a giant tree.",
+  "wrong": {
+   "Hop": "Hop centers on the Easter Bunny's son, not a tree-growing forest spirit.",
+   "Rise of the Guardians": "Its rabbit is the Easter Bunny, one of the Guardians."
+  }
+ },
+ "movies-c19b4c7fde": {
+  "why": "In Apollo 13, Tom Hanks as Jim Lovell delivers the line, a popular misquote of \"Houston, we've had a problem.\"",
+  "wrong": {
+   "The Right Stuff": "It focuses on test pilots and the Mercury astronauts.",
+   "Capricorn One": "Its story concerns a faked Mars landing."
+  }
+ },
+ "movies-d76f165e99": {
+  "why": "Thanos obtains the Soul Stone on Vormir, where he must sacrifice Gamora to claim it.",
+  "wrong": {
+   "Knowhere": "Thanos takes the Reality Stone there.",
+   "Xandar": "Thanos seized the Power Stone from Xandar."
+  }
+ },
+ "movies-5c3ca8b122": {
+  "why": "BB-8 is the rolling droid that belongs to Resistance pilot Poe Dameron.",
+  "wrong": {
+   "R2-D2": "This droid is mainly white and blue."
+  }
+ },
+ "movies-f8a5ebb8df": {
+  "why": "Keaton played Batman in Tim Burton's films, Kilmer and Clooney in Joel Schumacher's, and Bale in Christopher Nolan's trilogy.",
+  "wrong": {
+   "Superman": "Christopher Reeve and Henry Cavill are among his film actors.",
+   "Iron Man": "Robert Downey Jr. is the actor famous for this role.",
+   "Spiderman": "Tobey Maguire, Andrew Garfield and Tom Holland have played him."
+  }
+ },
+ "movies-f6cd291fbd": {
+  "why": "Planet Spaceball has squandered its atmosphere, so President Skroob schemes to take Druidia's fresh air.",
+  "wrong": {
+   "The Schwartz": "The Schwartz is the film's parody of the Force, wielded by Lone Starr."
+  }
+ },
+ "movies-cef4f1701f": {
+  "why": "Despite its North Dakota title, most of the story unfolds in Minnesota locations such as Minneapolis and Brainerd.",
+  "wrong": {
+   "North Dakota": "The opening meeting takes place in Fargo, but most of the action is elsewhere."
+  }
+ },
+ "movies-b6b022e6ca": {
+  "why": "Anguirus debuted in 1955's Godzilla Raids Again, the second film, where he fights Godzilla.",
+  "wrong": {
+   "King Kong": "He first met Godzilla in 1962's King Kong vs. Godzilla.",
+   "Mothra": "Mothra first faced Godzilla on screen in 1964.",
+   "King Ghidora": "Ghidorah debuted in 1964, after Godzilla Raids Again."
+  }
+ },
+ "movies-394f01f120": {
+  "why": "Dominique, played by Jane Lynch, is the self-absorbed guardian who mistreats the heroine, Mary.",
+  "wrong": {
+   "Britt": "One of Dominique's daughters, filling a stepsister role.",
+   "Bree": "One of Dominique's daughters, filling a stepsister role."
+  }
+ },
+ "movies-b43c9cf9a4": {
+  "why": "Al Pacino starred as the officer who goes undercover to catch the killer in Friedkin's thriller.",
+  "wrong": {}
+ },
+ "movies-8a28511d39": {
+  "why": "Released in 1995, Toy Story was Pixar's first feature film and was animated entirely by computer.",
+  "wrong": {
+   "Tron": "It mixed live action with limited computer animation.",
+   "Lion king": "It was primarily hand-drawn animation.",
+   "101 Dalmatians": "The 1961 animated film was drawn by hand."
+  }
+ },
+ "movies-bba8a38e99": {
+  "why": "Michael J. Fox plays Marty, a teenager sent back to 1955 in a DeLorean time machine.",
+  "wrong": {
+   "Emmett \"Doc\" Brown": "He is the inventor of the time machine and Marty's friend.",
+   "Biff Tannen": "He is the film's antagonist.",
+   "George McFly": "He is Marty's father, a supporting character."
+  }
+ },
+ "movies-39eb2c52f2": {
+  "why": "Tarantino wrote and directed Kill Bill, which was conceived as a single film but released in two volumes.",
+  "wrong": {
+   "Arnold Schwarzenegger": "Best known as an actor; he did not direct Kill Bill.",
+   "David Lean": "Directed Lawrence of Arabia and died in 1991.",
+   "Stanley Kubrick": "Died in 1999, before Kill Bill was released."
+  }
+ },
+ "movies-4635210eba": {
+  "why": "The film follows Cal's ancestor Aguilar de Nerha, an Assassin active in late 15th-century Spain.",
+  "wrong": {
+   "Victorian England": "The setting of the game Assassin's Creed Syndicate.",
+   "French Revolution": "The setting of the game Assassin's Creed Unity.",
+   "Colonial America": "The setting of the game Assassin's Creed III."
+  }
+ },
+ "movies-77f9873607": {
+  "why": "Ash shows the weapon to medieval villagers and proudly declares, \"This is my boomstick!\"",
+  "wrong": {}
+ },
+ "movies-916e85c13a": {
+  "why": "Uma Thurman played Mia Wallace, who enters a twist contest with Travolta's Vincent Vega at Jack Rabbit Slim's.",
+  "wrong": {
+   "Pam Grier": "She starred in Tarantino's Jackie Brown, not Pulp Fiction.",
+   "Bridget Fonda": "She appeared in Tarantino's Jackie Brown, not Pulp Fiction."
+  }
+ },
+ "movies-70e73844dc": {
+  "why": "The film is based on John Grogan's memoir about his family's 13 years with their yellow Labrador Retriever.",
+  "wrong": {
+   "Golden Retriever": "A related retriever, but with a longer coat than Marley's breed.",
+   "Dalmatian": "Dalmatians are spotted; Marley was a yellow dog."
+  }
+ },
+ "movies-841edbe4d4": {
+  "why": "Patrick Swayze's character, Johnny Castle, says the line in the 1987 film before leading Baby to the stage.",
+  "wrong": {}
+ },
+ "movies-ffd7b5483c": {
+  "why": "Ford's dysentery helped inspire the famous moment where Indiana Jones simply shoots a swordsman instead of fighting a long duel.",
+  "wrong": {}
+ },
+ "movies-58b0600ab9": {
+  "why": "Fay Wray played Ann Darrow in RKO's King Kong, a role that brought her international recognition.",
+  "wrong": {
+   "Vivien Leigh": "Best known for playing Scarlett O'Hara in Gone with the Wind.",
+   "Mae West": "Known for comedies such as She Done Him Wrong, not King Kong."
+  }
+ },
+ "movies-120d076e6e": {
+  "why": "The Deltas of Faber College belong to Delta Tau Chi, the rowdy fraternity Dean Wormer is determined to expel.",
+  "wrong": {
+   "Delta Phi Epsilon": "A real-world Greek organization, not the film's Delta house."
+  }
+ },
+ "movies-20005edf4d": {
+  "why": "Moana draws on Polynesian culture and mythology, including the figure of Maui.",
+  "wrong": {
+   "Native American": "Disney's Pocahontas draws on this; Moana is set in the Pacific Islands.",
+   "Nordic": "Frozen has the Nordic-inspired setting, not Moana."
+  }
+ },
+ "movies-4d8c53e92b": {
+  "why": "Dr. No, released in 1962, starred Sean Connery as Bond on a mission to Jamaica.",
+  "wrong": {
+   "Goldfinger": "It came out in 1964, after Dr. No.",
+   "From Russia With Love": "It was the second film, released in 1963.",
+   "Thunderball": "It came out in 1965, after Dr. No."
+  }
+ },
+ "movies-82c6521936": {
+  "why": "Josh Brolin portrayed the Titan through voice and motion-capture performance.",
+  "wrong": {
+   "Tom Hiddleston": "He plays Loki.",
+   "Sean Gunn": "He played Kraglin and was Rocket's on-set stand-in."
+  }
+ },
+ "movies-25c0ad1310": {
+  "why": "ALF, short for \"Alien Life Form\", is Gordon Shumway, who crash-lands into the Tanner family's garage.",
+  "wrong": {}
+ },
+ "movies-f6eb04e7cc": {
+  "why": "Isla Nublar is the fictional island off Costa Rica where John Hammond builds his dinosaur park.",
+  "wrong": {
+   "Isla Sorna": "This is \"Site B\", where the dinosaurs were bred.",
+   "Isla Muerta": "This island appears in Pirates of the Caribbean."
+  }
+ },
+ "movies-a2264421d0": {
+  "why": "Clint Eastwood was not in the 1960 western's cast of seven gunfighters.",
+  "wrong": {
+   "Steve McQueen": "Played Vin, one of the seven.",
+   "Charles Bronson": "Played Bernardo O'Reilly, one of the seven.",
+   "Robert Vaughn": "Played Lee, one of the seven."
+  }
+ },
+ "movies-ae1e715953": {
+  "why": "Born in Winterset, Iowa, Marion Morrison grew up in Southern California and became famous under the name John Wayne.",
+  "wrong": {
+   "Bruce Dern": "Born in the Chicago area under his own name.",
+   "Clint Eastwood": "Born in San Francisco under his own name.",
+   "Gregory Peck": "Born in La Jolla, California."
+  }
+ },
+ "movies-d12e8b73c7": {
+  "why": "In The Sixth Sense, a boy confides the line to a child psychologist played by Willis.",
+  "wrong": {
+   "The Fifth Element": "Willis plays a cab driver in this science fiction film.",
+   "Die Hard": "Willis plays police officer John McClane in this action film.",
+   "Armageddon": "Willis plays an oil driller sent to stop an asteroid."
+  }
+ },
+ "movies-78e51568ca": {
+  "why": "The Wachowskis wrote and directed all three films, and were credited as the Wachowski Brothers at the time.",
+  "wrong": {
+   "The Spierig Brothers": "Australian filmmaking twins known for Daybreakers.",
+   "The Osmond Brothers": "An American family singing group.",
+   "The Quay Brothers": "Twins known for stop-motion animation."
+  }
+ },
+ "movies-6aada4a656": {
+  "why": "Al Pacino's Tony Montana shouts the line during the climactic shootout in Brian De Palma's 1983 film.",
+  "wrong": {}
+ },
+ "movies-4ab5c8e75a": {
+  "why": "White Heat, directed by Raoul Walsh in 1949, stars James Cagney as the gangster Cody Jarrett.",
+  "wrong": {
+   "The Big Sleep": "A detective story featuring Philip Marlowe.",
+   "Little Caesar": "Edward G. Robinson stars as the gangster Rico.",
+   "The Postman Always Rings Twice": "A crime drama about lovers who plot a murder."
+  }
+ },
+ "movies-61d8388282": {
+  "why": "Gladiator, Ridley Scott's Roman epic starring Russell Crowe, reached cinemas in 2000.",
+  "wrong": {
+   "Independence Day": "Released in 1996.",
+   "The Rock": "Released in 1996.",
+   "Mission: Impossible": "Released in 1996."
+  }
+ },
+ "movies-5b766f1a34": {
+  "why": "The line reflects the story of Bud Fox, whose ambition under Gordon Gekko comes at a heavy cost.",
+  "wrong": {}
+ },
+ "movies-07aa49d131": {
+  "why": "Bane, played by Tom Hardy, leads the siege of Gotham that forces Bruce Wayne back into action.",
+  "wrong": {
+   "The Joker": "He was the villain of The Dark Knight in 2008.",
+   "The Riddler": "He is not in Nolan's trilogy."
+  }
+ },
+ "movies-68db9a1d5b": {
+  "why": "Spotswood, also known as The Efficiency Expert, is a business comedy-drama with Hopkins and a supporting cast that includes Crowe.",
+  "wrong": {
+   "L.A. Confidential": "Crowe appears, but it is a crime thriller without Hopkins.",
+   "All the Right Moves": "A high school football drama starring Tom Cruise."
+  }
+ },
+ "movies-c5ed75d6f8": {
+  "why": "Bond hurls the ATAC device off the cliff so that neither side can have it, calling this détente.",
+  "wrong": {
+   "He hands it over to the Soviet General": "General Gogol arrives to collect it, but Bond destroys it instead."
+  }
+ },
+ "movies-c2cb16ada7": {
+  "why": "Tales of the Black Freighter is a pirate comic within the Watchmen story, read by a young man beside a newsstand.",
+  "wrong": {
+   "V for Vendetta": "Another Alan Moore work, not the comic read at the newsstand."
+  }
+ },
+ "movies-c72c4e107a": {
+  "why": "Kurt Russell stars as truck driver Jack Burton in John Carpenter's 1986 action comedy.",
+  "wrong": {}
+ }
+}

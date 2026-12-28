@@ -1,0 +1,1537 @@
+{
+ "pack": "opentriviaqa",
+ "category": "ancient-history",
+ "status": "approved",
+ "attribution": "OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0",
+ "questions": [
+  {
+   "category": "ancient-history",
+   "difficulty": 4,
+   "question": "The ancient Roman Empire stretched from modern day Great Britain to Egypt. Which present day country was not part of the Roman Empire?",
+   "correct": "Poland",
+   "incorrect": [
+    "Tunisia",
+    "Turkey",
+    "France"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "Benito Mussolini, Napoleon Bonaparte, Alexander the Great, and Julius Caesar were all afraid of these animals.",
+   "correct": "Cats",
+   "incorrect": [
+    "Dogs",
+    "Horses",
+    "Mice"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 4,
+   "question": "One of the worlds greatest generals. By the age of 30 he ruled almost half of the world. This great leader died at the peak of his campaign at the age of 33. His was taught by Aristotle.",
+   "correct": "Alexander The Great",
+   "incorrect": [
+    "Darius",
+    "Julius Caesar",
+    "Augustus"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "This Carthaginian general marched from Spain to Rome across the Alps. 14,000 of his 40,000 troops died because of the harsh climate. Later, he won the Battle of Cannae.",
+   "correct": "Hannibal",
+   "incorrect": [
+    "Augustus",
+    "Gaius Marius",
+    "Lesius Quietus"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "His saying, Veni Vidi Vici (I came I saw I conquered) is known all over the world. His war feats clothed him with glory giving him political power.",
+   "correct": "Julius Caesar",
+   "incorrect": [
+    "Marcus Antonius",
+    "Augustus",
+    "Darius"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "What Celtic chieftain fought Julius Caesar in Gaul, in the first century B.C.?",
+   "correct": "Vercingetorix",
+   "incorrect": [
+    "Odoacer",
+    "Hasdrubal",
+    "Leonidas"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 2,
+   "question": "What historical event occurred on March 15, 44 BC?",
+   "correct": "Julius Caesar was assassinated by members of the Roman senate",
+   "incorrect": [
+    "The first calendar was started by the Mayans in Central America",
+    "Korea gained independence from Japan",
+    "Mark Antony married Cleopatra"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 4,
+   "question": "In Ancient Rome, who were the Lares?",
+   "correct": "Household spirits of dead ancestors",
+   "incorrect": [
+    "The elite corps of the Roman army",
+    "The Muses",
+    "The Roman counterpart of the Greek Furies"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 4,
+   "question": "Which of these poets wrote many poems of love and manners widely read by Ancient Romans?",
+   "correct": "Ovid",
+   "incorrect": [
+    "Cato",
+    "Plutarch",
+    "Virgil"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 4,
+   "question": "Which of the following was NOT an Egyptian pharaoh?",
+   "correct": "Imhotep",
+   "incorrect": [
+    "Akhenaten",
+    "Seti",
+    "Ramses I"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 2,
+   "question": "How many distinct kingdoms were there in Ancient Egypt?",
+   "correct": "three",
+   "incorrect": [
+    "one",
+    "four",
+    "two"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 4,
+   "question": "Who was the father of Alexander the Great?",
+   "correct": "Philip II",
+   "incorrect": [
+    "Hercalesian III",
+    "Triton",
+    "Lysander"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "Who was the king of Sparta and leader of the 300 Spartans at the famous battle at Thermopylae?",
+   "correct": "Leonidas",
+   "incorrect": [
+    "Aristides",
+    "Pericles",
+    "Philip I"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 2,
+   "question": "The First Triumvirate is the name historians give to the unofficial political alliance between what three man?",
+   "correct": "Marcus Licinius Crassus, Gnaeus Pompeius Magnus and Gaius Julius Caesar",
+   "incorrect": [
+    "Gaius Julius Caesar, Anthony and Gnaeus Pompeius Magnus",
+    "Octavius, Lepidus and Anthony",
+    "Octavius, Lepidus and Gnaeus Pompeius Magnus"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 4,
+   "question": "Homer set his epics in the last phase of the Bronze Age in ancient Greece. What is this phase called?",
+   "correct": "Mycenaean Greece",
+   "incorrect": [
+    "Archaic Greece",
+    "Hellenistic Greece",
+    "Classical Greece"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 2,
+   "question": "Alexander the Great is a son of this European ruler.",
+   "correct": "Philip II",
+   "incorrect": [
+    "Demetrius II",
+    "Amyntas IV",
+    "Theodosius I"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "The First Triumvirate was a secret pact in Ancient Rome aimed at controlling the Republic. It was formed in the mid-1st century BC by three great men - Pompey, Crassus, and who else?",
+   "correct": "Julius Caesar",
+   "incorrect": [
+    "Julio-Claudian",
+    "Octavian",
+    "Mark Antony"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "Under what ruler was Christianity officially acknowledged in the Roman Empire?",
+   "correct": "Constantine I",
+   "incorrect": [
+    "Nero",
+    "Diocletian",
+    "Julian"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "In 395 the Roman Empire was divided into two: the Western Roman Empire centered around Ravenna, and the Eastern Roman Empire centered around Constantinople. Who was the last emperor of a united Roman Empire?",
+   "correct": "Theodosius I",
+   "incorrect": [
+    "Constantine II",
+    "Romulus Augustus",
+    "Marcus Aurelius"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 2,
+   "question": "The Roman empire was revived when Pope Leo III crowned a king of the Franks as Imperator Augustus on 25 December 800. Under what name is this king known?",
+   "correct": "Charlemagne",
+   "incorrect": [
+    "William the Conqueror",
+    "Louis the Pious",
+    "Alexander the Great"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "What society, that inhabited southern Mesopotamia, is widely regarded as the earliest civilization on Earth?",
+   "correct": "Sumer",
+   "incorrect": [
+    "Minoan",
+    "Zapotec",
+    "Phoenicia"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 4,
+   "question": "The Rosetta stone helped scientists to decipher the alphabet of this ancient civilization.",
+   "correct": "Ancient Egypt",
+   "incorrect": [
+    "Ancient China",
+    "Ancient Rome",
+    "Ancient Greece"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 2,
+   "question": "According to legend, Ancient Rome was founded by the brothers Romulus and Remus who were raised by what animal?",
+   "correct": "Wolf",
+   "incorrect": [
+    "Monkey",
+    "Bear",
+    "Tiger"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 4,
+   "question": "Four colossal statues guard the temple Abu Simbel of what Egyptian pharaoh?",
+   "correct": "Ramesses II",
+   "incorrect": [
+    "Nebhepetre Mentuhotep II",
+    "Mentuhotep II",
+    "Tutankhamun"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "The first Crusade was initiated by Emperor Alexius I, when he appealed to Pope Urban II for help in defending against the Muslims. Alexius I was the ruler of this great empire.",
+   "correct": "The Byzantine Empire",
+   "incorrect": [
+    "The Holy Roman Empire",
+    "The Chinese Empire",
+    "The Western Roman Empire"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "In the Battle of Gaugamela, 331 B.C., Alexander the Great of Macedonia defeated which king?",
+   "correct": "Darius III",
+   "incorrect": [
+    "Cyrus the Great",
+    "Leonidas of Sparta",
+    "Marcellus Germanicus"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "After the Romans left in 412-413 AD present-day Netherlands was populated by the Franks, Saxons and what other tribe?",
+   "correct": "Frisians",
+   "incorrect": [
+    "Jutes",
+    "Goths",
+    "Angles"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "The statue of David, the first free-standing nude statue since ancient times, was created by the Renaissance sculptor Donatello from what material?",
+   "correct": "bronze",
+   "incorrect": [
+    "clay",
+    "marble",
+    "granite"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "Which language was NOT commonly spoken by inhabitants of the Holy Roman Empire during the Middle Ages?",
+   "correct": "Spanish",
+   "incorrect": [
+    "Polish",
+    "German",
+    "Italian"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "Which entity was ruled by Frederic Barbarossa?",
+   "correct": "the Holy Roman Empire",
+   "incorrect": [
+    "the Catholic Church",
+    "France",
+    "England"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 2,
+   "question": "In ancient Japan geichas were famous for their fashion coiffures. However, it was difficult to preserve them during sleep. Still they managed to keep their complex hairdos. How?",
+   "correct": "Using pillows filled with buckwheat chaff",
+   "incorrect": [
+    "Using skilled stylists",
+    "Using a night cap",
+    "Using a special mousse"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "Which ancient countries battled each other during the Punic Wars?",
+   "correct": "Rome and Carthage",
+   "incorrect": [
+    "Athens and Sparta",
+    "Macedonia and Egypt",
+    "Greece and Persia"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "Which playwright of Ancient Greece is generally regarded as the father of drama?",
+   "correct": "Aeschylus",
+   "incorrect": [
+    "Socrates",
+    "Sophocles",
+    "Aristophanes"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 2,
+   "question": "What warrior king and his 300 Spartans held back the Persian army for two days in one of historys most heroic last stands?",
+   "correct": "Leonidas",
+   "incorrect": [
+    "Odysseus",
+    "Achilles",
+    "Xerxes"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 4,
+   "question": "Perhaps the greatest warrior-king in Roman history, what warrior summed up his victory in these three words, Veni, Vidi, Vici.?",
+   "correct": "Julius Caesar",
+   "incorrect": [
+    "Mark Anthony",
+    "Marcus Aurelius",
+    "Octavian"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "In early 6th century BC, the city states of Akragas, Gela, and Syracuse sent ships to the city of Himera in west Sicily, where they defeated an invading force coming from where?",
+   "correct": "Carthage",
+   "incorrect": [
+    "Egypt",
+    "Crete",
+    "Rome"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 4,
+   "question": "What was the result of the Athenian invasion of Syracuse during the Peloponnesian War?",
+   "correct": "The Athenians were defeated.",
+   "incorrect": [
+    "Syracuse was destroyed and Sparta later surrendered.",
+    "The Romans defeated both sides and took over Sicily.",
+    "Carthage invaded and controlled western Sicily."
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 2,
+   "question": "To what dynasty did Cleopatra, the last Pharaoh of Ancient Egypt, belong?",
+   "correct": "Ptolemaic",
+   "incorrect": [
+    "Julio-Claudian",
+    "Vespasian",
+    "Flavian"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "How did Cleopatra present herself to Julius Caesar when he seized the Egyptian capital in 48 BC?",
+   "correct": "rolled into a Persian carpet",
+   "incorrect": [
+    "riding a camel",
+    "dressed as the goddess Aphrodite",
+    "with a snake around her neck"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 2,
+   "question": "Cleopatras son by Julius Caesar, who reigned, as a child, jointly with his mother, was nicknamed Caesarion. What does Caesarion mean?",
+   "correct": "Little Caesar",
+   "incorrect": [
+    "Future Caesar",
+    "Second Caesar",
+    "Son of Caesar"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 4,
+   "question": "What future emperor of the Roman Empire had Cleopatra and Julius Caesars son, Caesarion, executed?",
+   "correct": "Octavian",
+   "incorrect": [
+    "Mark Antony",
+    "Marcus Aurelius",
+    "Theodosius I"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "How did Cleopatra commit suicide according to ancient sources?",
+   "correct": "by inducing an asp to bite her",
+   "incorrect": [
+    "by stabbing herself with a sword",
+    "by stabbing herself with a poisoned arrow",
+    "by swallowing poison"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 2,
+   "question": "Holland means what in the ancient Dutch language?",
+   "correct": "Land of wood",
+   "incorrect": [
+    "Land of palm trees",
+    "Land of volcanoes",
+    "Land of deserts"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 4,
+   "question": "What Batavian led the ill-fated uprising against the Romans AD 69-70?",
+   "correct": "Claudius Civilis",
+   "incorrect": [
+    "Atilla",
+    "Dipo Negoro",
+    "Spartacus"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 2,
+   "question": "In 5th century AD, a child hostage exchange was arranged, to keep peace between the Huns and the Romans. Attila, future king of the Huns was sent to the Roman court in exchange for which Roman hostage?",
+   "correct": "Flavius Aetius",
+   "incorrect": [
+    "Bleda",
+    "Honorius",
+    "Flavius Constantinus"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "To form an alliance against Attilas Huns, in 451 the Romans combined armies with which Visigoth leader?",
+   "correct": "Theodoric I",
+   "incorrect": [
+    "Sigfrid II",
+    "Athelred",
+    "Harald"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 4,
+   "question": "From 1594 onwards, the development of Volley Fire began to have a critical impact. Count William Louis wrote a letter, describing what he had learned from the drill practice used by the Ancient Roman armies, as described by writers such as Aelian. To whom did he send this letter?",
+   "correct": "Count Maurice",
+   "incorrect": [
+    "John Bingham",
+    "Gustavus Adolphus",
+    "Louis de Motgomery"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "In this month, Julius Caesar was killed, and International Womens Day and Saint Patricks Day are celebrated.",
+   "correct": "March",
+   "incorrect": [
+    "August",
+    "April",
+    "June"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "When did the West Roman Empire cease to exist?",
+   "correct": "476 AD",
+   "incorrect": [
+    "506 AD",
+    "458 AD",
+    "413 AD"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 2,
+   "question": "Which of these was the legal successor to the classical Roman Empire?",
+   "correct": "The Eastern Roman Empire",
+   "incorrect": [
+    "The Western Roman Empire",
+    "Greece",
+    "Italy"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "What was the language of science in the ancient world?",
+   "correct": "Greek",
+   "incorrect": [
+    "Sumerian",
+    "Egyptian",
+    "Latin"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "When did a pandemic, known as the Plague of Justinian, afflict the Byzantine Empire?",
+   "correct": "541-542 AD",
+   "incorrect": [
+    "548-549 AD",
+    "527-528 AD",
+    "535-536 AD"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 2,
+   "question": "What does the term “Paleozoic” mean?",
+   "correct": "Ancient life",
+   "incorrect": [
+    "Recent life",
+    "Middle life",
+    "Age of ancient life"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 2,
+   "question": "Which ancient nation is the name Gustav related to?",
+   "correct": "Goths",
+   "incorrect": [
+    "Huns",
+    "Scythians",
+    "Vikings"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 2,
+   "question": "The Byzantine period began in this century which also saw the Valerians massacre of Christians.",
+   "correct": "3rd century AD",
+   "incorrect": [
+    "2nd century BC",
+    "6th century AD",
+    "3rd century BC"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "Julius Caesar, Marcus Antonius, and Cleopatra VII of Egypt all lived in this century.",
+   "correct": "1st century BC",
+   "incorrect": [
+    "1st century AD",
+    "3rd century AD",
+    "3rd century BC"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "What century marked the fall of the Western Roman Empire?",
+   "correct": "5th century AD",
+   "incorrect": [
+    "9th century AD",
+    "3rd century AD",
+    "7th century AD"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "Who are the two ancient Greek architects who designed the Parthenon, a temple regarded as one of the worlds greatest cultural monuments.",
+   "correct": "Iktinos and Kallikrates",
+   "incorrect": [
+    "Eugenius and Arcadius",
+    "Theodosius and Delos",
+    "Theotokos and Pisisitratus"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "What ancient Greek vessel was used to mix wine and water?",
+   "correct": "krater",
+   "incorrect": [
+    "hydria",
+    "amphorae",
+    "kylix"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 2,
+   "question": "This ancient Greek construction, regarded as one the Seven Wonders of the World, was carved by the famed classical sculptor Phidias.",
+   "correct": "The Statue of Zeus at Olympia",
+   "incorrect": [
+    "Hagia Sophia",
+    "The Mausoleum of Maussollos at Halicarnassus",
+    "The Lighthouse of Alexandria"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 4,
+   "question": "What was the name of the ancient Greek wrestling school, which was later used for delivering lectures and conducting intellectual conversations?",
+   "correct": "palaestra",
+   "incorrect": [
+    "bouleuterion",
+    "corycelum",
+    "gymnasium"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "In the ancient Greek society, these women were high-class entertainers, much like the Japanese geisha.",
+   "correct": "hetaerae",
+   "incorrect": [
+    "pallakae",
+    "gynaekes",
+    "porne"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 4,
+   "question": "This ancient Greek, despite having a speech impediment, was one of the greatest orators in his time.",
+   "correct": "Demosthenes",
+   "incorrect": [
+    "Aristonikos",
+    "Didymos",
+    "Aristarchos"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "This ancient Greek wrote The Histories, a document considered the first work of history in Western literature.",
+   "correct": "Herodotus",
+   "incorrect": [
+    "Diodorus",
+    "Xenophon",
+    "Thucydides"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 2,
+   "question": "This ancient Greek philosopher, a teacher of Aristotle, was the founder of the Academy in Athens.",
+   "correct": "Plato",
+   "incorrect": [
+    "Parmenides",
+    "Democritus",
+    "Socrates"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "This ancient Greek playwright was the earliest of the three classical Greek tragedians, the other two being Sophocles and Euripides.",
+   "correct": "Aeschylus",
+   "incorrect": [
+    "Phrynicus",
+    "Choerilus",
+    "Aristeas"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "What city-state was the primary rival of Athens during the Peloponnesian war of 431 BC?",
+   "correct": "Sparta",
+   "incorrect": [
+    "Byzantium",
+    "Sumer",
+    "Babylon"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "The Great Pyramid of Giza is believed to have been built as the tomb of this Egyptian pharaoh.",
+   "correct": "Khufu",
+   "incorrect": [
+    "Amenhotep",
+    "Ramses",
+    "Tut"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "What brilliant Carthaginian general defeated the Romans in the Second Punic War at the Battle of Cannae in 216 B.C.?",
+   "correct": "Hannibal",
+   "incorrect": [
+    "Paullus",
+    "Alexander",
+    "Xerxes"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 2,
+   "question": "During what century did Ramesses III, Pharaoh of Egypt, live, rule and die?",
+   "correct": "12th century BC",
+   "incorrect": [
+    "7th century BC",
+    "2nd century BC",
+    "5th century BC"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "These ancient people drew graffiti on walls and monuments.",
+   "correct": "Romans",
+   "incorrect": [
+    "Hindus",
+    "American Indians",
+    "Moguls"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "One of the oldest games in recorded history, this strategy board game, where the moves are defined by the roll of two dice, is believed to have originated in ancient Mesopotamia. Excavations and literary references indicate that it was also popular in ancient Greece, Rome, Persia, and the Far East.",
+   "correct": "Backgammon",
+   "incorrect": [
+    "Go",
+    "Checkers",
+    "Chess"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 2,
+   "question": "This pharaoh, commonly known as Cheops, ruled from 2589 to 2566 B.C.",
+   "correct": "Khufu",
+   "incorrect": [
+    "Ramses II",
+    "Akhenaten",
+    "Amenhotep III"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 2,
+   "question": "Which of the following artists painted Fantasy View of the Pantheon and other Monuments of Ancient Rome?",
+   "correct": "Panini",
+   "incorrect": [
+    "Feininger",
+    "Picasso",
+    "van Ruysdael"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 4,
+   "question": "Which of these shapes predominated in the jewelry of Ancient Mesopotamia?",
+   "correct": "Leaves",
+   "incorrect": [
+    "Female body",
+    "Eyes",
+    "Crescent moons"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "One of the most famous buildings of the ancient Rome is the Colosseum. It was built by this Emperor and his son, Titus, between AD 72 and AD 90.",
+   "correct": "Vespasian",
+   "incorrect": [
+    "Marcus Aurelius",
+    "Trajan",
+    "Commodus"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "Khufu was a pharaoh of Ancient Egypts Old Kingdom from approximately 2589 BC to 2566 BC. He is most famous for building this monument.",
+   "correct": "The Great Pyramid of Giza",
+   "incorrect": [
+    "The Caesarium",
+    "Cleopatras Needle",
+    "The Karnak Temple"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "Hamurabi, who is known for one of the first written civil codes, called Hammurabis Code, ruled this ancient empire.",
+   "correct": "Babylon",
+   "incorrect": [
+    "India",
+    "Persia",
+    "Egypt"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 2,
+   "question": "What city was the capital of the ancient kingdom of Macedon when Alexander the Great was born?",
+   "correct": "Pella",
+   "incorrect": [
+    "Sparta",
+    "Pharos",
+    "Troy"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 4,
+   "question": "Gordium, the city where according to legend Alexander the Great undid the intricate Gordian Knot, was the capital of this ancient kingdom.",
+   "correct": "Phrygia",
+   "incorrect": [
+    "Sparta",
+    "Illyria",
+    "Mesopotamia"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 2,
+   "question": "The deposition of this Roman emperor in 476 marked the fall of ancient Rome and the end of the Western Roman Empire.",
+   "correct": "Romulus Augustus",
+   "incorrect": [
+    "Anthemius",
+    "Galerius",
+    "Antoninus Pius"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "He was the father of the mythical founders of Ancient Rome -- Romulus and Remus.",
+   "correct": "Mars",
+   "incorrect": [
+    "Jupiter",
+    "Zeus",
+    "Servius Tullius"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 4,
+   "question": "Hannibal, best known for his achievements in the Second Punic War, was a politician and military commander of this ancient city.",
+   "correct": "Carthage",
+   "incorrect": [
+    "Athens",
+    "Sparta",
+    "Rome"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "This ancient Babylonian ruler authored the first written laws.",
+   "correct": "Hammurabi",
+   "incorrect": [
+    "Nabonidus",
+    "Medes",
+    "Nebuchadnezzar"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "Ancient Babylonian priests were one of the first exorcists. They meant to destroy the evil spirit, possessing the victim, by performing this ritual.",
+   "correct": "They destroyed a wax or clay image of a demon.",
+   "incorrect": [
+    "They killed the possessed person by stabbing them with a sacrificial knife.",
+    "They drew mighty symbols on the forehead of the victim.",
+    "They drilled a hole in the skull of the possessed."
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "A wonder of the ancient world was built on the territory of all of these modern-day countries, but one. Which is the odd one?",
+   "correct": "Syria",
+   "incorrect": [
+    "Iraq",
+    "Egypt",
+    "Turkey"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 2,
+   "question": "The Great Pyramid of Giza, the oldest of the Seven Wonders of the Ancient World, was built approximately how long ago?",
+   "correct": "4500 years ago",
+   "incorrect": [
+    "1000 years ago",
+    "2000 years ago",
+    "700 years ago"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 2,
+   "question": "According to legends, what was the purpose of the most mysterious of the Seven Wonders of the Ancient World -- The Hanging Gardens of Babylon?",
+   "correct": "Comfort a rulers wife",
+   "incorrect": [
+    "Resemble the Heavens",
+    "Please the gods",
+    "Provide a place of solace and recreation for the rulers"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "The Statue of Zeus, a Wonder of the Ancient World created in the ancient city of Olympia in 435 BC, was made primarily of what material?",
+   "correct": "Ivory",
+   "incorrect": [
+    "Copper",
+    "Gold",
+    "Marble"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 2,
+   "question": "Like the Great Pyramid of Giza, the Mausoleum of Maussollos is the burial place of an ancient ruler - king Mausollos of Caria. Who conceived the idea of building this ancient wonder of the world?",
+   "correct": "Maussolloss sister",
+   "incorrect": [
+    "Maussolloss best friend and advisor",
+    "Maussolloss son",
+    "Maussolloss brother"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 2,
+   "question": "The Colossus of Rhodes was a giant statue, erected at the Greek island Rhodes harbor in 3rd century BC. Which ancient Greek god did the statue depict?",
+   "correct": "Helios",
+   "incorrect": [
+    "Ares",
+    "Zeus",
+    "Eurus"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 4,
+   "question": "In close proximity to this Italian city are the famous ruins of Pompeii, which once was a thriving town for wealthy Romans. The city of Pompeii was destroyed in the cataclysmic eruption of Mount Vesuvius in 79 AD.",
+   "correct": "Naples",
+   "incorrect": [
+    "Bologna",
+    "Venice",
+    "Rome"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 2,
+   "question": "Which of the Seven Wonders of the Ancient World is the oldest?",
+   "correct": "The Great Pyramid of Giza",
+   "incorrect": [
+    "The Statue of Zeus",
+    "The Lighthouse of Alexandria",
+    "The Hanging Gardens of Babylon"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "The Colossus, one of the Seven Wonders of the Ancient World, was a giant statue of which Greek god?",
+   "correct": "Helios",
+   "incorrect": [
+    "Dionysus",
+    "Zeus",
+    "Ares"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "Which of the Seven Wonders of the Ancient World was built on the island of Rhodes?",
+   "correct": "The Colossus",
+   "incorrect": [
+    "The Hanging Gardens",
+    "The Lighthouse",
+    "The Statue of Zeus"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 4,
+   "question": "Which of the Seven Wonders of the Ancient World was built on the banks of the Euphrates River in present-day Iraq?",
+   "correct": "The Hanging Gardens",
+   "incorrect": [
+    "The Statue of Zeus",
+    "Mausoleum at Halicarnassus",
+    "The Lighthouse"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 4,
+   "question": "Which of the Seven Wonders of the Ancient World was inlaid with ivory, gold, ebony, and precious stones?",
+   "correct": "The Statue of Zeus",
+   "incorrect": [
+    "The Temple at Ephesus",
+    "The Pharos",
+    "The Colossus"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 2,
+   "question": "Two of Wonders of the Ancient World were built as tombs. Of those listed below, which was one of these tombs?",
+   "correct": "The Great Pyramid of Giza",
+   "incorrect": [
+    "The Temple at Ephesus",
+    "The Hanging Gardens",
+    "The Lighthouse of Alexandria"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 2,
+   "question": "In an ancient civilization, the cure for epilepcy was to spit on the person having a fit.",
+   "correct": "Rome",
+   "incorrect": [
+    "Egypt",
+    "China",
+    "Greece"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "Which ancient Celtic custom, once practiced in Ireland, involved tying the brides and grooms wrists together?",
+   "correct": "Hand Fastening",
+   "incorrect": [
+    "Celtic Knotting",
+    "Celtic Joining",
+    "Hand Joining"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 2,
+   "question": "What were the two leading city-states of Ancient Greece?",
+   "correct": "Athens and Sparta",
+   "incorrect": [
+    "Piraeus and Corinth",
+    "Corinth and Sparta",
+    "Mycenae and Athens"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 2,
+   "question": "Name two styles of vase painting developed in Ancient Greece.",
+   "correct": "black figure and red figure",
+   "incorrect": [
+    "black and white",
+    "aquatic and pastoral",
+    "geometric and abstract"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "Pharaoh Khufu was burried in the Great Pyramid of Giza. Where can we find that pyramid?",
+   "correct": "Egypt",
+   "incorrect": [
+    "Mexico",
+    "Lebanon",
+    "Spain"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 2,
+   "question": "Which ancient empire used the denarius?",
+   "correct": "Roman Empire",
+   "incorrect": [
+    "Hellenic Empire",
+    "Egyptian Empire",
+    "Persian Empire"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 2,
+   "question": "This ancient legislation, which stood at the foundation of the Roman law, marked the beginning of the Roman legal history.",
+   "correct": "Lex Duodecim Tabularum",
+   "incorrect": [
+    "Lex Acilia Calpurnia",
+    "Corpus Iuris Civilis",
+    "Lex Fufia Caninia"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "This collection of laws, originating from Mesopotamia, is known as one of the earliest sets of laws.",
+   "correct": "Code of Hammurabi",
+   "incorrect": [
+    "Code of Justinian",
+    "Codex of Lipit-Ishtar of Isun",
+    "Codex of Eshnunna"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "This monument was built in ancient Egypt, had many rooms and a fantastic maze hidden in a pyramid. Its walls were covered with gigantic figures. It is not certain when exactly it was destroyed, but during Roman times it was repeatedly plundered due to its fine stone.",
+   "correct": "The Egyptian labyrinth",
+   "incorrect": [
+    "The pyramid of Amenhotep",
+    "The pyramid of Tutankhamen",
+    "The Sphinx"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 4,
+   "question": "This ancient-Greek structure had a single path running to and from the center, in 7 concentric rings. It was burned to the ground in the 15th century.",
+   "correct": "The Labyrinth at Knossos",
+   "incorrect": [
+    "The Egyptian Labyrinth",
+    "The Temple of Artemis",
+    "Roman mosaic labyrinth"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 2,
+   "question": "This great marble temple was built in Ephesus. It is famous for being one of the biggest temples the ancient Greeks ever built. It was burned by a madman, who wanted to immortalize his name.",
+   "correct": "The Temple of Artemis",
+   "incorrect": [
+    "The Mayan Pyramids",
+    "The Parthenon",
+    "The Forum"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 4,
+   "question": "In what year was Julius Caesar killed?",
+   "correct": "44 BCE",
+   "incorrect": [
+    "50 BCE",
+    "38 BCE",
+    "40 BCE"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "Where did the assassination of Julius Caesar take place?",
+   "correct": "The Pompey Theatre",
+   "incorrect": [
+    "The town center",
+    "The Temple of Venus",
+    "The Senate"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "Julius Caesar was struck down by his assassins while on his way to what location?",
+   "correct": "Temple of Venus",
+   "incorrect": [
+    "The Pompey Theatre",
+    "The Senate",
+    "The Temple of Zeus"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 2,
+   "question": "In this city, St. Patricks Day is celebrated in bars such as the Silver Dollar Saloon, the MM Cigar Store, The Irish Times Pub and the traditional parade is led by the Ancient Order of Hibernians.",
+   "correct": "Butte, Montana",
+   "incorrect": [
+    "Deluth, Iowa",
+    "Hanibal, Missouri",
+    "Philadelphia, PA"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 4,
+   "question": "This ancient Greek city is in present day Turkey, in a district called Kinik. Its name became synonymous with the Lycia region. It is also the name of a river running through it.",
+   "correct": "Xanthos",
+   "incorrect": [
+    "Xylopoli",
+    "Xabier",
+    "Xrayfilmos"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 2,
+   "question": "Which ancient city was declared Israel’s official capital with a law from January 1950?",
+   "correct": "Jerusalem",
+   "incorrect": [
+    "Eilat",
+    "Haifa",
+    "Tel Aviv"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "Mesopotamia is the former name of what country?",
+   "correct": "Iraq",
+   "incorrect": [
+    "Iran",
+    "Italy",
+    "Israel"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "Who was the first ancient ruler, who officially declared Jerusalem capital of the Kingdom of Israel?",
+   "correct": "King David",
+   "incorrect": [
+    "King Solomon",
+    "Joshua",
+    "King Herod"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "Which of these animals is the ancient symbol of Jerusalem and the Jewish People?",
+   "correct": "The lion",
+   "incorrect": [
+    "The wolf",
+    "The cow",
+    "The lamb"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 2,
+   "question": "In 1767, the ancient capital of Thailand was destroyed by an army from what country?",
+   "correct": "Burma",
+   "incorrect": [
+    "Laos",
+    "Vietnam",
+    "Cambodia"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "Gamzigrad is an ancient Roman complex of palaces located in this European country.",
+   "correct": "Serbia",
+   "incorrect": [
+    "Bulgaria",
+    "France",
+    "Austria"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 2,
+   "question": "What modern-day country includes most of ancient Mesopotamia?",
+   "correct": "Iraq",
+   "incorrect": [
+    "Saudi Arabia",
+    "Iran",
+    "Pakistan"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "Of the following 4 civilizations which occupied Mesopotamia, which came first?",
+   "correct": "Akkadians",
+   "incorrect": [
+    "Greeks",
+    "Assyrians",
+    "Persians"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 4,
+   "question": "Which of the following pairings of ancient civilization and modern-day country is NOT CORRECT?",
+   "correct": "Phoenicians -- Egypt",
+   "incorrect": [
+    "Harappans -- Pakistan",
+    "Hittites -- Turkey",
+    "Babylonians -- Iraq"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "Zoroastrianism is a religion which originated with which ancient civilization?",
+   "correct": "Persians",
+   "incorrect": [
+    "Babylonians",
+    "Greeks",
+    "Sumerians"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 2,
+   "question": "What does the Greek word mesopotamia mean?",
+   "correct": "Between two rivers",
+   "incorrect": [
+    "Cradle of civilization",
+    "Fertile crescent",
+    "Gods land"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 4,
+   "question": "How many meals a day did ancient Mesopotamians customarily eat?",
+   "correct": "2",
+   "incorrect": [
+    "4",
+    "1",
+    "3"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "This Babylonian ruler established written laws. His laws were one of the first written codes of law in recorded history.",
+   "correct": "Hammurabi",
+   "incorrect": [
+    "Xerxes",
+    "Naram-Sin",
+    "Alexander"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 2,
+   "question": "This canal, known as the largest man-made waterway in the world, with a total length of 1200 miles, is also one of the most ancient ones.",
+   "correct": "Grand Canal of China",
+   "incorrect": [
+    "Suez Canal",
+    "Erie Canal",
+    "Corinth Canal"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "In modern times, the heart is the symbol representing love. What other organ was considered to be the seat of love and emotion in ancient times and in the Middle Ages?",
+   "correct": "liver",
+   "incorrect": [
+    "brain",
+    "spleen",
+    "lungs"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "What did ancient Filipinos call the supreme being in which they believed?",
+   "correct": "Bathala",
+   "incorrect": [
+    "Allah",
+    "Anito",
+    "Diwata"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "Which of these groups in the Philippines had the most elaborate tattoos in ancient times?",
+   "correct": "Visayans",
+   "incorrect": [
+    "Tagalogs",
+    "Ilocanos",
+    "Bicolanos"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "Halloween is typically linked to the ancient harvest festival of Samhain held on October 31–November 1. What is the origin of Samhain?",
+   "correct": "Celtic",
+   "incorrect": [
+    "Roman",
+    "Anglo-Saxon",
+    "Viking"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "What salute originated from a painting by Jacques-Louis David, as the gesture had never been described or depicted in ancient works of art?",
+   "correct": "Roman salute",
+   "incorrect": [
+    "Persian salute",
+    "Aztec salute",
+    "Byzantine salute"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "Which architectural landmark is considered the epitome of Byzantine architecture in Constantinople?",
+   "correct": "Hagia Sophia",
+   "incorrect": [
+    "Maidens (Leanders) Tower",
+    "St. Peters Basilica",
+    "Serpentine Column"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 4,
+   "question": "The title of the national anthem of Greenland is Nunarput utoqqarsuanngoravit. What does this mean in English?",
+   "correct": "You Our Ancient Land",
+   "incorrect": [
+    "Island of Our Dreams",
+    "Wild and Awesome",
+    "The Sky Meets The Sea"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 2,
+   "question": "According to an ancient story Virgin Mary and St. John were sailing to Cyprus to visit this Biblical figure, when their ship was blown off course to the then pagan Holy Mountain.",
+   "correct": "Lazarus",
+   "incorrect": [
+    "Judas Iscariot",
+    "Bartholomew",
+    "Saint Peter"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "What is the nickname of the ancient Chinese city Pingyao?",
+   "correct": "Turtle Town",
+   "incorrect": [
+    "Monkey Town",
+    "Dragon Town",
+    "Tiger Town"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 2,
+   "question": "The origins of Thanksgiving Day can be traced back to harvest festivals that have been celebrated since ancient times. What is the meaning of the Anglo-Saxon word from which the word ‘harvest’ is derived?",
+   "correct": "autumn",
+   "incorrect": [
+    "reaping",
+    "hearth",
+    "plenty"
+   ]
+  },
+  {
+   "category": "ancient-history",
+   "difficulty": 3,
+   "question": "On June 5 in the year 70, the Romans first broke through the walls of Jerusalem. Who was their leader?",
+   "correct": "Titus",
+   "incorrect": [
+    "Marcellus Aurelius",
+    "Vespasian",
+    "Valerian"
+   ]
+  }
+ ]
+}

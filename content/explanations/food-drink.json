@@ -1,0 +1,341 @@
+{
+ "food-drink-8bb73153d5": {
+  "why": "Coq au vin is a classic French dish of chicken slowly braised in wine, with regional versions across France that often use the local wine.",
+  "wrong": {
+   "Belgium": "Belgium has its own braises such as beer stew, but coq au vin is French.",
+   "Germany": "German cooking is known for dishes like sauerbraten, not coq au vin.",
+   "Switzerland": "Switzerland is famous for fondue and rösti; coq au vin comes from France."
+  }
+ },
+ "food-drink-9520cacd66": {
+  "why": "Gin with grapefruit juice and maraschino, shaken and garnished with mint, is the recipe for the Seventh Heaven cocktail.",
+  "wrong": {
+   "Singapore Sling": "A Singapore Sling is a long gin drink with cherry liqueur and usually pineapple juice.",
+   "Silver Fizz": "A Silver Fizz is gin, lemon, sugar, egg white and soda.",
+   "Sangria": "Sangria is a wine punch with fruit and contains no gin in its basic form."
+  }
+ },
+ "food-drink-e1baecb03c": {
+  "why": "Enchiladas are tortillas dipped in or covered with a chili pepper sauce, usually rolled around a filling; the name means \"seasoned with chili\".",
+  "wrong": {
+   "Polenta": "Polenta is an Italian cornmeal porridge.",
+   "Baccala": "Baccalà is Italian salted cod.",
+   "Jambalaya": "Jambalaya is a Louisiana rice dish."
+  }
+ },
+ "food-drink-cc197a536c": {
+  "why": "Tiramisu layers coffee-soaked ladyfingers with a cream made from mascarpone.",
+  "wrong": {
+   "Semlor": "Semlor are Swedish cream-filled cardamom buns.",
+   "Pepparkakor": "Pepparkakor are thin Swedish ginger biscuits.",
+   "Aebleflaesk": "Æbleflæsk is a Danish dish of fried pork and apples, not a dessert."
+  }
+ },
+ "food-drink-fbe4563ba1": {
+  "why": "Risotto is a northern Italian dish made by cooking short-grain rice such as Arborio or Carnaroli slowly in broth until creamy.",
+  "wrong": {
+   "Spain": "Spain's famous rice dish is paella.",
+   "Greece": "Greece uses rice in dishes like stuffed vine leaves, but risotto is not Greek.",
+   "Portugal": "Portugal is known for soupier rice dishes such as arroz de marisco, not risotto."
+  }
+ },
+ "food-drink-b06bc3d6da": {
+  "why": "Chef de cuisine is the French title for the head chef who runs the whole kitchen.",
+  "wrong": {
+   "Sauté Chef": "A sauté chef, or saucier, handles one station that makes sautéed dishes and sauces.",
+   "Chef de Partie": "A chef de partie runs a single station.",
+   "Sous Chef": "The sous chef is second in command, directly below the head chef."
+  }
+ },
+ "food-drink-c3bce6352c": {
+  "why": "In the Río de la Plata region and nearby countries, gnocchi are eaten on the 29th, often with money under the plate for good luck.",
+  "wrong": {
+   "stelline": "Stelline are tiny star pasta used in soups and have no such custom.",
+   "agnolotti": "Agnolotti are stuffed pasta from Piedmont, not tied to the 29th.",
+   "pastina": "Pastina is small soup pasta, not the dish of this tradition."
+  }
+ },
+ "food-drink-6dd0ef5502": {
+  "why": "Cannelloni are filled pasta tubes made by rolling rectangular sheets around a savory stuffing, then baking them under sauce.",
+  "wrong": {
+   "manicotti": "Manicotti are usually ready-formed ridged tubes (or crêpes in some families), not the classic rolled sheets.",
+   "pantalone": "Pantalone is a comic theatre character, not a pasta.",
+   "pipe": "Pipe are small curved hollow pasta shaped like snail shells."
+  }
+ },
+ "food-drink-047a05f3bf": {
+  "why": "Klepon are sweet glutinous rice balls filled with liquid palm sugar and rolled in grated coconut.",
+  "wrong": {
+   "Soup": "\"Soup\" doesn't fit. Klepon are bite-size glutinous rice balls with palm sugar inside, eaten as a sweet snack.",
+   "Salad": "\"Salad\" doesn't fit. Klepon are bite-size glutinous rice balls with palm sugar inside, eaten as a sweet snack.",
+   "Main dish": "It is a sweet snack rather than a main dish."
+  }
+ },
+ "food-drink-94f4012892": {
+  "why": "Pad see ew means \"fried with soy sauce\": wide rice noodles stir-fried with dark and light soy sauce.",
+  "wrong": {
+   "Noddles and meat": "The name does not mention noodles or meat."
+  }
+ },
+ "food-drink-6eb1b246a2": {
+  "why": "Baklava is a sweet pastry of layered filo and chopped nuts soaked in syrup or honey.",
+  "wrong": {
+   "Baked lamb": "It contains no lamb.",
+   "Soup": "It is a pastry, not a soup.",
+   "Stew": "It is a sweet, not a stew."
+  }
+ },
+ "food-drink-b276e82359": {
+  "why": "Melktert, Afrikaans for \"milk tart\", is a pastry shell with a milk custard filling, usually dusted with cinnamon.",
+  "wrong": {
+   "Soup": "It is a tart, not a soup.",
+   "Stew": "\"Stew\" doesn't fit. Melktert is a sweet milk custard baked in a pastry shell and served as dessert.",
+   "Salad": "\"Salad\" doesn't fit. Melktert is a sweet milk custard baked in a pastry shell and served as dessert."
+  }
+ },
+ "food-drink-409dab7dcb": {
+  "why": "This describes making a maggot cheese, such as Sardinia's casu marzu, where fly larvae break down the cheese.",
+  "wrong": {
+   "Blutwurst": "Blutwurst is German blood sausage.",
+   "Ricci di mare": "Ricci di mare is Italian for sea urchins.",
+   "Retsina": "Retsina is a Greek wine flavored with pine resin."
+  }
+ },
+ "food-drink-88657ef0c8": {
+  "why": "Fideuà is made like paella but with short, thin noodles called fideos, a kind of vermicelli.",
+  "wrong": {
+   "Sheet noodles": "Flat sheet noodles are not used.",
+   "Rice noodles": "Fideuà uses wheat pasta, not rice noodles."
+  }
+ },
+ "food-drink-ea381574f4": {
+  "why": "Escoffier served the first version inside an ice sculpture of a swan, a nod to the swan boat in Lohengrin.",
+  "wrong": {
+   "dolphin": "Dolphins play no part in Lohengrin.",
+   "snake": "A snake has no connection to the opera.",
+   "horse": "Lohengrin arrives in a boat drawn by a swan, not a horse."
+  }
+ },
+ "food-drink-2facc0c6cb": {
+  "why": "Marinating means soaking food in a seasoned liquid before cooking to add flavor and sometimes tenderize it.",
+  "wrong": {
+   "Drenching": "Drenching means coating or soaking thoroughly, but it is not the culinary term for this step.",
+   "Stuffing": "Stuffing is filling the inside of a food.",
+   "Dressing": "Dressing is a sauce added when serving, especially to salads."
+  }
+ },
+ "food-drink-75616792d4": {
+  "why": "Vodka, Kahlúa and Irish cream shaken with ice is the classic Mudslide.",
+  "wrong": {
+   "Caipirinha": "A Caipirinha is cachaça, lime and sugar.",
+   "Bronx": "A Bronx is gin, two vermouths and orange juice.",
+   "Bullshot": "A Bullshot is vodka with beef bouillon."
+  }
+ },
+ "food-drink-7e43ee4b4a": {
+  "why": "\"Probably the best beer in the world\" is Carlsberg's long-running slogan.",
+  "wrong": {}
+ },
+ "food-drink-c474181ec3": {
+  "why": "Boxty is an Irish potato cake made from grated raw potato, often mixed with mashed potato and flour.",
+  "wrong": {
+   "Raw meat": "There is no raw meat in it.",
+   "Sausages": "Sausages may be served alongside but are not an ingredient."
+  }
+ },
+ "food-drink-096453801c": {
+  "why": "Sam's Wines and Spirits in Chicago was widely described as the largest wine retailer in the United States when this question was written.",
+  "wrong": {
+   "Gallo Wine Store of California": "Gallo is a huge wine producer, not this retail store.",
+   "Costco of New York": "Costco sells a great deal of wine but is a warehouse chain, not one wine store in New York."
+  }
+ },
+ "food-drink-112adc980f": {
+  "why": "Edam is the Dutch town behind Edam cheese, sold as balls coated in red wax.",
+  "wrong": {
+   "Epicerie": "Épicerie is the French word for a grocery, not a Dutch town.",
+   "Emmental": "Emmental is a valley in Switzerland, known for holey cheese."
+  }
+ },
+ "food-drink-e379d0f0c1": {
+  "why": "Colmar, on the Alsace Wine Route, calls itself the capital of Alsatian wine.",
+  "wrong": {
+   "Cannes": "Cannes is a Riviera city known for its film festival.",
+   "Lyon": "Lyon is a gastronomic center near Beaujolais, not in Alsace.",
+   "Avignon": "Avignon is in Provence, in the southern Rhône."
+  }
+ },
+ "food-drink-88f8b23183": {
+  "why": "What makes food sushi is the vinegared, seasoned rice; the toppings and fillings vary.",
+  "wrong": {
+   "Raw fish": "Raw fish is common but not required; raw fish alone is sashimi.",
+   "Soy based dipping sauces and wasabi": "Soy sauce and wasabi are accompaniments, not what defines it.",
+   "Seaweed wraps": "Seaweed is used in rolls, but nigiri often has none."
+  }
+ },
+ "food-drink-ae10507ddd": {
+  "why": "Thai tom yum, Levantine hummus, Indian-style chicken tikka and Indonesian nasi goreng are all from Asia.",
+  "wrong": {
+   "Europe": "Chicken tikka masala is popular in Europe, but these dishes' cuisines are Asian."
+  }
+ },
+ "food-drink-91538274d4": {
+  "why": "A Sea Breeze is vodka with cranberry and grapefruit juice.",
+  "wrong": {}
+ },
+ "food-drink-ead74916f1": {
+  "why": "\"Summer Wine\", written by Lee Hazlewood and famously sung with Nancy Sinatra, tells of a woman who takes his silver spurs, a dollar and a dime.",
+  "wrong": {
+   "Summer Breeze": "\"Summer Breeze\" is a Seals & Crofts song.",
+   "Summer Time": "\"Summertime\" is the Gershwin standard, a different song."
+  }
+ },
+ "food-drink-849aec3864": {
+  "why": "Yorkshire pudding is a baked batter traditionally served with roast beef and gravy, as part of a Sunday roast.",
+  "wrong": {
+   "fish": "Fish is usually served with chips rather than Yorkshire pudding.",
+   "strawberry jam": "Some eat leftovers with jam, but the traditional serving is with roast meat."
+  }
+ },
+ "food-drink-8785ec3de9": {
+  "why": "Haggis is the centerpiece of Burns Night on January 25, when Robert Burns's \"Address to a Haggis\" is recited.",
+  "wrong": {
+   "Hogmanay": "Hogmanay is Scottish New Year; haggis may appear but it is not the signature occasion.",
+   "Bloomsday": "Bloomsday celebrates James Joyce's Ulysses in Dublin.",
+   "Christmas": "Christmas dinner in Scotland usually centers on turkey."
+  }
+ },
+ "food-drink-b6fde339c8": {
+  "why": "Arroz con gandules, rice with pigeon peas seasoned with sofrito, is considered Puerto Rico's national dish.",
+  "wrong": {
+   "Morcilla": "Morcilla is blood sausage.",
+   "Arroz con Pollo": "Arroz con pollo is rice with chicken, not pigeon peas.",
+   "Mofongo": "Mofongo is mashed fried plantain."
+  }
+ },
+ "food-drink-e4e3f13c04": {
+  "why": "Mofongo is a Puerto Rican dish of mashed fried plantains.",
+  "wrong": {
+   "Mole": "Mole is a classic Mexican sauce.",
+   "Machaca": "Machaca is dried shredded beef from northern Mexico.",
+   "Burritos": "Burritos come from northern Mexico."
+  }
+ },
+ "food-drink-6a880184b1": {
+  "why": "Bouillabaisse is a fish and seafood soup from Marseille.",
+  "wrong": {
+   "Whole roasted pig": "\"Whole roasted pig\" doesn't fit. Bouillabaisse is a Provençal stew-like soup of several kinds of fish and shellfish.",
+   "Rooster stew": "Rooster stew describes coq au vin.",
+   "Dessert": "It is a savory seafood dish, not a dessert."
+  }
+ },
+ "food-drink-c8bdfd4d62": {
+  "why": "CHOAM and the spice melange come from Frank Herbert's Dune, adapted to film.",
+  "wrong": {
+   "Star Wars": "Star Wars mentions spice, but not CHOAM or Kaitain.",
+   "Bladerunner": "Blade Runner features the Tyrell Corporation, not CHOAM."
+  }
+ },
+ "food-drink-1fe673860e": {
+  "why": "\"Thick as champ\" is an Irish way of calling someone slow or stupid, playing on how dense the mashed potato dish is.",
+  "wrong": {}
+ },
+ "food-drink-b20a84f9d3": {
+  "why": "Murgh makhani is butter chicken: \"murgh\" means chicken and \"makhan\" means butter.",
+  "wrong": {
+   "The fat duck": "The Fat Duck is a restaurant in England.",
+   "The tired monk": "\"The tired monk\" doesn't fit. 'Murgh' means chicken and 'makhani' means buttery, so the name is simply butter chicken.",
+   "Sleepy fish": "\"Sleepy fish\" doesn't fit. 'Murgh' means chicken and 'makhani' means buttery, so the name is simply butter chicken."
+  }
+ },
+ "food-drink-296c0d3a8a": {
+  "why": "Ropa vieja means \"old clothes\", because the shredded beef looks like rags.",
+  "wrong": {
+   "Old woman": "\"Ropa\" means clothes, not woman.",
+   "New socks": "\"Vieja\" means old, not new."
+  }
+ },
+ "food-drink-b3a4d2aec1": {
+  "why": "Halo-halo, meaning \"mix-mix\", is a shaved ice dessert with sweet beans, fruit, jellies and milk.",
+  "wrong": {
+   "Soup": "It is icy, not a soup."
+  }
+ },
+ "food-drink-a05dafd3de": {
+  "why": "A Blue Hawaii uses pineapple juice with rum, vodka and blue curaçao.",
+  "wrong": {
+   "Coconut": "The Blue Hawaiian variant adds coconut cream, but the juice is pineapple."
+  }
+ },
+ "food-drink-a148a0d267": {
+  "why": "German chocolate cake is American: it is named after Samuel German, who developed a baking chocolate for Baker's.",
+  "wrong": {
+   "Austria": "Austria is famous for the Sachertorte, not this cake.",
+   "Germany": "\"German\" is a man's surname here, not the country."
+  }
+ },
+ "food-drink-cea55feb0b": {
+  "why": "Only breweries within Munich's city limits may serve their beer at Oktoberfest.",
+  "wrong": {}
+ },
+ "food-drink-306909b548": {
+  "why": "Amok trey is a Cambodian curry of fish steamed in coconut milk and kroeung paste; \"trey\" means fish.",
+  "wrong": {
+   "Chicken": "Chicken amok exists, but \"trey\" specifically means fish."
+  }
+ },
+ "food-drink-9dc43b9102": {
+  "why": "Pho is a Vietnamese noodle soup with broth, rice noodles and beef or chicken.",
+  "wrong": {
+   "Grilled pork": "It is not grilled pork; that would be closer to bún chả.",
+   "Dessert": "It is savory, not a dessert.",
+   "Fried chicken": "Chicken appears in pho ga, but the dish is a soup."
+  }
+ },
+ "food-drink-1096e9199e": {
+  "why": "Hallacas, corn dough with a stew filling wrapped in plantain leaves, are a Venezuelan Christmas tradition.",
+  "wrong": {
+   "Easter": "\"Easter\" doesn't fit. Hallacas are tied to the December holidays, when families make them together in large batches."
+  }
+ },
+ "food-drink-889f1b51c4": {
+  "why": "Ceviche is raw fish or seafood \"cooked\" by marinating in lime juice with onion and chili.",
+  "wrong": {
+   "Dessert": "It is savory, not a dessert.",
+   "Soup": "It is served cold and is not a soup."
+  }
+ },
+ "food-drink-cb77bdd7ef": {
+  "why": "Pavlova is a meringue dessert with a soft center, topped with cream and fruit, named for ballerina Anna Pavlova.",
+  "wrong": {
+   "Stew": "\"Stew\" doesn't fit. Pavlova is a baked meringue topped with whipped cream and fruit, served as a sweet.",
+   "Soup": "\"Soup\" doesn't fit. Pavlova is a baked meringue topped with whipped cream and fruit, served as a sweet.",
+   "Salad": "It has fruit on top but is a sweet dessert, not a salad."
+  }
+ },
+ "food-drink-b318669ac6": {
+  "why": "Pandoro is a tall, star-shaped sweet yeast bread from Verona, dusted with icing sugar.",
+  "wrong": {
+   "Pudding": "It is baked bread, not a pudding.",
+   "Chocolate cake": "It is golden, not chocolate; the name means \"golden bread\"."
+  }
+ },
+ "food-drink-5c1ec7b2ee": {
+  "why": "Bibingka is a rice cake from the Philippines, sold outside churches during the Christmas season masses.",
+  "wrong": {
+   "Spain": "Spain's Christmas sweets include turrón, not bibingka."
+  }
+ },
+ "food-drink-1fdc5ee494": {
+  "why": "Colcannon is mashed potatoes mixed with cabbage or kale, and at Halloween small charms were hidden inside.",
+  "wrong": {
+   "dried fruit and nuts": "Dried fruit describes barmbrack, another Halloween food with hidden prizes."
+  }
+ },
+ "food-drink-25a6aceb24": {
+  "why": "Of these, wine is what Tasmania is known for, especially cool-climate pinot noir and sparkling wine.",
+  "wrong": {
+   "Tequila": "Tequila can only be made in Mexico."
+  }
+ }
+}

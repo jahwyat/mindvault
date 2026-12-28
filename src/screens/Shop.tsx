@@ -273,6 +273,7 @@ function CasesTab({ shop, me, busy, onOpen, onInspect, viewing, setViewing }: { 
             <span className="content-label">Exceedingly rare special item</span>
           </div>
         </div>
+        <p className="muted small">Odds: {RARITIES.map((r) => `${r.label} ${r.odds}%`).join(" · ")}. Cases cost in-game money only; nothing here can be bought with real money.</p>
         <p className="muted small">Pulled a duplicate? You get cash back, more the rarer it is. Lifeline packs and cash never count as duplicates. Every roll happens on the server, so nobody can rig it.</p>
       </section>
     </div>

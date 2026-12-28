@@ -1,0 +1,1532 @@
+{
+ "technology-d74ee88982": {
+  "why": "LCD means Liquid Crystal Display.",
+  "wrong": {
+   "Language Control Design": "\"Language Control Design\" doesn't fit. LCD screens use liquid crystals to block or pass light, hence Liquid Crystal Display.",
+   "Long Continuous Design": "\"Long Continuous Design\" doesn't fit. LCD screens use liquid crystals to block or pass light, hence Liquid Crystal Display."
+  }
+ },
+ "technology-e0755fb1a9": {
+  "why": "MS-DOS is Microsoft Disk Operating System.",
+  "wrong": {
+   "Dumb Operating System": "\"Dumb Operating System\" doesn't fit. MS-DOS managed files on disks, hence Disk Operating System.",
+   "Driver Oriented System": "\"Driver Oriented System\" doesn't fit. MS-DOS managed files on disks, hence Disk Operating System.",
+   "Diskless Operating System": "DOS needed disks, so it was not diskless."
+  }
+ },
+ "technology-ef29d61ff0": {
+  "why": "IaaS means renting computing infrastructure as a service.",
+  "wrong": {
+   "Internet as a Service": "The I is Infrastructure.",
+   "Infrastructure as a Server": "The last S is Service."
+  }
+ },
+ "technology-a638fefd3b": {
+  "why": "MIDI is Musical Instrument Digital Interface.",
+  "wrong": {
+   "Musical Interface of Digital Instruments": "The words are in the wrong order.",
+   "Modular Interface of Digital Instruments": "The M is Musical, not Modular.",
+   "Musical Instrument Data Interface": "The D is Digital, not Data."
+  }
+ },
+ "technology-19e1e9e8ed": {
+  "why": "Layer 7 of the OSI model is the Application layer.",
+  "wrong": {
+   "Session": "Session is layer 5.",
+   "Network": "Network is layer 3.",
+   "Present": "Presentation is layer 6."
+  }
+ },
+ "technology-2e98ebec95": {
+  "why": "CSS stands for Cascading Style Sheets, which style web pages.",
+  "wrong": {
+   "Counter Strike: Source": "That is a video game.",
+   "Corrective Style Sheet": "The C is Cascading.",
+   "Computer Style Sheet": "The C is Cascading."
+  }
+ },
+ "technology-a4a14bce7e": {
+  "why": "The Utah Teapot was modeled at the University of Utah in 1975.",
+  "wrong": {
+   "Pixar Teapot": "Pixar uses it but did not name it.",
+   "3D Teapot": "\"3D Teapot\" doesn't fit. The model is the Utah Teapot, named for the university where Martin Newell created it.",
+   "Tennessee Teapot": "It comes from Utah, not Tennessee."
+  }
+ },
+ "technology-5f8ed85a51": {
+  "why": "Moore's 1965 paper predicted doubling every year; he revised it to two years in 1975.",
+  "wrong": {
+   "Two Years": "Two years was the later revision."
+  }
+ },
+ "technology-f0fdb13aa4": {
+  "why": "Ctrl+C copies.",
+  "wrong": {}
+ },
+ "technology-49fa2a2b8e": {
+  "why": "Intel's sixth-generation (Skylake) graphics are named HD Graphics 500 series.",
+  "wrong": {
+   "HD Graphics 600": "HD 600 came with Kaby Lake."
+  }
+ },
+ "technology-ae27f62597": {
+  "why": "Laser and inkjet printers form images without striking the paper.",
+  "wrong": {
+   "Impact printer": "Impact printers hit an inked ribbon.",
+   "Daisywheel printer": "A daisywheel is an impact printer.",
+   "Dot matrix printer": "Dot matrix is an impact printer."
+  }
+ },
+ "technology-46ff41e43a": {
+  "why": "The first website went live on December 20, 1990, at CERN.",
+  "wrong": {
+   "December 17, 1996": "By 1996 the web was widespread.",
+   "November 12, 1990": "November 12, 1990 is when the proposal was written up.",
+   "November 24, 1995": "By 1995 the web was well established."
+  }
+ },
+ "technology-9381cd11c9": {
+  "why": "Microsoft was founded in Albuquerque, New Mexico, in 1975.",
+  "wrong": {
+   "Washington": "It moved to Washington in 1979."
+  }
+ },
+ "technology-08f23e77c3": {
+  "why": "About 200 Apple I computers were made.",
+  "wrong": {}
+ },
+ "technology-ccb8c8709f": {
+  "why": "SELECT retrieves rows from a database.",
+  "wrong": {
+   "INDEX": "INDEX creates lookup structures.",
+   "VALUES": "VALUES supplies data to insert.",
+   "EXEC": "EXEC runs a procedure."
+  }
+ },
+ "technology-b8b35811ac": {
+  "why": "Nvidia is headquartered in Santa Clara.",
+  "wrong": {
+   "Cupertino": "Cupertino is Apple's city.",
+   "Mountain View": "Mountain View is Google's."
+  }
+ },
+ "technology-11ed45bcd4": {
+  "why": "RSA is Rivest, Shamir and Adleman, so S is Shamir.",
+  "wrong": {
+   "Secure": "The letters are inventors' names.",
+   "Schottky": "That is a physicist, not an RSA inventor.",
+   "Stable": "\"Stable\" doesn't fit. RSA is named for Rivest, Shamir and Adleman, so the S is Shamir."
+  }
+ },
+ "technology-d87908668f": {
+  "why": "ITU Region 3 covers most of Asia and Oceania.",
+  "wrong": {
+   "Region 1": "Region 1 is Europe, Africa and the Middle East.",
+   "Region 2": "Region 2 is the Americas.",
+   "Region 4": "There is no Region 4."
+  }
+ },
+ "technology-0f278df16e": {
+  "why": "The SNES sound system uses a Sony chip that plays ADPCM-compressed samples.",
+  "wrong": {
+   "FM Synthesizer": "FM synthesis was used by the Sega Genesis.",
+   "Programmable Sound Generator (PSG)": "PSG was typical of 8-bit machines.",
+   "PCM Sampler": "The samples are compressed with ADPCM, not plain PCM."
+  }
+ },
+ "technology-df0b4d48f3": {
+  "why": "The Intel 4004 of 1971 was the first commercially sold microprocessor.",
+  "wrong": {
+   "Intel 486SX": "The 486SX came in 1991.",
+   "TMS 1000": "The TMS 1000 came later as a microcontroller.",
+   "AMD AM386": "The AM386 came in 1991."
+  }
+ },
+ "technology-7a33f9b22e": {
+  "why": "Tor originally stood for The Onion Router, after its layers of encryption.",
+  "wrong": {
+   "The Only Router": "\"The Only Router\" doesn't fit. Tor wraps data in layers of encryption like an onion, hence The Onion Router.",
+   "The Orange Router": "\"The Orange Router\" doesn't fit. Tor wraps data in layers of encryption like an onion, hence The Onion Router.",
+   "The Ominous Router": "\"The Ominous Router\" doesn't fit. Tor wraps data in layers of encryption like an onion, hence The Onion Router."
+  }
+ },
+ "technology-1ae168ec68": {
+  "why": "Inkscape is a vector graphics editor.",
+  "wrong": {
+   "Paint.NET": "Paint.NET edits raster images.",
+   "GIMP": "GIMP is a raster editor.",
+   "Adobe Photoshop": "Photoshop is mainly a raster editor."
+  }
+ },
+ "technology-2d1a87c518": {
+  "why": ".fm is the domain of the Federated States of Micronesia, popular with radio and podcast sites.",
+  "wrong": {
+   "Fiji": "Fiji uses .fj.",
+   "Tuvalu": "Tuvalu uses .tv.",
+   "Marshall Islands": "The Marshall Islands use .mh."
+  }
+ },
+ "technology-fcdbf9fe95": {
+  "why": "CD audio is sampled at 44.1 kHz, a rate that came from video-tape-based PCM adapters.",
+  "wrong": {
+   "32.0 kHz": "32 kHz is used in some broadcast audio.",
+   "1.5 MHz": "1.5 MHz is far higher than CD sampling.",
+   "20.5 kHz": "20.5 kHz is near the limit of hearing, not a sampling rate used by CDs."
+  }
+ },
+ "technology-eb2cd095fc": {
+  "why": "Intel's eighth-generation desktop chips launched in October 2017 were Coffee Lake.",
+  "wrong": {
+   "Sandy Bridge": "Sandy Bridge was 2011.",
+   "Skylake": "Skylake was 2015.",
+   "Broadwell": "Broadwell was 2014."
+  }
+ },
+ "technology-d94d32818a": {
+  "why": "AOL grew out of Quantum Computer Services, whose service for Commodore users was Quantum Link.",
+  "wrong": {
+   "CompuServe": "CompuServe was a rival later bought by AOL.",
+   "Prodigy": "Prodigy was a separate competitor.",
+   "GEnie": "GEnie was General Electric's service."
+  }
+ },
+ "technology-5797f63f99": {
+  "why": "Gmail launched in 2004 with 1 GB of storage, far more than rivals.",
+  "wrong": {
+   "5GB": "5 GB came much later."
+  }
+ },
+ "technology-8f85aaa458": {
+  "why": "Neptune was a planned consumer version of Windows 2000 that was canceled and folded into Whistler, later XP.",
+  "wrong": {}
+ },
+ "technology-ff60d2a908": {
+  "why": "Windows XP's default wallpaper, a green hill under a blue sky, is called Bliss.",
+  "wrong": {
+   "Azul": "Azul is a different XP wallpaper.",
+   "Red moon desert": "Red moon desert is another of the bundled images.",
+   "Tulips": "Tulips is another bundled image."
+  }
+ },
+ "technology-45ed1bf997": {
+  "why": "MIME is Multipurpose Internet Mail Extensions, which lets email carry attachments and non-English text.",
+  "wrong": {
+   "Mail Internet Mail Exchange": "It is an extension standard, not an exchange."
+  }
+ },
+ "technology-8869c1f172": {
+  "why": "RFC 1459 defined Internet Relay Chat in 1993.",
+  "wrong": {
+   "HTTPS": "HTTPS is HTTP over TLS, defined elsewhere.",
+   "FTP": "FTP is defined in RFC 959."
+  }
+ },
+ "technology-c6769dffec": {
+  "why": "The Clipper chip was the NSA's 1993 encryption chip with a government key escrow.",
+  "wrong": {
+   "Enigma Machine": "Enigma was a German WWII cipher machine.",
+   "Skipjack": "Skipjack was the cipher inside the chip, not the device.",
+   "Nautilus": "Nautilus was a voice encryption program."
+  }
+ },
+ "technology-0c7738a026": {
+  "why": "Overloading means several functions share a name but differ in their parameters.",
+  "wrong": {
+   "Overriding": "Overriding replaces a parent class's method with the same signature.",
+   "Abstracting": "Abstraction hides implementation details.",
+   "Inheriting": "Inheritance lets a class reuse another's members."
+  }
+ },
+ "technology-f631b3b2ee": {
+  "why": "Secret sharing is Adi Shamir's well known scheme, not Rivest's.",
+  "wrong": {
+   "Hashing algorithm": "Rivest designed the MD family of hashes.",
+   "Asymmetric encryption": "Rivest is the R in RSA.",
+   "Stream cipher": "Rivest designed the RC4 stream cipher."
+  }
+ },
+ "technology-5414340dfd": {
+  "why": "JavaScript was the most used language on GitHub in 2015.",
+  "wrong": {
+   "C#": "C# ranked well below.",
+   "Python": "Python was behind JavaScript and Java."
+  }
+ },
+ "technology-a3b189bcd5": {
+  "why": "Assembly maps almost directly to machine instructions.",
+  "wrong": {
+   "Python": "Python is very high-level.",
+   "C#": "C# is high-level and managed.",
+   "Pascal": "Pascal is a high-level structured language."
+  }
+ },
+ "technology-529ec1a86f": {
+  "why": "XP's default visual theme is called Luna.",
+  "wrong": {
+   "Neptune": "Neptune was a canceled project.",
+   "Whistler": "Whistler was XP's development codename.",
+   "Bliss": "Bliss is the wallpaper, not the theme."
+  }
+ },
+ "technology-3402bf2be4": {
+  "why": "GitHub's web application was built mainly with Ruby on Rails.",
+  "wrong": {
+   "JavaScript": "JavaScript runs in the browser but the site was built in Ruby."
+  }
+ },
+ "technology-754c0f6b64": {
+  "why": "A nibble is 4 bits, half a byte.",
+  "wrong": {
+   "2": "2 bits is sometimes called a crumb.",
+   "16": "16 bits is a common word size.",
+   "32": "32 bits is four bytes."
+  }
+ },
+ "technology-5e2eb5dd74": {
+  "why": "Base 16 is hexadecimal, spelled \"Hexidecimal\" in this option.",
+  "wrong": {
+   "Binary": "Binary is base 2.",
+   "Duodecimal": "Duodecimal is base 12.",
+   "Octal": "Octal is base 8."
+  }
+ },
+ "technology-22fbb5794b": {
+  "why": "The OSI model has no Connection Layer.",
+  "wrong": {
+   "Application Layer": "Application is layer 7.",
+   "Transport Layer": "Transport is layer 4.",
+   "Physical Layer": "Physical is layer 1."
+  }
+ },
+ "technology-e690c2962a": {
+  "why": "In SI units, kilo means 1,000, so a kilobyte is 1,000 bytes.",
+  "wrong": {
+   "500": "500 is half a kilobyte.",
+   "512": "512 is half a kibibyte.",
+   "1024": "1,024 bytes is a kibibyte."
+  }
+ },
+ "technology-9474619a26": {
+  "why": "The standard US Windows keyboard has 104 keys.",
+  "wrong": {
+   "64": "64 would be a compact keyboard."
+  }
+ },
+ "technology-bd28aaf51e": {
+  "why": "MP3 comes from MPEG, the Moving Picture Experts Group.",
+  "wrong": {}
+ },
+ "technology-15b7301a65": {
+  "why": "In #00FF00 only the green channel is on, so it shows green.",
+  "wrong": {
+   "Red": "Red would be #FF0000.",
+   "Blue": "Blue would be #0000FF.",
+   "Yellow": "Yellow would be #FFFF00."
+  }
+ },
+ "technology-de2a162bad": {
+  "why": "Layer 4 is Transport, where TCP and UDP operate.",
+  "wrong": {
+   "Session": "Session is layer 5.",
+   "Data link": "Data link is layer 2.",
+   "Network": "Network is layer 3."
+  }
+ },
+ "technology-3e3bf613b5": {
+  "why": "GHz means gigahertz, a billion cycles per second.",
+  "wrong": {
+   "Gigahotz": "\"Gigahotz\" doesn't fit. The unit is spelled gigahertz, after physicist Heinrich Hertz.",
+   "Gigahetz": "\"Gigahetz\" doesn't fit. The unit is spelled gigahertz, after physicist Heinrich Hertz.",
+   "Gigahatz": "\"Gigahatz\" doesn't fit. The unit is spelled gigahertz, after physicist Heinrich Hertz."
+  }
+ },
+ "technology-0a79bb3c91": {
+  "why": "LTS means Long Term Support: releases that get updates for years.",
+  "wrong": {}
+ },
+ "technology-47922611bc": {
+  "why": "Ubuntu codenames are alliterative adjective and animal pairs, and Mystic Mansion is not one.",
+  "wrong": {
+   "Trusty Tahr": "Trusty Tahr was 14.04.",
+   "Utopic Unicorn": "Utopic Unicorn was 14.10.",
+   "Wily Werewolf": "Wily Werewolf was 15.10."
+  }
+ },
+ "technology-37407718a0": {
+  "why": "PAL video runs at 50 fields per second, matching 50 Hz mains.",
+  "wrong": {
+   "25": "25 is PAL's frame rate, not its field rate.",
+   "59": "59.94 Hz is NTSC.",
+   "60": "60 Hz is associated with NTSC."
+  }
+ },
+ "technology-64bf31d8ab": {
+  "why": "CMOS is complementary metal-oxide-semiconductor.",
+  "wrong": {}
+ },
+ "technology-db886d7fb5": {
+  "why": "Jeff Bezos first called Amazon \"Cadabra\".",
+  "wrong": {
+   "eBay": "eBay began as AuctionWeb.",
+   "Shopify": "Shopify grew out of an online snowboard shop."
+  }
+ },
+ "technology-ea0d90c79c": {
+  "why": "Java is both a language and a large Indonesian island.",
+  "wrong": {
+   "Python": "Python is named for Monty Python.",
+   "Jakarta": "Jakarta is Java's largest city, not the language."
+  }
+ },
+ "technology-35dd8575b2": {
+  "why": "A heat sink draws heat from the CPU so the fan can carry it away.",
+  "wrong": {}
+ },
+ "technology-93817ea2b4": {
+  "why": "The Mega Drive's main processor is the Motorola 68000.",
+  "wrong": {
+   "Zilog Z80": "The Z80 was its secondary processor, mainly for sound.",
+   "Yamaha YM2612": "The YM2612 is the sound chip.",
+   "Intel 8088": "The 8088 was used in the IBM PC."
+  }
+ },
+ "technology-991ff08c19": {
+  "why": "Torvalds created the Linux kernel in 1991.",
+  "wrong": {
+   "Microsoft Windows": "Windows is Microsoft's.",
+   "Python": "Python was made by Guido van Rossum.",
+   "Wikipedia": "Wikipedia was founded by Jimmy Wales and Larry Sanger."
+  }
+ },
+ "technology-1c74d70d11": {
+  "why": "The BIOS is stored on a chip on the motherboard.",
+  "wrong": {
+   "Hard Disk Drive": "The drive holds the operating system.",
+   "Central Processing Unit": "The CPU runs the BIOS code but does not store it.",
+   "Graphics Processing Unit": "A graphics card has its own video BIOS, not the system BIOS."
+  }
+ },
+ "technology-d3de418655": {
+  "why": "Android 4.3 was still Jelly Bean.",
+  "wrong": {
+   "Lollipop": "Lollipop is Android 5.",
+   "Nutella": "Nutella was a rumored name, never used.",
+   "Froyo": "Froyo is 2.2."
+  }
+ },
+ "technology-89d5710cc9": {
+  "why": "A byte is commonly eight bits.",
+  "wrong": {
+   "Six bits": "Six-bit bytes existed in old machines but are not common."
+  }
+ },
+ "technology-26a4478317": {
+  "why": "Pressing Print Screen alone copies the screen to the clipboard.",
+  "wrong": {
+   "Saves a .png file of what's on the screen in your screenshots folder in photos": "Saving a file automatically needs Windows key plus Print Screen."
+  }
+ },
+ "technology-0546d79f1b": {
+  "why": "Unix time counts from midnight UTC on January 1, 1970.",
+  "wrong": {
+   "Midnight, July 4, 1976": "July 4, 1976 is the US bicentennial.",
+   "Midnight, July 4, 1980": "1980 is the DOS epoch year, not Unix."
+  }
+ },
+ "technology-d46e3ca168": {
+  "why": "Peter Thiel co-founded Palantir in 2003.",
+  "wrong": {
+   "Mark Zuckerberg": "Zuckerberg founded Facebook.",
+   "Marc Benioff": "Benioff founded Salesforce.",
+   "Jack Dorsey": "Dorsey co-founded Twitter."
+  }
+ },
+ "technology-3d96f35ae2": {
+  "why": "HP is Hewlett-Packard, after founders Bill Hewlett and Dave Packard.",
+  "wrong": {}
+ },
+ "technology-53b3d63ed3": {
+  "why": "Tweets were originally limited to 140 characters, to fit in a text message.",
+  "wrong": {
+   "160": "160 is the SMS length; Twitter reserved 20 for names."
+  }
+ },
+ "technology-5204b5ee44": {
+  "why": ".rs is Serbia's domain.",
+  "wrong": {
+   "Romania": "Romania uses .ro.",
+   "Russia": "Russia uses .ru.",
+   "Rwanda": "Rwanda uses .rw."
+  }
+ },
+ "technology-09e7a40a20": {
+  "why": "The Acorn Electron was Acorn's budget home computer.",
+  "wrong": {
+   "Sinclair Research": "Sinclair made the ZX Spectrum.",
+   "Amstrad PLC": "Amstrad made the CPC range.",
+   "Commodore Business Machines": "Commodore made the C64."
+  }
+ },
+ "technology-07b60c678a": {
+  "why": "IBM's long-time motto is \"THINK\".",
+  "wrong": {}
+ },
+ "technology-0a0aded1e2": {
+  "why": "The International System of Quantities calls 1,024 bytes a kibibyte.",
+  "wrong": {
+   "Kilobyte": "A kilobyte is 1,000 bytes in SI."
+  }
+ },
+ "technology-3c2b01fae3": {
+  "why": "CLI means Command Line Interface.",
+  "wrong": {}
+ },
+ "technology-538f0ea7cf": {
+  "why": "AD on Windows means Active Directory, Microsoft's directory service.",
+  "wrong": {}
+ },
+ "technology-cd0c56cdfe": {
+  "why": "USB 3.1 Gen 2 has a theoretical rate of 10 Gb/s.",
+  "wrong": {
+   "5 Gb/s": "5 Gb/s is Gen 1."
+  }
+ },
+ "technology-8bf7460e86": {
+  "why": "The CPU is called the brain because it carries out the instructions.",
+  "wrong": {
+   "Motherboard": "The motherboard connects the parts.",
+   "Graphics Processing Unit": "The GPU handles graphics.",
+   "Keyboard": "A keyboard is an input device."
+  }
+ },
+ "technology-8419f64d4e": {
+  "why": "Harvard architecture keeps instructions on their own bus, apart from data.",
+  "wrong": {
+   "Address": "Both designs have address lines.",
+   "Data": "A data bus exists in both.",
+   "Control": "A control bus exists in both."
+  }
+ },
+ "technology-2127c7bf2c": {
+  "why": "LAN means Local Area Network.",
+  "wrong": {}
+ },
+ "technology-b2092308c8": {
+  "why": "OSPF is Open Shortest Path First, a routing protocol.",
+  "wrong": {}
+ },
+ "technology-46c943c551": {
+  "why": ".at is Austria's domain.",
+  "wrong": {
+   "Argentina": "Argentina uses .ar.",
+   "Australia": "Australia uses .au.",
+   "Angola": "Angola uses .ao."
+  }
+ },
+ "technology-d75ea91b34": {
+  "why": "Microsoft announced C# in 2000 alongside .NET.",
+  "wrong": {
+   "1999": "It was in development in 1999.",
+   "2001": "The 1.0 release followed in 2002, but 2000 is the accepted debut."
+  }
+ },
+ "technology-ce324d0d6c": {
+  "why": "Mark Overmars created Game Maker.",
+  "wrong": {
+   "Stencyl": "Stencyl was made by Jonathan Chung.",
+   "Construct": "Construct was made by Scirra.",
+   "Torque 2D": "Torque 2D came from GarageGames."
+  }
+ },
+ "technology-ca3325e92d": {
+  "why": "Clevo is a Taiwanese manufacturer.",
+  "wrong": {}
+ },
+ "technology-ec44cdf814": {
+  "why": "The non-standard marquee tag scrolls content.",
+  "wrong": {
+   "<scroll></scroll>": "There is no scroll tag for this.",
+   "<move></move>": "There is no move tag.",
+   "<slide></slide>": "There is no slide tag."
+  }
+ },
+ "technology-c00fdb8534": {
+  "why": "Cache uses fast static RAM.",
+  "wrong": {
+   "DRAM": "DRAM is used for main memory.",
+   "ROM": "ROM holds fixed data.",
+   "Flash": "Flash is used for storage."
+  }
+ },
+ "technology-c23cc3f566": {
+  "why": "IMKO-1 was Bulgaria's first personal computer.",
+  "wrong": {
+   "Pravetz 82": "Pravetz 82 came after it.",
+   "Pravetz 8D": "Pravetz 8D was a later home model."
+  }
+ },
+ "technology-4d6fc65d6c": {
+  "why": "RAID is Redundant Array of Independent (or Inexpensive) Disks.",
+  "wrong": {}
+ },
+ "technology-870c9c974b": {
+  "why": "Node.js runs JavaScript on the server.",
+  "wrong": {
+   "Java": "Java is a separate language despite the name.",
+   "Joomla Source Code": "Joomla is a PHP content system."
+  }
+ },
+ "technology-6dbe66993b": {
+  "why": "Jony Ive joined Apple in 1992 as a designer and was not a founder.",
+  "wrong": {
+   "Steve Jobs": "Jobs co-founded Apple in 1976.",
+   "Ronald Wayne": "Wayne was the third founder.",
+   "Steve Wozniak": "Wozniak co-founded Apple and built the Apple I."
+  }
+ },
+ "technology-fcffc54099": {
+  "why": "Eight bits give 2 to the power 8, or 256 values.",
+  "wrong": {
+   "1": "One value would hold no information.",
+   "8": "8 is the number of bits.",
+   "1024": "1,024 needs ten bits."
+  }
+ },
+ "technology-9135ba11a5": {
+  "why": "HTTP uses port 80.",
+  "wrong": {
+   "23": "23 is Telnet.",
+   "443": "443 is HTTPS."
+  }
+ },
+ "technology-8af105c7c8": {
+  "why": "GPU means Graphics Processing Unit.",
+  "wrong": {
+   "Gaming Processor Unit": "The G is Graphics."
+  }
+ },
+ "technology-fe7764a416": {
+  "why": "Single precision stores 23 bits of significand.",
+  "wrong": {
+   "8": "8 is the size of the exponent.",
+   "53": "53 is double precision's precision."
+  }
+ },
+ "technology-21c6720c74": {
+  "why": "First in, last out describes a stack.",
+  "wrong": {
+   "Queue": "A queue is first in, first out.",
+   "Heap": "A heap is ordered by priority.",
+   "Tree": "A tree is a hierarchy, not FILO."
+  }
+ },
+ "technology-add6da0242": {
+  "why": "The Agile Manifesto values working software over comprehensive documentation.",
+  "wrong": {
+   "Individuals and interactions": "This is one of the values.",
+   "Customer collaboration": "This is one of the values.",
+   "Responding to change": "This is one of the values."
+  }
+ },
+ "technology-7f864e225f": {
+  "why": "Sun released Java in 1995.",
+  "wrong": {
+   "Python": "Python was created by Guido van Rossum, first released in 1991.",
+   "Solaris OS": "Solaris is Sun's operating system, not a language.",
+   "C++": "C++ came from Bjarne Stroustrup at Bell Labs."
+  }
+ },
+ "technology-ab0fc406cb": {
+  "why": "The Cherry MX Blue has a tactile bump and an audible click.",
+  "wrong": {
+   "Cherry MX Black": "MX Black is linear and quiet.",
+   "Cherry MX Red": "MX Red is linear and light.",
+   "Cherry MX Brown": "MX Brown is tactile but does not click."
+  }
+ },
+ "technology-ab5bf3e395": {
+  "why": "PhysX began as the NovodeX engine, which Ageia bought and Nvidia later acquired.",
+  "wrong": {
+   "Ageia": "Ageia acquired the engine rather than originally writing it.",
+   "Nvidia": "Nvidia got it by buying Ageia in 2008.",
+   "AMD": "AMD never made PhysX."
+  }
+ },
+ "technology-b6bc3f14e5": {
+  "why": "Python prints with print(\"Hello World\").",
+  "wrong": {
+   "console.log(\"Hello World\")": "console.log is JavaScript.",
+   "echo \"Hello World\"": "echo is used in PHP and shells.",
+   "printf(\"Hello World\")": "printf is from C."
+  }
+ },
+ "technology-0104a11822": {
+  "why": "A signed 32-bit integer tops out at 2^31 minus 1, or 2,147,483,647.",
+  "wrong": {
+   "255": "255 is the maximum of 8 unsigned bits.",
+   "2048": "2,048 is 2^11.",
+   "9,223,372,036,854,775,807": "That is the signed 64-bit maximum."
+  }
+ },
+ "technology-37f3be02ec": {
+  "why": "Declaring a Java variable final means it can be assigned only once.",
+  "wrong": {
+   "Static": "Static means it belongs to the class.",
+   "Private": "Private limits who can see it.",
+   "Public": "Public allows access from anywhere."
+  }
+ },
+ "technology-e764f3d230": {
+  "why": "Radia Perlman designed the Spanning Tree Protocol.",
+  "wrong": {
+   "Paul Vixie": "Paul Vixie is known for DNS software.",
+   "Vint Cerf": "Vint Cerf co-designed TCP/IP."
+  }
+ },
+ "technology-da87aab79f": {
+  "why": "RAID 1 mirrors the same data onto two or more drives.",
+  "wrong": {
+   "RAID 0": "RAID 0 stripes with no redundancy.",
+   "RAID 10": "RAID 10 combines mirroring and striping; the basic mirroring level is RAID 1.",
+   "RAID 5": "RAID 5 uses striping with parity."
+  }
+ },
+ "technology-1430e50227": {
+  "why": "In a gaming PC the video card is usually the biggest power consumer.",
+  "wrong": {
+   "Hard Drive": "A hard drive uses only a few watts.",
+   "Processor": "A CPU usually draws less than a high-end graphics card.",
+   "Power Supply": "The power supply delivers power rather than consuming most of it."
+  }
+ },
+ "technology-317ecbe168": {
+  "why": "Everything plugs into the motherboard, which lets the parts communicate.",
+  "wrong": {
+   "Central Processing Unit": "The CPU processes instructions.",
+   "Hard Disk Drive": "A hard disk stores data.",
+   "Random Access Memory": "RAM holds working data."
+  }
+ },
+ "technology-f6848b9ace": {
+  "why": "Injection was number one in the 2013 OWASP Top 10.",
+  "wrong": {
+   "Broken Authentication": "Broken authentication was second.",
+   "Cross-Site Scripting": "Cross-site scripting was third.",
+   "Insecure Direct Object References": "Insecure direct object references were fourth."
+  }
+ },
+ "technology-4babec52db": {
+  "why": "In decimal units a gigabyte is 1,000,000 kilobytes.",
+  "wrong": {
+   "1000": "1,000 is megabytes in a gigabyte.",
+   "1024": "1,024 is kibibytes in a mebibyte.",
+   "1048576": "1,048,576 is the binary figure."
+  }
+ },
+ "technology-1b44c30c67": {
+  "why": "SSD means Solid State Drive.",
+  "wrong": {
+   "Solid State Disk": "\"Disk\" is often said by mistake; there is no disk inside."
+  }
+ },
+ "technology-b556b5a4e2": {
+  "why": "There is no position: center value in CSS.",
+  "wrong": {
+   "static": "static is the default.",
+   "absolute": "absolute is valid.",
+   "relative": "relative is valid."
+  }
+ },
+ "technology-e1a596c04a": {
+  "why": "Mac OS X 10.0 was code named Cheetah.",
+  "wrong": {
+   "Puma": "Puma was 10.1.",
+   "Tiger": "Tiger was 10.4.",
+   "Leopard": "Leopard was 10.5."
+  }
+ },
+ "technology-f3e1efa24f": {
+  "why": "HTML is a markup language that describes the structure of a page.",
+  "wrong": {
+   "Macro Language": "A macro language automates tasks.",
+   "Programming Language": "It has no loops or logic of a programming language.",
+   "Scripting Language": "Scripting on the web is done by JavaScript."
+  }
+ },
+ "technology-b5d1b7ee4b": {
+  "why": "Apple's Mac OS arrived with the Macintosh in 1984.",
+  "wrong": {
+   "Windows": "Windows 1.0 shipped in late 1985.",
+   "Linux": "Linux appeared in 1991.",
+   "OS/2": "OS/2 launched in 1987."
+  }
+ },
+ "technology-f08ce1c0ad": {
+  "why": "Android 7.0 is Nougat.",
+  "wrong": {
+   "Ice Cream Sandwich": "Ice Cream Sandwich is 4.0.",
+   "Jelly Bean": "Jelly Bean is 4.1 to 4.3.",
+   "Marshmallow": "Marshmallow is 6.0."
+  }
+ },
+ "technology-9809ff7527": {
+  "why": "RIP is the Routing Information Protocol.",
+  "wrong": {}
+ },
+ "technology-c343ea6dfd": {
+  "why": "The FM-7 was a Fujitsu home computer.",
+  "wrong": {
+   "PC-9801": "The PC-9801 was made by NEC.",
+   "MSX": "MSX was a shared standard used by several makers."
+  }
+ },
+ "technology-be54113250": {
+  "why": "Shift plus 1 types an exclamation mark.",
+  "wrong": {
+   "Dollar Sign": "The dollar sign is Shift plus 4.",
+   "Percent Sign": "The percent sign is Shift plus 5.",
+   "Asterisk": "The asterisk is Shift plus 8."
+  }
+ },
+ "technology-41f6c219e5": {
+  "why": "Bitcoin's block size limit, added in 2010, was 1 MB.",
+  "wrong": {
+   "1 KB": "1 KB would hold almost nothing.",
+   "1 TB": "1 TB is absurdly large."
+  }
+ },
+ "technology-8171ebde6e": {
+  "why": "The i7-6950X is a 10-core desktop chip.",
+  "wrong": {
+   "4": "4 cores was typical of mainstream i7s.",
+   "8": "8 cores describes the model below it."
+  }
+ },
+ "technology-cfbe581cb1": {
+  "why": "CMYK is cyan, magenta, yellow and key, which is black.",
+  "wrong": {
+   "Cream, Maroon, Yellow, and Black": "Cream and maroon are not printing inks.",
+   "Cyan, Magenta, Yellow, and Khaki": "The fourth is black, not khaki.",
+   "Cream, Maroon, Yellow, and Khaki": "None of the first two or the last is right."
+  }
+ },
+ "technology-fb692c44e0": {
+  "why": "Windows XP was developed under the codename Whistler.",
+  "wrong": {
+   "Windows 2000": "Windows 2000 was called NT 5.0.",
+   "Windows 7": "Windows 7 was code named Windows 7 after Blackcomb and Vienna.",
+   "Windows 95": "Windows 95 was Chicago."
+  }
+ },
+ "technology-139384b818": {
+  "why": "A kibibyte is 1,024 bytes.",
+  "wrong": {
+   "1000": "1,000 bytes is a kilobyte.",
+   "2400": "2,400 is not a power of two."
+  }
+ },
+ "technology-886427db81": {
+  "why": "Heartbleed was the OpenSSL bug disclosed in April 2014.",
+  "wrong": {
+   "Shellshock": "Shellshock was a Bash bug.",
+   "Corrupted Blood": "Corrupted Blood was a World of Warcraft incident.",
+   "Shellscript": "A shellscript is just a script file."
+  }
+ },
+ "technology-142feb2ac1": {
+  "why": "Wikimedia prefers SVG for logos because vector images scale without blurring.",
+  "wrong": {
+   ".png": "PNG is raster.",
+   ".jpeg": "JPEG is lossy and poor for logos.",
+   ".gif": "GIF is limited to 256 colors."
+  }
+ },
+ "technology-f3f29b7076": {
+  "why": "Android 3.0 Honeycomb was designed for tablets.",
+  "wrong": {
+   "Eclair": "Eclair was a phone release.",
+   "Froyo": "Froyo was a phone release.",
+   "Marshmellow": "Marshmallow came years later."
+  }
+ },
+ "technology-dd91a44844": {
+  "why": "Modern Ethernet is wired as a star, with devices connected to a central switch.",
+  "wrong": {
+   "Ring": "Ring is used by Token Ring and similar.",
+   "Hex": "\"Hex\" is not a network topology."
+  }
+ },
+ "technology-020a9321e6": {
+  "why": "Android was by far the best-selling smartphone system in 2012, on most phones shipped that year.",
+  "wrong": {
+   "iOS": "Apple's iOS was a distant second to Android in 2012.",
+   "BlackBerry": "BlackBerry was losing share quickly by 2012.",
+   "Symbian": "Nokia was phasing Symbian out in favour of Windows Phone."
+  }
+ },
+ "technology-25a1f8461a": {
+  "why": "The 2014 Bash vulnerability was called Shellshock.",
+  "wrong": {
+   "Heartbleed": "Heartbleed was in OpenSSL.",
+   "Ghost": "Ghost was a 2015 bug in the Linux glibc library.",
+   "Stagefright": "Stagefright was an Android media bug."
+  }
+ },
+ "technology-9268aeb06b": {
+  "why": "Mixer began as Beam, which launched in 2016.",
+  "wrong": {}
+ },
+ "technology-c9cf2fb87b": {
+  "why": "Microsoft develops Windows.",
+  "wrong": {
+   "Apple": "Apple makes macOS.",
+   "Nokia": "Nokia made phones.",
+   "IBM": "IBM sold PCs that ran Microsoft's software."
+  }
+ },
+ "technology-a958299b99": {
+  "why": "Jobs, Wozniak and Wayne formed Apple on April 1, 1976.",
+  "wrong": {
+   "Microsoft": "Microsoft was started by Gates and Allen.",
+   "Atari": "Atari was founded by Bushnell and Dabney.",
+   "Commodore": "Commodore was founded by Jack Tramiel."
+  }
+ },
+ "technology-da73e72ed4": {
+  "why": "IPv6 addresses are 128 bits long.",
+  "wrong": {
+   "32 bits": "32 bits is IPv4.",
+   "64 bits": "64 bits is only half.",
+   "128 bytes": "128 bytes would be 1,024 bits."
+  }
+ },
+ "technology-236c4b0412": {
+  "why": "Lenovo completed the purchase of IBM's PC business in 2005.",
+  "wrong": {}
+ },
+ "technology-71b6757dbb": {
+  "why": "The TRS-80 came out in 1977.",
+  "wrong": {
+   "Commodore 64": "The Commodore 64 is from 1982.",
+   "ZX Spectrum": "The ZX Spectrum is from 1982.",
+   "Apple 3": "The Apple III is from 1980."
+  }
+ },
+ "technology-edaa4ae5dd": {
+  "why": "SSD stands for Solid State Drive.",
+  "wrong": {}
+ },
+ "technology-a780fd5fa5": {
+  "why": "Resistance is measured in ohms.",
+  "wrong": {
+   "Ampheres": "Amperes measure current.",
+   "Siemens": "Siemens measure conductance, the inverse.",
+   "Volts": "Volts measure potential difference."
+  }
+ },
+ "technology-32d28fa2f7": {
+  "why": "A centrifuge spins samples so denser particles move outward fastest.",
+  "wrong": {
+   "Sifting": "Sifting separates by size with a screen."
+  }
+ },
+ "technology-aefea902fb": {
+  "why": "Theodore Maiman built the first working laser in 1960.",
+  "wrong": {
+   "Nikola Tesla": "Tesla died in 1943.",
+   "Jack Kilby": "Kilby invented the integrated circuit.",
+   "Edith Clarke": "Edith Clarke was a pioneering electrical engineer, not the laser's builder."
+  }
+ },
+ "technology-65970b8937": {
+  "why": "Lonnie Johnson invented the Super Soaker.",
+  "wrong": {
+   "Frances Northcutt": "Poppy Northcutt was a NASA engineer on Apollo.",
+   "Ashitey Trebi-Ollennu": "Trebi-Ollennu is a NASA roboticist."
+  }
+ },
+ "technology-9a086a7d00": {
+  "why": "Microsoft created the HoloLens headset.",
+  "wrong": {
+   "HTC": "HTC made the Vive.",
+   "Oculus": "Oculus made the Rift.",
+   "Tobii": "Tobii makes eye tracking."
+  }
+ },
+ "technology-e158bc5f93": {
+  "why": "THX recommends an 80 Hz crossover.",
+  "wrong": {}
+ },
+ "technology-5dc2a0e303": {
+  "why": "Siri was introduced with the iPhone 4S in 2011.",
+  "wrong": {
+   "iPhone 6S": "The 6S came in 2015.",
+   "iPhone 3GS": "The 3GS was before Siri.",
+   "iPhone 5S": "The 5S came two years later."
+  }
+ },
+ "technology-04b4e21239": {
+  "why": "Nokia is headquartered in Finland, in Europe.",
+  "wrong": {
+   "LG Electronics": "LG is South Korean.",
+   "Samsung": "Samsung is South Korean.",
+   "HTC": "HTC is Taiwanese."
+  }
+ },
+ "technology-5fcdcd17d7": {
+  "why": "The Vive's base stations are called Lighthouses.",
+  "wrong": {
+   "Constellation": "Constellation is the Oculus Rift's tracking system.",
+   "Trackers": "\"Trackers\" are separate add-on pucks."
+  }
+ },
+ "technology-1c1ca8cb2c": {
+  "why": "CDs and players went on sale in 1982.",
+  "wrong": {
+   "1992": "By 1992 CDs were everywhere."
+  }
+ },
+ "technology-791880e68a": {
+  "why": "Roland made the TR-808.",
+  "wrong": {
+   "Technics": "Technics is known for turntables.",
+   "Korg": "Korg made other drum machines.",
+   "Casio": "Casio is known for keyboards and calculators."
+  }
+ },
+ "technology-6a30ad2eb7": {
+  "why": "Bandai released the Tamagotchi in Japan in 1996.",
+  "wrong": {}
+ },
+ "technology-803b2628a5": {
+  "why": "Apple's Phil Schiller said removing the jack took \"courage\".",
+  "wrong": {
+   "Innovation": "\"Innovation\" doesn't fit. At the iPhone 7 launch Apple's explanation was that dropping the jack took 'courage'.",
+   "Revolution": "\"Revolution\" doesn't fit. At the iPhone 7 launch Apple's explanation was that dropping the jack took 'courage'.",
+   "Bravery": "Bravery is a synonym but not the quoted word."
+  }
+ },
+ "technology-d997db4b90": {
+  "why": "The iPhone was announced and released in 2007.",
+  "wrong": {
+   "2005": "\"2005\" doesn't fit. Apple unveiled the first iPhone in January 2007 and sold it that June."
+  }
+ },
+ "technology-6aabc18abc": {
+  "why": "BlackBerry, formerly Research In Motion, was founded in Waterloo, Canada.",
+  "wrong": {
+   "Norway": "\"Norway\" doesn't fit. BlackBerry is Canadian, headquartered in Waterloo, Ontario.",
+   "United States of America": "\"United States of America\" doesn't fit. BlackBerry is Canadian, headquartered in Waterloo, Ontario.",
+   "United Kingdom": "\"United Kingdom\" doesn't fit. BlackBerry is Canadian, headquartered in Waterloo, Ontario."
+  }
+ },
+ "technology-12203270c3": {
+  "why": "Benjamin Franklin used \"battery\" for linked Leyden jars in the 1740s.",
+  "wrong": {
+   "Nikola Tesla": "Tesla came much later.",
+   "Luigi Galvani": "Galvani studied animal electricity.",
+   "Alessandro Volta": "Volta built the first chemical battery afterwards."
+  }
+ },
+ "technology-71e7491057": {
+  "why": "Oculus launched the Rift Kickstarter in 2012.",
+  "wrong": {
+   "2013": "By 2013 development kits were shipping."
+  }
+ },
+ "technology-dfe16b2fa4": {
+  "why": "Sony introduced Betamax in 1975.",
+  "wrong": {
+   "Panasonic": "Panasonic's parent backed VHS."
+  }
+ },
+ "technology-d7d8136d07": {
+  "why": "The M1 Garand fires the .30-06 Springfield.",
+  "wrong": {
+   ".308": ".308 was developed later.",
+   "7.62": "\"7.62\" alone names several other cartridges.",
+   "7.62x51mm": "7.62x51mm is the later NATO round."
+  }
+ },
+ "technology-50c1dffbb0": {
+  "why": "Alexa is Amazon's assistant.",
+  "wrong": {
+   "Google Assistant": "Google Assistant is Google's.",
+   "Siri": "Siri is Apple's.",
+   "Cortana": "Cortana is Microsoft's."
+  }
+ },
+ "technology-a3523f3fd1": {
+  "why": "Sony's first CD player went on sale in 1982.",
+  "wrong": {
+   "1983": "1983 is when players reached the US."
+  }
+ },
+ "technology-a6287c07e8": {
+  "why": "The DVD format was developed and announced in 1995.",
+  "wrong": {
+   "2000": "By 2000 it was already common."
+  }
+ },
+ "technology-0c9eff8cce": {
+  "why": "Remington made typewriters, and the Remington typewriter became famous.",
+  "wrong": {
+   "Blenders": "\"Blenders\" doesn't fit. Remington is known for building typewriters alongside its firearms history.",
+   "Ceiling Fans": "\"Ceiling Fans\" doesn't fit. Remington is known for building typewriters alongside its firearms history.",
+   "Door Knobs": "\"Door Knobs\" doesn't fit. Remington is known for building typewriters alongside its firearms history."
+  }
+ },
+ "technology-4b9abdbac1": {
+  "why": "A lever is a rigid bar that pivots on a fulcrum.",
+  "wrong": {
+   "Wedge": "A wedge is a splitting tool.",
+   "Screw": "A screw is a spiral incline.",
+   "Pulley": "A pulley is a wheel with a rope."
+  }
+ },
+ "technology-0bf4c20e47": {
+  "why": "A sphygmomanometer measures blood pressure.",
+  "wrong": {
+   "Barometer": "A barometer measures air pressure.",
+   "Ruler": "A ruler measures length."
+  }
+ },
+ "technology-b3c9fa10d2": {
+  "why": "James Watt patented rotary motion from a steam engine in 1781.",
+  "wrong": {
+   "Nikola Tesla": "Tesla worked on electricity a century later.",
+   "Albert Einstein": "Einstein was a physicist of the 20th century.",
+   "Alessandro Volta": "Volta invented the battery."
+  }
+ },
+ "technology-3a1a1a5b37": {
+  "why": "Wakamaru is a home companion robot made by Mitsubishi Heavy Industries.",
+  "wrong": {
+   "A pickup truck": "\"A pickup truck\" doesn't fit. Wakamaru is a yellow humanoid robot designed to assist people at home.",
+   "An motorcycle": "\"An motorcycle\" doesn't fit. Wakamaru is a yellow humanoid robot designed to assist people at home.",
+   "A motorboat": "\"A motorboat\" doesn't fit. Wakamaru is a yellow humanoid robot designed to assist people at home."
+  }
+ },
+ "technology-154e4d2570": {
+  "why": "Kemeny and Kurtz created BASIC at Dartmouth.",
+  "wrong": {
+   "PASCAL": "Pascal is by Niklaus Wirth.",
+   "COBOL": "COBOL was designed for business.",
+   "Visual BASIC": "Visual Basic came from Microsoft decades later."
+  }
+ },
+ "technology-836d9ccb4d": {
+  "why": "Spam over instant messaging is called \"spim\".",
+  "wrong": {
+   "Inspam": "\"Inspam\" doesn't fit. The accepted term blends 'spam' and 'IM' into 'spim'.",
+   "Spamage": "\"Spamage\" doesn't fit. The accepted term blends 'spam' and 'IM' into 'spim'.",
+   "InstaSpam": "\"InstaSpam\" doesn't fit. The accepted term blends 'spam' and 'IM' into 'spim'."
+  }
+ },
+ "technology-c59bf7ee67": {
+  "why": "Windows 1.0 was released in November 1985 as a graphical shell running on top of MS-DOS.",
+  "wrong": {
+   "1961": "In 1961 there were no personal computers to run it.",
+   "1971": "1971 is the year of the first microprocessor, years before Microsoft existed.",
+   "1991": "By 1991 Windows was already on version 3.0."
+  }
+ },
+ "technology-295bbf2b84": {
+  "why": "The antitrust case alleged Microsoft tried to undermine Java, which threatened Windows.",
+  "wrong": {
+   "LINUS": "Linus is Linux's creator, not a language.",
+   "LOTUS": "Lotus was a software company."
+  }
+ },
+ "technology-eb9e0e150f": {
+  "why": "Michael Dell started PC's Limited in his dorm, which became Dell.",
+  "wrong": {
+   "Friedrich Engels": "Engels was a 19th-century philosopher.",
+   "William Gates": "Gates studied at Harvard and co-founded Microsoft.",
+   "Larry Ellison": "Ellison co-founded Oracle."
+  }
+ },
+ "technology-c34b91659b": {
+  "why": "Grace Hopper's work was central to COBOL.",
+  "wrong": {
+   "FORTRAN": "FORTRAN was developed at IBM under John Backus.",
+   "VISUAL BASIC": "Visual Basic is a Microsoft product.",
+   "BASIC": "BASIC came from Kemeny and Kurtz."
+  }
+ },
+ "technology-d153908c6e": {
+  "why": "An avatar is the image representing a user online.",
+  "wrong": {
+   "Bitmap": "A bitmap is an image file format.",
+   "Cookie": "A cookie is data stored by a browser.",
+   "Applet": "An applet is a small program."
+  }
+ },
+ "technology-78debdf4a2": {
+  "why": "LOL means laughing out loud.",
+  "wrong": {}
+ },
+ "technology-16d3340e59": {
+  "why": "Windows are parts of a building and Microsoft's operating system.",
+  "wrong": {}
+ },
+ "technology-b4506a9356": {
+  "why": "A computer mouse plugs into USB.",
+  "wrong": {}
+ },
+ "technology-6d27b99c4a": {
+  "why": "A firewall filters network traffic to protect computers.",
+  "wrong": {
+   "Wooden wall": "\"Wooden wall\" doesn't fit. The security barrier for networks is called a firewall, named after fire-blocking walls.",
+   "Brickwall": "\"Brickwall\" doesn't fit. The security barrier for networks is called a firewall, named after fire-blocking walls.",
+   "Protective wall": "\"Protective wall\" doesn't fit. The security barrier for networks is called a firewall, named after fire-blocking walls."
+  }
+ },
+ "technology-18d89aee1e": {
+  "why": "Sun Microsystems sold computers and software and created Java.",
+  "wrong": {}
+ },
+ "technology-33db9ebd60": {
+  "why": "Software errors are called bugs.",
+  "wrong": {
+   "Spiders": "Spiders are web crawlers, not errors."
+  }
+ },
+ "technology-52cd62ce1c": {
+  "why": "Mainframes process huge volumes of data for large organizations.",
+  "wrong": {
+   "A-frame": "An A-frame is a building or structure shape.",
+   "Body-on-frame": "Body-on-frame is a car construction.",
+   "Window-frame": "A window frame holds glass."
+  }
+ },
+ "technology-59682c4693": {
+  "why": "Red Hat is a major Linux distributor.",
+  "wrong": {
+   "Black Hat": "Black hat means a malicious hacker.",
+   "White Hat": "White hat means an ethical hacker.",
+   "Blue Hat": "Blue hat is a Microsoft security conference name, not a distribution."
+  }
+ },
+ "technology-00cd6390c1": {
+  "why": "Java is an Indonesian island and a programming language.",
+  "wrong": {}
+ },
+ "technology-e7821daead": {
+  "why": "NCSA Mosaic made the web popular, and early Internet Explorer was licensed from it.",
+  "wrong": {
+   "Opera": "Opera came later.",
+   "lynx": "Lynx is a text browser."
+  }
+ },
+ "technology-2730faae15": {
+  "why": "The widely quoted figure is about four years for the web to reach 50 million users.",
+  "wrong": {}
+ },
+ "technology-839563432b": {
+  "why": "The Internet has no central computer: it is a network of networks.",
+  "wrong": {
+   "Greenwich, England": "Greenwich is the time reference.",
+   "Geneva, Switzerland": "Geneva is home to CERN, not a main computer."
+  }
+ },
+ "technology-6ef6ba4358": {
+  "why": "A web server is the computer (and its software) that serves a site's pages and programs.",
+  "wrong": {}
+ },
+ "technology-97ff842c47": {
+  "why": "ICQ was one of the first popular instant messengers.",
+  "wrong": {}
+ },
+ "technology-07120c3003": {
+  "why": "A cookie is a small piece of data a website stores on your computer.",
+  "wrong": {
+   "A portion of a program governing a web page": "It is stored data, not a part of the program."
+  }
+ },
+ "technology-2e4d4e6c4c": {
+  "why": "All three are web browsers.",
+  "wrong": {
+   "Internet service providers": "Providers sell Internet access.",
+   "Hypertext transfer protocols": "HTTP is the protocol browsers use.",
+   "Search engines": "Search engines such as Google find pages."
+  }
+ },
+ "technology-9f3987123b": {
+  "why": "\".com\" originally meant commercial.",
+  "wrong": {
+   "Complicated": "\"Complicated\" doesn't fit. The .com domain was created for commercial organizations.",
+   "Communication": "\"Communication\" doesn't fit. The .com domain was created for commercial organizations.",
+   "Compensated": "\"Compensated\" doesn't fit. The .com domain was created for commercial organizations."
+  }
+ },
+ "technology-a326408a46": {
+  "why": "ZZZ shows sleep, so it means tired or bored.",
+  "wrong": {
+   "zero, zilch, zip": "\"zero, zilch, zip\" doesn't fit. ZZZ imitates snoring in comics, so online it signals being sleepy or bored."
+  }
+ },
+ "technology-9fe3c812b1": {
+  "why": "Pi is irrational, so no computer can ever give an exact full value; that statement is false.",
+  "wrong": {
+   "Pi is transcendental": "Pi is proven transcendental, so this is true.",
+   "People compete to see who can memorize the most digits of pi": "Memorizing contests exist, so this is true.",
+   "Lars Erickson wrote a symphony based on pi": "Lars Erickson did compose a Pi Symphony."
+  }
+ },
+ "technology-87cc832cac": {
+  "why": "IC means integrated circuit.",
+  "wrong": {
+   "InterChip": "\"InterChip\" doesn't fit. A computer chip is an integrated circuit, many components on one piece of silicon.",
+   "InterCircuit": "\"InterCircuit\" doesn't fit. A computer chip is an integrated circuit, many components on one piece of silicon."
+  }
+ },
+ "technology-61e963ac3d": {
+  "why": "The main board is the motherboard.",
+  "wrong": {
+   "daughter card": "A daughter card plugs into the motherboard."
+  }
+ },
+ "technology-1550d04e04": {
+  "why": "Smaller add-on boards are called daughter cards.",
+  "wrong": {
+   "son boards": "\"son boards\" doesn't fit. Small boards that plug into the main board are called daughter cards.",
+   "father cards": "\"father cards\" doesn't fit. Small boards that plug into the main board are called daughter cards.",
+   "motherboards": "The motherboard is the large one."
+  }
+ },
+ "technology-5c6a5e4a34": {
+  "why": "The CPU usually runs hottest, which is why it has a dedicated cooler.",
+  "wrong": {
+   "Fan": "The fan removes heat.",
+   "RAM": "RAM runs much cooler.",
+   "Hard Drive": "A hard drive stays cool."
+  }
+ },
+ "technology-a11a82dc21": {
+  "why": "The hard drive keeps data when the power is off.",
+  "wrong": {
+   "Networking Cards": "Network cards handle connections.",
+   "RAM": "RAM is cleared when powered off.",
+   "Motherboards": "The motherboard connects components."
+  }
+ },
+ "technology-f1f4cc0b58": {
+  "why": "USB is the common port for peripherals.",
+  "wrong": {
+   "Jack": "A jack is a general socket, usually for audio.",
+   "Floppy Drive": "A floppy drive is storage."
+  }
+ },
+ "technology-ee210b277f": {
+  "why": "Windows Vista is an operating system.",
+  "wrong": {
+   "Norton Anti-Virus": "Norton is security software.",
+   "Office - Professional edition": "Office is an application suite.",
+   "Microsoft": "Microsoft is a company."
+  }
+ },
+ "technology-6de16371e0": {
+  "why": "DVD±RW/CD-RW means the drive can read, write and rewrite those discs.",
+  "wrong": {
+   "No capabilities are indicated. This is a programming language.": "It describes hardware, not a language.",
+   "There are two disc drives, one for DVD and one for CD.": "It is usually one combined drive.",
+   "The DVD and CD drive is removable": "The label says nothing about being removable."
+  }
+ },
+ "technology-9a98ed3ee7": {
+  "why": "Prolog programs are written as Horn clauses.",
+  "wrong": {
+   "Erlang": "Erlang borrowed Prolog-like syntax but is functional.",
+   "Lisp": "Lisp is based on lambda calculus ideas.",
+   "PL/I": "PL/I is a procedural language."
+  }
+ },
+ "technology-ee28fc2402": {
+  "why": "The book is by Brian Kernighan and Dennis M. Ritchie.",
+  "wrong": {
+   "DRM": "DRM stands for digital rights management.",
+   "MDR": "The initials are Ritchie's: D, M, R.",
+   "RMD": "The initials are in the wrong order."
+  }
+ },
+ "technology-4cf387c579": {
+  "why": "Charles Babbage designed the Difference Engine.",
+  "wrong": {
+   "John Vincent Atanasoff": "Atanasoff built an early electronic computer.",
+   "Blaise Pascal": "Pascal made a mechanical calculator in the 1600s."
+  }
+ },
+ "technology-956036f530": {
+  "why": "A terabit is one trillion bits.",
+  "wrong": {
+   "8": "8 is the number of bits in a byte.",
+   "1,000": "1,000 bits is a kilobit."
+  }
+ },
+ "technology-35dee19b79": {
+  "why": "A 250 GB drive is 250 billion bytes, which Windows shows in binary units as about 232.8 GB.",
+  "wrong": {
+   "250 GB": "Windows does not count in decimal.",
+   "249.9 GB": "The difference is much bigger than 0.1 GB."
+  }
+ },
+ "technology-db9c644e75": {
+  "why": "A 32-bit system can address about 4 GB in total, so it cannot use a full 4 GB of RAM.",
+  "wrong": {
+   "3.5 GB": "3.5 GB can be used on many systems.",
+   "1 GB": "1 GB is well within range.",
+   "3 GB": "3 GB is within range."
+  }
+ },
+ "technology-040342e4bc": {
+  "why": "Windows 7 was once known as Blackcomb and then Vienna.",
+  "wrong": {
+   "Mojave": "Mojave is a macOS release.",
+   "Vista": "Vista is the one it replaced.",
+   "Mac OS X Leopard": "Leopard is Apple's."
+  }
+ },
+ "technology-e5e08ace74": {
+  "why": "Vladimir Lukyanov built the water integrator in the Soviet Union in 1936.",
+  "wrong": {
+   "Great Britain": "Britain had the MONIAC, a different water computer."
+  }
+ },
+ "technology-acd39dc2c4": {
+  "why": "Alan Turing is regarded as the father of computer science.",
+  "wrong": {
+   "Max Newman": "Max Newman led wartime codebreaking machines.",
+   "Ada Lovelace": "Ada Lovelace wrote an early program in the 1840s.",
+   "John Atanasoff": "Atanasoff built an early electronic computer."
+  }
+ },
+ "technology-5d388e95b8": {
+  "why": "Fortran, from IBM in 1957, was the first widely implemented high-level language.",
+  "wrong": {
+   "Cobol": "COBOL came in 1959.",
+   "BASIC": "BASIC came in 1964.",
+   "Pascal": "Pascal came in 1970."
+  }
+ },
+ "technology-168362210a": {
+  "why": "Transistors replaced vacuum tubes in second-generation computers.",
+  "wrong": {
+   "diodes": "Diodes alone cannot amplify or switch like tubes.",
+   "chips": "Integrated circuits came in the third generation.",
+   "processors": "Processors are built from these parts."
+  }
+ },
+ "technology-f2798d9568": {
+  "why": "Kilby and Noyce independently invented the integrated circuit.",
+  "wrong": {
+   "the transistor": "The transistor was invented at Bell Labs in 1947."
+  }
+ },
+ "technology-97bf6cc163": {
+  "why": "Steve Wozniak designed the Apple I and II.",
+  "wrong": {
+   "Steve Jobs": "Jobs led business and design.",
+   "John Vincent Atanasoff": "Atanasoff built an early research computer."
+  }
+ },
+ "technology-5efcb3c3d4": {
+  "why": "Windows 95 introduced Plug and Play.",
+  "wrong": {
+   "Windows XP": "XP came later."
+  }
+ },
+ "technology-1df2c26681": {
+  "why": "Librarian Jean Armour Polly popularized \"surfing the Internet\" in 1992.",
+  "wrong": {
+   "Marvin Minsky": "Minsky was an AI pioneer.",
+   "Tim Lee-Berniers": "Berners-Lee invented the web.",
+   "Gregory Chaitin": "Chaitin works in information theory."
+  }
+ },
+ "technology-89c366a30b": {
+  "why": "ipconfig /all shows full details including DHCP lease times.",
+  "wrong": {
+   "ifconfig /all": "ifconfig is a Unix command.",
+   "ipconfig": "Plain ipconfig omits the lease details."
+  }
+ },
+ "technology-abdd09cf41": {
+  "why": "USB means Universal Serial Bus.",
+  "wrong": {
+   "Universal Service Bus": "The middle word is Serial."
+  }
+ },
+ "technology-9c0e1452b2": {
+  "why": "PC means personal computer.",
+  "wrong": {}
+ },
+ "technology-0feccd0890": {
+  "why": "WWW means World Wide Web.",
+  "wrong": {}
+ },
+ "technology-23df50ef28": {
+  "why": "FAT is the File Allocation Table.",
+  "wrong": {}
+ },
+ "technology-b24e037093": {
+  "why": "IT means Information Technology.",
+  "wrong": {
+   "Internet Technology": "The I is Information."
+  }
+ },
+ "technology-0eb92a5e31": {
+  "why": "IMAP is the Internet Message Access Protocol.",
+  "wrong": {}
+ },
+ "technology-206b84b82d": {
+  "why": "HTML is HyperText Markup Language.",
+  "wrong": {
+   "Hyper Text Make-up Language": "The M is Markup."
+  }
+ },
+ "technology-f20660490a": {
+  "why": "IRC is Internet Relay Chat.",
+  "wrong": {}
+ },
+ "technology-787381cd4f": {
+  "why": "Eclipse is a popular programming environment.",
+  "wrong": {}
+ },
+ "technology-eec32ac4af": {
+  "why": "Browsers store cookies.",
+  "wrong": {
+   "Biscuits": "\"Biscuits\" is British for cookies, but the term is cookies."
+  }
+ },
+ "technology-a4c7da475d": {
+  "why": "Choreography is also the term for how services coordinate with each other.",
+  "wrong": {
+   "Libretto": "A libretto is an opera's text."
+  }
+ },
+ "technology-32b03b8d14": {
+  "why": "Microsoft, meaning small software, is based in Redmond.",
+  "wrong": {}
+ },
+ "technology-3a010477c8": {
+  "why": "C is a widely used language.",
+  "wrong": {
+   "E": "E is an obscure language, not a popular one.",
+   "B": "B was C's predecessor and is no longer popular."
+  }
+ },
+ "technology-16fc01f3a6": {
+  "why": "Ericsson partnered with Texas Instruments for the chips.",
+  "wrong": {
+   "Motorola": "Motorola competed in phones."
+  }
+ },
+ "technology-ae62c598f1": {
+  "why": "George Dantzig developed the simplex method.",
+  "wrong": {
+   "Sir Isaac Newton": "Newton lived centuries before linear programming.",
+   "Alfred Whitehead": "Whitehead was a logician."
+  }
+ }
+}

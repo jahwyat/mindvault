@@ -1,0 +1,981 @@
+{
+ "astronomy-d235f32c1a": {
+  "why": "John Young first went to lunar orbit on Apollo 10, after Apollo 8.",
+  "wrong": {
+   "James Lovell": "Lovell flew on Apollo 8.",
+   "Frank Borman": "Borman commanded Apollo 8.",
+   "William Anders": "Anders flew on Apollo 8."
+  }
+ },
+ "astronomy-eeca28aa31": {
+  "why": "McCandless and Stewart flew free with jetpacks on shuttle mission STS-41-B in 1984.",
+  "wrong": {
+   "Aleksandr Balandin and Vladimir Dzhanibekov": "These were Soviet cosmonauts, not NASA astronauts."
+  }
+ },
+ "astronomy-86a5975a8e": {
+  "why": "Curiosity landed in Gale crater on Mars.",
+  "wrong": {
+   "Venus": "Venus is far too hot for a rover of this kind.",
+   "Neptune": "Neptune is a gas-and-ice giant with no surface to land on.",
+   "Mercury": "No rover has landed on Mercury."
+  }
+ },
+ "astronomy-724b000a28": {
+  "why": "Radar-bright \"snow\" of metallic compounds coats Venus's high mountains.",
+  "wrong": {}
+ },
+ "astronomy-1ee187cf21": {
+  "why": "Jupiter's Great Red Spot is a huge storm seen for centuries.",
+  "wrong": {
+   "Neptune": "Neptune had a Great Dark Spot.",
+   "Saturn": "Saturn's great storms are white."
+  }
+ },
+ "astronomy-7a740f64f0": {
+  "why": "Ford Prefect is from a planet near Betelgeuse, usually the second-brightest star in Orion.",
+  "wrong": {
+   "Rigel": "Rigel is Orion's brightest star and not Ford's home.",
+   "Aldebaran": "Aldebaran is in Taurus.",
+   "Sirius": "Sirius is in Canis Major."
+  }
+ },
+ "astronomy-819df4ecca": {
+  "why": "Andromeda is a spiral galaxy.",
+  "wrong": {
+   "Elliptical": "Elliptical galaxies lack spiral arms.",
+   "Cubic": "\"Cubic\" is not a type of galaxy.",
+   "Irregular": "Irregular galaxies have no clear shape."
+  }
+ },
+ "astronomy-93938caf03": {
+  "why": "Laika, a stray from Moscow, orbited aboard Sputnik 2.",
+  "wrong": {
+   "Goofy": "Goofy is a cartoon character."
+  }
+ },
+ "astronomy-92939f939d": {
+  "why": "Asteroids are rocky leftovers from when the Solar System formed about 4.6 billion years ago.",
+  "wrong": {
+   "Nebulae": "Nebulae are clouds of gas and dust, not small solid bodies left over from planet building.",
+   "Planets": "Planets formed from the material and are not the small bodies."
+  }
+ },
+ "astronomy-0823c5575f": {
+  "why": "Venus is slightly smaller than Earth and comes closer to it than any other planet.",
+  "wrong": {
+   "Uranus": "Uranus is far larger and distant.",
+   "Mars": "Mars is about half Earth's size.",
+   "Saturn": "Saturn is a giant planet."
+  }
+ },
+ "astronomy-77febc36b4": {
+  "why": "Neptune is the Roman name for the sea god the Greeks called Poseidon.",
+  "wrong": {
+   "Mercury": "Mercury is the messenger god.",
+   "Pluto": "Pluto is god of the underworld.",
+   "Uranus": "Uranus is the sky."
+  }
+ },
+ "astronomy-ce3a7b6c3d": {
+  "why": "Mercury is closest to the Sun, with extreme swings between day and night.",
+  "wrong": {
+   "Neptune": "Neptune is very cold.",
+   "Pluto": "Pluto is far out and frigid.",
+   "Venus": "Venus is hot but is second from the Sun."
+  }
+ },
+ "astronomy-94c809737d": {
+  "why": "Earth is the only planet with large amounts of liquid water on its surface.",
+  "wrong": {
+   "Saturn": "Saturn is a gas giant.",
+   "Pluto": "Pluto is frozen and is a dwarf planet.",
+   "Mars": "Mars has ice but no oceans now."
+  }
+ },
+ "astronomy-bf77f74e43": {
+  "why": "Pluto takes about 248 years to orbit the Sun.",
+  "wrong": {
+   "Saturn": "Saturn takes about 29 years.",
+   "Neptune": "Neptune takes about 165 years.",
+   "Uranus": "Uranus takes about 84 years."
+  }
+ },
+ "astronomy-e3da958ff2": {
+  "why": "Jupiter is the largest planet and carries the Great Red Spot.",
+  "wrong": {
+   "Mars": "Mars is small.",
+   "Neptune": "Neptune is much smaller.",
+   "Saturn": "Saturn is second largest."
+  }
+ },
+ "astronomy-00fefe0987": {
+  "why": "All those moons orbit Uranus, most named from Shakespeare and Pope.",
+  "wrong": {
+   "Jupiter": "Jupiter's large moons are Io, Europa, Ganymede and Callisto.",
+   "Saturn": "Saturn's include Titan and Rhea.",
+   "Venus": "Venus has no moons."
+  }
+ },
+ "astronomy-8213216d8d": {
+  "why": "The greenhouse effect is the warming caused when gases absorb and re-emit infrared radiation.",
+  "wrong": {
+   "Ozone depletion": "Ozone depletion lets in more ultraviolet and is a different problem.",
+   "Global dimming": "Global dimming is a reduction in sunlight reaching the ground."
+  }
+ },
+ "astronomy-b0b1cafb0c": {
+  "why": "Io, squeezed by Jupiter's tides, is the most volcanically active body known.",
+  "wrong": {
+   "Titania": "Titania is an icy moon of Uranus.",
+   "Ganymede": "Ganymede is large and not actively volcanic.",
+   "Europa": "Europa is covered in ice over an ocean."
+  }
+ },
+ "astronomy-5957c6ea6c": {
+  "why": "Asteroid comes from Greek for \"star-like\", because they looked like points of light.",
+  "wrong": {
+   "Planet-like": "\"Planet-like\" would be planetoid."
+  }
+ },
+ "astronomy-835cc63230": {
+  "why": "The main asteroid belt lies between Mars and Jupiter.",
+  "wrong": {
+   "Between Jupiter and Saturn": "No major belt lies between Jupiter and Saturn."
+  }
+ },
+ "astronomy-75004c7249": {
+  "why": "A light year is about 5.9 trillion miles.",
+  "wrong": {
+   "Six zillion miles": "Zillion is not a real number.",
+   "Six million miles": "Six million miles is far less than the distance to the Sun.",
+   "Six billion miles": "Six billion miles is only light's travel in about nine hours."
+  }
+ },
+ "astronomy-5d01e58d0d": {
+  "why": "Its discoverers announced 2003 UB313, now Eris, as a tenth planet; it is now classed as a dwarf planet.",
+  "wrong": {
+   "A new galaxy": "It is a small icy body, not a galaxy.",
+   "A possible black hole near the edge of the Solar system": "\"A possible black hole near the edge of the Solar system\" doesn't fit. 2003 UB313 is the icy body now named Eris, which its finders called a tenth planet."
+  }
+ },
+ "astronomy-e8db0cd1b6": {
+  "why": "Alan Shepard made the first American spaceflight on May 5, 1961.",
+  "wrong": {
+   "Buzz Aldrin": "Aldrin first flew in 1966.",
+   "Neil Armstrong": "Armstrong first flew in 1966.",
+   "John Glenn": "Glenn flew in February 1962."
+  }
+ },
+ "astronomy-d7376b01b0": {
+  "why": "2001 Mars Odyssey was launched in 2001 to map the surface and look for water ice and volcanic activity from orbit.",
+  "wrong": {
+   "Mars Exploration Rover": "The Exploration Rovers, Spirit and Opportunity, were landed vehicles launched in 2003.",
+   "Mars Reconnaissance Orbiter": "The Reconnaissance Orbiter launched in 2005.",
+   "Mars Pathfinder": "Pathfinder was a 1996 lander with a small rover."
+  }
+ },
+ "astronomy-5b725e0d8e": {
+  "why": "New Horizons was launched in January 2006 and reached Pluto in July 2015, a trip of about nine years.",
+  "wrong": {
+   "4": "Four years is far too short for the distance.",
+   "13": "Thirteen years would have meant arriving in 2019."
+  }
+ },
+ "astronomy-741a58943f": {
+  "why": "China is not an ISS partner; it runs its own Tiangong station.",
+  "wrong": {
+   "Russian Federal Space Agency": "Russia's space agency is a core partner.",
+   "Canadian Space Agency": "Canada contributes the robotic arms.",
+   "Japan Aerospace Exploration Agency": "Japan contributes the Kibo laboratory."
+  }
+ },
+ "astronomy-faf27ea09f": {
+  "why": "Venus is called Earth's sister because it is so similar in size and mass.",
+  "wrong": {
+   "Mercury": "Mercury is much smaller.",
+   "Saturn": "Saturn is a gas giant.",
+   "Mars": "Mars is about half Earth's diameter."
+  }
+ },
+ "astronomy-86aa69ce95": {
+  "why": "Pluto was reclassified as a dwarf planet in 2006, and Tyson was a well-known voice for demoting it.",
+  "wrong": {
+   "Neptune": "Neptune remains a planet.",
+   "Uranus": "Uranus remains a planet.",
+   "Mercury": "Mercury remains a planet."
+  }
+ },
+ "astronomy-7b80573cf3": {
+  "why": "Jupiter is named for the king of the Roman gods.",
+  "wrong": {
+   "Mars": "Mars is the god of war.",
+   "Neptune": "Neptune is the god of the sea.",
+   "Saturn": "Saturn is Jupiter's father, the god of agriculture."
+  }
+ },
+ "astronomy-3772fd3951": {
+  "why": "Mars looks red because of iron oxide in its soil.",
+  "wrong": {
+   "Mercury": "Mercury is gray.",
+   "Neptune": "Neptune is blue.",
+   "Venus": "Venus is pale yellow-white."
+  }
+ },
+ "astronomy-7bc98524c1": {
+  "why": "Mars is named for the Roman god of war.",
+  "wrong": {
+   "Uranus": "Uranus is a Greek sky god.",
+   "Mercury": "Mercury is the messenger god.",
+   "Saturn": "Saturn is the god of agriculture."
+  }
+ },
+ "astronomy-15a0a06876": {
+  "why": "Io and Europa are two of Jupiter's four Galilean moons.",
+  "wrong": {
+   "Pluto": "Pluto's moons include Charon.",
+   "Venus": "Venus has no moons.",
+   "Saturn": "Saturn's large moons include Titan."
+  }
+ },
+ "astronomy-4b9bc3c5ad": {
+  "why": "Earth is the Blue Planet because oceans cover most of it.",
+  "wrong": {
+   "Neptune": "Neptune looks blue, but the nickname belongs to Earth.",
+   "Venus": "Venus is wrapped in pale clouds.",
+   "Saturn": "Saturn is golden."
+  }
+ },
+ "astronomy-73525b0a00": {
+  "why": "Mercury is the closest planet to the Sun.",
+  "wrong": {
+   "Venus": "Venus is second.",
+   "Mars": "Mars is fourth.",
+   "Earth": "Earth is third."
+  }
+ },
+ "astronomy-169bd0658c": {
+  "why": "The sixth planet is Saturn, famous for its bright ring system.",
+  "wrong": {
+   "Its gigantic craters": "Giant craters are not what marks Saturn, a gas giant.",
+   "Its active volcanoes": "Saturn has no surface volcanoes.",
+   "Its silver coloring": "It is pale gold, not silver."
+  }
+ },
+ "astronomy-3f621b8bd9": {
+  "why": "Venus shines brightly after sunset, so it is called the Evening Star.",
+  "wrong": {
+   "Earth": "We stand on Earth, so it cannot be a star in our sky.",
+   "Uranus": "Uranus is barely visible to the naked eye."
+  }
+ },
+ "astronomy-7473db56ed": {
+  "why": "\"Earth\" comes from Old English and Germanic words for ground, not from a Greek or Roman god's name.",
+  "wrong": {
+   "Mercury": "Mercury is a Roman god.",
+   "Saturn": "Saturn is a Roman god.",
+   "Uranus": "Uranus is a Greek god."
+  }
+ },
+ "astronomy-aa99236482": {
+  "why": "Earth is the largest of the four rocky planets.",
+  "wrong": {
+   "Mars": "Mars is about half as wide.",
+   "Venus": "Venus is slightly smaller than Earth.",
+   "Jupiter": "Jupiter is a gas giant, not terrestrial."
+  }
+ },
+ "astronomy-c652a41399": {
+  "why": "World population was about 6.6 billion in 2007.",
+  "wrong": {
+   "60,000,000,000": "Sixty billion is nine times too many.",
+   "660,000,000,000": "That is a hundred times too many.",
+   "6,600,000,000,000": "That is a thousand times too many."
+  }
+ },
+ "astronomy-29559fe6ed": {
+  "why": "Halley's Comet returns roughly every 76 years; it was last seen in 1986.",
+  "wrong": {
+   "Every 100 years": "Its period is shorter than a century.",
+   "Every 30 years": "Thirty years is far too short.",
+   "Every 25 years": "Twenty-five years is far too short."
+  }
+ },
+ "astronomy-85d17c1d7c": {
+  "why": "Newton's Principia was published in 1687.",
+  "wrong": {
+   "1477": "1477 is long before Newton.",
+   "1535": "Newton was not born until 1643.",
+   "1720": "By 1720 the book was decades old."
+  }
+ },
+ "astronomy-9adb7ea7e8": {
+  "why": "High surface tension helps water climb and move through narrow vessels and soil, which carries nutrients.",
+  "wrong": {
+   "Dissolving of nutrients": "Dissolving depends on water's polarity as a solvent."
+  }
+ },
+ "astronomy-3a027ae46c": {
+  "why": "Andromeda comes from Greek words usually read as \"ruler of men\".",
+  "wrong": {
+   "Centaurus": "Centaurus is the centaur.",
+   "Cassiopeia": "Cassiopeia was Andromeda's mother; the name does not mean this.",
+   "Hercules": "Hercules means \"glory of Hera\"."
+  }
+ },
+ "astronomy-454488a65d": {
+  "why": "Earth takes about 365.25 days to circle the Sun.",
+  "wrong": {
+   "2 Years": "Two years is closer to Mars's orbit.",
+   "8 Months": "Eight months is near Venus's orbit.",
+   "24 Hours": "24 hours is one rotation, not one orbit."
+  }
+ },
+ "astronomy-20383ec82e": {
+  "why": "Earth rotates once in about 24 hours.",
+  "wrong": {}
+ },
+ "astronomy-a5ee422194": {
+  "why": "Venus is Earth's \"sister\" because of its similar size, mass and makeup.",
+  "wrong": {
+   "Mercury": "Mercury is much smaller.",
+   "Mars": "Mars is smaller and is not usually given the title.",
+   "Pluto": "Pluto is a tiny dwarf planet."
+  }
+ },
+ "astronomy-15354b832d": {
+  "why": "Earth averages about 93 million miles from the Sun.",
+  "wrong": {
+   "42": "42 million would be inside Venus's orbit."
+  }
+ },
+ "astronomy-0af089460e": {
+  "why": "Radiometric dating of meteorites shows the Solar System is about 4.5 billion years old.",
+  "wrong": {
+   "10 billion years": "The Universe is about 13.8 billion, but the Sun is younger than 10 billion.",
+   "3.5 billion years": "Life may date to about 3.5 billion years; Earth is older."
+  }
+ },
+ "astronomy-b8ff31d762": {
+  "why": "A node is where an inclined orbit crosses the reference plane of Earth's orbit.",
+  "wrong": {
+   "Apogee": "Apogee is the farthest point from Earth.",
+   "Prominence": "A prominence is a loop of gas on the Sun.",
+   "Perigee": "Perigee is the closest point to Earth."
+  }
+ },
+ "astronomy-e58010ee51": {
+  "why": "The South Pole-Aitken basin on the Moon is the largest known crater on any natural satellite.",
+  "wrong": {
+   "Titan": "Titan's thick atmosphere and weather erase many craters.",
+   "Deimos": "Deimos is only about 12 km across.",
+   "Io": "Io's volcanoes constantly bury its craters."
+  }
+ },
+ "astronomy-79fe7a19ff": {
+  "why": "Ganymede, a moon of Jupiter, is the largest moon and wider than Mercury.",
+  "wrong": {
+   "Titan": "Titan is second.",
+   "Callisto": "Callisto is third.",
+   "Europa": "Europa is smaller than our Moon."
+  }
+ },
+ "astronomy-7053a44f18": {
+  "why": "Saturn has the most known moons, well over a hundred, after many small ones were confirmed in recent years.",
+  "wrong": {
+   "Uranus": "Uranus has far fewer moons.",
+   "Neptune": "Neptune has far fewer moons.",
+   "Jupiter": "Jupiter held the lead for a while, but Saturn's newly found moons put it well ahead."
+  }
+ },
+ "astronomy-5289174894": {
+  "why": "Titan is the only moon with a thick atmosphere, mostly nitrogen.",
+  "wrong": {
+   "It is the only moon that is considered a captured object.": "Neptune's Triton is the classic captured moon.",
+   "It is the only moon with active volcanoes on its surface.": "Io is the volcanically active moon.",
+   "It is the only moon to have a retrograde orbit.": "Triton, not Titan, has the notable retrograde orbit."
+  }
+ },
+ "astronomy-985a5e31d4": {
+  "why": "Charon, found in 1978, is so large compared with Pluto that the pair are often called a double system.",
+  "wrong": {
+   "Nereid": "Nereid is a small moon of Neptune found in 1949.",
+   "Nix": "Nix was found in 2005.",
+   "Umbriel": "Umbriel was found in 1851."
+  }
+ },
+ "astronomy-89b9c80b83": {
+  "why": "Io is the most volcanically active body known.",
+  "wrong": {
+   "Europa": "Europa is an icy moon with an ocean beneath.",
+   "Callisto": "Callisto is old, cratered and quiet.",
+   "Ganymede": "Ganymede is not actively volcanic."
+  }
+ },
+ "astronomy-ec7a7f3fa7": {
+  "why": "Ariel is a moon of Uranus.",
+  "wrong": {
+   "Jupiter": "Jupiter's moons are named for figures linked to Zeus.",
+   "Neptune": "Neptune's moons are named for sea figures.",
+   "Saturn": "Saturn's are named for Titans and giants."
+  }
+ },
+ "astronomy-3571ff0ab0": {
+  "why": "Umbriel is the darkest of the large Uranian moons and has the bright ring of the crater Wunda.",
+  "wrong": {
+   "Oberon": "Oberon is the outermost and not the one with Wunda.",
+   "Titania": "Titania is the largest and brighter.",
+   "Ariel": "Ariel is the brightest of them."
+  }
+ },
+ "astronomy-6719d23e65": {
+  "why": "Tree-like ferns and their relatives formed the first forests in the Devonian, part of the Paleozoic.",
+  "wrong": {
+   "Cenozoic": "The Cenozoic is the age of mammals.",
+   "Precambrian": "The Precambrian had no land trees.",
+   "Mesozoic": "The Mesozoic is the age of dinosaurs, long after the first trees."
+  }
+ },
+ "astronomy-0f22e5a5cb": {
+  "why": "The false statement is the 150 m height: the tallest living redwoods are about 115 m.",
+  "wrong": {
+   "Sequoias are evergreen trees.": "Sequoias keep their needles all year, so this is true.",
+   "Sequoias are monoecious trees.": "They bear male and female cones on the same tree, so this is true.",
+   "Sequoias can live for more than 2000 years.": "Many live beyond 2,000 years, so this is true."
+  }
+ },
+ "astronomy-95f58cb876": {
+  "why": "The water cycle is also called the hydrologic cycle.",
+  "wrong": {
+   "Hydrographic cycle": "Hydrography is the mapping of water bodies.",
+   "Hydrodynamic cycle": "Hydrodynamics is the study of fluids in motion."
+  }
+ },
+ "astronomy-091c9d0e77": {
+  "why": "Ice caps and glaciers hold roughly 2% of Earth's water.",
+  "wrong": {}
+ },
+ "astronomy-3152da4a78": {
+  "why": "The ozone hole lets more ultraviolet radiation reach the ground.",
+  "wrong": {
+   "The Greenhouse Hole": "There is no \"greenhouse hole\".",
+   "Smog Tear": "Smog is pollution and does not tear the atmosphere."
+  }
+ },
+ "astronomy-59193443ee": {
+  "why": "Perihelion is the point of an orbit closest to the Sun.",
+  "wrong": {
+   "Aphelion": "Aphelion is the farthest point.",
+   "Summer Solstice": "A solstice is about the tilt of Earth's axis.",
+   "Autumnal Equinox": "An equinox is when day and night are about equal."
+  }
+ },
+ "astronomy-ebda746a20": {
+  "why": "Discovery carried Hubble into orbit in April 1990.",
+  "wrong": {
+   "1993": "1993 was the first repair mission."
+  }
+ },
+ "astronomy-252245f3a8": {
+  "why": "Yuri Gagarin orbited Earth on April 12, 1961.",
+  "wrong": {
+   "Georgi Dobrovolski": "Dobrovolski flew in 1971.",
+   "Neil Armstrong": "Armstrong first flew in 1966.",
+   "Kerim Kerimov": "Kerimov was a space program manager, not the first in orbit."
+  }
+ },
+ "astronomy-14b8b5f70b": {
+  "why": "Laika went into orbit on Sputnik 2 in 1957.",
+  "wrong": {
+   "Lisichka": "Lisichka died in a 1960 launch failure.",
+   "Belka": "Belka orbited in 1960 and returned, after Laika."
+  }
+ },
+ "astronomy-24960d3bd6": {
+  "why": "Yuri Malenchenko married by video link from the ISS in 2003.",
+  "wrong": {}
+ },
+ "astronomy-2a13440ea6": {
+  "why": "From the Sun outward: Mercury, Venus, Earth, Mars.",
+  "wrong": {
+   "Mars, Venus, Earth, Mercury": "That starts with the fourth planet.",
+   "Jupiter, Venus, Mars, Earth": "Jupiter is fifth, not first.",
+   "Saturn, Pluto, Jupiter, Earth": "Saturn is sixth, not first."
+  }
+ },
+ "astronomy-66f05f2f9f": {
+  "why": "The letters are planet initials, and after Jupiter comes Saturn, so S.",
+  "wrong": {
+   "R": "No planet starts with R.",
+   "P": "Pluto would come after Neptune and is no longer counted.",
+   "B": "No planet starts with B."
+  }
+ },
+ "astronomy-83536834b4": {
+  "why": "Our Solar System is in the Milky Way.",
+  "wrong": {
+   "The Large Magellanic Cloud": "The Large Magellanic Cloud is a satellite galaxy.",
+   "Andromeda": "Andromeda is our large neighbor.",
+   "Hollywood": "Hollywood is a district of Los Angeles."
+  }
+ },
+ "astronomy-5602129182": {
+  "why": "The smallest bird eggs, from hummingbirds such as the bee hummingbird, weigh about half a gram.",
+  "wrong": {}
+ },
+ "astronomy-0e682358d2": {
+  "why": "Arecibo's huge 305 m dish was a radio telescope; it collapsed in 2020.",
+  "wrong": {
+   "Dioptric telescope": "A dioptric telescope uses lenses.",
+   "Catadioptric telescope": "A catadioptric telescope combines lenses and mirrors.",
+   "Catoptric telescope": "A catoptric telescope is an optical mirror design."
+  }
+ },
+ "astronomy-076811c38d": {
+  "why": "Hubble observes ultraviolet, visible and near-infrared light, not radio waves.",
+  "wrong": {}
+ },
+ "astronomy-e1d7883ea8": {
+  "why": "The Sun holds about 99.8% of the Solar System's mass.",
+  "wrong": {}
+ },
+ "astronomy-a93a73cb93": {
+  "why": "Copernicus published the mathematical heliocentric model in 1543.",
+  "wrong": {
+   "Giovanni Cassini": "Cassini was Italian-French and later.",
+   "Thomas Harriot": "Harriot was English.",
+   "Galileo Galilei": "Galileo was Italian and supported Copernicus afterwards."
+  }
+ },
+ "astronomy-9488e9d4c5": {
+  "why": "Mars is named for the Roman god of war.",
+  "wrong": {
+   "A Candy Bar": "The candy bar is named for the Mars family.",
+   "Greek God of the Sea": "The Greek sea god is Poseidon."
+  }
+ },
+ "astronomy-61b757a1e7": {
+  "why": "Mariner 4 flew past Mars in 1965 and sent the first close-up pictures.",
+  "wrong": {
+   "Viking 1": "Viking 1 arrived in 1976.",
+   "Mars 2": "Mars 2 was launched in 1971.",
+   "Viking 2": "Viking 2 arrived in 1976."
+  }
+ },
+ "astronomy-2ddafa6256": {
+  "why": "Olympus Mons is about 22 km high, the tallest known volcano.",
+  "wrong": {
+   "Arsia Mons": "Arsia Mons is a smaller Tharsis volcano.",
+   "Syrtis Major": "Syrtis Major is a dark surface region.",
+   "Tharsis": "Tharsis is the plateau, not a single peak."
+  }
+ },
+ "astronomy-60473f8e6a": {
+  "why": "The Milky Way has a central bar with spiral arms, so it is a barred spiral.",
+  "wrong": {
+   "Elliptical": "\"Elliptical\" doesn't fit. The Milky Way is a disk with spiral arms and a central bar.",
+   "Spiral": "It is spiral, but the more precise answer is barred spiral.",
+   "Irregular": "It has a clear structure."
+  }
+ },
+ "astronomy-96db2c5fae": {
+  "why": "The question's answer is the Triangulum Galaxy, about 3 million light years away, visible only under very dark skies.",
+  "wrong": {
+   "Andromeda Galaxy(M31)": "Andromeda is easier to see but closer.",
+   "The Large Magellanic Cloud": "The Large Magellanic Cloud is far closer.",
+   "The Whirlpool Galaxy(M51)": "The Whirlpool is too faint for the naked eye."
+  }
+ },
+ "astronomy-9c06b2feb1": {
+  "why": "Ptolemy listed 48 constellations in the Almagest.",
+  "wrong": {
+   "Plato": "Plato was a philosopher, not a star cataloger.",
+   "Aristarchus": "Aristarchus is known for a Sun-centered model."
+  }
+ },
+ "astronomy-833b406d5b": {
+  "why": "The supernova of 1006, in Lupus, was the brightest recorded.",
+  "wrong": {}
+ },
+ "astronomy-d869cf5835": {
+  "why": "Venus takes about 225 Earth days to orbit the Sun.",
+  "wrong": {}
+ },
+ "astronomy-5388590a9c": {
+  "why": "Venus's atmosphere is about 96% carbon dioxide; it is the densest of the rocky planets.",
+  "wrong": {
+   "Oxygen": "Oxygen is scarce there.",
+   "Neon": "Neon is a trace gas.",
+   "Helium": "Helium is a trace gas."
+  }
+ },
+ "astronomy-f129699946": {
+  "why": "Venus's surface averages about 460°C.",
+  "wrong": {
+   "1,200 Degrees C.": "1,200°C is like molten lava."
+  }
+ },
+ "astronomy-5e71f86f7b": {
+  "why": "Senator Jake Garn of Utah flew on the shuttle in 1985.",
+  "wrong": {
+   "Bill Bradley": "Bradley was a senator but did not fly.",
+   "Tom McMillan": "McMillen was a congressman, not an astronaut.",
+   "John Glenn": "Glenn orbited in 1962 before he was a senator and flew the shuttle in 1998."
+  }
+ },
+ "astronomy-87f2800165": {
+  "why": "Neil Armstrong's young daughter Karen died in 1962.",
+  "wrong": {}
+ },
+ "astronomy-1ea2b2578e": {
+  "why": "Polaris is at the end of the handle of the Little Dipper in Ursa Minor.",
+  "wrong": {
+   "Ursa Major": "Ursa Major's stars point to it but it is not in that constellation.",
+   "Canis Lupus": "Canis Lupus is the wolf species, not this.",
+   "Canis Minor": "Canis Minor contains Procyon."
+  }
+ },
+ "astronomy-85c23fb22e": {
+  "why": "The brightest part of Ursa Major is known as the Big Dipper.",
+  "wrong": {
+   "The Lion": "The Lion is Leo.",
+   "Hercules": "Hercules is a separate constellation."
+  }
+ },
+ "astronomy-5f81a16e97": {
+  "why": "The Winged Horse, Pegasus, is a constellation but is not on the Sun's yearly path.",
+  "wrong": {
+   "The Fish": "The Fish is Pisces, a zodiac sign.",
+   "The Crab": "The Crab is Cancer, a zodiac constellation.",
+   "The Archer": "The Archer is Sagittarius, a zodiac constellation."
+  }
+ },
+ "astronomy-93ef623dc4": {
+  "why": "Tombaugh found Pluto in 1930 at Lowell Observatory.",
+  "wrong": {
+   "1754": "That is over 150 years before his birth.",
+   "1878": "Tombaugh was not born until 1906.",
+   "1910": "In 1910 he was a small child."
+  }
+ },
+ "astronomy-ae7ea8283a": {
+  "why": "Pluto is not in the asteroid belt; the largest object there is Ceres.",
+  "wrong": {
+   "It is a dwarf-planet.": "It is classed as a dwarf planet, so that is true.",
+   "It is a binary planet.": "Pluto and Charon are often called a binary system, so that is true.",
+   "It is a member of the Kupier belt.": "Pluto is a Kuiper belt object, so that is true."
+  }
+ },
+ "astronomy-ec4ffe49ce": {
+  "why": "The demotion gave English a new verb, \"plutoed\", meaning demoted or devalued.",
+  "wrong": {}
+ },
+ "astronomy-5ca8d36fd2": {
+  "why": "The Roman Jupiter corresponds to the Greek Zeus.",
+  "wrong": {
+   "Apollo": "Apollo is the god of light and music.",
+   "Ares": "Ares matches the Roman Mars.",
+   "Hara": "Hera matches Juno, Jupiter's wife."
+  }
+ },
+ "astronomy-4cccdf56c2": {
+  "why": "Jupiter takes about 11.86 years to go around the Sun.",
+  "wrong": {}
+ },
+ "astronomy-72d862b6b9": {
+  "why": "Jupiter averages about 778 million km from the Sun.",
+  "wrong": {
+   "77,800,000": "77.8 million is closer than Venus.",
+   "778,000": "778,000 km is about twice the Earth-Moon distance."
+  }
+ },
+ "astronomy-2d993904c6": {
+  "why": "Jupiter spins once in just under 10 hours, the shortest day of any planet.",
+  "wrong": {
+   "24 hours": "24 hours is Earth's day."
+  }
+ },
+ "astronomy-201aaa54ec": {
+  "why": "Pioneer 10 made the first Jupiter flyby in December 1973.",
+  "wrong": {
+   "Voyager 1": "Voyager 1 arrived in 1979.",
+   "Pioneer 11": "Pioneer 11 followed a year after Pioneer 10.",
+   "Voyager 2": "Voyager 2 arrived in 1979."
+  }
+ },
+ "astronomy-e163550ccb": {
+  "why": "Kepler's first law says planets move in ellipses with the Sun at one focus.",
+  "wrong": {
+   "Ray": "A ray is a straight line.",
+   "Circle": "Perfect circles were the older belief Kepler replaced.",
+   "Hyperbola": "A hyperbola is an open path that does not return."
+  }
+ },
+ "astronomy-670ce5f65b": {
+  "why": "Mercury is about 4,879 km across.",
+  "wrong": {
+   "10,787 km / 6,702 miles": "That is larger than Mars.",
+   "983 km / 610 miles": "That is smaller than our Moon by a lot.",
+   "3,576 km / 2 222 miles": "That is about the size of our Moon, less than Mercury."
+  }
+ },
+ "astronomy-398a035e7d": {
+  "why": "Mariner 10 flew past Mercury three times in 1974 and 1975.",
+  "wrong": {
+   "Voyager 2": "Voyager 2 visited the outer planets.",
+   "Mariner 11": "Mariner 11 became Voyager 1 and did not study Mercury.",
+   "Mariner 9": "Mariner 9 orbited Mars."
+  }
+ },
+ "astronomy-4547a3f716": {
+  "why": "Mercury circles the Sun in 88 days.",
+  "wrong": {
+   "2 years": "Two years is closer to Mars.",
+   "44 days": "44 days is half the real period.",
+   "365 days": "365 days is Earth's year."
+  }
+ },
+ "astronomy-1a89a369c0": {
+  "why": "Sol is the Latin name for the Sun.",
+  "wrong": {
+   "Helios": "Helios is the Greek name.",
+   "Sun": "\"Sun\" is the English word."
+  }
+ },
+ "astronomy-d54ee943fc": {
+  "why": "Saturn takes about 29.5 years to orbit the Sun.",
+  "wrong": {
+   "just over 20 years": "Just over 20 is too short.",
+   "18 years exactly": "18 years is far too short.",
+   "about 15 years": "15 is about half."
+  }
+ },
+ "astronomy-6a6921f2f4": {
+  "why": "Cassini entered orbit around Saturn in 2004.",
+  "wrong": {
+   "Pioneer 11": "Pioneer 11 only flew past in 1979.",
+   "Voyager 2": "Voyager 2 flew past in 1981.",
+   "Galileo": "Galileo orbited Jupiter."
+  }
+ },
+ "astronomy-dcde6216b0": {
+  "why": "Johann Galle found Neptune on September 23, 1846, where Le Verrier predicted.",
+  "wrong": {
+   "August 19, 1901.": "Neptune was known decades before 1901.",
+   "May 3, 1865.": "It was found before 1865.",
+   "December 19, 1888.": "It was found long before 1888."
+  }
+ },
+ "astronomy-f9deeef11f": {
+  "why": "Neptune takes about 165 years to orbit the Sun.",
+  "wrong": {
+   "211 years": "211 years is too long.",
+   "89 years": "89 is too short.",
+   "128 years": "128 is too short."
+  }
+ },
+ "astronomy-b5549933fe": {
+  "why": "Neptune rotates in about 16 hours, and the answer here is just over 16.",
+  "wrong": {
+   "Just over 23 hours": "23 hours is close to Earth's day.",
+   "Just under 17 hours": "17 hours is near Uranus's rotation.",
+   "Just under 10 hours": "10 hours is Jupiter's."
+  }
+ },
+ "astronomy-2be03dc277": {
+  "why": "Voyager 2 flew past Neptune in 1989.",
+  "wrong": {
+   "Voyager 1": "Voyager 1 went to Jupiter and Saturn only."
+  }
+ },
+ "astronomy-eac7907acb": {
+  "why": "Since 2006 there are eight planets, Mercury through Neptune.",
+  "wrong": {
+   "9": "Nine included Pluto before 2006.",
+   "10": "Ten was never official."
+  }
+ },
+ "astronomy-dd1bfb4dcc": {
+  "why": "Electrons occupy energy levels called shells.",
+  "wrong": {
+   "Electron orbits": "Orbit suggests planet-like paths, which is not the term used."
+  }
+ },
+ "astronomy-795c39d3d7": {
+  "why": "The Greeks called the planet Hermes, after the messenger god matching Mercury.",
+  "wrong": {
+   "Kokhav Hamah": "Kokhav Hamah is its Hebrew name.",
+   "Mercury": "Mercury is the Roman name."
+  }
+ },
+ "astronomy-552f654193": {
+  "why": "Mercury rotates three times for every two orbits.",
+  "wrong": {
+   "1:1": "1:1 would mean one face always toward the Sun, once believed."
+  }
+ },
+ "astronomy-976f767b69": {
+  "why": "Uranus is named for Ouranos, the Greek god of the sky.",
+  "wrong": {
+   "The Egyptian god of the sky": "The Egyptian sky deity is Nut.",
+   "The Roman god of the sky": "The Roman equivalent is Caelus; the planet uses the Greek name.",
+   "The Babylonian god of the sky": "The Babylonian sky god is Anu."
+  }
+ },
+ "astronomy-5b074eb06a": {
+  "why": "Uranus takes about 84 years to orbit.",
+  "wrong": {
+   "44": "44 is far too short.",
+   "64": "64 is too short.",
+   "104": "104 is too long."
+  }
+ },
+ "astronomy-948add7193": {
+  "why": "Voyager 2 flew past Uranus in 1986, the only probe to do so.",
+  "wrong": {}
+ },
+ "astronomy-8240dc9aa0": {
+  "why": "Hubble's 2005 discoveries of two more rings brought the known total to 13.",
+  "wrong": {
+   "7 rings": "Seven is too few.",
+   "Uranus does not have any rings.": "Uranus does have rings.",
+   "5 rings": "Five is too few."
+  }
+ },
+ "astronomy-a3c63c57bc": {
+  "why": "Alchemists linked each planet with a metal, such as Sun with gold and Venus with copper.",
+  "wrong": {}
+ },
+ "astronomy-45b5a5970f": {
+  "why": "From smallest: Mercury, Mars, Venus, Earth.",
+  "wrong": {
+   "Mars, Mercury, Earth, Venus": "Mars is bigger than Mercury.",
+   "Venus, Mercury, Mars, Earth": "Venus is the second largest of the four, not smallest.",
+   "Mars, Mercury, Venus, Earth": "Mercury is smaller than Mars."
+  }
+ },
+ "astronomy-22897a672c": {
+  "why": "Jupiter is mostly hydrogen and helium.",
+  "wrong": {
+   "Oxygen and hydrogen": "There is very little oxygen gas.",
+   "Hydrogen and nitrogen": "Nitrogen is not a main part.",
+   "Oxygen and nitrogen": "This is closer to Earth's air."
+  }
+ },
+ "astronomy-6e807f207d": {
+  "why": "Jupiter is fifth, between Mars and Saturn.",
+  "wrong": {
+   "Mercury and Venus": "Those are the two innermost.",
+   "Venus and Earth": "Those are the second and third.",
+   "Neptune and Pluto": "Pluto is not a planet and is far out."
+  }
+ },
+ "astronomy-a15b9e902b": {
+  "why": "Fragments of Shoemaker-Levy 9 hit Jupiter in July 1994.",
+  "wrong": {
+   "Hale-Bopp": "Hale-Bopp did not hit anything."
+  }
+ },
+ "astronomy-d3f73ad48f": {
+  "why": "The four giant planets are Jupiter, Saturn, Uranus and Neptune.",
+  "wrong": {
+   "Mars": "Mars is rocky.",
+   "Venus": "Venus is rocky.",
+   "Earth": "Earth is rocky."
+  }
+ },
+ "astronomy-0061081231": {
+  "why": "Traditional astrology gives Jupiter rule of Sagittarius.",
+  "wrong": {
+   "Aries": "Aries is ruled by Mars.",
+   "Gemini": "Gemini is ruled by Mercury.",
+   "Libra": "Libra is ruled by Venus."
+  }
+ },
+ "astronomy-c02861d6ee": {
+  "why": "The Trojans are asteroids sharing Jupiter's orbit ahead of and behind it.",
+  "wrong": {
+   "The Martian asteroids": "Mars has its own Trojans, not this Jupiter group."
+  }
+ },
+ "astronomy-92171dea0a": {
+  "why": "Saturn has the most known moons, well over a hundred, after many small ones were confirmed in recent years.",
+  "wrong": {
+   "Mars": "Mars has two moons.",
+   "Jupiter": "Jupiter held the lead for a while, but Saturn's newly found moons put it well ahead.",
+   "Pluto": "Pluto has five moons."
+  }
+ },
+ "astronomy-9300f6b2a0": {
+  "why": "Darwin's orchid, Angraecum sesquipedale, the comet orchid, has a very long spur that only a long-tongued hawkmoth can reach.",
+  "wrong": {
+   "Stargaser": "Stargazer is a lily.",
+   "Clivia miniata": "Clivia is not an orchid.",
+   "Sundew": "Sundew is a carnivorous plant."
+  }
+ },
+ "astronomy-306c5559eb": {
+  "why": "Mercury and Venus have no moons.",
+  "wrong": {
+   "Mercury and Mars": "Mars has two.",
+   "Venus and Jupiter": "Jupiter has many.",
+   "Venus and Mars": "Mars has Phobos and Deimos."
+  }
+ },
+ "astronomy-d8fc239e17": {
+  "why": "Ganymede is Jupiter's largest moon and the largest anywhere in the Solar System.",
+  "wrong": {
+   "Titan": "Titan belongs to Saturn.",
+   "Io": "Io is smaller.",
+   "Europa": "Europa is smaller."
+  }
+ },
+ "astronomy-1e1ecff0af": {
+  "why": "Phobos, named for a son of Ares, orbits very close to Mars and is its larger moon.",
+  "wrong": {
+   "Thebe": "Thebe is a moon of Jupiter.",
+   "Elara": "Elara is a moon of Jupiter.",
+   "Deimos": "Deimos is the smaller, outer moon."
+  }
+ },
+ "astronomy-08b0acac86": {
+  "why": "Titan, found by Huygens in 1655, was the first moon discovered after Galileo's four.",
+  "wrong": {
+   "Io": "Io is one of the Galilean moons.",
+   "Rhea": "Rhea was found later, by Cassini.",
+   "Triton": "Triton was found in 1846."
+  }
+ },
+ "astronomy-542728a7cd": {
+  "why": "Cruithne shares a 1:1 resonance with Earth and is nicknamed a second moon.",
+  "wrong": {
+   "Vesta": "Vesta is in the main belt.",
+   "Pallas": "Pallas is in the main belt.",
+   "Davida": "Davida is in the main belt."
+  }
+ },
+ "astronomy-6139bfee8d": {
+  "why": "Triton, named for Poseidon's son, is Neptune's largest moon.",
+  "wrong": {
+   "Nereid": "Nereid is a small moon.",
+   "Phoebe": "Phoebe is a moon of Saturn.",
+   "Proteus": "Proteus is second largest."
+  }
+ },
+ "astronomy-ac16ec7c51": {
+  "why": "Cassini-Huygens was launched in 1997 and reached Saturn in 2004.",
+  "wrong": {
+   "Voyager 15": "There is no Voyager 15.",
+   "Titan IV": "Titan IV was the rocket that launched it.",
+   "Ulysses": "Ulysses studied the Sun."
+  }
+ },
+ "astronomy-1a74ad1da3": {
+  "why": "Saturn takes about 29.46 years, or 29 and a half.",
+  "wrong": {}
+ },
+ "astronomy-690148cb2d": {
+  "why": "Angular size is 6,772 divided by 80,000,000 radians, which is about 17.46 arc seconds.",
+  "wrong": {}
+ }
+}

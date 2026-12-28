@@ -4,15 +4,22 @@
 //   npm run admin -- give <name> <item-id>    hand out a cosmetic (e.g. an exclusive title) and equip it
 //   npm run admin -- review                   list player-written questions waiting for review
 //   npm run admin -- approve <id> | reject <id>
+//   npm run admin -- reports                  players who've been reported
+//   npm run admin -- remove-picture <name> | reset-name <name> | delete-player <name>
+//   npm run admin -- ban <name> | unban <name>
 //   npm run admin -- export-submissions      every written question as JSON (used by npm run inbox on your PC)
 import { openDb } from "../db.ts";
-import { cleanPin, findProfileByName, setPin } from "../profiles.ts";
+import { cleanPin, findProfileByName, getProfile, removeAvatar, setPin } from "../profiles.ts";
+import { deleteAccount, resetName, setBanned } from "../safety.ts";
+import { initPasskeys } from "../passkeys.ts";
 import { COSMETIC_BY_ID } from "../../shared/cosmetics.ts";
 import { equip } from "../shop.ts";
 import { approveSubmission, pendingSubmissions, rejectSubmission } from "../submissions.ts";
 
 const [cmd, ...rest] = process.argv.slice(2);
 const db = openDb();
+initPasskeys(db);
+
 
 switch (cmd) {
   case "list": {
@@ -58,6 +65,32 @@ switch (cmd) {
     console.log(`Gave ${p.name} "${item.label}" and equipped it.`);
     break;
   }
+  case "reports": {
+    const rows = db.prepare("SELECT reported, reason, name_then, COUNT(*) AS n FROM player_reports GROUP BY reported, reason ORDER BY n DESC").all() as
+      { reported: string; reason: string; name_then: string; n: number }[];
+    for (const r of rows) console.log(`${getProfile(db, r.reported)!.accountName.padEnd(22)} ${r.reason.padEnd(10)} x${r.n}  (seen as "${r.name_then}")`);
+    if (!rows.length) console.log("No reports.");
+    break;
+  }
+  case "remove-picture":
+  case "reset-name":
+  case "delete-player":
+  case "ban":
+  case "unlink-apple":
+  case "unban": {
+    const p = findProfileByName(db, rest.join(" ").trim());
+    if (!p) {
+      console.error("No player with that sign-in name. Try: npm run admin -- reports");
+      process.exit(1);
+    }
+    if (cmd === "remove-picture") removeAvatar(db, p.id);
+    else if (cmd === "reset-name") resetName(db, p.id);
+    else if (cmd === "delete-player") deleteAccount(db, p.id);
+    else if (cmd === "unlink-apple") db.prepare("DELETE FROM apple_ids WHERE profile_id = ?").run(p.id);
+    else setBanned(db, p.id, cmd === "ban");
+    console.log(`Done: ${cmd} ${p.name}.`);
+    break;
+  }
   case "review": {
     const rows = pendingSubmissions(db);
     if (!rows.length) console.log("Nothing waiting for review.");
@@ -98,5 +131,5 @@ switch (cmd) {
     break;
   }
   default:
-    console.log("usage: npm run admin -- list | set-pin <name> <4 digits> | give <name> <item-id> | review | approve <id> | reject <id>");
+    console.log("usage: npm run admin -- list | set-pin <name> <4 digits> | give <name> <item-id> | reports | remove-picture <name> | reset-name <name> | delete-player <name> | ban <name> | unban <name> | unlink-apple <name> | review | approve <id> | reject <id>");
 }

@@ -1,4 +1,5 @@
 // Playing your 10 questions of a VS match.
+import { useWakeLock } from "../lib/wake.ts";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { formatMoney } from "../../shared/ladder.ts";
 import { VS_QUESTIONS, type VsAnswerResult, type VsMatch, type VsQuestion } from "../../shared/social.ts";
@@ -15,6 +16,7 @@ const LETTERS = ["A", "B", "C", "D"];
 type Phase = "loading" | "reading" | "question" | "locked" | "reveal" | "done";
 
 export function VsGame({ matchId, answerFx: fx, onExit }: { matchId: string; answerFx: string | null; onExit: () => void }) {
+  useWakeLock();
   const [q, setQ] = useState<VsQuestion | null>(null);
   const [phase, setPhase] = useState<Phase>("loading");
   const [chosen, setChosen] = useState<number | null>(null);
@@ -162,6 +164,7 @@ export function VsGame({ matchId, answerFx: fx, onExit }: { matchId: string; ans
             <div className={`reveal ${result.correct ? "good" : "bad"}`}>
               <div className="reveal-head">{result.correct ? `+${result.points} points` : result.timedOut ? "⏱ Out of time · 0" : "Wrong · 0"}</div>
               {result.explanation && <p className="explanation">{result.explanation}</p>}
+              {result.pickedNote && <p className="explanation picked"><b>About the pick:</b> {result.pickedNote}</p>}
               <div className="reveal-actions">
                 <button className="btn primary" onClick={next} autoFocus>
                   {result.done ? "See the result" : `Next question`} <kbd>Enter</kbd>

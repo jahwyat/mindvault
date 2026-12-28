@@ -4,6 +4,7 @@ import { rankFor } from "../shared/ranks.ts";
 import type { DB } from "./db.ts";
 import { GameError } from "./engine.ts";
 import { getProfile } from "./profiles.ts";
+import { isBlocked } from "./safety.ts";
 
 const ONLINE_MS = 3 * 60_000;
 
@@ -47,6 +48,8 @@ export const isFriend = areFriends;
 export function friendRequest(db: DB, me: string, name: string, id?: string): FriendsState {
   const them = id && getProfile(db, id) ? id : findPlayer(db, name);
   if (them === me) throw new GameError("That's you!");
+  // Blocked either way: quietly do nothing, so nobody learns they were blocked.
+  if (isBlocked(db, me, them)) return friendsState(db, me);
   if (areFriends(db, me, them)) throw new GameError("You're already friends.");
   // They already asked you? Then this just accepts it.
   const reverse = db.prepare("SELECT 1 FROM friends WHERE requester = ? AND addressee = ? AND status = 'pending'").get(them, me);

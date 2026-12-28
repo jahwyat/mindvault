@@ -1,5 +1,6 @@
 // Co-op room: lobby → shared ladder → results → pick categories → again.
 // One team, one answer: whoever clicks first locks it in for everybody, and everyone sees who did.
+import { useWakeLock } from "../lib/wake.ts";
 import { RateStars } from "./Game.tsx";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
@@ -36,6 +37,7 @@ interface Props {
 }
 
 export function Room({ code, categories, onLeave, onProfileChanged, onGift, canRate }: Props & { canRate?: boolean }) {
+  useWakeLock();
   const conn = useRoom(code);
   const state = conn.state;
   const gifted = useRef<string | null>(null);
@@ -519,6 +521,7 @@ function Play({ state, categories, conn, onLeave, onProfileChanged, canRate }: {
                 </p>
               )}
               {reveal.explanation && <p className="explanation">{reveal.explanation}</p>}
+              {reveal.pickedNote && <p className="explanation picked"><b>About the pick:</b> {reveal.pickedNote}</p>}
               <div className="reveal-actions">
                 {finished ? (
                   <>

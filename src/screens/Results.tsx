@@ -3,6 +3,7 @@ import { LADDER, formatMoney } from "../../shared/ladder.ts";
 import { rankFor } from "../../shared/ranks.ts";
 import type { RunSummary } from "../../shared/types.ts";
 import { sfx } from "../lib/audio.ts";
+import { shareBase } from "../lib/api.ts";
 import { burst } from "../lib/confetti.ts";
 import { useCountUp, useKeys } from "../lib/hooks.ts";
 import { Ladder } from "../components/Ladder.tsx";
@@ -61,6 +62,11 @@ export function Results({ summary: s, onPlayAgain, onMenu }: Props) {
     if (rankUp) later(won ? 2600 : 2000, () => sfx.checkpoint());
     return () => timers.forEach(clearTimeout);
   }, [s, won, anyRecord, rankUp]);
+
+  const share = async () => {
+    const text = won ? "I won $1,000,000 on Mindvault! 🏆" : `I got ${s.cleared} of ${LADDER.length} on Mindvault. Beat that.`;
+    await navigator.share({ text, url: await shareBase() }).catch(() => {});
+  };
 
   const again = async () => {
     if (starting) return;
@@ -152,6 +158,9 @@ export function Results({ summary: s, onPlayAgain, onMenu }: Props) {
             <span>PLAY AGAIN</span>
             <kbd>Enter</kbd>
           </button>
+          {"share" in navigator && (
+            <button className="btn ghost" onClick={share}>Share result</button>
+          )}
           <button className="btn ghost" onClick={onMenu}>
             Menu <kbd>Esc</kbd>
           </button>

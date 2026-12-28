@@ -4,18 +4,25 @@ After=network-online.target
 Wants=network-online.target
 
 [Service]
-User=pi
-WorkingDirectory=/home/pi/mindvault/app
+User=jahwyat
+WorkingDirectory=/home/jahwyat/mindvault/app
 Environment=NODE_ENV=production
 Environment=HOST=0.0.0.0
 Environment=PORT=3001
-Environment=PUBLIC_URL=http://example.com:3001
+Environment=PUBLIC_URL=https://mindvault.lol
 # Player data lives outside the app folder so deploys never touch it.
-Environment=MINDVAULT_DB=/home/pi/mindvault/data/mindvault.db
+Environment=MINDVAULT_DB=/home/jahwyat/mindvault/data/mindvault.db
 ExecStart=/usr/bin/node --import tsx server/index.ts
 Restart=always
 RestartSec=3
 MemoryMax=300M
+# The account this runs as can use sudo and Docker. A bug in the game must not get either.
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=read-only
+ReadWritePaths=/home/jahwyat/mindvault/data
+InaccessiblePaths=-/run/docker.sock -/home/jahwyat/.ssh -/home/jahwyat/vpn-toggle -/home/jahwyat/certs
 
 [Install]
 WantedBy=multi-user.target

@@ -2,6 +2,7 @@ import { useCallback, useEffect, useState } from "react";
 import type { Category, Profile, RunSummary, StartRunResponse } from "../shared/types.ts";
 import { ApiError, api, clearCreds, hasCreds } from "./lib/api.ts";
 import { sfx } from "./lib/audio.ts";
+import { APP_VERSION, isApp } from "./lib/native.ts";
 import { load, save } from "./lib/storage.ts";
 import { useSwipeBack } from "./lib/swipeBack.ts";
 import { Welcome } from "./screens/Welcome.tsx";
@@ -26,6 +27,7 @@ import { PlayerCardHost } from "./components/PlayerCard.tsx";
 
 type Screen =
   | { name: "loading" }
+  | { name: "update" }
   | { name: "offline"; message: string }
   | { name: "welcome" }
   | { name: "menu" }
@@ -89,6 +91,7 @@ export function App() {
     setScreen({ name: "loading" });
     const deep = readDeepLink();
     try {
+      if (isApp && (await api.config()).minApp > APP_VERSION) return setScreen({ name: "update" });
       const cats = await api.categories();
       setCategories(cats);
       setSelected((s) => {
@@ -182,6 +185,14 @@ export function App() {
   switch (screen.name) {
     case "loading":
       view = <div className="screen center"><div className="spinner" /></div>;
+      break;
+    case "update":
+      view = (
+        <div className="screen center">
+          <h2>Time to update</h2>
+          <p className="muted">This version of Mindvault is too old to play. Get the newest one from the App Store.</p>
+        </div>
+      );
       break;
     case "offline":
       view = (
@@ -371,7 +382,7 @@ export function App() {
       )}
       {intro && <Intro onDone={endIntro} />}
       <SettingsButton onFriends={profile && screen.name !== "welcome" && screen.name !== "loading" ? () => setFriendsOpen((o) => !o) : undefined} friendRequests={profile?.inbox.friends ?? 0} profile={profile} muted={muted} onMuted={changeMuted} onProfile={setProfile} onSignedOut={signedOut} />
-      {profile && !profile.hasPin && screen.name !== "welcome" && screen.name !== "loading" && <CreatePinPrompt profile={profile} onProfile={setProfile} />}
+      {profile && !profile.hasPin && !profile.hasApple && screen.name !== "welcome" && screen.name !== "loading" && <CreatePinPrompt profile={profile} onProfile={setProfile} />}
       <ShopContext.Provider value={{ freeCases: profile?.freeCases ?? 0, open: openShop }}>
       <main key={screen.name === "game" ? "game" : screen.name === "room" ? `room-${screen.code}` : screen.name === "vs" ? `vs-${screen.id}` : screen.name} className="stage">
         {view}

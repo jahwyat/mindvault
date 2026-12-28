@@ -14,14 +14,18 @@ const newToken = () => randomBytes(24).toString("base64url");
 
 /** Wrong PINs allowed per (account, connection) before that connection must wait. */
 export const PIN_MAX_FAILURES = 5;
-const PIN_LOCK_MS = 15 * 60_000;
+/** Each lockout of the same connection lasts longer. */
+const PIN_LOCKS_MS = [15, 60, 24 * 60].map((m) => m * 60_000);
+/** Wrong PINs per account per day across all connections: stops guessing spread over many addresses. */
+export const ACCOUNT_MAX_FAILURES = 40;
+const accountGuesses = new Map<string, { failures: number; resetAt: number }>();
 
 // Lockouts are keyed by account AND the guesser's address, never by account alone: someone spamming
 // wrong PINs for your name only locks themselves out, and you can still sign in from your own devices.
-const pinGuesses = new Map<string, { failures: number; lockedUntil: number }>();
+const pinGuesses = new Map<string, { failures: number; lockedUntil: number; locks: number }>();
 setInterval(() => {
   const now = Date.now();
-  for (const [k, g] of pinGuesses) if (g.lockedUntil < now && g.failures === 0) pinGuesses.delete(k);
+  for (const [k, g] of pinGuesses) if (g.lockedUntil < now - 86_400_000 && g.failures === 0) pinGuesses.delete(k);
 }, 60 * 60_000).unref();
 
 export function cleanName(raw: unknown): string | null {
@@ -60,7 +64,7 @@ export function lookupPlayer(db: DB, name: string): PlayerLookup {
   return r ? { exists: true, name: r.name, hasPin: !!r.pin_hash } : { exists: false, name, hasPin: false };
 }
 
-function addDeviceToken(db: DB, profileId: string, label: string): string {
+export function addDeviceToken(db: DB, profileId: string, label: string): string {
   const token = newToken();
   db.prepare("INSERT INTO profile_tokens (token_hash, profile_id, label, created_at) VALUES (?, ?, ?, ?)").run(hashToken(token), profileId, label.slice(0, 60), Date.now());
   return token;
@@ -76,29 +80,59 @@ export function createProfile(db: DB, name: string, pin: string, device: string)
   return { profile: getProfile(db, id)!, token };
 }
 
-/** Sign in on a new device with name + PIN. `from` identifies the guesser (their IP) for lockouts. */
-export function loginWithPin(db: DB, name: string, pin: string, device: string, from: string): CreatedProfile {
-  const r = db.prepare("SELECT id, pin_hash FROM profiles WHERE name = ? COLLATE NOCASE").get(name) as { id: string; pin_hash: string | null } | undefined;
-  if (!r) throw new GameError(`No player called ${name}.`, 404, "no_such_player");
-  if (!r.pin_hash) throw new GameError("This account doesn't have a PIN yet. Open Mindvault on the device you played on before to create one.", 409, "no_pin");
-  const key = `${r.id}|${from}`;
+/** Throws unless the PIN is right. Every place that asks for a PIN shares these limits. */
+function checkPin(id: string, stored: string, pin: string, from: string) {
+  const key = `${id}|${from}`;
   const now = Date.now();
-  const g = pinGuesses.get(key) ?? { failures: 0, lockedUntil: 0 };
+  const g = pinGuesses.get(key) ?? { failures: 0, lockedUntil: 0, locks: 0 };
   if (g.lockedUntil > now) {
     const mins = Math.ceil((g.lockedUntil - now) / 60_000);
     throw new GameError(`Too many wrong PINs from this device. Try again in ${mins} minute${mins === 1 ? "" : "s"}.`, 423, "locked");
   }
-  if (!pinMatches(pin, r.pin_hash)) {
+  let all = accountGuesses.get(id);
+  if (!all || all.resetAt < now) accountGuesses.set(id, (all = { failures: 0, resetAt: now + 86_400_000 }));
+  if (all.failures >= ACCOUNT_MAX_FAILURES) throw new GameError("Too many wrong PINs for this account. PIN sign-in is paused until tomorrow.", 423, "locked");
+  if (!pinMatches(pin, stored)) {
+    all.failures++;
     g.failures++;
     if (g.failures >= PIN_MAX_FAILURES) {
-      pinGuesses.set(key, { failures: 0, lockedUntil: now + PIN_LOCK_MS });
-      throw new GameError("Too many wrong PINs from this device. Try again in 15 minutes.", 423, "locked");
+      const wait = PIN_LOCKS_MS[Math.min(g.locks, PIN_LOCKS_MS.length - 1)];
+      pinGuesses.set(key, { failures: 0, lockedUntil: now + wait, locks: g.locks + 1 });
+      throw new GameError("Too many wrong PINs from this device. Wait a while and try again.", 423, "locked");
     }
     pinGuesses.set(key, g);
     const left = PIN_MAX_FAILURES - g.failures;
     throw new GameError(`Wrong PIN. ${left} ${left === 1 ? "try" : "tries"} left.`, 401, "wrong_pin");
   }
   pinGuesses.delete(key);
+}
+
+/** For things a borrowed, signed-in phone shouldn't be able to do. Accounts without a PIN pass. */
+export function confirmPin(db: DB, id: string, pin: unknown, from: string) {
+  const r = db.prepare("SELECT pin_hash FROM profiles WHERE id = ?").get(id) as { pin_hash: string | null };
+  if (r.pin_hash) checkPin(id, r.pin_hash, String(pin ?? ""), from);
+}
+
+export function refuseBanned(db: DB, id: string) {
+  if (db.prepare("SELECT 1 FROM profiles WHERE id = ? AND banned_at IS NOT NULL").get(id)) throw new GameError("This account has been suspended.", 403, "banned");
+}
+
+/** A player who signs in with Apple: no PIN unless they set one. */
+export function createAppleProfile(db: DB, name: string): string {
+  if (findProfileByName(db, name)) throw new GameError(`There's already a player called ${name}.`, 409, "name_taken");
+  const id = randomUUID();
+  const now = Date.now();
+  db.prepare("INSERT INTO profiles (id, token_hash, name, created_at, last_seen_at) VALUES (?, '', ?, ?, ?)").run(id, name, now, now);
+  return id;
+}
+
+/** Sign in on a new device with name + PIN. `from` identifies the guesser (their IP) for lockouts. */
+export function loginWithPin(db: DB, name: string, pin: string, device: string, from: string): CreatedProfile {
+  const r = db.prepare("SELECT id, pin_hash FROM profiles WHERE name = ? COLLATE NOCASE").get(name) as { id: string; pin_hash: string | null } | undefined;
+  if (!r) throw new GameError(`No player called ${name}.`, 404, "no_such_player");
+  if (!r.pin_hash) throw new GameError("This account doesn't have a PIN yet. Open Mindvault on the device you played on before to create one.", 409, "no_pin");
+  checkPin(r.id, r.pin_hash, pin, from);
+  refuseBanned(db, r.id);
   const token = addDeviceToken(db, r.id, device || "another device");
   return { profile: getProfile(db, r.id)!, token };
 }
@@ -112,6 +146,7 @@ export function authenticate(db: DB, id: string | undefined, token: string | und
   if (!id || !token) return null;
   const row = db.prepare("SELECT profile_id FROM profile_tokens WHERE token_hash = ?").get(hashToken(token)) as { profile_id: string } | undefined;
   if (!row || row.profile_id !== id) return null;
+  if (db.prepare("SELECT 1 FROM profiles WHERE id = ? AND banned_at IS NOT NULL").get(id)) return null;
   db.prepare("UPDATE profiles SET last_seen_at = ? WHERE id = ?").run(Date.now(), id);
   return id;
 }
@@ -119,6 +154,12 @@ export function authenticate(db: DB, id: string | undefined, token: string | und
 /** Sign this device out: its key stops working; other devices are unaffected. */
 export function forgetDevice(db: DB, token: string) {
   db.prepare("DELETE FROM profile_tokens WHERE token_hash = ?").run(hashToken(token));
+}
+
+/** For "someone else got into my account": every other device and passkey stops working. */
+export function signOutOthers(db: DB, profileId: string, keepToken: string, keepPasskey: string | null) {
+  db.prepare("DELETE FROM profile_tokens WHERE profile_id = ? AND token_hash != ?").run(profileId, hashToken(keepToken));
+  db.prepare("DELETE FROM passkeys WHERE profile_id = ? AND id != ?").run(profileId, keepPasskey ?? "");
 }
 
 /** Changes the display name only. The sign-in name stays what the account was created with. */
@@ -199,6 +240,8 @@ export function getProfile(db: DB, id: string): Profile | null {
     fastestMs: (r.fastest_ms as number | null) ?? null,
     bestLightningStreak: r.best_lightning_streak as number,
     hasPin: !!r.pin_hash,
+    hasApple: !!db.prepare("SELECT 1 FROM apple_ids WHERE profile_id = ?").get(id),
+    reports: r.is_admin ? (db.prepare("SELECT COUNT(DISTINCT reported) n FROM player_reports").get() as { n: number }).n : undefined,
     canRate: canRate(r.name as string),
     balance: r.balance as number,
     cosmetics: {

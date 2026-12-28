@@ -44,6 +44,8 @@ export interface EngineAnswer {
   chosenIndex: number | null;
   correctIndex: number;
   explanation: string;
+  /** Why the answer you picked is not it, when we can say. */
+  pickedNote?: string;
   elapsedMs: number;
   speedBonus: number;
   speedTier: SpeedTier;
@@ -198,6 +200,7 @@ export class RunEngine {
       chosenIndex: timedOut ? null : choice,
       correctIndex: cur.correctIndex,
       explanation: cur.q.explanation,
+      pickedNote: !correct && !timedOut ? this.source.note?.(cur.q.id, cur.answers[choice!]) : undefined,
       elapsedMs,
       speedBonus: bonus.amount,
       speedTier: bonus.tier,

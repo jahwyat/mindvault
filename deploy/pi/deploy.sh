@@ -6,12 +6,12 @@
 # version in, and restarts the service. Player data in ~/mindvault/data is never touched.
 set -euo pipefail
 
-PI="${PI:-pi@raspberrypi.local}"
-REMOTE=/home/pi/mindvault
+PI="${PI:-jahwyat@192.168.1.162}"
+REMOTE=/home/jahwyat/mindvault
 cd "$(dirname "$0")/../.."
 
 echo "▸ Packing source…"
-tar --exclude=node_modules --exclude=dist --exclude=data --exclude=inbox --exclude=.git -czf /tmp/mindvault.tgz .
+tar --exclude=node_modules --exclude=dist --exclude=ios --exclude=data --exclude=inbox --exclude=.git -czf /tmp/mindvault.tgz .
 
 echo "▸ Uploading to $PI…"
 ssh "$PI" "mkdir -p $REMOTE/data $REMOTE/releases"
@@ -32,7 +32,10 @@ rm -rf releases/previous
 [ -d app ] && mv app releases/previous
 mv releases/new app
 sudo cp app/deploy/pi/mindvault.service /etc/systemd/system/mindvault.service
+sudo cp app/deploy/pi/mindvault-backup.service app/deploy/pi/mindvault-backup.timer /etc/systemd/system/
 sudo systemctl daemon-reload
+sudo systemctl enable --quiet --now mindvault-backup.timer
+sudo systemctl start mindvault-backup.service
 sudo systemctl enable --quiet mindvault
 sudo systemctl restart mindvault
 # 127.0.0.1, not localhost: the server listens on IPv4 and localhost can resolve to ::1.
@@ -46,4 +49,4 @@ journalctl -u mindvault -n 30 --no-pager -o cat
 exit 1
 REMOTE_SCRIPT
 
-echo "✓ Deployed. Home Wi-Fi: http://raspberrypi.local:3001"
+echo "✓ Deployed. Home Wi-Fi: http://192.168.1.162:3001"

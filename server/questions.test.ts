@@ -119,3 +119,17 @@ describe("questions that give away their answer", () => {
     expect(sharedNameWords("In which city was Lana Del Rey born?", "New York City")).toEqual([]);
   });
 });
+
+describe("blurbed questions", () => {
+  it("swaps an unblurbed imported pick for a blurbed one, never for a generated one", () => {
+    const db = openDb(":memory:");
+    db.prepare("INSERT INTO categories (id, name, icon, color) VALUES ('history', 'History', 'x', '#000000')").run();
+    const add = db.prepare(
+      "INSERT INTO questions (id, category_id, difficulty, text, correct, incorrect, explanation, pack, norm_key, content_hash, created_at, updated_at) VALUES (?, 'history', 2, ?, 'a', '[\"b\",\"c\",\"d\"]', ?, 't', ?, '', 0, 0)",
+    );
+    for (let i = 0; i < 5; i++) add.run(`bare-${i}`, `bare ${i}`, "", `bare${i}`);
+    add.run("blurbed", "blurbed", "because", "blurbed");
+    const src = new SqliteQuestionSource(db);
+    for (let i = 0; i < 20; i++) expect(src.pick({ profileIds: [], categories: ["history"], difficulty: 2, exclude: new Set() })?.id).toBe("blurbed");
+  });
+});

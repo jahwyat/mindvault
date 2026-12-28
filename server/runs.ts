@@ -35,6 +35,13 @@ export class RunManager {
     return { run: engine.view(), question };
   }
 
+  /** Forget a run without saving it (the account is being deleted). */
+  drop(profileId: string) {
+    const id = this.byProfile.get(profileId);
+    if (id) this.runs.delete(id);
+    this.byProfile.delete(profileId);
+  }
+
   answer(profileId: string, runId: string, choice: number | null): AnswerResult {
     const engine = this.get(profileId, runId);
     const result = engine.answer(choice);
@@ -66,6 +73,11 @@ export class RunManager {
   private sweep() {
     const now = Date.now();
     for (const engine of this.runs.values()) {
+      // Removed from the admin CLI, which can't reach this process's memory.
+      if (!this.db.prepare("SELECT 1 FROM profiles WHERE id = ?").get(engine.profileId)) {
+        this.drop(engine.profileId);
+        continue;
+      }
       if (engine.questionExpired || now - engine.lastActivity > IDLE_ABANDON_MS) {
         // Give the client a few seconds to submit its own timeout first, so it gets a proper reveal.
         if (engine.status === "question" && now - engine.lastActivity < LADDER[engine.cleared].timeLimitMs + 10_000) continue;

@@ -46,6 +46,10 @@ export interface Profile {
   bestLightningStreak: number;
   /** Accounts made before PINs existed get asked to create one. */
   hasPin: boolean;
+  /** Signs in with Apple. */
+  hasApple: boolean;
+  /** Set only for the owner: how many players have reports waiting. */
+  reports?: number;
   /** May set question star ratings by hand. */
   canRate: boolean;
   /** Spendable money for the shop. Lifetime earnings is the score and never goes down. */
@@ -80,6 +84,18 @@ export interface PlayerLookup {
 export interface ServerConfig {
   /** Address other devices should use (e.g. the public IP), when the server knows it. */
   publicUrl: string | null;
+  /** Domain passkeys work on (null = turned off). */
+  passkeyHost: string | null;
+  /** Sign in with Apple is set up on the server. */
+  apple: boolean;
+  /** Oldest iPhone app version the server still works with. */
+  minApp: number;
+}
+
+export interface PasskeyInfo {
+  id: string;
+  label: string;
+  createdAt: number;
 }
 
 /** A question as the client sees it — never includes the correct answer. */
@@ -118,6 +134,7 @@ export interface AnswerResult {
   chosenIndex: number | null;
   correctIndex: number;
   explanation: string;
+  pickedNote?: string;
   elapsedMs: number;
   speedBonus: number;
   speedTier: SpeedTier;
@@ -170,3 +187,12 @@ export interface PlayerCard {
   /** Where you stand with them: you, friends, a request you sent, one they sent, or nothing yet. */
   relation: "self" | "friend" | "sent" | "received" | "none";
 }
+
+/** A player with reports waiting for the owner. */
+export interface OpenReport {
+  id: string;
+  name: string;
+  reasons: string;
+  count: number;
+}
+export type ReportAction = "dismiss" | "picture" | "name" | "ban";

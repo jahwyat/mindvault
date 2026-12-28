@@ -1,0 +1,911 @@
+{
+ "ancient-history-0669e574de": {
+  "why": "The area of modern Poland was never brought under Roman rule, lying beyond the Rhine and Danube frontiers.",
+  "wrong": {
+   "Tunisia": "Tunisia was the heart of the Roman province of Africa.",
+   "Turkey": "Turkey held Roman Asia and later Constantinople.",
+   "France": "France was Roman Gaul."
+  }
+ },
+ "ancient-history-18883cb140": {
+  "why": "A popular legend says all four feared cats, though there is little historical evidence for it.",
+  "wrong": {
+   "Dogs": "Alexander was famously fond of his dog Peritas.",
+   "Horses": "All four rode horses; Alexander's horse Bucephalus is legendary."
+  }
+ },
+ "ancient-history-14016a76c7": {
+  "why": "Alexander the Great was tutored by Aristotle and had conquered a vast empire before dying at 32 or 33.",
+  "wrong": {
+   "Darius": "Darius was the Persian king Alexander defeated.",
+   "Julius Caesar": "Julius Caesar died at 55.",
+   "Augustus": "Augustus lived to 75 and was not taught by Aristotle."
+  }
+ },
+ "ancient-history-37d8fd0db8": {
+  "why": "Hannibal of Carthage crossed the Alps in 218 BC and crushed the Romans at Cannae in 216 BC.",
+  "wrong": {
+   "Augustus": "Augustus was Rome's first emperor, two centuries later.",
+   "Gaius Marius": "Gaius Marius was a Roman general of a later era.",
+   "Lesius Quietus": "Lusius Quietus served under the emperor Trajan."
+  }
+ },
+ "ancient-history-38b0bd084f": {
+  "why": "Julius Caesar wrote \"veni, vidi, vici\" after his swift victory at Zela in 47 BC.",
+  "wrong": {
+   "Marcus Antonius": "Mark Antony was Caesar's ally, not the author of the phrase.",
+   "Augustus": "Augustus was Caesar's heir and did not say it.",
+   "Darius": "Darius was a Persian ruler who did not speak Latin."
+  }
+ },
+ "ancient-history-92ff0821de": {
+  "why": "Vercingetorix united Gallic tribes against Caesar and surrendered at Alesia in 52 BC.",
+  "wrong": {
+   "Odoacer": "Odoacer deposed the last western emperor in AD 476.",
+   "Hasdrubal": "Hasdrubal was a Carthaginian general.",
+   "Leonidas": "Leonidas was a Spartan king who fought the Persians."
+  }
+ },
+ "ancient-history-95d5bb20a2": {
+  "why": "On the Ides of March, 44 BC, senators led by Brutus and Cassius stabbed Julius Caesar to death.",
+  "wrong": {
+   "Korea gained independence from Japan": "Korea's independence from Japan came in 1945.",
+   "Mark Antony married Cleopatra": "Antony and Cleopatra's relationship came after Caesar's death."
+  }
+ },
+ "ancient-history-267832904d": {
+  "why": "Ovid was Rome's popular poet of love, with the Amores and Ars Amatoria.",
+  "wrong": {
+   "Cato": "Cato was a statesman who wrote on farming and history.",
+   "Plutarch": "Plutarch wrote biographies in Greek.",
+   "Virgil": "Virgil is best known for the epic Aeneid and for pastoral poetry."
+  }
+ },
+ "ancient-history-0c0785bd95": {
+  "why": "Imhotep was an architect and official under King Djoser, later worshipped as a god, but never pharaoh.",
+  "wrong": {
+   "Akhenaten": "Akhenaten was a pharaoh of the 18th Dynasty.",
+   "Seti": "Seti I and Seti II were pharaohs.",
+   "Ramses I": "Ramses I founded the 19th Dynasty."
+  }
+ },
+ "ancient-history-08e38a84f3": {
+  "why": "Philip II of Macedon was Alexander's father and built the army Alexander led.",
+  "wrong": {
+   "Triton": "Triton is a Greek sea god.",
+   "Lysander": "Lysander was a Spartan admiral."
+  }
+ },
+ "ancient-history-737a68609e": {
+  "why": "King Leonidas I led the Spartans at Thermopylae in 480 BC and died there.",
+  "wrong": {
+   "Aristides": "Aristides was an Athenian statesman.",
+   "Pericles": "Pericles led Athens later in the century.",
+   "Philip I": "Philip I was a Macedonian, not a Spartan king at Thermopylae."
+  }
+ },
+ "ancient-history-89092d5f52": {
+  "why": "The First Triumvirate was the alliance of Crassus, Pompey and Julius Caesar.",
+  "wrong": {
+   "Gaius Julius Caesar, Anthony and Gnaeus Pompeius Magnus": "Antony was not part of the first one; Crassus was.",
+   "Octavius, Lepidus and Anthony": "Octavian, Lepidus and Antony formed the Second Triumvirate.",
+   "Octavius, Lepidus and Gnaeus Pompeius Magnus": "Pompey was dead long before Octavian and Lepidus allied."
+  }
+ },
+ "ancient-history-bd59f98606": {
+  "why": "Homer's stories are set in the Mycenaean age, the late Bronze Age of Greece.",
+  "wrong": {
+   "Archaic Greece": "The Archaic period came after the Dark Age and is when Homer is thought to have lived.",
+   "Hellenistic Greece": "The Hellenistic period followed Alexander.",
+   "Classical Greece": "The Classical period was the 5th and 4th centuries BC."
+  }
+ },
+ "ancient-history-eb455177f4": {
+  "why": "Alexander was the son of King Philip II of Macedon.",
+  "wrong": {
+   "Demetrius II": "Demetrius II ruled Macedon long after Alexander.",
+   "Amyntas IV": "Amyntas IV was Philip's nephew.",
+   "Theodosius I": "Theodosius I was a Roman emperor some 700 years later."
+  }
+ },
+ "ancient-history-8d9fc4ed78": {
+  "why": "Julius Caesar was the third member, joining Pompey and Crassus around 60 BC.",
+  "wrong": {
+   "Julio-Claudian": "Julio-Claudian is the name of a later dynasty, not a person.",
+   "Octavian": "Octavian was only a child and joined the Second Triumvirate later.",
+   "Mark Antony": "Mark Antony was in the Second Triumvirate, not the first."
+  }
+ },
+ "ancient-history-f92c6674f2": {
+  "why": "Constantine I legalized Christianity with the Edict of Milan in 313 and became its imperial patron.",
+  "wrong": {
+   "Nero": "Nero is remembered for persecuting Christians.",
+   "Diocletian": "Diocletian launched the last and harshest great persecution.",
+   "Julian": "Julian tried to restore paganism after Christianity was already accepted."
+  }
+ },
+ "ancient-history-d9491a01aa": {
+  "why": "Theodosius I was the last to rule both halves; on his death in 395 the empire passed to his two sons.",
+  "wrong": {
+   "Constantine II": "Constantine II ruled only part of the empire, decades earlier.",
+   "Romulus Augustus": "Romulus Augustus was the last western emperor in 476.",
+   "Marcus Aurelius": "Marcus Aurelius ruled two centuries before the split."
+  }
+ },
+ "ancient-history-3bc8196a2b": {
+  "why": "Charlemagne, king of the Franks, was crowned emperor in Rome on Christmas Day 800.",
+  "wrong": {
+   "William the Conqueror": "William the Conqueror took England in 1066.",
+   "Louis the Pious": "Louis the Pious was Charlemagne's son and succeeded him.",
+   "Alexander the Great": "Alexander the Great lived more than a thousand years earlier."
+  }
+ },
+ "ancient-history-4f8ba102f4": {
+  "why": "Sumer in southern Mesopotamia developed cities and writing by the fourth millennium BC.",
+  "wrong": {
+   "Minoan": "The Minoans lived on Crete, not in Mesopotamia.",
+   "Zapotec": "The Zapotecs were in Mexico.",
+   "Phoenicia": "Phoenicia was on the Levant coast and arose later."
+  }
+ },
+ "ancient-history-5619c2267e": {
+  "why": "The Rosetta Stone carries the same decree in Greek and two Egyptian scripts, which let Champollion read hieroglyphs in 1822.",
+  "wrong": {
+   "Ancient Rome": "Latin never had to be deciphered.",
+   "Ancient Greece": "Greek was the known script on the stone that unlocked the Egyptian ones."
+  }
+ },
+ "ancient-history-a1995cb381": {
+  "why": "The legend says a she-wolf suckled the abandoned twins.",
+  "wrong": {}
+ },
+ "ancient-history-c633baf76a": {
+  "why": "Ramesses II built Abu Simbel, with four colossal seated statues of himself at its front.",
+  "wrong": {
+   "Nebhepetre Mentuhotep II": "Mentuhotep II's monument is at Deir el-Bahari, and this is just another form of his name.",
+   "Mentuhotep II": "Mentuhotep II ruled centuries earlier and built near Thebes.",
+   "Tutankhamun": "Tutankhamun died young and did not build Abu Simbel."
+  }
+ },
+ "ancient-history-395611b35e": {
+  "why": "Alexius I Komnenos ruled the Byzantine Empire, centered on Constantinople, and asked the pope for help in 1095.",
+  "wrong": {
+   "The Holy Roman Empire": "The Holy Roman Empire was a western state with its own emperor.",
+   "The Western Roman Empire": "The Western Roman Empire had fallen six centuries earlier."
+  }
+ },
+ "ancient-history-ffefd5b3bc": {
+  "why": "Alexander routed the Persian king Darius III at Gaugamela, effectively ending the Achaemenid Empire.",
+  "wrong": {
+   "Cyrus the Great": "Cyrus the Great founded Persia two centuries earlier.",
+   "Leonidas of Sparta": "Leonidas died at Thermopylae in 480 BC."
+  }
+ },
+ "ancient-history-6978458f7a": {
+  "why": "The Frisians held the coastal north of the Netherlands alongside Franks and Saxons.",
+  "wrong": {
+   "Jutes": "The Jutes are associated with Denmark and Kent.",
+   "Goths": "The Goths moved through eastern and southern Europe.",
+   "Angles": "The Angles came from northern Germany and migrated to Britain."
+  }
+ },
+ "ancient-history-7d81152313": {
+  "why": "Donatello cast his David in bronze in the 15th century.",
+  "wrong": {
+   "clay": "Clay was used for models, not the finished statue.",
+   "marble": "Michelangelo's later David is the famous marble one.",
+   "granite": "Granite is very hard and was not used for it."
+  }
+ },
+ "ancient-history-8770abeac5": {
+  "why": "Frederick Barbarossa was German king and Holy Roman Emperor in the 12th century.",
+  "wrong": {
+   "the Catholic Church": "The Church was headed by popes, whom he often fought.",
+   "France": "France had its own Capetian kings.",
+   "England": "England was ruled by the Plantagenets."
+  }
+ },
+ "ancient-history-3470cc435d": {
+  "why": "The three Punic Wars, from 264 to 146 BC, were fought between Rome and Carthage.",
+  "wrong": {
+   "Athens and Sparta": "Athens and Sparta fought the Peloponnesian War.",
+   "Greece and Persia": "Greece and Persia fought the Persian Wars."
+  }
+ },
+ "ancient-history-f128a5a34d": {
+  "why": "Aeschylus added a second actor, making real dialogue possible, and is often called the father of tragedy.",
+  "wrong": {
+   "Socrates": "Socrates was a philosopher and wrote no plays.",
+   "Sophocles": "Sophocles came after him and built on his work.",
+   "Aristophanes": "Aristophanes was a later writer of comedies."
+  }
+ },
+ "ancient-history-bc3d804c48": {
+  "why": "King Leonidas of Sparta held the pass at Thermopylae against Xerxes in 480 BC.",
+  "wrong": {
+   "Odysseus": "Odysseus is a hero of Homer's epics.",
+   "Achilles": "Achilles is the legendary warrior of the Trojan War.",
+   "Xerxes": "Xerxes was the Persian king attacking the Spartans."
+  }
+ },
+ "ancient-history-dbd500ffd7": {
+  "why": "Julius Caesar reported his quick victory at Zela with \"veni, vidi, vici\".",
+  "wrong": {
+   "Marcus Aurelius": "Marcus Aurelius was a philosopher emperor of a later age."
+  }
+ },
+ "ancient-history-1baface8be": {
+  "why": "The Greek cities of Sicily beat a Carthaginian invasion at Himera.",
+  "wrong": {
+   "Rome": "Rome was still a small Italian city then."
+  }
+ },
+ "ancient-history-4e9b6340dd": {
+  "why": "The Athenian expedition of 415 to 413 BC ended in total defeat, with the fleet lost and the army captured.",
+  "wrong": {
+   "Syracuse was destroyed and Sparta later surrendered.": "Syracuse survived, and it was Athens that later surrendered to Sparta.",
+   "The Romans defeated both sides and took over Sicily.": "Rome played no part in the war.",
+   "Carthage invaded and controlled western Sicily.": "Carthage attacked Sicily later but this was not the result of the invasion."
+  }
+ },
+ "ancient-history-17c2fd32d9": {
+  "why": "Cleopatra was the last ruler of the Ptolemaic dynasty, descended from Alexander's general Ptolemy.",
+  "wrong": {
+   "Julio-Claudian": "The Julio-Claudians were Rome's first imperial family.",
+   "Vespasian": "Vespasian is an emperor, not her dynasty.",
+   "Flavian": "The Flavians ruled Rome about a century later."
+  }
+ },
+ "ancient-history-bf5ed741b9": {
+  "why": "The famous story has her smuggled in to Caesar inside a bundle, popularly described as a rolled carpet.",
+  "wrong": {
+   "dressed as the goddess Aphrodite": "She appeared as Aphrodite to Mark Antony, not Caesar.",
+   "with a snake around her neck": "The snake belongs to the story of her death."
+  }
+ },
+ "ancient-history-792ec7cb02": {
+  "why": "Caesarion is a Greek diminutive meaning \"little Caesar\".",
+  "wrong": {
+   "Son of Caesar": "He was Caesar's son, but the nickname's form means \"little Caesar\"."
+  }
+ },
+ "ancient-history-c80aaa3154": {
+  "why": "Octavian, later the emperor Augustus, had Caesarion killed in 30 BC to remove a rival heir of Caesar.",
+  "wrong": {
+   "Mark Antony": "Mark Antony was Cleopatra's ally and was already dead.",
+   "Marcus Aurelius": "Marcus Aurelius ruled two centuries later.",
+   "Theodosius I": "Theodosius I ruled four centuries later."
+  }
+ },
+ "ancient-history-37561ee229": {
+  "why": "Ancient writers say she let an asp, an Egyptian cobra, bite her.",
+  "wrong": {
+   "by stabbing herself with a sword": "Antony, not Cleopatra, stabbed himself with a sword.",
+   "by swallowing poison": "Poison is suggested by some, but the traditional account is the asp."
+  }
+ },
+ "ancient-history-294b405617": {
+  "why": "\"Holland\" comes from Old Dutch holtland, meaning wooded land.",
+  "wrong": {
+   "Land of palm trees": "Palm trees do not grow wild there.",
+   "Land of volcanoes": "There are no volcanoes in Holland.",
+   "Land of deserts": "It is a wet lowland, not a desert."
+  }
+ },
+ "ancient-history-e199f107f7": {
+  "why": "Gaius Julius Civilis, a Batavian officer, led the revolt of AD 69 to 70.",
+  "wrong": {
+   "Atilla": "Attila was a Hun who lived in the 5th century.",
+   "Dipo Negoro": "Diponegoro led a 19th-century revolt in Java.",
+   "Spartacus": "Spartacus led a slave revolt in Italy around 73 BC."
+  }
+ },
+ "ancient-history-64f45fed68": {
+  "why": "Aetius spent time as a hostage among the Huns, and the tradition here has him exchanged for the young Attila.",
+  "wrong": {
+   "Bleda": "Bleda was Attila's brother, a Hun.",
+   "Honorius": "Honorius was the emperor, not a hostage."
+  }
+ },
+ "ancient-history-aaf3a45738": {
+  "why": "The Visigoth king Theodoric I joined Aetius against Attila and died at the Catalaunian Plains in 451.",
+  "wrong": {
+   "Athelred": "Æthelred was an Anglo-Saxon name from later centuries.",
+   "Harald": "Harald is a Norse name with no link to this battle."
+  }
+ },
+ "ancient-history-8a0cd7dcc7": {
+  "why": "William Louis wrote in 1594 to his cousin Maurice of Nassau, setting out the idea of volley fire by ranks.",
+  "wrong": {
+   "John Bingham": "John Bingham later translated Aelian into English.",
+   "Gustavus Adolphus": "Gustavus Adolphus was born in 1594."
+  }
+ },
+ "ancient-history-f44f2a7787": {
+  "why": "Caesar died on March 15, and March also holds Women's Day on the 8th and St Patrick's Day on the 17th.",
+  "wrong": {}
+ },
+ "ancient-history-70e188deb2": {
+  "why": "The western empire is usually said to have ended in 476, when Odoacer deposed Romulus Augustulus.",
+  "wrong": {
+   "506 AD": "By 506 there had been no western emperor for thirty years.",
+   "458 AD": "The empire still had emperors in 458.",
+   "413 AD": "Rome was sacked in 410, but the western empire continued after 413."
+  }
+ },
+ "ancient-history-6e05a396f8": {
+  "why": "The Eastern, or Byzantine, Empire was the continuing Roman state with unbroken imperial rule.",
+  "wrong": {
+   "The Western Roman Empire": "The Western Empire was itself part of Rome and ended in 476.",
+   "Italy": "Italy was the old heartland but did not carry on the imperial government."
+  }
+ },
+ "ancient-history-a6ded3b801": {
+  "why": "Greek was the shared language of philosophy, mathematics and medicine across the ancient Mediterranean.",
+  "wrong": {
+   "Sumerian": "Sumerian had died as a spoken language long before.",
+   "Latin": "Latin dominated scholarship later, especially in the medieval West."
+  }
+ },
+ "ancient-history-3a64258b8e": {
+  "why": "The first great outbreak of bubonic plague reached Constantinople in 541 to 542.",
+  "wrong": {
+   "527-528 AD": "The plague had not yet arrived in 527.",
+   "535-536 AD": "This was before the outbreak."
+  }
+ },
+ "ancient-history-8a0bbac4fb": {
+  "why": "Paleozoic comes from Greek for \"ancient life\".",
+  "wrong": {
+   "Recent life": "\"Recent life\" is Cenozoic.",
+   "Middle life": "\"Middle life\" is Mesozoic.",
+   "Age of ancient life": "The word names an era, but its roots mean just \"ancient life\"."
+  }
+ },
+ "ancient-history-a79a63e6bf": {
+  "why": "The question's clue is the emperor Valerian's persecution of Christians, which was in the 3rd century AD.",
+  "wrong": {
+   "2nd century BC": "The Roman Empire did not yet exist then.",
+   "6th century AD": "The persecution under Valerian was centuries earlier.",
+   "3rd century BC": "There were no Christians in the 3rd century BC."
+  }
+ },
+ "ancient-history-f1dcc2c7b9": {
+  "why": "Caesar died in 44 BC, and Antony and Cleopatra in 30 BC, all in the 1st century BC.",
+  "wrong": {
+   "1st century AD": "All three were dead before AD 1.",
+   "3rd century AD": "That is nearly three centuries too late.",
+   "3rd century BC": "That is two centuries too early."
+  }
+ },
+ "ancient-history-83a465ebb8": {
+  "why": "The last western emperor was deposed in 476, in the 5th century.",
+  "wrong": {
+   "9th century AD": "The 9th century is the age of Charlemagne's heirs.",
+   "3rd century AD": "The empire was troubled in the 3rd century but survived.",
+   "7th century AD": "By the 7th century the West had long been split into kingdoms."
+  }
+ },
+ "ancient-history-28c8e91f18": {
+  "why": "Iktinos and Kallikrates designed the Parthenon, built from 447 BC.",
+  "wrong": {
+   "Eugenius and Arcadius": "Eugenius and Arcadius were late Roman rulers.",
+   "Theodosius and Delos": "Theodosius was an emperor and Delos is an island.",
+   "Theotokos and Pisisitratus": "These are not the architects; Peisistratos was an Athenian tyrant."
+  }
+ },
+ "ancient-history-7265a89945": {
+  "why": "The krater was the large wide bowl for mixing wine with water.",
+  "wrong": {
+   "hydria": "A hydria was a jar for carrying water.",
+   "amphorae": "Amphorae were storage and transport jars.",
+   "kylix": "A kylix was a shallow drinking cup."
+  }
+ },
+ "ancient-history-4aea329c9f": {
+  "why": "Phidias made the colossal statue of Zeus at Olympia, one of the Seven Wonders.",
+  "wrong": {
+   "Hagia Sophia": "Hagia Sophia is a 6th-century church.",
+   "The Mausoleum of Maussollos at Halicarnassus": "The Mausoleum was carved by other sculptors and is a tomb.",
+   "The Lighthouse of Alexandria": "The Lighthouse was a tower, not a work of Phidias."
+  }
+ },
+ "ancient-history-9e2bb3cc25": {
+  "why": "The palaestra was the wrestling school, where men also gathered for talks and lectures.",
+  "wrong": {
+   "bouleuterion": "The bouleuterion was the council house.",
+   "gymnasium": "The gymnasium was the larger exercise complex that could contain a palaestra."
+  }
+ },
+ "ancient-history-eff7a99f5d": {
+  "why": "Hetaerae were educated companions who entertained at symposia with conversation and music.",
+  "wrong": {
+   "pallakae": "Pallakae were concubines in a household.",
+   "gynaekes": "Gynaekes simply means women.",
+   "porne": "Pornai were common prostitutes."
+  }
+ },
+ "ancient-history-d281a9022d": {
+  "why": "Demosthenes is said to have overcome a speech impediment by practicing with pebbles in his mouth.",
+  "wrong": {
+   "Didymos": "Didymos was a scholar and grammarian.",
+   "Aristarchos": "Aristarchos was an astronomer, or the later Homer scholar."
+  }
+ },
+ "ancient-history-23903448e5": {
+  "why": "Herodotus wrote The Histories about the Persian Wars and is called the father of history.",
+  "wrong": {
+   "Diodorus": "Diodorus wrote a universal history centuries later.",
+   "Xenophon": "Xenophon wrote after Herodotus and Thucydides.",
+   "Thucydides": "Thucydides wrote the History of the Peloponnesian War, somewhat later."
+  }
+ },
+ "ancient-history-2ba37eb87f": {
+  "why": "Plato founded the Academy and taught Aristotle there.",
+  "wrong": {
+   "Parmenides": "Parmenides was an earlier philosopher from Elea.",
+   "Democritus": "Democritus is known for atomic theory.",
+   "Socrates": "Socrates taught Plato and founded no school."
+  }
+ },
+ "ancient-history-2fc091c947": {
+  "why": "Aeschylus is the oldest of the three great tragedians whose plays survive.",
+  "wrong": {
+   "Phrynicus": "Phrynichus was earlier but is not one of the three.",
+   "Choerilus": "Choerilus was an early playwright outside the trio.",
+   "Aristeas": "Aristeas was a poet, not one of the three."
+  }
+ },
+ "ancient-history-723d6acb1f": {
+  "why": "Sparta led the Peloponnesian League against Athens and won in 404 BC.",
+  "wrong": {
+   "Byzantium": "Byzantium was a smaller city caught up in the war.",
+   "Sumer": "Sumer was an ancient Mesopotamian civilization long gone.",
+   "Babylon": "Babylon was not a Greek city-state."
+  }
+ },
+ "ancient-history-014730b91a": {
+  "why": "Hannibal destroyed a much larger Roman army at Cannae in 216 BC.",
+  "wrong": {
+   "Paullus": "Paullus was one of the Roman commanders who died there.",
+   "Alexander": "Alexander had died a century earlier.",
+   "Xerxes": "Xerxes was a Persian king of the 5th century BC."
+  }
+ },
+ "ancient-history-c7be1db028": {
+  "why": "Ramesses III reigned in the early 12th century BC and fought off the Sea Peoples.",
+  "wrong": {
+   "7th century BC": "By the 7th century BC Egypt was in a much later period.",
+   "2nd century BC": "The 2nd century BC was Ptolemaic.",
+   "5th century BC": "The 5th century BC was the time of Persian rule."
+  }
+ },
+ "ancient-history-beede4f87d": {
+  "why": "The Romans left huge amounts of graffiti, much of it preserved at Pompeii.",
+  "wrong": {
+   "Moguls": "The Mughals were a much later dynasty."
+  }
+ },
+ "ancient-history-e032ccc567": {
+  "why": "Cheops is the Greek name for Khufu, builder of the Great Pyramid.",
+  "wrong": {
+   "Ramses II": "Ramesses II ruled some 1,300 years later.",
+   "Akhenaten": "Akhenaten ruled in the 14th century BC.",
+   "Amenhotep III": "Amenhotep III was Akhenaten's father, far later."
+  }
+ },
+ "ancient-history-6c8050a51d": {
+  "why": "Giovanni Paolo Panini painted imaginary views that gather Roman monuments into one scene.",
+  "wrong": {
+   "Feininger": "Feininger was a modern Expressionist and Cubist-influenced painter.",
+   "Picasso": "Picasso was a 20th-century modernist.",
+   "van Ruysdael": "Van Ruysdael painted Dutch landscapes."
+  }
+ },
+ "ancient-history-b4082fb5a9": {
+  "why": "Leaf-shaped ornaments are very common in Mesopotamian jewelry, as in the pieces from the royal tombs of Ur.",
+  "wrong": {}
+ },
+ "ancient-history-b021847482": {
+  "why": "Vespasian began the Colosseum around AD 72 and Titus inaugurated it in AD 80.",
+  "wrong": {
+   "Marcus Aurelius": "Marcus Aurelius ruled about a century later.",
+   "Trajan": "Trajan built his own forum and column.",
+   "Commodus": "Commodus fought in the arena but did not build it."
+  }
+ },
+ "ancient-history-00886e3f8b": {
+  "why": "Khufu built the Great Pyramid at Giza.",
+  "wrong": {
+   "The Caesarium": "The Caesarium was a temple in Alexandria from Cleopatra's time.",
+   "Cleopatras Needle": "Cleopatra's Needles are obelisks made for Thutmose III.",
+   "The Karnak Temple": "Karnak was built over many reigns and is not his monument."
+  }
+ },
+ "ancient-history-c116bce438": {
+  "why": "Hammurabi was king of Babylon in the 18th century BC.",
+  "wrong": {
+   "Persia": "Persia rose more than a thousand years later.",
+   "Egypt": "Egypt had its own pharaohs."
+  }
+ },
+ "ancient-history-1e075f9987": {
+  "why": "Pella was the Macedonian capital and Alexander's birthplace.",
+  "wrong": {
+   "Sparta": "Sparta was a rival Greek state.",
+   "Pharos": "Pharos is the island off Alexandria with the lighthouse.",
+   "Troy": "Troy is the city of the Trojan War in Asia Minor."
+  }
+ },
+ "ancient-history-b65cd1f59f": {
+  "why": "Gordium was the capital of Phrygia in Anatolia.",
+  "wrong": {
+   "Sparta": "Sparta was in southern Greece.",
+   "Illyria": "Illyria lay northwest of Greece.",
+   "Mesopotamia": "Mesopotamia is a region between the Tigris and Euphrates, not the kingdom here."
+  }
+ },
+ "ancient-history-e9328778f1": {
+  "why": "Romulus Augustulus was deposed by Odoacer in 476.",
+  "wrong": {
+   "Anthemius": "Anthemius was a western emperor killed in 472.",
+   "Galerius": "Galerius died in 311.",
+   "Antoninus Pius": "Antoninus Pius reigned in the 2nd century."
+  }
+ },
+ "ancient-history-0ff437cbe3": {
+  "why": "In the myth Mars fathered the twins with Rhea Silvia.",
+  "wrong": {
+   "Jupiter": "Jupiter was king of the gods but not their father.",
+   "Zeus": "Zeus is the Greek counterpart of Jupiter and not in this role.",
+   "Servius Tullius": "Servius Tullius was a later legendary king of Rome."
+  }
+ },
+ "ancient-history-c49caf9b6a": {
+  "why": "Hannibal was a general and statesman of Carthage in North Africa.",
+  "wrong": {
+   "Rome": "Rome was his great enemy."
+  }
+ },
+ "ancient-history-e36c57faec": {
+  "why": "Hammurabi issued the famous Babylonian law code; earlier codes exist, but his is the one traditionally called first.",
+  "wrong": {
+   "Nabonidus": "Nabonidus was Babylon's last king, over a thousand years later.",
+   "Medes": "The Medes were a people, not a ruler.",
+   "Nebuchadnezzar": "Nebuchadnezzar is known for conquest and building, not this code."
+  }
+ },
+ "ancient-history-d3b98b0523": {
+  "why": "Exorcists made a figurine of the demon from wax or clay and destroyed it to break its power.",
+  "wrong": {
+   "They killed the possessed person by stabbing them with a sacrificial knife.": "The aim was to save the patient, not kill them."
+  }
+ },
+ "ancient-history-a08d837a18": {
+  "why": "No classical wonder stood in present-day Syria.",
+  "wrong": {
+   "Iraq": "Iraq is where the Hanging Gardens of Babylon are placed.",
+   "Egypt": "Egypt had the Great Pyramid and the Lighthouse.",
+   "Turkey": "Turkey had the Temple of Artemis and the Mausoleum."
+  }
+ },
+ "ancient-history-cb34e38c94": {
+  "why": "The Great Pyramid was finished around 2560 BC, about 4,500 years ago.",
+  "wrong": {
+   "1000 years ago": "That would be the Middle Ages.",
+   "2000 years ago": "That is about the time of the Roman Empire."
+  }
+ },
+ "ancient-history-3a45c35322": {
+  "why": "Legend says Nebuchadnezzar II built the gardens for his wife, who missed the green hills of her homeland.",
+  "wrong": {
+   "Provide a place of solace and recreation for the rulers": "The story centers on one wife's homesickness rather than general recreation."
+  }
+ },
+ "ancient-history-a832462c72": {
+  "why": "The Colossus honored Helios, the sun god and patron of Rhodes.",
+  "wrong": {
+   "Ares": "Ares is the god of war.",
+   "Zeus": "Zeus had his famous statue at Olympia.",
+   "Eurus": "Eurus is the god of the east wind."
+  }
+ },
+ "ancient-history-232bee53bf": {
+  "why": "Pompeii lies just southeast of Naples, near Vesuvius.",
+  "wrong": {
+   "Bologna": "Bologna is in northern Italy.",
+   "Venice": "Venice is on the northeastern coast, far from Vesuvius."
+  }
+ },
+ "ancient-history-992854a9ac": {
+  "why": "The Great Pyramid, built around 2560 BC, is by far the oldest wonder and the only one still largely standing.",
+  "wrong": {
+   "The Statue of Zeus": "The statue of Zeus dates to the 5th century BC.",
+   "The Lighthouse of Alexandria": "The Lighthouse was built in the 3rd century BC.",
+   "The Hanging Gardens of Babylon": "The Hanging Gardens, if they existed, are usually dated to about 600 BC."
+  }
+ },
+ "ancient-history-8a80c6054d": {
+  "why": "The Colossus of Rhodes depicted Helios, the sun god.",
+  "wrong": {
+   "Dionysus": "Dionysus is the god of wine.",
+   "Zeus": "Zeus was the subject of the statue at Olympia.",
+   "Ares": "Ares is the god of war."
+  }
+ },
+ "ancient-history-5fb0162f1b": {
+  "why": "The Colossus stood at Rhodes.",
+  "wrong": {
+   "The Hanging Gardens": "The Hanging Gardens were placed in Babylon.",
+   "The Lighthouse": "The Lighthouse stood at Alexandria in Egypt.",
+   "The Statue of Zeus": "The statue of Zeus was at Olympia."
+  }
+ },
+ "ancient-history-d03a241226": {
+  "why": "The Hanging Gardens are said to have stood at Babylon on the Euphrates.",
+  "wrong": {
+   "The Statue of Zeus": "The statue of Zeus was in Greece.",
+   "Mausoleum at Halicarnassus": "The Mausoleum was in what is now Turkey.",
+   "The Lighthouse": "The Lighthouse was in Egypt."
+  }
+ },
+ "ancient-history-f263130063": {
+  "why": "Phidias's statue of Zeus was decorated with gold, ivory, ebony and precious stones.",
+  "wrong": {
+   "The Temple at Ephesus": "The Temple of Artemis is famed for its great marble columns.",
+   "The Pharos": "The Pharos was a stone lighthouse.",
+   "The Colossus": "The Colossus was made of bronze."
+  }
+ },
+ "ancient-history-d7ce0f0c52": {
+  "why": "The Great Pyramid was built as the tomb of the pharaoh Khufu.",
+  "wrong": {
+   "The Temple at Ephesus": "The Temple at Ephesus was a place of worship for Artemis.",
+   "The Hanging Gardens": "The Hanging Gardens were gardens, not a tomb.",
+   "The Lighthouse of Alexandria": "The Lighthouse guided ships."
+  }
+ },
+ "ancient-history-378d092391": {
+  "why": "In handfasting, the couple's hands are bound together, the origin of \"tying the knot\".",
+  "wrong": {
+   "Celtic Knotting": "Celtic knotwork is a style of art, not a ceremony."
+  }
+ },
+ "ancient-history-a986c20f4f": {
+  "why": "Athens and Sparta were the dominant and rival city-states.",
+  "wrong": {
+   "Piraeus and Corinth": "Piraeus was Athens's port, not a separate leading power.",
+   "Corinth and Sparta": "Corinth was important but second to Athens.",
+   "Mycenae and Athens": "Mycenae flourished in the Bronze Age, before the classical city-states."
+  }
+ },
+ "ancient-history-494a1c86f4": {
+  "why": "Black-figure and red-figure are the two great Greek vase-painting styles.",
+  "wrong": {
+   "black and white": "That describes colors, not the named techniques.",
+   "geometric and abstract": "Geometric was an early style, but \"abstract\" was not a Greek technique."
+  }
+ },
+ "ancient-history-175ccc2c16": {
+  "why": "The Giza pyramids stand on the edge of Cairo in Egypt.",
+  "wrong": {
+   "Mexico": "Mexico has Mesoamerican pyramids, not Giza."
+  }
+ },
+ "ancient-history-2d0db9891d": {
+  "why": "The denarius was Rome's standard silver coin.",
+  "wrong": {
+   "Hellenic Empire": "Greek states and Hellenistic kingdoms used the drachma.",
+   "Persian Empire": "Persia struck darics and sigloi."
+  }
+ },
+ "ancient-history-3adf889cce": {
+  "why": "The Law of the Twelve Tables, around 450 BC, was the foundation of Roman law.",
+  "wrong": {
+   "Lex Acilia Calpurnia": "The Lex Acilia Calpurnia was a later law on electoral bribery.",
+   "Corpus Iuris Civilis": "Justinian's Corpus Juris Civilis came about a thousand years later.",
+   "Lex Fufia Caninia": "The Lex Fufia Caninia limited freeing slaves by will, under Augustus."
+  }
+ },
+ "ancient-history-14f1b2e5b1": {
+  "why": "Ancient writers describe the Egyptian labyrinth at Hawara, a many-roomed complex beside a pyramid, quarried for stone in Roman times.",
+  "wrong": {
+   "The pyramid of Tutankhamen": "Tutankhamun had a rock tomb, not a pyramid.",
+   "The Sphinx": "The Sphinx is a single statue with no rooms."
+  }
+ },
+ "ancient-history-b822244608": {
+  "why": "The Temple of Artemis at Ephesus was burned in 356 BC by Herostratus, who sought fame.",
+  "wrong": {
+   "The Mayan Pyramids": "Maya pyramids are in the Americas.",
+   "The Parthenon": "The Parthenon is in Athens.",
+   "The Forum": "The Forum is in Rome."
+  }
+ },
+ "ancient-history-07ee05cf80": {
+  "why": "Julius Caesar was assassinated on March 15, 44 BC.",
+  "wrong": {
+   "38 BCE": "By 38 BC his heirs were in power."
+  }
+ },
+ "ancient-history-bbf7aea2d9": {
+  "why": "Butte, Montana is famous for its Irish mining heritage and big St Patrick's Day celebration.",
+  "wrong": {
+   "Deluth, Iowa": "Duluth is in Minnesota and is not known for these bars.",
+   "Hanibal, Missouri": "Hannibal is Mark Twain's hometown."
+  }
+ },
+ "ancient-history-bcb3ad0b05": {
+  "why": "Xanthos was the chief city of Lycia, near modern Kınık, on the river of the same name.",
+  "wrong": {
+   "Xabier": "Xabier is a town in Spain."
+  }
+ },
+ "ancient-history-6b16708729": {
+  "why": "Israel's government had Jerusalem proclaimed capital around the turn of 1950.",
+  "wrong": {
+   "Eilat": "Eilat is a Red Sea resort.",
+   "Haifa": "Haifa is a northern port city.",
+   "Tel Aviv": "Tel Aviv was the initial seat of government, not the declared capital."
+  }
+ },
+ "ancient-history-0197e4802d": {
+  "why": "Most of ancient Mesopotamia is in modern Iraq.",
+  "wrong": {
+   "Iran": "Iran was Persia, to the east.",
+   "Italy": "Italy was the home of Rome.",
+   "Israel": "Israel lies to the southwest near the Mediterranean."
+  }
+ },
+ "ancient-history-95f5aa90c5": {
+  "why": "In the biblical account King David took Jerusalem and made it his capital.",
+  "wrong": {
+   "King Solomon": "Solomon, his son, built the Temple there.",
+   "Joshua": "Joshua led the earlier conquest of Canaan.",
+   "King Herod": "Herod ruled about a thousand years later."
+  }
+ },
+ "ancient-history-01a938fbe2": {
+  "why": "The lion of Judah is the emblem of Jerusalem.",
+  "wrong": {
+   "The wolf": "The wolf is linked with the tribe of Benjamin, not the city's emblem.",
+   "The lamb": "The lamb is a religious image but not the city's symbol."
+  }
+ },
+ "ancient-history-2c221f0a64": {
+  "why": "A Burmese army destroyed Ayutthaya in 1767.",
+  "wrong": {
+   "Cambodia": "Cambodia had itself been raided by Siam and did not destroy it."
+  }
+ },
+ "ancient-history-59350be50d": {
+  "why": "Gamzigrad, the palace of the emperor Galerius called Felix Romuliana, is in eastern Serbia.",
+  "wrong": {}
+ },
+ "ancient-history-0fb4b3c6ff": {
+  "why": "The land between the Tigris and Euphrates lies mostly in Iraq.",
+  "wrong": {
+   "Saudi Arabia": "Saudi Arabia is mainly desert to the south.",
+   "Iran": "Iran lies east of Mesopotamia.",
+   "Pakistan": "Pakistan contains the Indus Valley instead."
+  }
+ },
+ "ancient-history-05c8aa68a9": {
+  "why": "The Akkadian Empire, around 2300 BC, came before the others listed.",
+  "wrong": {
+   "Greeks": "Greeks arrived with Alexander in the 4th century BC.",
+   "Assyrians": "Assyria's great empire came after Akkad.",
+   "Persians": "Persia conquered Babylon in 539 BC."
+  }
+ },
+ "ancient-history-1f3ba739fc": {
+  "why": "The Phoenicians lived along the coast of today's Lebanon, not Egypt.",
+  "wrong": {
+   "Harappans -- Pakistan": "The Harappan cities are largely in Pakistan, so this is right.",
+   "Hittites -- Turkey": "The Hittite heartland was in Turkey, so this is right.",
+   "Babylonians -- Iraq": "Babylon is in Iraq, so this is right."
+  }
+ },
+ "ancient-history-3a312dff2b": {
+  "why": "Zoroastrianism arose among ancient Iranians and became the religion of the Persians.",
+  "wrong": {
+   "Babylonians": "Babylonians worshipped Marduk and other gods.",
+   "Greeks": "The Greeks had the Olympian gods.",
+   "Sumerians": "Sumerian religion was much older and polytheistic."
+  }
+ },
+ "ancient-history-4ee7de6f1d": {
+  "why": "Mesopotamia is Greek for \"between rivers\", the Tigris and Euphrates.",
+  "wrong": {
+   "Cradle of civilization": "\"Cradle of civilization\" is a nickname, not the meaning.",
+   "Fertile crescent": "\"Fertile Crescent\" is a modern term.",
+   "Gods land": "The word does not mention gods."
+  }
+ },
+ "ancient-history-7afa631300": {
+  "why": "Mesopotamians usually ate two meals a day.",
+  "wrong": {}
+ },
+ "ancient-history-f294e61857": {
+  "why": "Hammurabi of Babylon set out his laws around 1750 BC.",
+  "wrong": {
+   "Xerxes": "Xerxes was a Persian king.",
+   "Naram-Sin": "Naram-Sin was an Akkadian king.",
+   "Alexander": "Alexander was a Macedonian conqueror."
+  }
+ },
+ "ancient-history-9683928ce3": {
+  "why": "China's Grand Canal, about 1,100 miles long, is the longest and among the oldest canals.",
+  "wrong": {
+   "Suez Canal": "The Suez Canal is about 120 miles and opened in 1869.",
+   "Erie Canal": "The Erie Canal dates to the 19th century.",
+   "Corinth Canal": "The Corinth Canal is only about 4 miles."
+  }
+ },
+ "ancient-history-ecac1570f9": {
+  "why": "The liver was long thought to be the seat of passion and emotion.",
+  "wrong": {
+   "brain": "The brain was linked with thought.",
+   "spleen": "The spleen was tied to melancholy and temper, not love.",
+   "lungs": "The lungs were associated with breath."
+  }
+ },
+ "ancient-history-9fb99d92bc": {
+  "why": "Bathala was the supreme creator god of the ancient Tagalogs.",
+  "wrong": {
+   "Allah": "Allah is the God of Islam.",
+   "Anito": "Anito are spirits and ancestors.",
+   "Diwata": "Diwata are lesser deities or nature spirits."
+  }
+ },
+ "ancient-history-a2e9bd1980": {
+  "why": "Visayans were so heavily tattooed that the Spanish called them Pintados, \"the painted ones\".",
+  "wrong": {
+   "Tagalogs": "Tagalogs tattooed less than Visayans."
+  }
+ },
+ "ancient-history-1323618c5c": {
+  "why": "Samhain is a Celtic festival marking the end of harvest and the start of winter.",
+  "wrong": {}
+ },
+ "ancient-history-134ba2c90d": {
+  "why": "The raised-arm \"Roman salute\" comes from David's Oath of the Horatii, not from ancient sources.",
+  "wrong": {
+   "Aztec salute": "The painting shows Romans, not Aztecs.",
+   "Byzantine salute": "It depicts early Rome, not Byzantium."
+  }
+ },
+ "ancient-history-95e39a43b3": {
+  "why": "Hagia Sophia, completed in 537 with its vast dome, is the masterpiece of Byzantine architecture.",
+  "wrong": {
+   "Maidens (Leanders) Tower": "The Maiden's Tower is a small tower in the Bosphorus.",
+   "St. Peters Basilica": "St Peter's is a Renaissance church in Rome.",
+   "Serpentine Column": "The Serpentine Column is a Greek monument moved to the city."
+  }
+ },
+ "ancient-history-ed322b0f31": {
+  "why": "Nunarput utoqqarsuanngoravit is usually rendered \"You Our Ancient Land\".",
+  "wrong": {}
+ },
+ "ancient-history-2dde9917b9": {
+  "why": "Tradition says Mary and John set out to visit Lazarus, then living in Cyprus, and were blown to Mount Athos.",
+  "wrong": {
+   "Judas Iscariot": "Judas Iscariot died before this."
+  }
+ },
+ "ancient-history-9d561594b2": {
+  "why": "Pingyao is called Turtle City because its walls and streets resemble a turtle.",
+  "wrong": {}
+ },
+ "ancient-history-52f8a210e3": {
+  "why": "\"Harvest\" comes from the Old English hærfest, meaning autumn.",
+  "wrong": {}
+ },
+ "ancient-history-9ad1ed7a2e": {
+  "why": "Titus commanded the Roman siege of Jerusalem in AD 70.",
+  "wrong": {
+   "Vespasian": "Vespasian, his father, had left to become emperor.",
+   "Valerian": "Valerian ruled in the 3rd century."
+  }
+ }
+}

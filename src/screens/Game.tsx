@@ -1,3 +1,4 @@
+import { useWakeLock } from "../lib/wake.ts";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { LADDER, formatMoney, ladderValue, readTimeMs, suspenseMs } from "../../shared/ladder.ts";
@@ -34,6 +35,7 @@ const FINAL = LADDER.length - 1;
 const LETTERS = ["A", "B", "C", "D"];
 
 export function Game({ start, onFinish, onPlayAgain, onExit, onError, onGift, canRate, player }: Props & { canRate?: boolean }) {
+  useWakeLock();
   const [run, setRun] = useState<RunView>(start.run);
   const [q, setQ] = useState<QuestionView>(start.question);
   const [phase, setPhase] = useState<Phase>("reading");
@@ -424,6 +426,7 @@ export function Game({ start, onFinish, onPlayAgain, onExit, onError, onGift, ca
                 {result.correct && <span className="reveal-time">{(result.elapsedMs / 1000).toFixed(1)}s</span>}
               </div>
               {result.explanation && <p className="explanation">{result.explanation}</p>}
+              {result.pickedNote && <p className="explanation picked"><b>About the pick:</b> {result.pickedNote}</p>}
               <div className="reveal-actions">
                 {finished && result.summary && (
                   <button className="btn primary" onClick={() => onPlayAgain(result.summary!)}>

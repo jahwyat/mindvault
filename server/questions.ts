@@ -1,3 +1,4 @@
+import { pickedNote } from "./notes.ts";
 // Question selection: target difficulty with nearest-tier fallback, never-seen first, then least-recently seen.
 import type { DB } from "./db.ts";
 
@@ -22,6 +23,8 @@ export interface QuestionSource {
   /** Prefers questions none of `profileIds` has seen, then the ones they saw longest ago. */
   pick(opts: { profileIds: string[]; categories: string[]; difficulty: number; exclude: Set<string>; avoidCategory?: string }): StoredQuestion | null;
   markSeen(profileId: string, questionId: string): void;
+  /** Why this wrong answer isn't it, if we can say. */
+  note?(questionId: string, picked: string): string;
   category(id: string): CategoryRow;
 }
 
@@ -75,14 +78,27 @@ export class SqliteQuestionSource implements QuestionSource {
     const ids = profileIds.length ? profileIds : [""];
     const idPh = ids.map(() => "?").join(",");
     // "seen" = the most recent time anyone in the group saw it (0 = nobody has).
-    const query = (kind: Kind) => this.db.prepare(
+    const prepare = (kind: Kind, only = "") => this.db.prepare(
       `SELECT q.id, q.category_id, COALESCE(q.learned_difficulty, q.difficulty) AS difficulty, q.text, q.correct, q.incorrect, q.explanation,
               COALESCE((SELECT MAX(s.last_seen_at) FROM seen_questions s WHERE s.question_id = q.id AND s.profile_id IN (${idPh})), 0) AS seen
        FROM questions q
-       WHERE q.status = 'approved' AND q.category_id = ? AND COALESCE(q.learned_difficulty, q.difficulty) = ? ${exPh} AND ${KIND_SQL[kind]}
+       WHERE q.status = 'approved' AND q.category_id = ? AND COALESCE(q.learned_difficulty, q.difficulty) = ? ${exPh} AND ${KIND_SQL[kind]} ${only}
        ORDER BY seen, random()
        LIMIT 1`,
     );
+    // Prefer questions that can explain a miss. Only an imported question without a blurb is swapped, for an
+    // unseen imported one with a blurb, so the imported/generated mix stays as it was.
+    const query = (kind: Kind) => {
+      const any = prepare(kind), blurbed = prepare(kind, "AND q.id NOT LIKE 'gen-%' AND q.explanation != ''");
+      return {
+        get: (...args: (string | number)[]) => {
+          const r = any.get(...args);
+          if (!r || r.explanation || r.seen !== 0) return r;
+          const b = blurbed.get(...args);
+          return b && b.seen === 0 ? b : r;
+        },
+      };
+    };
     // Roll once for what kind of question this should be; if that kind has nothing new, the next one gets a turn.
     const roll = Math.random();
     const rulersAt = STORY_SHARE + PRESIDENT_SHARE;
@@ -148,6 +164,10 @@ export class SqliteQuestionSource implements QuestionSource {
       fallback ??= best; // everything here was seen: remember the stalest one at the closest difficulty
     }
     return fallback;
+  }
+
+  note(questionId: string, picked: string) {
+    return pickedNote(this.db, questionId, picked);
   }
 
   markSeen(profileId: string, questionId: string) {

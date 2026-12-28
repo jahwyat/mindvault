@@ -1,0 +1,1186 @@
+{
+ "gaming-dfa22d30db": {
+  "why": "Fane is an undead skeleton and one of the playable origin characters, belonging to an ancient race called the Eternals.",
+  "wrong": {
+   "Lohse": "She is a human musician, not a skeleton.",
+   "The Red Prince": "He is a lizard, not a skeleton."
+  }
+ },
+ "gaming-5a72c10cfe": {
+  "why": "The demons call the protagonist the Doom Slayer, a title that becomes central to the game's story.",
+  "wrong": {
+   "Doom Guy": "Doom Guy: a nickname used by fans, not the title the demons give him.",
+   "Doom Marine": "Doom Marine: a generic term for the protagonist's role, not the demons' name for him."
+  }
+ },
+ "gaming-22cfcb2dab": {
+  "why": "Chikorita, Cyndaquil, and Totodile are the Generation II starters from Gold, Silver, and Crystal.",
+  "wrong": {
+   "Bulbasaur, Charmander, and Squirtle": "Bulbasaur, Charmander, and Squirtle are the Generation I starters from Red, Blue, and Yellow.",
+   "Treecko,Torchic, and Mudkip": "Treecko, Torchic, and Mudkip are the Generation III starters from Ruby, Sapphire, and Emerald.",
+   "Grassy, Firey, and Watery": "Grassy, Firey, and Watery are made-up names, not Pokémon starters."
+  }
+ },
+ "gaming-254a6f043c": {
+  "why": "Sonic first appeared in Rad Mobile, a 1991 Sega game where he was a cameo before his own debut.",
+  "wrong": {
+   "Sonic The Hedgehog": "Sonic The Hedgehog: the 1991 game where Sonic became the lead character, not his first appearance.",
+   "Super Mario 64": "Super Mario 64: a 1996 Nintendo platformer, which came years after Sonic's debut.",
+   "Mega Man": "Mega Man: a Capcom series that debuted in 1987, not a Sonic game."
+  }
+ },
+ "gaming-03e68b7e2d": {
+  "why": "Delirium is the final boss of The Void in The Binding of Isaac, fought after the Void's sequence of challenges.",
+  "wrong": {}
+ },
+ "gaming-62e68084b8": {
+  "why": "Valkyrie is a former US Navy SEAL, which is why she is the Navy SEALs operative in Rainbow Six Siege.",
+  "wrong": {
+   "S.A.S": "S.A.S: the British Special Air Service, a unit of the UK, not Valkyrie's background.",
+   "G.I.G.N": "G.I.G.N: the French Gendarmerie intervention group, a unit from France, not Valkyrie's background.",
+   "F.B.I": "F.B.I: the US Federal Bureau of Investigation, a law enforcement agency, not a military unit."
+  }
+ },
+ "gaming-49a7ef912c": {
+  "why": "The Covenant is the alien alliance that fights humanity's UNSC in the Halo series.",
+  "wrong": {}
+ },
+ "gaming-b5a5c7f07e": {
+  "why": "Masahiro Sakurai created the Super Smash Bros. series and directed its early games at HAL Laboratory.",
+  "wrong": {
+   "Reggie Fils-Aimé": "Reggie Fils-Aimé: a former Nintendo of America president who promoted Smash, but did not create it.",
+   "Hideo Kojima": "Hideo Kojima: the creator of Metal Gear, a different series from Nintendo's Smash franchise."
+  }
+ },
+ "gaming-b9dcc09d2c": {
+  "why": "Heretic added looking up and down, which the original DOOM engine could not support.",
+  "wrong": {
+   "Increased room sizes": "Increased room sizes: DOOM already had large maps, so this was not the new feature Heretic added.",
+   "Unlimited weapons": "Unlimited weapons: Heretic had ammo limits, so this was not a change to weapons.",
+   "Highly-detailed textures": "Highly-detailed textures: textures were a feature of DOOM's engine too, not a Heretic upgrade."
+  }
+ },
+ "gaming-2c7185b77b": {
+  "why": "Midtown Madness is set in a fictional version of Chicago, with a recreated downtown and streets.",
+  "wrong": {}
+ },
+ "gaming-a9af5d933e": {
+  "why": "GLaDOS is the artificial intelligence that antagonizes the player in the Portal series.",
+  "wrong": {
+   "Chell": "Chell: the player character in Portal, not the main antagonist.",
+   "Wheatley": "Wheatley: a personality core who becomes an antagonist in Portal 2, though GLaDOS is the main one."
+  }
+ },
+ "gaming-2cb2d6cb53": {
+  "why": "Tengu are not a playable race in Guild Wars 2, which has five playable races.",
+  "wrong": {
+   "Sylvari": "Sylvari: a playable plant-based race in Guild Wars 2.",
+   "Charr": "Charr: a playable feline-like race in Guild Wars 2.",
+   "Asura": "Asura: a playable small, technologically advanced race in Guild Wars 2."
+  }
+ },
+ "gaming-225084d04b": {
+  "why": "Ice is one of the original Pokémon types in Red and Blue, alongside Fire, Water, and others.",
+  "wrong": {
+   "Steel": "Steel: added in Generation II, so it was not present in Red and Blue.",
+   "Dark": "Dark: added in Generation II, so it was not present in Red and Blue.",
+   "Fairy": "Fairy: added in Generation VI, so it was not present in Red and Blue."
+  }
+ },
+ "gaming-cd973fa0a1": {
+  "why": "Five Crash Bandicoot games appeared on the original PlayStation: Crash 1, 2, 3, Crash Team Racing, and Crash Bash.",
+  "wrong": {
+   "3": "3: this would miss Crash Team Racing and Crash Bash, both PlayStation releases.",
+   "4": "4: this would miss Crash Bash, which was also released on the PlayStation."
+  }
+ },
+ "gaming-ea36e2cd23": {
+  "why": "Jake Marshall is not a prosecutor, as he appears in the Ace Attorney series in a different role.",
+  "wrong": {
+   "Miles Edgeworth": "Miles Edgeworth: a prosecutor in the Ace Attorney series.",
+   "Jacques Portsman": "Jacques Portsman: a prosecutor in the Ace Attorney series."
+  }
+ },
+ "gaming-ff2eb44f7b": {
+  "why": "Lúcio is from Brazil and is an Overwatch support hero who plays music to boost allies.",
+  "wrong": {
+   "Sombra": "Sombra: a Mexican hacker in Overwatch, not a Brazilian hero.",
+   "McCree": "McCree: an American gunslinger hero in Overwatch, not Brazilian.",
+   "Symmetra": "Symmetra: a Indian-born architect and turret-building hero in Overwatch, not Brazilian."
+  }
+ },
+ "gaming-c46849c313": {
+  "why": "Steed is a GTA IV commercial vehicle that did not return in GTA V.",
+  "wrong": {
+   "Mule": "Mule: a cargo truck that returns in GTA V as a commercial vehicle.",
+   "Benson": "Benson: a box truck that returns in GTA V as a commercial vehicle."
+  }
+ },
+ "gaming-cf7dad65c9": {
+  "why": "Valkyrie is Mercy's ultimate, which lets her boost the damage and healing of allies while flying.",
+  "wrong": {}
+ },
+ "gaming-51689aa7c3": {
+  "why": "The head typically deals the highest damage in most FPS games, including Counter-Strike.",
+  "wrong": {}
+ },
+ "gaming-dad09f97ef": {
+  "why": "Hector betrayed the PAYDAY gang, leading to Hoxton's arrest in the series.",
+  "wrong": {}
+ },
+ "gaming-a8613bf038": {
+  "why": "Mini is a Copy Ability that appears only in Kirby & The Amazing Mirror.",
+  "wrong": {
+   "Magic": "Magic: a Copy Ability that appears in other Kirby games, not just Amazing Mirror.",
+   "Smash": "Smash: a Copy Ability that appears in other Kirby games, not just Amazing Mirror."
+  }
+ },
+ "gaming-a3dca53a73": {
+  "why": "Antichamber was released in 2013 as a first-person puzzle game by Alexander Bruce.",
+  "wrong": {}
+ },
+ "gaming-93d1aeefe2": {
+  "why": "The Mega Mushroom debuted in Mario Party 4, where it temporarily enlarged players.",
+  "wrong": {}
+ },
+ "gaming-820530b2dc": {
+  "why": "Master Yen Sid is a mentor character, not an optional boss in Kingdom Hearts.",
+  "wrong": {
+   "Sephiroth": "Sephiroth: an optional boss in Kingdom Hearts, fought in various forms."
+  }
+ },
+ "gaming-07beb52843": {
+  "why": "Green Flu is the virus designation from CEDA that turns humans into Infected in Left 4 Dead.",
+  "wrong": {
+   "Yellow Fever": "Yellow Fever: a real disease, not the Left 4 Dead virus.",
+   "T-Virus": "T-Virus: the Resident Evil virus, not the Left 4 Dead virus."
+  }
+ },
+ "gaming-c0ab1a73a7": {
+  "why": "Liam Neeson voiced James, the protagonist's father, in Fallout 3.",
+  "wrong": {}
+ },
+ "gaming-3b5198b3f3": {
+  "why": "Erangel is the main island in PLAYERUNKNOWN'S BATTLEGROUNDS, the game's first and most-played map.",
+  "wrong": {}
+ },
+ "gaming-95a639daea": {
+  "why": "Star Wars: Battlefront II was released on October 31, 2005, for PlayStation 2 and other consoles.",
+  "wrong": {}
+ },
+ "gaming-503dce0039": {
+  "why": "Q*Bert is orange, with a big nose and a pair of legs in the 1982 arcade game.",
+  "wrong": {}
+ },
+ "gaming-4b075ab4f6": {
+  "why": "The Magnavox Odyssey, released in 1972, is considered the world's first home video game console.",
+  "wrong": {
+   "Coleco Telstar": "Coleco Telstar: a later console from 1976, not the first.",
+   "Nintendo Color TV Game": "Nintendo Color TV Game: a later console from 1977, not the first.",
+   "Atari 2600": "Atari 2600: a later console from 1977, not the first."
+  }
+ },
+ "gaming-160ee2c1ab": {
+  "why": "Malady is the half-demon character who transitions players between acts in Divinity: Original Sin 2.",
+  "wrong": {}
+ },
+ "gaming-cb9f8aeee4": {
+  "why": "SecondLife was originally named LindenWorld during its early development.",
+  "wrong": {
+   "ActiveWorlds": "ActiveWorlds: a 1995 virtual world, not the original name of SecondLife.",
+   "IMVU": "IMVU: a social 3D avatar platform, not the original name of SecondLife.",
+   "HabboHotel": "HabboHotel: a teen virtual world, not the original name of SecondLife."
+  }
+ },
+ "gaming-de270d700d": {
+  "why": "Club Penguin launched on October 24, 2005.",
+  "wrong": {}
+ },
+ "gaming-bf8e29b8be": {
+  "why": "Gran Turismo 3's subtitle is A-Spec.",
+  "wrong": {}
+ },
+ "gaming-265def2055": {
+  "why": "Fallout: New Vegas base game has eight permanent companions, including Boone, Cass, and Veronica.",
+  "wrong": {}
+ },
+ "gaming-5da96eafaf": {
+  "why": "Cayde-6 is an Exo Hunter and Vanguard leader who guides Guardians in Bungie's Destiny.",
+  "wrong": {
+   "Leon S. Kennedy": "Leon S. Kennedy is the Resident Evil 2 protagonist, a police rookie in Raccoon City."
+  }
+ },
+ "gaming-d8046bb594": {
+  "why": "Tunnel Snake is a supporting character, not a playable protagonist of any Fallout game.",
+  "wrong": {
+   "Courier": "Courier is the protagonist of Fallout: New Vegas, a package carrier who gets shot.",
+   "Lone Wanderer": "Lone Wanderer is the protagonist of Fallout 3, the child who leaves Vault 101."
+  }
+ },
+ "gaming-99f7b13914": {
+  "why": "Geno's real name is revealed as the unpronounceable symbols ♡♪!? in Super Mario RPG.",
+  "wrong": {
+   "Geno": "Geno is the name the character uses in Super Mario RPG, a wooden doll companion.",
+   "Exor": "Exor is the giant sword boss that the party fights at Bowser's Keep.",
+   "Smithy": "Smithy is the leader of the Smithy Gang, the antagonist of Super Mario RPG."
+  }
+ },
+ "gaming-40c9c232c7": {
+  "why": "2401 Penitent Tangent is the monitor of Installation 05 in Halo 2.",
+  "wrong": {}
+ },
+ "gaming-ec30b925b1": {
+  "why": "Harmonix developed the Rock Band rhythm game series, starting with the 2007 original.",
+  "wrong": {
+   "Activision": "Activision published the Guitar Hero series, Rock Band's main rival, after Harmonix developed the early games.",
+   "Konami": "Konami developed rhythm games like Guitar Freaks and DrumMania, not Rock Band.",
+   "Electronic Arts": "Electronic Arts is known for publishing EA Sports titles, not developing Rock Band."
+  }
+ },
+ "gaming-15943d4417": {
+  "why": "Morgana's codename in Persona 5 is Mona, a nod to the Mona Lisa.",
+  "wrong": {
+   "Panther": "Panther is Ann Takamaki's codename in Persona 5."
+  }
+ },
+ "gaming-7107233453": {
+  "why": "The Estus Flask is Dark Souls' main healing item, refilled at bonfires.",
+  "wrong": {
+   "Health Potion": "Health Potion is a generic RPG item name; Dark Souls uses the Estus Flask.",
+   "Ashen Flask": "Ashen Flask is Dark Souls III's FP-restoring flask, not the main healing item."
+  }
+ },
+ "gaming-84b78af801": {
+  "why": "Three Rings Design developed Spiral Knights, a free-to-play MMO released in 2011.",
+  "wrong": {
+   "Sega": "Sega is a Japanese publisher of Sonic the Hedgehog, not Spiral Knights' developer.",
+   "Electronic Arts": "Electronic Arts is known for EA Sports titles and publishes many games, but did not develop Spiral Knights.",
+   "Double Fine": "Double Fine is a studio known for Psychonauts, not the developer of Spiral Knights."
+  }
+ },
+ "gaming-604ca075b3": {
+  "why": "IWHBYD stands for \"I Would Have Been Your Daddy,\" a joke inscription on Halo skulls.",
+  "wrong": {}
+ },
+ "gaming-da0b83e94a": {
+  "why": "The original Paper Mario: The Thousand-Year Door has seven partners, including Goombella, Koops, and Flurrie.",
+  "wrong": {}
+ },
+ "gaming-14c0a2221c": {
+  "why": "Magnus Pålsson composed the soundtrack to VVVVVV, using chiptune-style music.",
+  "wrong": {
+   "Terry Cavanagh": "Terry Cavanagh is VVVVVV's creator, not its composer.",
+   "Danny Baranowsky": "Danny Baranowsky composed the soundtrack for Super Meat Boy, not VVVVVV.",
+   "Joel Zimmerman": "Joel Zimmerman is the producer known as deadmau5, not a VVVVVV composer."
+  }
+ },
+ "gaming-e07f0aee1c": {
+  "why": "Destiny Islands is Sora's home world in Kingdom Hearts, where the game begins.",
+  "wrong": {
+   "Agrabah": "Agrabah is a world from Aladdin that appears in Kingdom Hearts, not Sora's home."
+  }
+ },
+ "gaming-4c8e99b360": {
+  "why": "Leon S. Kennedy's middle name is Scott, as shown in Resident Evil 2.",
+  "wrong": {}
+ },
+ "gaming-83762ce018": {
+  "why": "The Potato Sack was a 2011 indie game bundle released on Steam to promote Portal 2.",
+  "wrong": {
+   "Left 4 Dead 2": "Left 4 Dead 2 is a Valve co-op shooter, not the game the Potato Sack promoted.",
+   "Half-Life 3": "Half-Life 3 was never released; it is the unreleased sequel to Half-Life 2.",
+   "Dota 2": "Dota 2 is a Valve MOBA released in 2013, not the Potato Sack's promoted game."
+  }
+ },
+ "gaming-40dc568702": {
+  "why": "Der Riese is a Call of Duty: World at War zombies map with the Fly Trap easter egg.",
+  "wrong": {
+   "Shi No Numa": "Shi No Numa is a Call of Duty: World at War zombies map set in a Japanese swamp."
+  }
+ },
+ "gaming-301e08238c": {
+  "why": "DOTA stands for Defense of the Ancients, a Warcraft III custom map that inspired the MOBA genre.",
+  "wrong": {}
+ },
+ "gaming-a6685a3110": {
+  "why": "Tewi Inaba first appeared as a midboss in Touhou's Imperishable Night, the eighth game.",
+  "wrong": {
+   "Mystia Lorelei": "Mystia Lorelei is a Touhou character who first appeared in Imperishable Night's stage encounters.",
+   "Kaguya Houraisan": "Kaguya Houraisan is a Touhou character who first appeared in Imperishable Night."
+  }
+ },
+ "gaming-c4e73457ff": {
+  "why": "Hope County, Far Cry 5's setting, is located in Montana.",
+  "wrong": {
+   "Idaho": "Idaho borders Montana but is not where Hope County is set.",
+   "Wyoming": "Wyoming borders Montana but is not where Hope County is set.",
+   "North Carolina": "North Carolina is on the East Coast, far from Hope County's Montana setting."
+  }
+ },
+ "gaming-0dd7928b84": {
+  "why": "Jack Black stars as Eddie Riggs in Brutal Legend, a 2009 Double Fine action game.",
+  "wrong": {
+   "Kanye West": "Kanye West is a rapper and producer, not a Brutal Legend star.",
+   "Lemmy": "Lemmy is a Motörhead musician who appears in Brutal Legend, not the lead actor.",
+   "Ozzy Osbourne": "Ozzy Osbourne is a metal musician who appears in Brutal Legend, not the lead actor."
+  }
+ },
+ "gaming-feb3a02e4e": {
+  "why": "Solid Snake's real name is David, the codename-free identity revealed in Metal Gear.",
+  "wrong": {
+   "Solid Snake": "Solid Snake is his codename in the Metal Gear series, not his real name.",
+   "Huey": "Huey is Huey Emmerich, a scientist in Metal Gear, not Solid Snake."
+  }
+ },
+ "gaming-2c5d58592f": {
+  "why": "Tactical Shield appears in Counter-Strike: Global Offensive but was not in Counter-Strike: Source.",
+  "wrong": {
+   "MP5 Navy": "MP5 Navy appears in both Counter-Strike and Counter-Strike: Source."
+  }
+ },
+ "gaming-0989c6dee0": {
+  "why": "Sligs are the gun-toting enemies in Oddworld, serving the Glukkon-led factories.",
+  "wrong": {
+   "Scrabs": "Scrabs are large, jumping creatures in Oddworld, not gun-toting enemies.",
+   "Slogs": "Slogs are dog-like creatures in Oddworld, not gun-toting enemies.",
+   "Glukkons": "Glukkons are the ruling corporate class in Oddworld, not the gun-toting enemies."
+  }
+ },
+ "gaming-a65ab191d6": {
+  "why": "Gordon Freeman is Half-Life 2's protagonist, the MIT-trained theoretical physicist.",
+  "wrong": {
+   "Alyx Vance": "Alyx Vance is an ally in Half-Life 2, not the protagonist.",
+   "Isaac Kleiner": "Isaac Kleiner is a scientist who helps Gordon in Half-Life 2.",
+   "Wallace Breen": "Wallace Breen is the Combine-aligned administrator and antagonist in Half-Life 2."
+  }
+ },
+ "gaming-d1a59e7454": {
+  "why": "Spark leads Team Instinct in Pokémon GO, with Candela leading Valor and Blanche leading Mystic.",
+  "wrong": {
+   "Candela": "Candela leads Team Valor in Pokémon GO, not Team Instinct.",
+   "Blanche": "Blanche leads Team Mystic in Pokémon GO, not Team Instinct.",
+   "Willow": "Willow is not one of Pokémon GO's three team leaders; Spark leads Instinct."
+  }
+ },
+ "gaming-ef13b93c78": {
+  "why": "Path of Exile items can have a maximum of six sockets.",
+  "wrong": {
+   "4": "4 is possible on some items but falls short of the six-socket maximum.",
+   "5": "5 is possible on some items but falls short of the six-socket maximum."
+  }
+ },
+ "gaming-e71bc596f7": {
+  "why": "GoldSrc is a heavily modified version of the Quake engine from id Software.",
+  "wrong": {
+   "Doom Engine": "Doom Engine powered id's 1993 Doom, not Half-Life's GoldSrc base.",
+   "id Engine": "id Engine is a generic label; GoldSrc modified the Quake engine.",
+   "Source Engine": "Source Engine is Valve's later engine, released after GoldSrc."
+  }
+ },
+ "gaming-35f4109830": {
+  "why": "Super Mario Sunshine launched in 2002, after the GameCube's November 2001 launch.",
+  "wrong": {
+   "Luigi’s Mansion": "Luigi's Mansion was a GameCube launch title released in November 2001.",
+   "Star Wars Rogue Squadron II": "Star Wars Rogue Squadron II was a GameCube launch title released in 2001.",
+   "Disney’s Tarzan Untamed": "Disney's Tarzan Untamed was released for GameCube around its 2001 launch window."
+  }
+ },
+ "gaming-6678facf18": {
+  "why": "Jhin is nicknamed \"the Virtuoso\" in League of Legends, reflecting his musical battle style.",
+  "wrong": {
+   "Ezreal": "Ezreal is nicknamed \"the Prodigal Explorer\" in League of Legends.",
+   "Camille": "Camille is nicknamed \"the Steel Shadow\" in League of Legends."
+  }
+ },
+ "gaming-dc07e89003": {
+  "why": "Toad tells Mario that Princess Peach is in another castle in Super Mario Bros.",
+  "wrong": {
+   "Luigi": "Luigi is Mario's brother who appears as a second player in Super Mario Bros.",
+   "Yoshi": "Yoshi is a dinosaur ally who first appeared in Super Mario World, not as Mario's informant.",
+   "Bowser": "Bowser is the antagonist who kidnaps Princess Peach in Super Mario Bros."
+  }
+ },
+ "gaming-7c5a82d13c": {
+  "why": "Deid Mann is the second KG-8 victim in Ace Attorney Investigations, Case 4.",
+  "wrong": {}
+ },
+ "gaming-d3a3fb4a2f": {
+  "why": "Super Mario Sunshine introduced Bowser Jr. as Bowser's son in 2002.",
+  "wrong": {
+   "Super Mario Galaxy": "Super Mario Galaxy featured Bowser Jr. after his debut in Super Mario Sunshine.",
+   "Mario & Luigi: Bowser's Inside Story + Bowser Jr.'s Journey": "Mario & Luigi: Bowser's Inside Story + Bowser Jr.'s Journey featured Bowser Jr. after his debut."
+  }
+ },
+ "gaming-81aac57140": {
+  "why": "Eric Barone, known as ConcernedApe, developed Stardew Valley, released in 2016.",
+  "wrong": {
+   "Jasper Byrne": "Jasper Byrne is the creator of Lone Survivor, not Stardew Valley.",
+   "Lucas Pope": "Lucas Pope is the creator of Papers, Please, not Stardew Valley."
+  }
+ },
+ "gaming-443c9bb2e0": {
+  "why": "Eye of Cthulhu is a pre-Hardmode boss in Terraria, appearing early in the game.",
+  "wrong": {
+   "Plantera": "Plantera is a Hardmode boss in Terraria, fought after Hardmode begins.",
+   "Skeletron Prime": "Skeletron Prime is a Hardmode boss in Terraria, fought after Hardmode begins.",
+   "The Destroyer": "The Destroyer is a Hardmode boss in Terraria, fought after Hardmode begins."
+  }
+ },
+ "gaming-896bfc41cb": {
+  "why": "Partisan Eagle is the Xenoblade X class built around long-range sniping, using a sniper rifle as its primary weapon.",
+  "wrong": {
+   "Bastion Warrior": "Bastion Warrior is a Xenoblade X class built as a heavy, defensive frontline fighter."
+  }
+ },
+ "gaming-3f73822880": {
+  "why": "Revolver Ocelot calls the Colt Single Action Army the greatest handgun ever made, and he uses one himself in Metal Gear Solid.",
+  "wrong": {
+   "Colt Python": "Colt Python is a revolver from Colt known for its tight action and high-quality finish, but Ocelot's praise went to the Single Action Army.",
+   "Colt M1892": "Colt M1892 is a Colt pistol design from the 1890s, not the handgun Ocelot praises in the game.",
+   "Colt 1851 Navy Revolver": "Colt 1851 Navy Revolver is a black-powder percussion revolver from the 1850s, not the one Ocelot praises."
+  }
+ },
+ "gaming-77920863b4": {
+  "why": "Thermite can breach reinforced walls with his breaching charges, which is his main role on attack.",
+  "wrong": {
+   "Hibana": "Hibana is an operator whose pellet launcher breaches reinforced walls and is used for creating breach holes."
+  }
+ },
+ "gaming-916bfe1be5": {
+  "why": "The Smoker is the Left 4 Dead special infected whose long tongue can pull survivors out of the group.",
+  "wrong": {
+   "Hunter": "Hunter is a Left 4 Dead special infected that pounces on survivors and pins them to the ground.",
+   "Boomer": "Boomer is a Left 4 Dead special infected that vomits bile on survivors and summons zombies when it bursts."
+  }
+ },
+ "gaming-5d0f5f5c92": {
+  "why": "The Dollar Flu was the virus that infected New York in Tom Clancy's The Division, which sparked the collapse of the city.",
+  "wrong": {
+   "Ebola": "Ebola is a real hemorrhagic virus from Africa, not the virus in The Division's New York."
+  }
+ },
+ "gaming-fa09ed77ec": {
+  "why": "Aoi Asahina's Ultimate talent is Ultimate Swimmer, a title she holds as part of the Ultimate Students in Danganronpa.",
+  "wrong": {}
+ },
+ "gaming-189a81b798": {
+  "why": "Quote is the protagonist of Cave Story, a robot-like soldier who wanders the Mimiga island searching for answers.",
+  "wrong": {}
+ },
+ "gaming-6df68a443c": {
+  "why": "Dreamcast is not a Nintendo console; it was made by Sega and released in 1998, and Nintendo made the others.",
+  "wrong": {
+   "SNES": "SNES is a Nintendo console released in 1990, known for its 16-bit library and Super Mario World.",
+   "Wii": "Wii is a Nintendo console released in 2006 with motion-based controls.",
+   "Switch": "Switch is a Nintendo hybrid console released in 2017 that can be used on a TV or handheld."
+  }
+ },
+ "gaming-8744e7828a": {
+  "why": "Episode III of Phantasy Star Online was a GameCube exclusive, using a card-battle system that was not in the earlier episodes.",
+  "wrong": {
+   "Episode I": "Episode I was released for the Dreamcast and later on other platforms, not as a GameCube exclusive."
+  }
+ },
+ "gaming-745bfb941e": {
+  "why": "The Ashen One is the player character of Dark Souls III, who is awakened to link the fire at the start of the game.",
+  "wrong": {
+   "Dark Souls I": "Dark Souls I's player character is the Chosen Undead, not the Ashen One.",
+   "Bloodborne": "Bloodborne's player character is the Hunter, not the Ashen One."
+  }
+ },
+ "gaming-865023656a": {
+  "why": "Rahm Kota is the first Jedi Starkiller kills in The Force Unleashed, a Jedi Master who fights him on Kashyyyk.",
+  "wrong": {
+   "Kazdan Paratus": "Kazdan Paratus is a Jedi Starkiller encounters later in the game, not the first one he kills."
+  }
+ },
+ "gaming-ffbb827076": {
+  "why": "Eternal Darkness was published by Nintendo for the GameCube, and developed by Silicon Knights in 2002.",
+  "wrong": {}
+ },
+ "gaming-5f4b4e6132": {
+  "why": "ZUN is the creator of Touhou Project, a series of bullet-hell shooters that began in 1996.",
+  "wrong": {}
+ },
+ "gaming-f8220cd143": {
+  "why": "Paper Mario on the Nintendo 64 requires rescuing seven Star Spirits to finish the game.",
+  "wrong": {}
+ },
+ "gaming-f48f92a0cc": {
+  "why": "Ralsei's special ability in DELTARUNE is Pacify, which calms enemies rather than harming them.",
+  "wrong": {}
+ },
+ "gaming-0ed346be30": {
+  "why": "The Super Nintendo supports 8 voice channels, the number of simultaneous sound channels in its audio chip.",
+  "wrong": {}
+ },
+ "gaming-80ec666b32": {
+  "why": "Ingress is the location-based augmented reality game by Niantic that preceded Pokémon GO.",
+  "wrong": {}
+ },
+ "gaming-a78f9ed337": {
+  "why": "Gordon Freeman's signature weapon is the crowbar, which he uses throughout Half-Life for melee attacks.",
+  "wrong": {}
+ },
+ "gaming-5db9df1198": {
+  "why": "Table Tennis is the mode not included in the original Wii Sports, which offered tennis, baseball, golf, bowling, and boxing.",
+  "wrong": {
+   "Boxing": "Boxing is a mode in the original Wii Sports, which was included on the Wii at launch.",
+   "Baseball": "Baseball is a mode in the original Wii Sports and was one of its five launch sports.",
+   "Bowling": "Bowling is a mode in the original Wii Sports and was one of its five sports."
+  }
+ },
+ "gaming-e76fd652a2": {
+  "why": "An iron golem needs 36 iron ingots, since it uses four iron blocks, each made from nine ingots.",
+  "wrong": {}
+ },
+ "gaming-0596ef1169": {
+  "why": "The Source Engine is programmed mainly in C++, the language used for Valve's game engine.",
+  "wrong": {}
+ },
+ "gaming-7dfdbe88a5": {
+  "why": "Black Arms is the alien species introduced in Shadow the Hedgehog (2005), central to the game's story.",
+  "wrong": {}
+ },
+ "gaming-051ac1d2ab": {
+  "why": "The top speed of Super Hang-On with turbo is 324 km/h, the fastest speed listed for the game.",
+  "wrong": {}
+ },
+ "gaming-4d4f24df6e": {
+  "why": "Parasite Eve was the first M-rated game Square released, with an M rating for its mature horror content.",
+  "wrong": {
+   "Final Fantasy VIII": "Final Fantasy VIII is rated T and was not Square's first M-rated game.",
+   "Vagrant Story": "Vagrant Story is a Square game released later, not its first M-rated title."
+  }
+ },
+ "gaming-7433dd5040": {
+  "why": "The Glock-18 is the starting pistol for the Terrorist team in Counter-Strike: Global Offensive.",
+  "wrong": {}
+ },
+ "gaming-54ae4da6c5": {
+  "why": "Dr. Mario is the first character to return in Super Smash Bros. after being absent from a previous game.",
+  "wrong": {}
+ },
+ "gaming-ff3628a018": {
+  "why": "Dragon King: The Fighting Game was the early project by Masahiro Sakurai and Satoru Iwata that evolved into Super Smash Bros.",
+  "wrong": {}
+ },
+ "gaming-e4bd422f7f": {
+  "why": "Viper is not a playable Apex Legends character; the roster includes Revenant, Crypto, and Wattson.",
+  "wrong": {
+   "Crypto": "Crypto is a playable Apex Legends character who uses a drone for reconnaissance.",
+   "Wattson": "Wattson is a playable Apex Legends character who uses electrified defenses."
+  }
+ },
+ "gaming-4931582708": {
+  "why": "Invoker is not a playable Overwatch character; the 2016 roster includes Mercy, Winston, and Zenyatta.",
+  "wrong": {
+   "Mercy": "Mercy is a playable Overwatch hero, a healer known for her Guardian Angel ability.",
+   "Winston": "Winston is a playable Overwatch hero, a gorilla scientist who leaps into enemies.",
+   "Zenyatta": "Zenyatta is a playable Overwatch hero, an omnic monk who supports allies with orbs."
+  }
+ },
+ "gaming-2cc673bb2c": {
+  "why": "Nolan North replaced Peter Dinklage as the voice of the Ghost in Destiny, taking over the role for later releases.",
+  "wrong": {
+   "John DiMaggio": "John DiMaggio is a voice actor known for Futurama and Adventure Time, not the Ghost in Destiny.",
+   "Mark Hamill": "Mark Hamill is a voice actor known for Star Wars, not the voice of Destiny's Ghost.",
+   "Troy Baker": "Troy Baker is a voice actor known for The Last of Us, not the voice of Destiny's Ghost."
+  }
+ },
+ "gaming-fc83c7699e": {
+  "why": "Folklore is the game set in the Irish town of Doolin, where players can take on the roles of Ellen and Keats.",
+  "wrong": {
+   "Shadow of the Colossus": "Shadow of the Colossus is an action game with colossal bosses, not a game set in Doolin.",
+   "ICO": "ICO is an action-adventure game about a boy and a girl in a castle, not set in Doolin.",
+   "Beyond Good & Evil": "Beyond Good & Evil is an action-adventure game about a reporter named Jade, not set in Doolin."
+  }
+ },
+ "gaming-441c4c5e82": {
+  "why": "Thievius Raccoonus is the family heirloom Sly Cooper wants to steal back in the first Sly Cooper game.",
+  "wrong": {}
+ },
+ "gaming-d249e0eb83": {
+  "why": "Jesse McCree was a member of the Deadlock Gang before joining Overwatch as a gunslinger.",
+  "wrong": {
+   "Roadhog": "Roadhog: a Junkers mercenary who fights with a hook and a shotgun."
+  }
+ },
+ "gaming-0761965eb3": {
+  "why": "Orendi is a four-armed Chaos Witch character from Battleborn, Gearbox's 2016 hero shooter.",
+  "wrong": {
+   "Oranda": "Oranda: a fancy goldfish breed known for its wen-like head growth."
+  }
+ },
+ "gaming-d737753bd1": {
+  "why": "Day of Defeat is set in World War II, featuring Allied and Axis battles such as the D-Day landings.",
+  "wrong": {
+   "World War I": "World War I: a 1914 to 1918 conflict, earlier than the setting of this series.",
+   "Vietnam War": "Vietnam War: a 1955 to 1975 conflict in Southeast Asia, later than this series' setting.",
+   "Iraq War": "Iraq War: a 2003 conflict, far later than the World War II setting of this series."
+  }
+ },
+ "gaming-518542312d": {
+  "why": "The Falador Massacre was an infamous RuneScape incident in which players were attacked in the city of Falador.",
+  "wrong": {}
+ },
+ "gaming-33d0d27831": {
+  "why": "Champion Edition let players control the four bosses, bringing the playable roster to twelve characters.",
+  "wrong": {
+   "8": "Eight: the original World Warrior roster had eight selectable fighters before Champion Edition."
+  }
+ },
+ "gaming-07e80cb9c4": {
+  "why": "Club Penguin used coins as its main currency, earned through games and spent in shops.",
+  "wrong": {
+   "Stamps": "Stamps: collectibles tracked in a stamp book rather than spent as currency."
+  }
+ },
+ "gaming-4aef5b1a18": {
+  "why": "Polar bears were added in Minecraft 1.10, a snowy mob that attacks players who threaten its cubs.",
+  "wrong": {
+   "Eskimos": "Eskimos: Inuit and Yupik peoples of Arctic regions, a term now considered outdated.",
+   "Penguins": "Penguins: penguins live in the Southern Hemisphere, but Minecraft has no penguin mobs.",
+   "Walking TNT": "Walking TNT: Minecraft uses primed TNT blocks that explode, not walking mobs."
+  }
+ },
+ "gaming-b6d0abbac4": {
+  "why": "Left 4 Dead 2 launched on November 17, 2009, as the sequel to the 2008 zombie shooter.",
+  "wrong": {
+   "May 3, 2008": "May 3, 2008: the original Left 4 Dead released in November 2008 by Valve."
+  }
+ },
+ "gaming-aad139891e": {
+  "why": "Strangereal is the fictional Earth-like setting of the Ace Combat series, used for its aerial battles.",
+  "wrong": {
+   "Jet Set Radio": "Jet Set Radio: set in the Tokyo-to city, a graffiti-based roller skating game.",
+   "Deus Ex": "Deus Ex: a near-future cyberpunk series focused on conspiracies and augmentation.",
+   "Crimson Skies": "Crimson Skies: an alternate-history 1930s America with airship and aircraft battles."
+  }
+ },
+ "gaming-cef8edf78a": {
+  "why": "GTA III (2001) was the first 3D entry in the series and set the template for the franchise's later cover art.",
+  "wrong": {
+   "Grand Theft Auto II": "Grand Theft Auto II (1999) was the second top-down entry, set in a future city divided into rival gang territories.",
+   "Grand Theft Auto Vice City": "Grand Theft Auto Vice City (2002) was a 1980s-set entry starring Tommy Vercetti, released after GTA III."
+  }
+ },
+ "gaming-b7fcd26508": {
+  "why": "Gimmick! uses Sunsoft's 5B sound chip, which is Sunsoft's FME-7 chip, adding extra audio channels to the Famicom.",
+  "wrong": {
+   "MMC5": "MMC5 is a Nintendo mapper chip used in Castlevania III and Just Breed, featuring extra audio channels."
+  }
+ },
+ "gaming-612e4646c3": {
+  "why": "Majora's Mask is set in Termina, a parallel world that Link visits after being transformed into a Deku Scrub.",
+  "wrong": {
+   "Hyrule": "Hyrule is the main land of the Zelda series, but it is not where Majora's Mask takes place.",
+   "Besaid": "Besaid is a village in Final Fantasy X, not a location in the Zelda series."
+  }
+ },
+ "gaming-a5588c887e": {
+  "why": "Completing a boss round in Zombies traditionally rewards the player with a Max Ammo drop, refilling all weapons.",
+  "wrong": {
+   "A Pack-A-Punched gun": "A Pack-A-Punched gun is an upgraded weapon from the Pack-A-Punch machine, not a reward for a boss round.",
+   "Monkey Bombs": "Monkey Bombs are a special grenade in Zombies that deal damage, not a boss round reward."
+  }
+ },
+ "gaming-41b139ce67": {
+  "why": "Thermite can break reinforced walls with his breaching charge, which is essential for opening fortified positions.",
+  "wrong": {
+   "Eliza \"Ash\" Cohen": "Ash is an attacker who uses a rocket launcher to blow up breakable walls and weak points.",
+   "Seamus \"Sledge\" Cowden": "Sledge is an attacker who uses a sledgehammer to break weak walls but not reinforced walls.",
+   "Dominic \"Bandit\" Brunsmeier": "Bandit is a defender who uses shock wire and mounted batteries to protect devices, not to break walls."
+  }
+ },
+ "gaming-70ac104518": {
+  "why": "Clementine's guardian in the first season is Lee Everett, while Ed is an abusive family member and not her father.",
+  "wrong": {
+   "Lee": "Lee is Clementine's guardian in Season One, not her father."
+  }
+ },
+ "gaming-b6196af716": {
+  "why": "Yu Narukami is the canonical name of the Persona 4 protagonist, the transfer student in Inaba.",
+  "wrong": {
+   "Minato Arisato": "Minato Arisato is the protagonist of Persona 3.",
+   "Nagito Komaeda": "Nagito Komaeda is a character from Danganronpa."
+  }
+ },
+ "gaming-e2339a807f": {
+  "why": "Clarence \"Razor\" Callahan is the main antagonist of Need for Speed: Most Wanted (2005), leading a rival crew.",
+  "wrong": {}
+ },
+ "gaming-5a12be9838": {
+  "why": "The Asura believe in Eternal Alchemy, a philosophy centered on technology and knowledge in Guild Wars 2.",
+  "wrong": {}
+ },
+ "gaming-46b29e2099": {
+  "why": "Freedom Planet (2014) takes place on Avalice, the planet where Lilac, Carol, and Milla live.",
+  "wrong": {}
+ },
+ "gaming-65be9fda04": {
+  "why": "The Sega Genesis (Mega Drive) launched in Japan on October 29, 1988 as the Mega Drive.",
+  "wrong": {}
+ },
+ "gaming-a230366011": {
+  "why": "Toriel cannot be dated in Undertale because she is a parental figure to the child and not a romance option.",
+  "wrong": {}
+ },
+ "gaming-baa71af480": {
+  "why": "Hot Coffee is a hidden minigame in Grand Theft Auto: San Andreas that caused a major controversy in 2005.",
+  "wrong": {
+   "Grand Theft Auto: Vice City": "Grand Theft Auto: Vice City has no Hot Coffee minigame and is set in a different city.",
+   "Hitman: Blood Money": "Hitman: Blood Money is a stealth game by IO Interactive with no hidden sex minigame.",
+   "Cooking Mama": "Cooking Mama is a cooking game by Majesco with no hidden minigame like Hot Coffee."
+  }
+ },
+ "gaming-c0a1794258": {
+  "why": "Shulk is the main protagonist of Xenoblade Chronicles, a Monado-wielding Homs.",
+  "wrong": {
+   "Reyn": "Reyn is a supporting character in Xenoblade Chronicles who is a Homs warrior.",
+   "Fiora": "Fiora is a supporting character in Xenoblade Chronicles who is Shulk's ally.",
+   "Dunban": "Dunban is a Homs warrior and friend in Xenoblade Chronicles, not the protagonist."
+  }
+ },
+ "gaming-99858cc694": {
+  "why": "Sans and Papyrus are named after the Sans and Papyrus typefaces, a pair of fonts from Microsoft.",
+  "wrong": {}
+ },
+ "gaming-0108065101": {
+  "why": "The anti-mass spectrometer is the machine that fails in Black Mesa's opening and dooms the facility.",
+  "wrong": {}
+ },
+ "gaming-1eb910e67f": {
+  "why": "Gordon Freeman burned a casserole in the break room microwave in Half-Life, a running joke in the game.",
+  "wrong": {}
+ },
+ "gaming-db7a0287a7": {
+  "why": "The Giant's opening cutscene shows Richtofen killing another version of himself, the map's major twist.",
+  "wrong": {}
+ },
+ "gaming-d646cc42cd": {
+  "why": "McCree says \"You done?\" in Overwatch, but he does not say it when using his flashbang ability.",
+  "wrong": {}
+ },
+ "gaming-1b478e6b09": {
+  "why": "Tetris uses seven differently shaped tetrominoes, commonly named I, O, T, S, Z, J, and L.",
+  "wrong": {}
+ },
+ "gaming-d69285aa86": {
+  "why": "Hell Knight is a weaker recolor of the Baron of Hell in the original DOOM games.",
+  "wrong": {
+   "Mancubus": "Mancubus is a distinct demon in DOOM with its own sprite and attacks, not a recolor.",
+   "Arch-Vile": "Arch-Vile is a demon in DOOM with resurrection powers, not a recolor of the Baron."
+  }
+ },
+ "gaming-77bef5ced0": {
+  "why": "Lamentation is the Pack-A-Punched version of the Galil in Black Ops Zombies.",
+  "wrong": {}
+ },
+ "gaming-09004b1d91": {
+  "why": "Sparx is Spyro's dragonfly companion in Spyro the Dragon and its sequels.",
+  "wrong": {}
+ },
+ "gaming-26890f62f0": {
+  "why": "Third Echelon is the covert NSA-style group that employs Sam Fisher in the Splinter Cell series.",
+  "wrong": {}
+ },
+ "gaming-ed58c018f0": {
+  "why": "The Tooth is not one of Dracula's relics in Castlevania II: Simon's Quest, which are the Rib, Heart, Eye, Nail, and Ring.",
+  "wrong": {
+   "The Nail": "The Nail is one of Dracula's relics in Castlevania II: Simon's Quest.",
+   "The Eyeball": "The Eyeball is one of Dracula's relics in Castlevania II: Simon's Quest.",
+   "The Rib Bone": "The Rib Bone is one of Dracula's relics in Castlevania II: Simon's Quest."
+  }
+ },
+ "gaming-36feda08ae": {
+  "why": "A Minecraft cake requires three milk buckets, two sugar, one egg, and three wheat.",
+  "wrong": {
+   "Milk, Bread, Egg, and Wheat": "Milk, Bread, Egg, and Wheat is not the Minecraft cake recipe, which uses sugar.",
+   "Milk, Sugar Cane, Egg, and Wheat": "Milk, Sugar Cane, Egg, and Wheat is not the Minecraft cake recipe, which uses sugar.",
+   "Milk, Sugar, and Wheat": "Milk, Sugar, and Wheat is missing the egg, so it is not the Minecraft cake recipe."
+  }
+ },
+ "gaming-d69ee3f3b4": {
+  "why": "Dr. Neo Cortex is the main villain of the Crash Bandicoot series, a mad scientist who seeks world domination.",
+  "wrong": {}
+ },
+ "gaming-fea275531f": {
+  "why": "Altis is based on Lemnos, a Greek island in the Aegean Sea.",
+  "wrong": {
+   "Ithaca": "Ithaca is a Greek island known as Odysseus's home, not the basis of Altis.",
+   "Naxos": "Naxos is a Greek island in the Cyclades, not the basis of Altis.",
+   "Anafi": "Anafi is a small Greek island in the Cyclades, not the basis of Altis."
+  }
+ },
+ "gaming-1b40f8e039": {
+  "why": "Pufferfish is required in the brewing recipe for a Potion of Water Breathing in Minecraft.",
+  "wrong": {
+   "Ink sac": "Ink sac is used for dyes and is not part of the Water Breathing recipe.",
+   "Pumpkin": "Pumpkin is used for pumpkin pie and carved pumpkins, not Water Breathing potions.",
+   "Fishing rod": "Fishing rod is used for catching fish and is not a brewing ingredient."
+  }
+ },
+ "gaming-aff7f223dc": {
+  "why": "Solid Snake was almost added to Super Smash Bros. Melee but was cut because development was too far along.",
+  "wrong": {
+   "Pit": "Pit is a Kid Icarus character who was added to Super Smash Bros. Brawl, not cut from Melee.",
+   "Meta Knight": "Meta Knight is a Kirby character who was added to Super Smash Bros. Brawl, not cut from Melee."
+  }
+ },
+ "gaming-18834a38da": {
+  "why": "Pack-A-Punch is the machine that upgrades weapons in Call of Duty: Zombies.",
+  "wrong": {
+   "Wunderfizz": "Wunderfizz is a machine that dispenses random perks, not weapons.",
+   "Gersch Device": "Gersch Device is a device that teleports players, not one that upgrades weapons.",
+   "Mule Kick": "Mule Kick is a perk that gives an extra weapon slot, not a machine that upgrades weapons."
+  }
+ },
+ "gaming-9a428706a6": {
+  "why": "Ape Escape was the first PlayStation game to require the DualShock controller, using its analog sticks.",
+  "wrong": {}
+ },
+ "gaming-1b1c375e85": {
+  "why": "Jetpack Joyride was released in 2011 by Halfbrick Studios for iOS.",
+  "wrong": {}
+ },
+ "gaming-d566537e15": {
+  "why": "The original 2004 release of World of Warcraft capped characters at level 60.",
+  "wrong": {
+   "70": "The cap rose to 70 with The Burning Crusade expansion."
+  }
+ },
+ "gaming-403f2a9f41": {
+  "why": "Damon Gant heads the police department in the game's final case, \"Rise from the Ashes\".",
+  "wrong": {
+   "Miles Edgeworth": "He is a prosecutor.",
+   "Lana Skye": "She is the Chief Prosecutor.",
+   "Mike Meekins": "He is a police officer, not the chief."
+  }
+ },
+ "gaming-76631b3763": {
+  "why": "Skeletons are hostile mobs in Minecraft that attack players with bows and arrows.",
+  "wrong": {}
+ },
+ "gaming-5191389927": {
+  "why": "Pikachu is an Electric-type Pokémon from the first generation, listed in the National PokéDex just before its evolution, Raichu.",
+  "wrong": {
+   "#001": "That number belongs to Bulbasaur.",
+   "#031": "That number belongs to Nidoqueen.",
+   "#109": "That number belongs to Koffing."
+  }
+ },
+ "gaming-cc90ecbdc3": {
+  "why": "The six camouflage options are Desert, Woodland, Digital, Blue Tiger, Red Tiger and Gold.",
+  "wrong": {}
+ },
+ "gaming-ae799abdc4": {
+  "why": "David Leatherhoff is a man struggling with drug addiction whose nightmarish hallucinations drive the mod's horror.",
+  "wrong": {}
+ },
+ "gaming-2f26492f00": {
+  "why": "Epic Games developed the Unreal Engine, which takes its name from the company's 1998 shooter Unreal.",
+  "wrong": {
+   "Unity": "Made by Unity Technologies.",
+   "Cry Engine": "Developed by Crytek.",
+   "Game Maker: Studio": "Developed by YoYo Games."
+  }
+ },
+ "gaming-7406862869": {
+  "why": "Fairy type arrived with Pokémon X and Y, partly to help balance the powerful Dragon type.",
+  "wrong": {}
+ },
+ "gaming-b2e9875af9": {
+  "why": "Players in Pokémon Go choose among three teams, while Team Rocket is the villainous organization of the Pokémon franchise.",
+  "wrong": {
+   "Team Instinct": "This is the yellow player team, associated with Zapdos.",
+   "Team Valor": "This is the red player team, associated with Moltres.",
+   "Team Mystic": "This is the blue player team, associated with Articuno."
+  }
+ },
+ "gaming-49be43bbd3": {
+  "why": "Khajiit come from the province of Elsweyr and appear throughout Bethesda's Elder Scrolls games, including Skyrim.",
+  "wrong": {
+   "The Witcher": "This series is based on Andrzej Sapkowski's books and is not set in Tamriel.",
+   "Neverwinter Nights": "This game is set in the Forgotten Realms of Dungeons & Dragons."
+  }
+ },
+ "gaming-a66330d29a": {
+  "why": "Winston is a genetically engineered gorilla scientist who was raised on a lunar colony.",
+  "wrong": {}
+ },
+ "gaming-3522a32398": {
+  "why": "City Folk, released in 2008, brought the series to the Wii and added a city area to visit.",
+  "wrong": {
+   "Animal Crossing: New Leaf": "Released for the Nintendo 3DS.",
+   "Animal Crossing: Wild World": "Released for the Nintendo DS.",
+   "Animal Crossing: Population Growing!": "This was the GameCube game."
+  }
+ },
+ "gaming-5edbb57ca4": {
+  "why": "Lamar Davis is Franklin's friend and appears in missions, but players cannot switch to him in the story mode.",
+  "wrong": {
+   "Trevor": "One of the three playable protagonists.",
+   "Michael": "One of the three playable protagonists.",
+   "Franklin": "One of the three playable protagonists."
+  }
+ },
+ "gaming-7ca12616cc": {
+  "why": "Titan was Blizzard's cancelled massively multiplayer online game, and work from the project was reused to create Overwatch.",
+  "wrong": {
+   "Omnic": "Omnics are the robots within Overwatch's fictional world.",
+   "Ghost": "StarCraft: Ghost was a different unreleased Blizzard game."
+  }
+ },
+ "gaming-620241de48": {
+  "why": "Theodore, Elizabeth's younger brother, appears as an attendant in Persona 3 Portable but was not added to the fighting roster.",
+  "wrong": {
+   "Elizabeth": "She is a playable fighter in the game.",
+   "Margaret": "She is playable as a downloadable character.",
+   "Marie": "She is playable as a downloadable character."
+  }
+ },
+ "gaming-fa4850125c": {
+  "why": "Ragnarok, a multiplayer map in Halo 4, recreates the layout of Halo 3's Valhalla.",
+  "wrong": {}
+ },
+ "gaming-9bacf44ba5": {
+  "why": "Kiryu earned the nickname from the dragon tattoo on his back and his fearsome reputation.",
+  "wrong": {
+   "Sohei Dojima": "Head of the Dojima family, not the man nicknamed its Dragon.",
+   "Ryuji Goda": "Known as the Dragon of Kansai.",
+   "Haruka Sawamura": "A girl whom Kiryu raises as his adopted daughter."
+  }
+ },
+ "gaming-29d0339838": {
+  "why": "GTA V and GTA San Andreas both take place in the fictional state of San Andreas, which includes Los Santos.",
+  "wrong": {
+   "GTA V and GTA Vice City": "Vice City is based on Miami, unlike GTA V's Los Santos.",
+   "GTA IV and GTA San Andreas": "GTA IV is set in Liberty City.",
+   "GTA IV and GTA Vice City": "GTA IV is set in Liberty City, not Vice City."
+  }
+ },
+ "gaming-898a13d64d": {
+  "why": "Completing the Regicide quest unlocks the ability to wield the dragon halberd, often shortened to \"dragon hally.\"",
+  "wrong": {}
+ },
+ "gaming-bcf4be7b4b": {
+  "why": "Insomniac Games created and developed Ratchet & Clank, which debuted on the PlayStation 2.",
+  "wrong": {
+   "Rare": "Rare is known for games such as Banjo-Kazooie, not Ratchet & Clank.",
+   "Bethesda": "Bethesda is known for series such as The Elder Scrolls."
+  }
+ },
+ "gaming-ab48fbc7fb": {
+  "why": "The game's enemy factions include the Cleaners, Rikers and Last Man Battalion, but the CDC is not one of them.",
+  "wrong": {
+   "Cleaners": "A hostile faction that uses flamethrowers to burn out the virus.",
+   "Last Man Batallion": "A hostile faction made up of private military contractors.",
+   "Rikers": "A hostile faction of escaped inmates from Rikers Island."
+  }
+ },
+ "gaming-d59df0388d": {
+  "why": "Kane is the mysterious, seemingly immortal figure who leads the Brotherhood of Nod throughout the Tiberium games.",
+  "wrong": {
+   "Joseph Stalin": "He appears in the Red Alert games as the Soviet leader.",
+   "CABAL": "CABAL is Nod's artificial intelligence, not the Brotherhood's leader.",
+   "Yuri": "Yuri is a villain from the Red Alert series."
+  }
+ },
+ "gaming-018c1823e4": {
+  "why": "In Oblivion, Lucien Lachance of the Dark Brotherhood gives the player Shadowmere during the guild's questline.",
+  "wrong": {
+   "Thieves": "The Thieves Guild questline centres on the Gray Fox and does not award Shadowmere."
+  }
+ },
+ "gaming-e13039653a": {
+  "why": "Kiefer Sutherland took over the role of Snake, providing the English voice in The Phantom Pain.",
+  "wrong": {
+   "David Hayter": "Voiced Snake in earlier games, but was replaced for this one.",
+   "Hideo Kojima": "The game's director, not Snake's voice actor."
+  }
+ },
+ "gaming-4ad997a515": {
+  "why": "Hello Games, a British studio based in Guildford, both developed and published No Man's Sky.",
+  "wrong": {
+   "Dovetail Games": "Known for simulation games such as Train Sim World.",
+   "Valve": "Creator of Half-Life and Portal.",
+   "Blizzard Entertainment": "Creator of Warcraft, StarCraft and Diablo."
+  }
+ },
+ "gaming-8bfcda2c78": {
+  "why": "Frank West is a wartime photojournalist trapped in a Willamette, Colorado shopping mall during a zombie outbreak.",
+  "wrong": {
+   "Chuck Greene": "He is the protagonist of Dead Rising 2."
+  }
+ },
+ "gaming-d2f892f1e4": {
+  "why": "MOAs are two-legged robotic units deployed by the Corpus in Warframe.",
+  "wrong": {
+   "Crewman": "Crewmen are humanoid Corpus troops, not bipedal robots."
+  }
+ },
+ "gaming-72f39bc0d9": {
+  "why": "Blinky, Pinky, Inky and Clyde are the colorful ghosts that chase Pac-Man through the maze.",
+  "wrong": {
+   "Space Invaders": "Its enemies are descending aliens.",
+   "Street Fighter": "A fighting game with martial artists such as Ryu and Ken.",
+   "Gauntlet": "A dungeon crawler featuring heroes such as a warrior and wizard."
+  }
+ },
+ "gaming-5646e8ebe5": {
+  "why": "In Steins;Gate, Okabe's lab discovers that a modified microwave can send text messages into the past.",
+  "wrong": {}
+ },
+ "gaming-c07e19c14e": {
+  "why": "Portal takes place in the Half-Life universe, where Aperture Science is a rival of the Black Mesa research facility.",
+  "wrong": {
+   "Portal and Left 4 Dead": "Left 4 Dead's zombie apocalypse is separate from Portal's setting.",
+   "Half-life and Left 4 Dead": "Left 4 Dead is a separate zombie story outside the Half-Life universe.",
+   "Half-life and Counter Strike": "Counter-Strike began as a Half-Life mod but does not share its story."
+  }
+ },
+ "gaming-6255b03d2b": {
+  "why": "The Medigun is the Medic's secondary weapon, used to heal teammates; his primary slot holds a syringe gun or alternative.",
+  "wrong": {
+   "Scattergun": "It is the Scout's primary weapon.",
+   "Grenade Launcher": "It is the Demoman's primary weapon.",
+   "Rocket Launcher": "It is the Soldier's primary weapon."
+  }
+ },
+ "gaming-0da74036a4": {
+  "why": "In Call of Duty Zombies, sending the Crossbow through the Pack-a-Punch machine turns it into the Awful Lawton.",
+  "wrong": {}
+ },
+ "gaming-12555a7614": {
+  "why": "The Campaigner, who seeks to conquer the universe with an ancient weapon, is Turok's last opponent.",
+  "wrong": {
+   "The Primagen": "He is the villain of the sequel, Turok 2: Seeds of Evil."
+  }
+ },
+ "gaming-a747cabaf1": {
+  "why": "Ike, the Fire Emblem swordsman from Path of Radiance, made his Smash debut in Brawl.",
+  "wrong": {
+   "Pikachu": "Pikachu was already playable in Melee and the original game.",
+   "Falco": "Falco was already playable in Melee.",
+   "Link": "Link was already playable in Melee and the original game."
+  }
+ },
+ "gaming-b74df0b87d": {
+  "why": "Newell left Microsoft in 1996 to found Valve with fellow Microsoft employee Mike Harrington.",
+  "wrong": {}
+ },
+ "gaming-b5f8a4b4f0": {
+  "why": "Frank West, introduced as the player character in the 2006 game, is a freelance photojournalist who famously boasts that he has covered wars.",
+  "wrong": {}
+ },
+ "gaming-1c08f87131": {
+  "why": "The Scout is a fast-talking, baseball-loving character from Boston, Massachusetts, and speaks with a matching accent.",
+  "wrong": {}
+ },
+ "gaming-24561fc2bc": {
+  "why": "Hideo Kojima designed the original Metal Gear, released by Konami in 1987 for the MSX2.",
+  "wrong": {
+   "Shigeru Miyamoto": "He is the Nintendo designer who created Mario and The Legend of Zelda.",
+   "Gunpei Yokoi": "He was the Nintendo designer behind the Game Boy.",
+   "Hiroshi Yamauchi": "He was the longtime president of Nintendo."
+  }
+ },
+ "gaming-9a67fb6ceb": {
+  "why": "The original game's 18 Keyblades range from the starting Kingdom Key to the powerful Ultima Weapon.",
+  "wrong": {}
+ },
+ "gaming-71a5c47068": {
+  "why": "Liquid Snake, Solid Snake's twin brother, is the main antagonist of Metal Gear Solid.",
+  "wrong": {}
+ },
+ "gaming-55ccc0d332": {
+  "why": "The base game has six factions, and the Clone Campaigns expansion adds two more.",
+  "wrong": {
+   "6": "Six is the count without the expansion."
+  }
+ },
+ "gaming-a15ca8dfbf": {
+  "why": "Ellen McLain, the voice of GLaDOS, was known as a classically trained opera singer rather than a screen actor.",
+  "wrong": {
+   "Cave Johnson": "J.K. Simmons was already an established film and TV actor.",
+   "Wheatley": "Stephen Merchant was already known for television work."
+  }
+ },
+ "gaming-60cde39b87": {
+  "why": "Meeting Stones stand near dungeon entrances, where party members can use them to summon absent players.",
+  "wrong": {
+   "A Hearthstone": "An inventory item that teleports you home, not a structure outside dungeons."
+  }
+ },
+ "gaming-5c8e2676d6": {
+  "why": "Audino, a Normal-type Pokémon introduced in Generation V, has Secret Power in its level-up moveset.",
+  "wrong": {}
+ },
+ "gaming-07e3d72544": {
+  "why": "Ellen McLain also voices the Administrator in Team Fortress 2 and the Combine Overwatch in Half-Life 2.",
+  "wrong": {}
+ },
+ "gaming-b4a3186577": {
+  "why": "\"I Never Asked For This,\" named after Adam Jensen's well-known line, adds permadeath to the toughest setting.",
+  "wrong": {}
+ },
+ "gaming-1182e1afbd": {
+  "why": "The Scout, a fast and lightly built class, can jump a second time while in mid-air.",
+  "wrong": {
+   "Spy": "Specialises in disguise and invisibility, not double jumping.",
+   "Engineer": "Specialises in building sentry guns, dispensers and teleporters.",
+   "Pyro": "Wields a flamethrower and has no innate double jump."
+  }
+ },
+ "gaming-13e0ca2823": {
+  "why": "Eric Idle provided the voice of Rincewind in the point-and-click adventure Discworld, published by Psygnosis.",
+  "wrong": {}
+ },
+ "gaming-c2d683d938": {
+  "why": "Gold tools have the highest mining speed of these options, though they wear out very quickly and harvest fewer block types.",
+  "wrong": {
+   "Diamond": "Slower than gold, though far more durable.",
+   "Iron": "Slower than both gold and diamond.",
+   "Obsidian": "Minecraft has no obsidian pickaxe."
+  }
+ },
+ "gaming-399fde23f9": {
+  "why": "In Pokémon 3, Professor Hale's research into the mysterious Unown leads to his disappearance into their dimension.",
+  "wrong": {
+   "Entei": "The Unown create Entei later as a father figure for Molly."
+  }
+ },
+ "gaming-e78b450ad7": {
+  "why": "Samus's recurring arsenal includes beams, missiles and bombs, but a grenade launcher is not among her series upgrades.",
+  "wrong": {
+   "Morph Ball": "A signature ability that lets Samus roll through narrow passages.",
+   "Missile Launcher": "A standard Samus weapon throughout the series.",
+   "Grapple Beam": "An upgrade used to swing across gaps."
+  }
+ },
+ "gaming-7d1b54f5f9": {
+  "why": "Tommy Vercetti is the playable protagonist of Grand Theft Auto: Vice City, released in 2002.",
+  "wrong": {
+   "Michael de Santa": "One of GTA V's three playable protagonists.",
+   "Franklin Clinton": "One of GTA V's three playable protagonists.",
+   "Trevor Phillips": "One of GTA V's three playable protagonists."
+  }
+ },
+ "gaming-b22cf7cbf8": {
+  "why": "Marth is the prince who leads the story of Shadow Dragon, a remake of the first Fire Emblem game.",
+  "wrong": {
+   "Roy": "He is the protagonist of Fire Emblem: The Binding Blade.",
+   "Eliwood": "He is a lead character in Fire Emblem: The Blazing Blade.",
+   "Robin": "Robin is the player avatar in Fire Emblem Awakening."
+  }
+ },
+ "gaming-7851581e45": {
+  "why": "Morgana is a cat-like member of the Phantom Thieves who talks and guides Joker's group.",
+  "wrong": {
+   "Teddie": "He is a bear-like character from Persona 4.",
+   "Marie": "She is a character from Persona 4 Golden.",
+   "Ryuji": "He is a human student in the Phantom Thieves."
+  }
+ }
+}

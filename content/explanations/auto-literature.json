@@ -1,0 +1,206 @@
+{
+ "literature-3b86eb1216": {
+  "why": "Gerald buys Dilcey, Pork's wife, from the Wilkes family, along with her daughter Prissy.",
+  "wrong": {
+   "Dilcey and Prissy, cousins": "Dilcey is Prissy's mother, not her cousin."
+  }
+ },
+ "literature-2d7d94c953": {
+  "why": "The line comes from Ogden Nash's short comic poem \"Reflections on Ice-Breaking.\"",
+  "wrong": {
+   "Dylan Thomas": "A Welsh poet known for \"Do not go gentle into that good night.\"",
+   "Allen Ginsberg": "A Beat poet best known for \"Howl.\""
+  }
+ },
+ "literature-595bc256b3": {
+  "why": "Lord of the Flies was British author William Golding's debut novel.",
+  "wrong": {
+   "Stephen King": "An American author whose first novel, Carrie, appeared in 1974.",
+   "F. Scott Fitzgerald": "The author of The Great Gatsby died in 1940."
+  }
+ },
+ "literature-f151f0018d": {
+  "why": "Jules Verne's Captain Nemo roams the depths in the Nautilus, a vessel also featured in The Mysterious Island.",
+  "wrong": {}
+ },
+ "literature-c1ffe9147d": {
+  "why": "Captain Nemo, also known as Prince Dakkar, is Jules Verne's scientific visionary who roams the seas.",
+  "wrong": {
+   "Nautilus": "This is the name of the submarine, not the man.",
+   "Pierre Aronnax": "He is the professor who narrates Twenty Thousand Leagues."
+  }
+ },
+ "literature-edb84e1ea8": {
+  "why": "Sappho, born around the seventh century BC, came from Lesbos and became a symbol of love between women.",
+  "wrong": {
+   "Herodas": "Known for mimiambs, short dramatic scenes, not lyric poetry.",
+   "Euripides": "An Athenian writer of tragedies.",
+   "Homer": "Credited with the epics the Iliad and the Odyssey, not lyric poetry."
+  }
+ },
+ "literature-0eadca0ec9": {
+  "why": "Father Callahan, whom the gunslingers meet in Calla Bryn Sturgis, originally appeared in King's 1975 novel 'Salem's Lot.",
+  "wrong": {}
+ },
+ "literature-ef7f73594c": {
+  "why": "Holden Caulfield, Salinger's narrator, has become an icon of teenage rebellion.",
+  "wrong": {
+   "Fletcher Christian": "Led the mutiny on the Bounty.",
+   "Jay Gatsby": "Title character of F. Scott Fitzgerald's The Great Gatsby.",
+   "Randall Flagg": "A villain in Stephen King's fiction."
+  }
+ },
+ "literature-92f0224766": {
+  "why": "The Latin phrase, from an ode by Horace, means \"now is the time to drink.\"",
+  "wrong": {}
+ },
+ "literature-d0a4bf7981": {
+  "why": "Melville's Moby Dick is a giant white sperm whale that bit off Ahab's leg on an earlier voyage.",
+  "wrong": {
+   "Blue Whale": "A baleen whale, whereas Moby Dick is a toothed sperm whale."
+  }
+ },
+ "literature-fd76158619": {
+  "why": "King adopted the Bachman name in 1977 for Rage and hid the connection until 1985.",
+  "wrong": {
+   "J. D. Robb": "A pen name of Nora Roberts.",
+   "Mark Twain": "The pen name of Samuel Clemens.",
+   "Lewis Carroll": "The pen name of Charles Dodgson."
+  }
+ },
+ "literature-ed8540de8c": {
+  "why": "Mary Shelley's 1818 novel follows Victor Frankenstein, a young scientist who creates a living being.",
+  "wrong": {
+   "Dracula": "Bram Stoker's vampire novel, which lacks that subtitle.",
+   "The Strange Case of Dr. Jekyll and Mr. Hyde": "Robert Louis Stevenson's novella, which lacks that subtitle.",
+   "The Legend of Sleepy Hollow": "A Washington Irving short story, not subtitled that way."
+  }
+ },
+ "literature-5a287f5869": {
+  "why": "In Forester's novel The Happy Return, the megalomaniac Don Julian Alvarado styles himself \"El Supremo\".",
+  "wrong": {
+   "Hugo Chavez": "A real Venezuelan president, not a character in Hornblower's story.",
+   "Augusto Pinochet": "A twentieth-century Chilean dictator, long after the Napoleonic Wars."
+  }
+ },
+ "literature-41e2f645f1": {
+  "why": "The cat's full name is Winston Churchill, shortened to Church.",
+  "wrong": {
+   "Jud": "Jud Crandall is the Creeds' elderly neighbor.",
+   "Gage": "Gage is the Creeds' young son.",
+   "Louis": "Louis Creed is the father of the family."
+  }
+ },
+ "literature-8588ea93fc": {
+  "why": "Wizard and Glass, published in 1997, is Dark Tower IV and largely tells of Roland's youth.",
+  "wrong": {
+   "Wolves of the Calla": "This is the fifth Dark Tower book.",
+   "Hearts in Atlantis": "A separate King book, not a numbered Dark Tower volume.",
+   "The Dark Half": "A standalone King novel outside the series."
+  }
+ },
+ "literature-542a9f7cb2": {
+  "why": "Sir Handel is based on the Talyllyn Railway's Sir Haydn, a locomotive built at the Falcon Works in Loughborough.",
+  "wrong": {}
+ },
+ "literature-e78d85235f": {
+  "why": "Tom Gordon was a right-handed pitcher who served as Boston's closer in the late 1990s.",
+  "wrong": {}
+ },
+ "literature-62fcc20f36": {
+  "why": "Mary, the bookish middle sister, works hard at her music and is eager to display it in company.",
+  "wrong": {
+   "Lydia": "She is chiefly preoccupied with officers and flirting.",
+   "Jane": "She is known for her beauty and reserved, gentle nature."
+  }
+ },
+ "literature-0b746f3c34": {
+  "why": "Leo Tolstoy's epic follows these characters and their families through Russia during the Napoleonic era.",
+  "wrong": {
+   "Crime and Punishment": "Dostoevsky's novel, centred on Raskolnikov.",
+   "The Idiot": "Dostoevsky's novel, centred on Prince Myshkin."
+  }
+ },
+ "literature-b3d667af83": {
+  "why": "A Clash of Kings follows A Game of Thrones and was adapted as the second season of HBO's series.",
+  "wrong": {
+   "A Dance with Dragons": "The fifth book in the series.",
+   "A Storm of Swords": "The third book in the series.",
+   "A Feast for Crows": "The fourth book in the series."
+  }
+ },
+ "literature-31ce38252e": {
+  "why": "Sendak wrote and illustrated this 1963 picture book about Max, a boy in a wolf suit.",
+  "wrong": {
+   "The Neverending Story": "Written by German author Michael Ende.",
+   "Charlie and the Chocolate Factory": "Written by Roald Dahl.",
+   "The Cat in the Hat": "Written and illustrated by Dr. Seuss."
+  }
+ },
+ "literature-c7f50bc2cf": {
+  "why": "The \"Angry Young Men\" label became attached to writers whose work voiced frustration with Britain's class system and establishment.",
+  "wrong": {}
+ },
+ "literature-beb3f4fff8": {
+  "why": "Ishmael narrates Captain Ahab's quest for vengeance against the white whale aboard the whaling ship Pequod.",
+  "wrong": {
+   "Voyage of the Dawn Treader by C. S. Lewis": "A Narnia sea voyage, published in the 1950s.",
+   "Heart of Darkness by Joseph Conrad": "Follows Marlow's river journey in search of Kurtz.",
+   "The Jungle by Upton Sinclair": "Concerns immigrant workers in Chicago's meatpacking industry."
+  }
+ },
+ "literature-c24c03462e": {
+  "why": "A Study in Scarlet, published in 1887, introduced readers to Sherlock Holmes and Dr. Watson.",
+  "wrong": {
+   "The Sign of the Four": "This was the second Sherlock Holmes novel.",
+   "A Case of Identity": "A Holmes short story, not the first book.",
+   "The Doings of Raffles Haw": "A Conan Doyle novel that does not feature Holmes."
+  }
+ },
+ "literature-c71529b821": {
+  "why": "James Potter, a Gryffindor nicknamed Prongs, married Lily Evans and was killed by Voldemort.",
+  "wrong": {}
+ },
+ "literature-f0f160cca4": {
+  "why": "Satyrs are male nature spirits known for their lustfulness and often depicted with a permanent erection.",
+  "wrong": {
+   "Praxiteles": "An ancient Greek sculptor, not a mythical creature.",
+   "Anubis": "An Egyptian god associated with the dead, usually jackal-headed.",
+   "Pan": "A particular god, part goat, rather than a type of creature."
+  }
+ },
+ "literature-c074bc8be9": {
+  "why": "The proverb \"Experience is the father of wisdom\" holds that understanding grows from what one has lived through.",
+  "wrong": {}
+ },
+ "literature-60c61f37de": {
+  "why": "In Irish folklore, the banshee's wailing or keening heralds the death of a family member.",
+  "wrong": {}
+ },
+ "literature-396c486d1a": {
+  "why": "George R. R. Martin began writing A Game of Thrones in 1991 and published it in 1996.",
+  "wrong": {
+   "Brandon Sanderson": "He wrote the Mistborn and Stormlight Archive series.",
+   "J. R. R. Tolkien": "He wrote The Lord of the Rings.",
+   "Steven Erikson": "He wrote the Malazan Book of the Fallen."
+  }
+ },
+ "literature-955cf5448a": {
+  "why": "Dr. Seuss wrote this children's book, in which Sam-I-am repeatedly urges another character to try the unusual dish.",
+  "wrong": {
+   "Beatrix Potter": "Known for Peter Rabbit.",
+   "Roald Dahl": "Wrote Charlie and the Chocolate Factory.",
+   "A.A. Milne": "Created Winnie-the-Pooh."
+  }
+ },
+ "literature-a464e35da3": {
+  "why": "Rushdie's fourth novel, published in 1988, drew death threats over what some saw as an irreverent depiction of Muhammad.",
+  "wrong": {}
+ },
+ "literature-724f9ab136": {
+  "why": "Siksika and Pikanii are peoples of the Blackfoot Confederacy, whose members are linguistically related.",
+  "wrong": {
+   "Bigfoot": "The name of a legendary ape-like creature, not a language."
+  }
+ }
+}

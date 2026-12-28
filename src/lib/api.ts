@@ -1,4 +1,4 @@
-import type { AnswerResult, Category, CreatedProfile, PlayerCard, PlayerLookup, Profile, QuestionView, RecentRun, ServerConfig, StartRunResponse } from "../../shared/types.ts";
+import type { OpenReport, ReportAction, AnswerResult, Category, CreatedProfile, PlayerCard, PasskeyInfo, PlayerLookup, Profile, QuestionView, RecentRun, ServerConfig, StartRunResponse } from "../../shared/types.ts";
 import type { CaseResult, ShopState, Slot } from "../../shared/cosmetics.ts";
 import type { LifelineId, LifelineResponse } from "../../shared/lifelines.ts";
 import type { JoinRequestStatus, RoomInvite, RoomListing } from "../../shared/coop.ts";
@@ -6,7 +6,9 @@ import type { MysteryDay } from "../../shared/mystery.ts";
 import type { TrailAnswerResult, TrailScratchResult, TrailView } from "../../shared/trail.ts";
 import type { MySubmission, QuestionDraft } from "../../shared/submissions.ts";
 import type { FriendsState, VsAnswerResult, VsMatch, VsQuestion } from "../../shared/social.ts";
+import type { AuthenticationResponseJSON, PublicKeyCredentialCreationOptionsJSON, PublicKeyCredentialRequestOptionsJSON, RegistrationResponseJSON } from "@simplewebauthn/browser";
 import { load, save, type Creds } from "./storage.ts";
+import { SERVER, keep, kept } from "./native.ts";
 
 export class ApiError extends Error {
   constructor(
@@ -27,11 +29,22 @@ export const getCreds = () => creds;
 function setCreds(c: CreatedProfile) {
   creds = { id: c.profile.id, token: c.token };
   save("creds", creds);
+  keep("creds", JSON.stringify(creds));
+}
+
+/** In the app: bring the saved sign-in back if the web view's own storage was cleared. */
+export async function loadKeptCreds() {
+  const raw = creds ? null : await kept("creds");
+  if (raw) {
+    creds = JSON.parse(raw) as Creds;
+    save("creds", creds);
+  }
 }
 
 export function clearCreds() {
   creds = null;
   save("creds", null);
+  keep("creds", null);
 }
 
 async function req<T>(method: string, path: string, body?: unknown): Promise<T> {
@@ -43,7 +56,7 @@ async function req<T>(method: string, path: string, body?: unknown): Promise<T> 
   }
   let res: Response;
   try {
-    res = await fetch(path, { method, headers, body: body === undefined ? undefined : JSON.stringify(body) });
+    res = await fetch(SERVER + path, { method, headers, body: body === undefined ? undefined : JSON.stringify(body) });
   } catch {
     throw new ApiError("Can't reach the game server.", 0);
   }
@@ -65,7 +78,48 @@ export const api = {
     setCreds(r);
     return r.profile;
   },
-  setPin: (pin: string) => req<Profile>("PUT", "/api/profiles/me/pin", { pin }),
+  passkeyRegisterOptions: () => req<PublicKeyCredentialCreationOptionsJSON>("POST", "/api/passkeys/register/options"),
+  passkeyRegister: (response: RegistrationResponseJSON) => req<PasskeyInfo[]>("POST", "/api/passkeys/register", { response, device: deviceLabel() }),
+  passkeyLoginOptions: () => req<{ id: string; options: PublicKeyCredentialRequestOptionsJSON }>("POST", "/api/passkeys/login/options"),
+  async passkeyLogin(id: string, response: AuthenticationResponseJSON): Promise<Profile> {
+    const r = await req<CreatedProfile>("POST", "/api/passkeys/login", { id, response, device: deviceLabel() });
+    setCreds(r);
+    return r.profile;
+  },
+  passkeys: () => req<PasskeyInfo[]>("GET", "/api/passkeys"),
+  removePasskey: (id: string) => req<PasskeyInfo[]>("DELETE", `/api/passkeys/${encodeURIComponent(id)}`),
+  openReports: () => req<OpenReport[]>("GET", "/api/admin/reports"),
+  resolveReport: (id: string, action: ReportAction) => req<OpenReport[]>("POST", `/api/admin/reports/${encodeURIComponent(id)}`, { action }),
+  blocks: () => req<{ id: string; name: string }[]>("GET", "/api/blocks"),
+  block: (id: string) => req<unknown>("POST", `/api/players/id/${encodeURIComponent(id)}/block`),
+  unblock: (id: string) => req<{ id: string; name: string }[]>("DELETE", `/api/blocks/${encodeURIComponent(id)}`),
+  reportPlayer: (id: string, reason: string) => req<unknown>("POST", `/api/players/id/${encodeURIComponent(id)}/report`, { reason }),
+  appleNonce: () => req<{ nonce: string }>("POST", "/api/apple/nonce"),
+  /** A signed-in profile, or a ticket when this Apple ID isn't on an account yet. */
+  async appleSignIn(token: string): Promise<{ profile: Profile } | { ticket: string }> {
+    const r = await req<CreatedProfile | { ticket: string }>("POST", "/api/apple/signin", { token, device: deviceLabel() });
+    if ("ticket" in r) return r;
+    setCreds(r);
+    return { profile: r.profile };
+  },
+  async appleCreate(ticket: string, name: string): Promise<Profile> {
+    const r = await req<CreatedProfile>("POST", "/api/apple/create", { ticket, name, device: deviceLabel() });
+    setCreds(r);
+    return r.profile;
+  },
+  async appleLinkExisting(ticket: string, name: string, pin: string): Promise<Profile> {
+    const r = await req<CreatedProfile>("POST", "/api/apple/link-existing", { ticket, name, pin, device: deviceLabel() });
+    setCreds(r);
+    return r.profile;
+  },
+  appleLink: (token: string, pin: string) => req<Profile>("POST", "/api/apple/link", { token, pin }),
+  async deleteAccount(proof: { pin?: string; token?: string; code?: string }) {
+    await req("POST", "/api/profiles/me/delete", proof);
+    clearCreds();
+    save("passkey", null);
+  },
+  signOutOthers: (pin: string) => req<unknown>("POST", "/api/devices/signout-others", { pin, passkey: load<string | null>("passkey", null) }),
+  setPin: (pin: string, current?: string) => req<Profile>("PUT", "/api/profiles/me/pin", { pin, current }),
   async logout() {
     await req("POST", "/api/logout").catch(() => {});
     clearCreds();
@@ -76,6 +130,7 @@ export const api = {
       const c = await req<{ id: string; token: string }>("GET", "/api/session");
       creds = c;
       save("creds", c);
+      keep("creds", JSON.stringify(c));
       return true;
     } catch {
       return false;
@@ -147,6 +202,6 @@ let base: string | null = null;
 export async function shareBase(): Promise<string> {
   if (base) return base;
   const cfg = await api.config().catch(() => ({ publicUrl: null }));
-  base = cfg.publicUrl ?? location.origin;
+  base = cfg.publicUrl ?? (SERVER || location.origin);
   return base;
 }

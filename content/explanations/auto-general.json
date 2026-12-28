@@ -1,0 +1,1557 @@
+{
+ "general-4666330302": {
+  "why": "The Hebrew name means \"head of the year\", and the holiday is marked by sounding the shofar.",
+  "wrong": {
+   "Elul": "Elul is the Hebrew month that comes just before the New Year.",
+   "Succoss": "Sukkot is the Feast of Booths, held later in the same month."
+  }
+ },
+ "general-b0aeaeb8d0": {
+  "why": "Eustace tries to pull Jill back from the edge, loses his own balance, and goes over the cliff.",
+  "wrong": {
+   "He is attacked by a lion": "Aslan the lion does not attack him; he blows him safely to Narnia."
+  }
+ },
+ "general-ac02a01d65": {
+  "why": "Mercury is the first planet from the Sun and also the smallest in the Solar System.",
+  "wrong": {
+   "Mars": "Mars is the fourth planet from the Sun.",
+   "Jupiter": "Jupiter is the fifth planet from the Sun.",
+   "Earth": "Earth is the third planet from the Sun."
+  }
+ },
+ "general-57a0f2d7d7": {
+  "why": "\"Yellow-bellied\" is a long-standing slang expression for someone who is cowardly.",
+  "wrong": {
+   "Green": "Green is idiomatically linked with envy or inexperience.",
+   "Red": "Red is idiomatically linked with anger or embarrassment.",
+   "Blue": "Blue is idiomatically linked with sadness."
+  }
+ },
+ "general-090bc7be82": {
+  "why": "In Prisoner of Azkaban, when Snape tries to make the map reveal its secrets, Moony, Wormtail, Padfoot and Prongs insult him.",
+  "wrong": {
+   "Lupin": "He is Moony, one of the map's creators."
+  }
+ },
+ "general-45ba36021f": {
+  "why": "The NATO alphabet, used in radio communication to avoid misheard letters, assigns the code word Tango to T.",
+  "wrong": {}
+ },
+ "general-2f3fa28840": {
+  "why": "Lucy is the youngest Pevensie and the most attuned to Aslan, seeing him while her companions cannot and initially doubt her.",
+  "wrong": {
+   "Susan": "She doubts Lucy and is slow to see Aslan.",
+   "Peter": "He sees Aslan only after Lucy has.",
+   "Edmund": "He believes Lucy, but sees Aslan only after she does."
+  }
+ },
+ "general-52772755e4": {
+  "why": "Malala was 17 when she shared the 2014 Nobel Peace Prize with Kailash Satyarthi.",
+  "wrong": {
+   "Lawrence Bragg": "He was 25 when he shared the 1915 Physics Prize.",
+   "Werner Heisenberg": "He was in his thirties when he received his Physics Prize.",
+   "Yasser Arafat": "He was in his sixties when he shared the Peace Prize."
+  }
+ },
+ "general-2372c07fc2": {
+  "why": "GMT is the mean solar time at the Royal Observatory in Greenwich, London.",
+  "wrong": {}
+ },
+ "general-6363faa2e7": {
+  "why": "A touchdown is worth six points and earns the scoring team a follow-up conversion attempt.",
+  "wrong": {
+   "Three Pointer": "This is a basketball shot.",
+   "Home Run": "This is a baseball scoring play.",
+   "Hat Trick": "This means three goals or similar feats, notably in hockey and soccer."
+  }
+ },
+ "general-41e0ab6d97": {
+  "why": "Japan's Foreign Ministry reported in 2022 that Brazil had about 2 million people of Japanese descent.",
+  "wrong": {
+   "United States of America": "It has a large Japanese American population, but smaller than Brazil's."
+  }
+ },
+ "general-44877b8883": {
+  "why": "The post of Secretary of Defense was created in 1947, long after Washington's presidency.",
+  "wrong": {
+   "Pickering": "He served Washington as Secretary of War and Secretary of State.",
+   "Knox": "He was Washington's first Secretary of War, a different office.",
+   "Hamilton": "He was Washington's first Secretary of the Treasury."
+  }
+ },
+ "general-c42596ee64": {
+  "why": "\"Effect\" follows the article \"an\" and is the object of \"have\", so it names a thing.",
+  "wrong": {
+   "adjective": "Adjectives describe nouns; \"effect\" is itself the thing being named.",
+   "adverb": "Adverbs modify verbs or adjectives; \"effect\" follows the article \"an\".",
+   "verb": "The verbs here are \"will have\"; \"effect\" is their object."
+  }
+ },
+ "general-1a9705be8a": {
+  "why": "Goldbricking means doing less work than one is able to while appearing to be working.",
+  "wrong": {
+   "Smoking": "Goldbricking concerns avoiding work, not using tobacco.",
+   "Stealing": "The workplace term means shirking, not taking property.",
+   "Cheating": "The term specifically means avoiding work while seeming busy."
+  }
+ },
+ "general-c55cd61bb5": {
+  "why": "In the rhyme, Jack \"put in his thumb, and pulled out a plum\" before praising himself.",
+  "wrong": {}
+ },
+ "general-7f1fef1a1a": {
+  "why": "Karbala is a major Iraqi city and pilgrimage centre, site of the shrine of Husayn ibn Ali.",
+  "wrong": {}
+ },
+ "general-a130c0beb5": {
+  "why": "Cats instinctively bury their waste, so kittens readily take to a box of loose litter for relieving themselves.",
+  "wrong": {
+   "Eat in": "Cats generally prefer their food kept well away from their litter."
+  }
+ },
+ "general-31de25682d": {
+  "why": "Genesis opens the Old Testament with the creation account and is the first of the five books of the Pentateuch.",
+  "wrong": {
+   "Exodus": "The second book, recounting the departure from Egypt.",
+   "Leviticus": "The third book, largely concerned with priestly laws.",
+   "Numbers": "The fourth book, covering the wilderness wanderings and censuses."
+  }
+ },
+ "general-7c6905ab35": {
+  "why": "Tasmania is an island state of Australia, made up of a main island and surrounding smaller islands.",
+  "wrong": {
+   "The Name of a Warner Brothers Cartoon Character": "That character is the Tasmanian Devil, often called Taz."
+  }
+ },
+ "general-444a287f7a": {
+  "why": "In Wilde's tale, Spring passes the walled garden by, leaving Snow, Frost and the North Wind to stay there.",
+  "wrong": {}
+ },
+ "general-0b3b0b4f92": {
+  "why": "\"Adiós\" is the standard Spanish farewell, literally derived from \"a Dios\", meaning \"to God\".",
+  "wrong": {
+   "Hola": "Spanish for hello.",
+   "Au Revoir": "French for goodbye.",
+   "Salir": "Spanish verb meaning to leave or go out."
+  }
+ },
+ "general-f8f26fa639": {
+  "why": "Madame Tussauds is a wax museum displaying likenesses of historical figures, celebrities and popular film and television characters.",
+  "wrong": {}
+ },
+ "general-c1b8fceba6": {
+  "why": "Wendy's, founded by Dave Thomas in Columbus, Ohio, is best known as a hamburger chain.",
+  "wrong": {
+   "Domino's": "A chain known chiefly for pizza delivery.",
+   "Little Caesars": "A pizza chain known for its \"Pizza! Pizza!\" slogan.",
+   "Papa John's": "A chain whose main product is pizza."
+  }
+ },
+ "general-6b09c5194b": {
+  "why": "Hard Times, published in 1854, opens with Gradgrind insisting that children be taught nothing but facts.",
+  "wrong": {
+   "Dombey and Son": "Centres on a proud shipping merchant and his family.",
+   "Bleak House": "Revolves around the long-running lawsuit Jarndyce and Jarndyce.",
+   "Great Expectations": "Follows the orphan Pip and his mysterious benefactor."
+  }
+ },
+ "general-eedfe336ea": {
+  "why": "Lisa Kudrow, who played Phoebe Buffay, studied biology at Vassar before turning to improv comedy with The Groundlings.",
+  "wrong": {
+   "David Schwimmer": "He studied theatre at Northwestern University."
+  }
+ },
+ "general-61a87c5912": {
+  "why": "The expression \"green with envy\" links the color to jealousy, and Shakespeare's Othello famously calls jealousy a \"green-eyed monster.\"",
+  "wrong": {
+   "Red": "Red is usually associated with anger.",
+   "Blue": "Blue is usually associated with sadness.",
+   "Yellow": "Yellow is usually associated with cowardice."
+  }
+ },
+ "general-d5c5ae0b9a": {
+  "why": "SIM means subscriber identity module, a chip that stores the data used to identify and authenticate a mobile subscriber.",
+  "wrong": {}
+ },
+ "general-df45561354": {
+  "why": "Foie gras, French for \"fat liver,\" comes from ducks or geese specially fattened to enlarge the organ.",
+  "wrong": {}
+ },
+ "general-808e9c5475": {
+  "why": "Badger, Rat and Mole confine Toad to his house and guard him, hoping to cure his motorcar obsession.",
+  "wrong": {
+   "Have him thrown in jail": "Toad does go to jail later, but his friends don't send him."
+  }
+ },
+ "general-39f32ead87": {
+  "why": "The Metropolitan Railway opened the world's first underground line in 1863, running between Paddington and Farringdon.",
+  "wrong": {
+   "Bakerloo Line": "It opened in the twentieth century.",
+   "Victoria Line": "It opened in the 1960s.",
+   "Circle Line": "It was completed as a loop after the Metropolitan Railway had opened."
+  }
+ },
+ "general-6e511cf0c4": {
+  "why": "\"Green\" describes a novice, much as unripe fruit or young wood is called green.",
+  "wrong": {
+   "Red": "Figuratively associated with anger or embarrassment.",
+   "Blue": "Figuratively associated with sadness.",
+   "Yellow": "Figuratively associated with cowardice."
+  }
+ },
+ "general-484d8ef3af": {
+  "why": "The live, innuendo-laden \"My Ding-a-Ling\" became Chuck Berry's only number one single on the US Billboard Hot 100.",
+  "wrong": {
+   "Johnny B. Goode": "Released in the 1950s, not recorded in 1972.",
+   "Roll Over Beethoven": "Released in the 1950s, not recorded in 1972.",
+   "Maybelline": "Berry's 1955 debut hit, not a 1972 recording."
+  }
+ },
+ "general-8dbca11f23": {
+  "why": "The eight-sided shape is distinctive, letting drivers recognize a stop sign even from behind.",
+  "wrong": {
+   "Hexagon": "A hexagon has six sides; stop signs have eight.",
+   "Triangle": "Triangular signs are commonly used for yield or warning.",
+   "Circle": "Circular signs are used for other instructions, such as speed limits abroad."
+  }
+ },
+ "general-1951c85c62": {
+  "why": "The nickname comes from the common loon pictured on the coin's reverse.",
+  "wrong": {}
+ },
+ "general-b818f23ff1": {
+  "why": "Spanish took root during centuries of Spanish colonial rule, and Cuba has its own Caribbean variety.",
+  "wrong": {
+   "Portuguese": "Portuguese is the main language of Brazil, not Cuba.",
+   "French": "French is official in nearby Haiti, not Cuba."
+  }
+ },
+ "general-efbd46cc35": {
+  "why": "Cedric Diggory advises Harry to take the golden egg to the prefects' bathroom, where opening it underwater reveals the clue.",
+  "wrong": {}
+ },
+ "general-8f752caf89": {
+  "why": "The German-speaking region makes up about 65 percent of Switzerland, where people commonly speak Swiss German dialects.",
+  "wrong": {
+   "French": "Mainly spoken in western Switzerland.",
+   "Italian": "Mainly spoken in Ticino and parts of Graubünden.",
+   "Swiss": "There is no single language called Swiss."
+  }
+ },
+ "general-88e09a6be8": {
+  "why": "The Jamocha Shake, a coffee and chocolate flavored milkshake, is a long-standing item on Arby's menu.",
+  "wrong": {}
+ },
+ "general-55f0ae445f": {
+  "why": "During the Gringotts break-in, Harry curses the goblin Bogrod so that he will accept them and lead them to the vault.",
+  "wrong": {
+   "Travers": "Harry curses Travers only after the goblin.",
+   "He doesnt use unforgivable curses.": "Harry uses the Imperius Curse during the Gringotts break-in."
+  }
+ },
+ "general-0cd605d29c": {
+  "why": "Antibiotics work by killing bacteria or stopping their growth.",
+  "wrong": {
+   "Viruses": "Antibiotics do not work against viruses.",
+   "Migraines": "Migraines are not bacterial infections, so antibiotics are not a standard treatment."
+  }
+ },
+ "general-3c2bc14713": {
+  "why": "Uruguay beat host nation Brazil in the deciding match at the Maracanã Stadium in Rio de Janeiro.",
+  "wrong": {
+   "Brazil": "Brazil hosted but lost the deciding match to Uruguay.",
+   "England": "England's World Cup win came in 1966.",
+   "France": "France first won the World Cup in 1998."
+  }
+ },
+ "general-389d2ccd1a": {
+  "why": "Draco Malfoy, a Slytherin, opposed Dumbledore's Army and joined Umbridge's Inquisitorial Squad.",
+  "wrong": {
+   "Luna": "Luna Lovegood joined the D.A. and fought alongside Harry.",
+   "Cho": "Cho Chang attended D.A. meetings.",
+   "Anthony": "Anthony Goldstein, a Ravenclaw, was a D.A. member."
+  }
+ },
+ "general-1b0e333d2c": {
+  "why": "Garfield preached before his political career, which included nine terms in the House of Representatives.",
+  "wrong": {
+   "Warren G. Harding": "Worked as a newspaper publisher before the presidency.",
+   "Chester A. Arthur": "A lawyer by profession, though his father was a preacher.",
+   "Calvin Coolidge": "A lawyer by profession, not a preacher."
+  }
+ },
+ "general-3ba9e1b390": {
+  "why": "Dewhurst played Marilla Cuthbert opposite Megan Follows, who starred as Anne Shirley.",
+  "wrong": {
+   "Patricia Hamilton": "Played Rachel Lynde in the same production."
+  }
+ },
+ "general-c0305429ea": {
+  "why": "On Felimath, the party is seized by the slaver Pug and his men, who intend to sell them.",
+  "wrong": {}
+ },
+ "general-66454915a4": {
+  "why": "Uta Hagen made her professional debut as Ophelia opposite Eva Le Gallienne's Hamlet.",
+  "wrong": {}
+ },
+ "general-b924ddb5ca": {
+  "why": "Buckbeak has an eagle's head and wings with a horse's hindquarters, the form of a Hippogriff.",
+  "wrong": {
+   "Manticore": "A legendary beast with a lion's body and human face",
+   "Unicorn": "A horse-like creature with a single horn"
+  }
+ },
+ "general-4cd73011aa": {
+  "why": "Mulan draws on the Chinese legend of Hua Mulan, told in the poem the Ballad of Mulan.",
+  "wrong": {
+   "One Hundred and One Dalmatians": "Based on a novel by English author Dodie Smith.",
+   "The Many Adventures of Winnie the Pooh": "Based on stories by English author A. A. Milne.",
+   "Bambi": "Based on a book by Austrian author Felix Salten."
+  }
+ },
+ "general-d2f1454af5": {
+  "why": "A witch or wizard throws Floo powder into a fire, steps in and names the destination fireplace.",
+  "wrong": {}
+ },
+ "general-1ce9440987": {
+  "why": "In Exodus 20, this is the opening commandment God speaks to the Israelites at Mount Sinai.",
+  "wrong": {
+   "Moses": "He received the commandments and delivered them, but the words are God's.",
+   "Aaron": "He was Moses' brother and Israel's first high priest, not the speaker.",
+   "Miriam": "She was Moses' sister, a prophetess, and did not issue the commandments."
+  }
+ },
+ "general-80d4efda6c": {
+  "why": "In Harry Potter and the Half-Blood Prince, the Fat Lady adopts this password after overindulging during the holidays.",
+  "wrong": {
+   "caput draconis": "This was a Gryffindor password in Harry's first year, at the start of term."
+  }
+ },
+ "general-81e9cf2fec": {
+  "why": "The Chow Chow, a sturdy spitz-type breed from northern China, is famous for its blue-black tongue and dense coat.",
+  "wrong": {}
+ },
+ "general-913780b812": {
+  "why": "The name is traditionally linked to the Hebrew word for a friend or companion, fitting Ruth's devotion to Naomi.",
+  "wrong": {
+   "Beloved": "That is the usual meaning of the name David."
+  }
+ },
+ "general-16654e95d2": {
+  "why": "American football is played on a rectangular field with an end zone at each end.",
+  "wrong": {
+   "Court": "This is the playing area for sports such as basketball and tennis.",
+   "Rink": "This is the surface used for ice hockey and skating.",
+   "Diamond": "This term refers to a baseball or softball infield."
+  }
+ },
+ "general-497e8b43c7": {
+  "why": "Mr. T, born Laurence Tureaud, grew up in Chicago, where he later worked as a bouncer and bodyguard.",
+  "wrong": {}
+ },
+ "general-a5e7c9b3cb": {
+  "why": "Halving 8 gives 4, and halving 4 gives 2, so the digits read 8, 4, 2.",
+  "wrong": {
+   "284": "It does not begin with 8.",
+   "428": "It does not begin with 8.",
+   "824": "Its second digit is 2, but half of 8 is 4."
+  }
+ },
+ "general-bb59a01041": {
+  "why": "Copenhagen was Wellington's horse and Marengo was Napoleon's, and the two commanders faced each other at Waterloo, in present-day Belgium.",
+  "wrong": {
+   "Denmark": "Copenhagen here is Wellington's horse, not the Danish capital."
+  }
+ },
+ "general-178864e49c": {
+  "why": "Michael Crichton published the novel Jurassic Park in 1990, and Steven Spielberg adapted it into a 1993 film.",
+  "wrong": {
+   "Peter Benchley": "Benchley wrote Jaws.",
+   "Chuck Paluhniuk": "Palahniuk wrote Fight Club.",
+   "Irvine Welsh": "Welsh wrote Trainspotting."
+  }
+ },
+ "general-ff8cf95bfd": {
+  "why": "Jane Addams co-founded Hull House in Chicago with Ellen Gates Starr to serve poor, largely immigrant families.",
+  "wrong": {
+   "Harriet Tubman": "Famous for leading people to freedom on the Underground Railroad.",
+   "Florence Nightingale": "British pioneer of modern nursing.",
+   "Betty Ross": "Betsy Ross is known for the legend of the first American flag."
+  }
+ },
+ "general-118df76245": {
+  "why": "The kunik is a traditional greeting of the Inuit, who have often been referred to as Eskimos.",
+  "wrong": {}
+ },
+ "general-85ac0241ea": {
+  "why": "Fielders wear a large leather glove or mitt that helps them catch and field the ball.",
+  "wrong": {
+   "Baseball Helmet": "A helmet is worn on the head.",
+   "Baseball Shoes": "Shoes are worn on the feet."
+  }
+ },
+ "general-4cfbe20d70": {
+  "why": "Emerald Cove was a serial drama featured on the 1990s revival of the Mickey Mouse Club.",
+  "wrong": {
+   "The Party": "The Party was a pop group formed from club members.",
+   "Spin and Marty": "Spin and Marty was a serial on the original 1950s club.",
+   "The Hardy Boys": "The Hardy Boys serial aired on the original 1950s club."
+  }
+ },
+ "general-b0dda9235d": {
+  "why": "Santo Versace, born before Gianni, handled the business side of the family's fashion house.",
+  "wrong": {}
+ },
+ "general-a83b1da70f": {
+  "why": "At the end of Half-Blood Prince, the beech by the lake is where Harry sits with his friends.",
+  "wrong": {}
+ },
+ "general-29a4860e72": {
+  "why": "In the routine, mentioning Bagel Street sets off strangers who take out their anger on Costello.",
+  "wrong": {}
+ },
+ "general-5a5d574776": {
+  "why": "During the Age of Discovery, the Atlantic was known for separating the New World of the Americas from the Old World.",
+  "wrong": {
+   "Indian": "It lies between Africa, Asia and Australia.",
+   "Arctic": "It surrounds the North Pole region.",
+   "Pacific": "The Americas form its eastern edge, not its western one."
+  }
+ },
+ "general-2fb205f118": {
+  "why": "Madeira lies in the North Atlantic, southwest of mainland Portugal and north of the Canary Islands.",
+  "wrong": {
+   "Indian ocean": "This ocean lies east of Africa, far from Madeira.",
+   "Pacific Ocean": "The Americas separate this ocean from the Atlantic, where Madeira lies."
+  }
+ },
+ "general-2225767775": {
+  "why": "Christiansen formed the name \"LEGO\" in 1934 by contracting \"leg godt\", Danish for \"play well\".",
+  "wrong": {}
+ },
+ "general-271c80a74c": {
+  "why": "Dumbledore tells Harry he believes Merope used a love potion, which she may have thought more romantic than the Imperius Curse.",
+  "wrong": {
+   "An imperious curse": "Dumbledore considers a potion more likely than the Imperius Curse."
+  }
+ },
+ "general-c788c4bbc7": {
+  "why": "Harry cuts his finger on a shard of the broken two-way mirror from Sirius while emptying his school trunk.",
+  "wrong": {
+   "Dudley put a cup of tea right behind Harrys door and Harry stepped on it.": "Harry steps in Dudley's tea later, after he is already bleeding."
+  }
+ },
+ "general-73b4e64711": {
+  "why": "The other three men, Krantz, Meldrum and Byrne, are all Bigfoot researchers who have written books on the subject.",
+  "wrong": {
+   "Grover Kranz": "Anthropologist Grover Krantz wrote books about Sasquatch.",
+   "Jeff Meldrum": "Meldrum wrote Sasquatch: Legend Meets Science.",
+   "Peter Byrne": "Byrne wrote The Search for Big Foot."
+  }
+ },
+ "general-d13c1980ef": {
+  "why": "In Beauty and the Beast, the Beast asks how to do something for Belle, and Cogsworth offers this wry advice.",
+  "wrong": {}
+ },
+ "general-899735f48e": {
+  "why": "Harry improvised the alias from the names of his uncle Vernon and cousin Dudley.",
+  "wrong": {}
+ },
+ "general-367d5ef009": {
+  "why": "The three lords quarrelled, and when one seized the Stone Knife, all of them fell into an enchanted sleep.",
+  "wrong": {}
+ },
+ "general-de01f696ac": {
+  "why": "Chanel's simple black dress design of the 1920s helped turn black into a fashionable everyday and evening choice.",
+  "wrong": {}
+ },
+ "general-853a26ecd6": {
+  "why": "Victoria was proclaimed Empress of India in 1877, and a commemorative medal marked the occasion.",
+  "wrong": {}
+ },
+ "general-e54caba224": {
+  "why": "J. M. Barrie's 1911 novel Peter and Wendy follows the Darling children to the Neverland with Peter Pan.",
+  "wrong": {
+   "Alices Adventures in Wonderland": "Lewis Carroll's story is set in Wonderland.",
+   "Pinocchio": "Carlo Collodi's tale of a wooden puppet.",
+   "Pippi Longstocking": "Astrid Lindgren's story of a super-strong girl."
+  }
+ },
+ "general-47e6e86e50": {
+  "why": "The book's full title is Prince Caspian: The Return to Narnia, as the Pevensie children go back.",
+  "wrong": {
+   "Return of the King": "This is the third volume of Tolkien's The Lord of the Rings."
+  }
+ },
+ "general-7816257c44": {
+  "why": "Nearly Headless Nick, formally Sir Nicholas de Mimsy-Porpington, is Gryffindor's house ghost.",
+  "wrong": {
+   "The Fat Friar": "The ghost of Hufflepuff House.",
+   "The Bloody Baron": "The ghost of Slytherin House."
+  }
+ },
+ "general-287fd067f8": {
+  "why": "Haley Joel Osment, later famous for The Sixth Sense, played Avery Brown on Murphy Brown.",
+  "wrong": {
+   "Jay Thomas": "He played Jerry Gold, one of Murphy's boyfriends."
+  }
+ },
+ "general-e0ece19694": {
+  "why": "Snicket's dedications mourn Beatrice Baudelaire, who is revealed to be the mother of the Baudelaire orphans.",
+  "wrong": {
+   "Beatrice Quagmire": "The Quagmire triplets are Isadora, Duncan and Quigley."
+  }
+ },
+ "general-700f76edc0": {
+  "why": "The flightless kiwi is found natively only in New Zealand, and New Zealanders are nicknamed \"Kiwis\".",
+  "wrong": {
+   "Australia": "Its well-known national symbols include the kangaroo and emu."
+  }
+ },
+ "general-13f663ca54": {
+  "why": "The Hebrew Bible presents Aaron as Moses' elder brother, an Israelite prophet and high priest.",
+  "wrong": {
+   "Peter": "A New Testament apostle, whose brother was Andrew.",
+   "John": "A New Testament name; the apostle John's brother was James."
+  }
+ },
+ "general-183a5b1ebd": {
+  "why": "\"One-way\" is a compound modifier placed before the noun \"street,\" so it takes a hyphen.",
+  "wrong": {
+   "Josh could only go one-way.": "No noun follows, so \"one way\" needs no hyphen here.",
+   "The cherries were chocolate-covered.": "Compounds following the noun are often left unhyphenated.",
+   "Edgar Allen Poe is well-known.": "A \"well\" compound after a linking verb is usually left open."
+  }
+ },
+ "general-4911b024e4": {
+  "why": "A spindle is a straight spike that twists fibers such as wool or flax into yarn.",
+  "wrong": {}
+ },
+ "general-fd6d96a132": {
+  "why": "Hewlett-Packard's 2002 purchase of Compaq combined two major personal computer makers, a deal championed by CEO Carly Fiorina.",
+  "wrong": {
+   "Dell": "Dell was a major competitor of Compaq, not its buyer."
+  }
+ },
+ "general-c18ade9d15": {
+  "why": "Britney Spears, a former Mickey Mouse Club cast member, pulled double duty on Saturday Night Live in May 2000.",
+  "wrong": {
+   "Justin Timberlake": "His first time both hosting and performing solo came after 2000."
+  }
+ },
+ "general-5d3cb3de2e": {
+  "why": "Hermione stabbed the cup in the Chamber of Secrets with a fang from the dead Basilisk.",
+  "wrong": {
+   "Gryffindors sword": "The goblin Griphook had taken the sword before the cup was destroyed.",
+   "Nothing, Harry destroyed it.": "Hermione was the one who stabbed the cup."
+  }
+ },
+ "general-30fdee270f": {
+  "why": "\"Tavuk\" is the Turkish word for chicken, and the dish is marinated chicken grilled on skewers.",
+  "wrong": {}
+ },
+ "general-1391ab25fb": {
+  "why": "The Hebrew Bible records David having many children by several wives and also by concubines.",
+  "wrong": {
+   "Jacob": "Genesis records twelve sons and one named daughter, fewer than David's children."
+  }
+ },
+ "general-21365620c1": {
+  "why": "The Milky Way includes our Solar System, and its name describes the hazy band of light seen in the night sky.",
+  "wrong": {
+   "The Mars Galaxy": "Mars is a planet, not a galaxy.",
+   "The Galaxy Note": "A line of Samsung mobile devices.",
+   "The Black Hole": "A black hole is an object in space, not our galaxy's name."
+  }
+ },
+ "general-3a3227bc9e": {
+  "why": "Beckett's Waiting for Godot and Pinter's early plays are classic examples of drama exploring meaninglessness and breakdowns in communication.",
+  "wrong": {
+   "Musical Theatre": "Built around songs and dance, unlike these dialogue-driven plays."
+  }
+ },
+ "general-e259f10453": {
+  "why": "The Fox shares this secret with the little prince as they part, after teaching him what taming means.",
+  "wrong": {
+   "the Snake": "Speaks in riddles and offers the prince a way home through its bite.",
+   "the Lamplighter": "Faithfully lights and extinguishes his lamp on a tiny, fast-spinning planet.",
+   "the Rose": "The prince's beloved flower, whose importance this lesson helps him understand."
+  }
+ },
+ "general-d39e31f960": {
+  "why": "In the Harry Potter series, Bathilda Bagshot's A History of Magic is a standard textbook for Hogwarts students.",
+  "wrong": {}
+ },
+ "general-e44b4e005c": {
+  "why": "The Griswolds set out from their home in the Chicago area and drive west to Walley World in California.",
+  "wrong": {}
+ },
+ "general-799b0fd320": {
+  "why": "Loch Ness lies in the Scottish Highlands, southwest of the city of Inverness.",
+  "wrong": {}
+ },
+ "general-f5d5a5e45d": {
+  "why": "In Tim Burton's film, Johnny Depp plays Ed Wood, a cross-dressing director who served as a Marine in WWII.",
+  "wrong": {
+   "Deathwatch": "Deathwatch is a 2002 horror film set during World War I.",
+   "Donnie Brasco": "Donnie Brasco, released in 1997, is about an undercover FBI agent.",
+   "Whats Eating Gilbert Grape": "This 1993 film is a small-town family drama."
+  }
+ },
+ "general-14ce9ceade": {
+  "why": "Cho Chang stays behind after the last DA meeting before Christmas and kisses Harry under the mistletoe.",
+  "wrong": {
+   "Ginny": "Her first kiss with Harry comes in Half-Blood Prince."
+  }
+ },
+ "general-7563f68017": {
+  "why": "Lord Voldemort founded and commands the Death Eaters, who serve as his army.",
+  "wrong": {
+   "Rookwood": "A Death Eater who spied from inside the Ministry of Magic.",
+   "Bellatrix": "A fiercely loyal follower of the leader, not the leader herself.",
+   "Igor Karkaroff": "A former Death Eater who became headmaster of Durmstrang."
+  }
+ },
+ "general-ae76ca87b3": {
+  "why": "The joke puns on \"non-profit\": atheism follows no prophet, making it a \"non-prophet\" organization.",
+  "wrong": {
+   "non-profit": "This sounds the same but misses the pun about prophets."
+  }
+ },
+ "general-d8d1a139d9": {
+  "why": "Larry David and Laurie David have two daughters, Cazzie and Romy.",
+  "wrong": {}
+ },
+ "general-9c8302bcba": {
+  "why": "Hermione uses the Time-Turner, a small hourglass on a chain, to attend several classes scheduled at once.",
+  "wrong": {
+   "Hourglass": "The device contains a tiny hourglass, but has its own name."
+  }
+ },
+ "general-ce64fa3785": {
+  "why": "The four Pevensie siblings enter Narnia through a wardrobe and are eventually crowned its Kings and Queens by Aslan.",
+  "wrong": {}
+ },
+ "general-bc6ede476c": {
+  "why": "Publishers Weekly's 2001 list placed Green Eggs and Ham fourth, behind The Poky Little Puppy, The Tale of Peter Rabbit and Tootle.",
+  "wrong": {}
+ },
+ "general-2c52001889": {
+  "why": "David Childs of Skidmore, Owings & Merrill was the architect of record for One World Trade Center.",
+  "wrong": {
+   "Michael Arad": "He designed the 9/11 Memorial at the World Trade Center site.",
+   "Fumihiko Maki": "He designed 4 World Trade Center, not One.",
+   "Bjarke Ingels": "His firm worked on a design for 2 World Trade Center."
+  }
+ },
+ "general-d6590ae78e": {
+  "why": "Nearly Headless Nick's application to join was rejected because his head was not completely severed.",
+  "wrong": {
+   "The Order of the Phoenix": "This group is not introduced until Harry Potter and the Order of the Phoenix.",
+   "The Triwizard Cup": "This is a tournament trophy, not a group.",
+   "The DA": "Dumbledore's Army is not formed until Order of the Phoenix."
+  }
+ },
+ "general-24e4a16b62": {
+  "why": "Demi Moore began dating Ashton Kutcher in 2003, and the couple married in 2005.",
+  "wrong": {
+   "Bruce Willis": "He married Moore in the 1980s, long before 2003.",
+   "Freddy Moore": "He was her first husband, from a much earlier marriage."
+  }
+ },
+ "general-0f296a33ee": {
+  "why": "Buckbeak slashes Draco's arm after Draco insults him during Hagrid's Care of Magical Creatures lesson.",
+  "wrong": {
+   "Norbert": "Norbert is Hagrid's baby dragon from the first book.",
+   "Aragon": "Aragog, the similarly named creature, is a giant spider."
+  }
+ },
+ "general-9bf1aa4b4a": {
+  "why": "The willow guarded the tunnel to the Shrieking Shack, where Lupin could safely undergo his werewolf transformations while attending Hogwarts.",
+  "wrong": {
+   "So Harry and Ron would have something to run into with the flying car": "The tree was planted long before Harry arrived."
+  }
+ },
+ "general-61f81fa926": {
+  "why": "The legend is classically told of pet baby alligators flushed down toilets in New York City, which then grew up in its sewers.",
+  "wrong": {}
+ },
+ "general-3a10e794ce": {
+  "why": "Spider-Man 2, the 2004 tie-in to the movie, was released on PlayStation 2 and featured open-world web-swinging through Manhattan.",
+  "wrong": {
+   "Wolverine: Adamantium Rage": "It was released for the Super Nintendo and Sega Genesis."
+  }
+ },
+ "general-6106be4235": {
+  "why": "Pepin the Short, the first Carolingian king, ruled the Franks until 768, when his sons, including Charles, succeeded him.",
+  "wrong": {
+   "King Louis the Pious": "He was Charlemagne's son.",
+   "King Charles the Bald": "He was Charlemagne's grandson.",
+   "King Henry Viii": "An English king who reigned in the 16th century."
+  }
+ },
+ "general-647e805ec3": {
+  "why": "Columbus led four transatlantic voyages between 1492 and 1504, which brought the Americas to wider European knowledge.",
+  "wrong": {
+   "Amerigo Vespucci": "America is named after him, but he sailed after Columbus's first voyage.",
+   "Marco Polo": "Known for his travels in Asia.",
+   "Fernando Magellan": "His famous expedition set out in 1519, after Columbus's voyages."
+  }
+ },
+ "general-c09c44a7c4": {
+  "why": "Ruritania is the setting of Anthony Hope's novels, beginning with The Prisoner of Zenda in 1894.",
+  "wrong": {
+   "Transylvania": "A real region, now part of Romania.",
+   "Ruthenia": "A historical name for lands in Eastern Europe.",
+   "Moldavia": "A real historical principality."
+  }
+ },
+ "general-2b769818b2": {
+  "why": "In Half-Blood Prince, the startled \"girl\" is really Crabbe or Goyle, disguised with Polyjuice Potion while keeping lookout for Malfoy.",
+  "wrong": {}
+ },
+ "general-abdf52aded": {
+  "why": "The giant anteater uses its foreclaws to dig into nests and its long, sticky tongue to collect ants.",
+  "wrong": {
+   "Dolphin": "Dolphins live in water and don't forage at ant-hills.",
+   "Seal": "Seals are marine hunters that don't feed on ants.",
+   "Kangaroo": "Kangaroos are plant eaters, not ant eaters."
+  }
+ },
+ "general-1244a53042": {
+  "why": "The Myrtles, in St. Francisville, Louisiana, was built in 1796 and is famous for the legend of Chloe.",
+  "wrong": {}
+ },
+ "general-940df5cc82": {
+  "why": "Rats resemble large mice and breed rapidly, with pregnancies of about three weeks and several litters a year.",
+  "wrong": {
+   "Cat": "A cat doesn't resemble a mouse or produce anywhere near 160 young yearly.",
+   "Anteater": "Anteaters typically have just one baby at a time."
+  }
+ },
+ "general-dc17040026": {
+  "why": "The quarterback usually lines up behind the offensive line, leads the offense and throws its forward passes.",
+  "wrong": {
+   "Running back": "Primarily carries the ball on running plays and catches passes.",
+   "Kicker": "Specializes in kicking field goals and extra points.",
+   "Tight End": "Primarily blocks and catches passes."
+  }
+ },
+ "general-f2774c8139": {
+  "why": "Lucius slipped the diary into Ginny's cauldron among her school books during the confrontation at Flourish and Blotts.",
+  "wrong": {}
+ },
+ "general-1ac908c34b": {
+  "why": "Cleopatra VII, Egypt's last active Ptolemaic ruler, died in August 30 BC after Octavian defeated her and Mark Antony.",
+  "wrong": {
+   "Nefertiti": "Egyptian queen who lived more than a thousand years before Roman emperors.",
+   "Boadicea": "British queen who led a revolt against Roman rule; no asp involved."
+  }
+ },
+ "general-88f41841f5": {
+  "why": "Madam Pomfrey dispenses Pepperup Potion for colds, and it leaves the drinker steaming at the ears.",
+  "wrong": {
+   "Calming Draught": "Used to soothe anxiety and agitation.",
+   "Shrinking Solution": "Makes living things shrink or grow younger."
+  }
+ },
+ "general-118148a9f0": {
+  "why": "Hagrid's first Care of Magical Creatures lesson introduces the class to Buckbeak the hippogriff.",
+  "wrong": {
+   "Potions": "Taught by Severus Snape that year.",
+   "Transfiguration": "Taught by Professor McGonagall.",
+   "Defense Against the Dark Arts": "Went to Remus Lupin that year."
+  }
+ },
+ "general-12627b7a9a": {
+  "why": "In the novel, Eustace Scrubb is the Pevensies' cousin, and he is taken into Narnia along with Edmund and Lucy.",
+  "wrong": {}
+ },
+ "general-1bb859fd51": {
+  "why": "In neutralization, hydrogen ions from the acid typically combine with hydroxide ions from the base, forming water alongside a salt.",
+  "wrong": {
+   "Water and carbon dioxide": "Carbon dioxide arises with carbonate bases, not from acid-base reactions generally.",
+   "Carbon dioxide and water": "These are the typical products of complete hydrocarbon combustion."
+  }
+ },
+ "general-9d12f65913": {
+  "why": "The Washington Generals are an exhibition basketball team best known as opponents of the Harlem Globetrotters.",
+  "wrong": {}
+ },
+ "general-3c56cfa4f3": {
+  "why": "Rearranging all nine letters of \"tenceniar\" spells nectarine, the name for a smooth, glossy-skinned variety of peach.",
+  "wrong": {}
+ },
+ "general-14a91832a6": {
+  "why": "\"Right\" can mean true or accurate, or morally good, making it the direct antonym of \"wrong\".",
+  "wrong": {
+   "blue": "A colour, with no opposite relationship to \"wrong\".",
+   "maybe": "Expresses uncertainty rather than correctness.",
+   "farm": "A place for agriculture, unrelated in meaning."
+  }
+ },
+ "general-36b17c3a54": {
+  "why": "The fleece came from Chrysomallos, a winged, golden-woolled ram that carried Phrixus to Colchis.",
+  "wrong": {
+   "Dragon": "A dragon guarded the fleece but did not provide it."
+  }
+ },
+ "general-334d81d834": {
+  "why": "In Disney's 1959 film, Maleficent takes offense at being left off the guest list for the celebration honoring the newborn princess.",
+  "wrong": {
+   "She was in line to inherit the kingdom before Aurora was born.": "The 1959 film gives her no claim to the throne.",
+   "She is in love with the king.": "The animated film shows no romance between them.",
+   "She hates the queen, her sister.": "Maleficent and the queen are not sisters."
+  }
+ },
+ "general-f0bf7601df": {
+  "why": "A helmet is protective gear designed to shield the head from the hard impacts of tackles and falls.",
+  "wrong": {
+   "Hat": "An ordinary hat gives little protection against tackles.",
+   "Wig": "A wig is hairpiece, not protective equipment.",
+   "Shoe": "Shoes are worn on the feet."
+  }
+ },
+ "general-050e4ccb7d": {
+  "why": "Johnny Depp starred as the title character in Tim Burton's film, alongside Winona Ryder.",
+  "wrong": {}
+ },
+ "general-725f01c45d": {
+  "why": "Descartes broke with scholastic tradition, using methodical doubt and reason to rebuild knowledge from \"I think, therefore I am.\"",
+  "wrong": {
+   "Plato": "He was a philosopher of ancient Greece, not the modern era.",
+   "Albert Einstein": "He is known chiefly as a physicist.",
+   "Antoine Lavoiser": "He is often called the father of modern chemistry."
+  }
+ },
+ "general-43235e1b5e": {
+  "why": "Cho Chang stayed behind, while Harry flew to the Ministry with five fellow members of Dumbledore's Army.",
+  "wrong": {
+   "Neville": "He went and fought in the Department of Mysteries.",
+   "Luna": "She went, after suggesting they fly there on Thestrals.",
+   "Ron": "He went and was injured during the fight."
+  }
+ },
+ "general-2b37f1d9f8": {
+  "why": "A standard deck has four suits of thirteen cards each.",
+  "wrong": {
+   "32": "That is a shortened deck, used in games such as Piquet.",
+   "40": "That size is used in some Italian and Spanish decks."
+  }
+ },
+ "general-8ceb2b1ec8": {
+  "why": "In Harry Potter and the Chamber of Secrets, Harry learns he is a Parselmouth, able to speak Parseltongue.",
+  "wrong": {
+   "Basilisks": "A basilisk is the giant serpent in the Chamber, not a language."
+  }
+ },
+ "general-4d9ee36b9a": {
+  "why": "Clint Eastwood, born in San Francisco on May 31, 1930, was named Clinton Eastwood Jr. after his father.",
+  "wrong": {
+   "Robert Redford": "Born in 1936.",
+   "Paul Newman": "Born in 1925.",
+   "Steve McQueen": "Born in March 1930."
+  }
+ },
+ "general-61a4332dba": {
+  "why": "Maye Musk, born in Canada, has worked as a model and also as a dietitian.",
+  "wrong": {}
+ },
+ "general-bd7f906a58": {
+  "why": "Tom Hanks plays Forrest, who recalls his mother saying life was like a box of chocolates.",
+  "wrong": {
+   "What Lies Beneath": "A Zemeckis supernatural thriller released in 2000.",
+   "Charlie and the Chocolate Factory": "Directed by Tim Burton and released in 2005.",
+   "Cast Away": "A Zemeckis film released in 2000."
+  }
+ },
+ "general-2dd2d00f35": {
+  "why": "Despite the title, the story mostly unfolds in Minnesota, including Minneapolis and Brainerd.",
+  "wrong": {
+   "In Fargo": "Fargo, North Dakota, appears mainly in the opening."
+  }
+ },
+ "general-00c0c59529": {
+  "why": "Hermione says it in the first film, after the trio stumble upon Fluffy, the three-headed dog.",
+  "wrong": {}
+ },
+ "general-8c8744facd": {
+  "why": "Kishke is a traditional Ashkenazi Jewish dish whose name comes from a Slavic word for intestine.",
+  "wrong": {
+   "Criadillas": "These are testicles served as food.",
+   "Limburger": "A strong-smelling cheese.",
+   "Lutefisk": "Dried fish treated with lye, a Nordic dish."
+  }
+ },
+ "general-f20b1d319c": {
+  "why": "In \"The N-Men,\" Jimmy and his friends gain superpowers after being exposed to strange radiation in space.",
+  "wrong": {}
+ },
+ "general-ea47251de4": {
+  "why": "Lupin takes the post in Harry Potter and the Prisoner of Azkaban, where he teaches Harry the Patronus Charm.",
+  "wrong": {
+   "Severus Snape": "He taught Potions then, only filling in for some Defense lessons.",
+   "Dolores Umbridge": "She holds the post in Harry's fifth year.",
+   "Alastor Mad-Eye Moody": "The post is his in Harry's fourth year, though an impostor teaches."
+  }
+ },
+ "general-d8d38a1be3": {
+  "why": "Snape, head of Slytherin House, resents Harry largely because of his history with Harry's father, James.",
+  "wrong": {
+   "Professor Sprout": "She is head of Hufflepuff and teaches Herbology.",
+   "Professor Dumbledore": "He is the headmaster and is notably supportive of Harry.",
+   "Professor McGonagall": "She is head of Gryffindor, Harry's own house."
+  }
+ },
+ "general-5bb03252f0": {
+  "why": "In Deathly Hallows, Hermione leaves Privet Drive on a Thestral with Kingsley Shacklebolt.",
+  "wrong": {
+   "Fred Weasley": "He is paired with Arthur Weasley during the escape.",
+   "Arthur Weasley": "He escorts Fred during the escape.",
+   "Bill Weasley": "He flies with Fleur Delacour."
+  }
+ },
+ "general-19f7f1f329": {
+  "why": "Patricia Cornwell, known for her Kay Scarpetta crime novels, also wrote Portrait of a Killer about Jack the Ripper.",
+  "wrong": {}
+ },
+ "general-23f29e257f": {
+  "why": "The novel's heroine is Anne Shirley, an orphan sent by mistake to Green Gables.",
+  "wrong": {
+   "Pye": "This is the surname of Anne's schoolmate Josie.",
+   "Blythe": "This is Gilbert's surname.",
+   "Cuthbert": "This is the surname of Matthew and Marilla, who take Anne in."
+  }
+ },
+ "general-8288ceeae4": {
+  "why": "Portuguese is Brazil's official language, a legacy of Portuguese colonization beginning in 1500.",
+  "wrong": {
+   "Brazilian": "Brazilian Portuguese is a variety of Portuguese, not a separate official language.",
+   "Spanish": "Spanish dominates neighboring countries, but Portugal, not Spain, colonized Brazil."
+  }
+ },
+ "general-323355317d": {
+  "why": "Nero, the last Julio-Claudian emperor, is said to have had mountain snow and ice flavoured with fruit, an early forerunner of sorbet.",
+  "wrong": {
+   "Vespasian": "Began ruling in 69, after Nero's death.",
+   "Caligula": "Ruled from 37 to 41.",
+   "Augustus": "Died in AD 14, decades before 54."
+  }
+ },
+ "general-921ce0883c": {
+  "why": "English borrowed \"burro\" from Spanish to mean a small donkey.",
+  "wrong": {}
+ },
+ "general-bf216009d3": {
+  "why": "After learning her henchmen have been searching for a baby all along, Maleficent turns to Diablo, her pet raven.",
+  "wrong": {}
+ },
+ "general-277dac22cf": {
+  "why": "Asia is home to roughly 60 percent of humanity, or about 600 of every 1000 people.",
+  "wrong": {}
+ },
+ "general-ff67f707c8": {
+  "why": "Lucy, Edmund and their cousin Eustace are pulled into Narnia through a painting of a ship at sea.",
+  "wrong": {
+   "A wardrobe": "The entrance used in The Lion, the Witch and the Wardrobe.",
+   "A doorway": "A door in a wall is used in The Silver Chair."
+  }
+ },
+ "general-81e4d1a5da": {
+  "why": "Sharks are top predators that accumulate mercury from their prey, and high mercury levels can impair male fertility.",
+  "wrong": {}
+ },
+ "general-6f6aa51601": {
+  "why": "Pedro, a newly arrived student befriended by Napoleon, campaigns for class president against Summer Wheatley.",
+  "wrong": {}
+ },
+ "general-07ced4b110": {
+  "why": "Dumbledore destroyed the horcrux in Marvolo Gaunt's ring, suffering a curse that left his hand blackened.",
+  "wrong": {
+   "Diary": "Harry destroyed the diary in Chamber of Secrets.",
+   "Necklace": "The locket Dumbledore and Harry retrieved in this book turned out to be fake.",
+   "Sword": "Gryffindor's sword destroys horcruxes; it was not one."
+  }
+ },
+ "general-05f158406f": {
+  "why": "Snape's memories reveal that he had loved Lily Potter since childhood, which drove him to protect Harry.",
+  "wrong": {
+   "He was half muggle.": "His half-blood status was already revealed in Half-Blood Prince.",
+   "He killed Albus Dumbledore.": "That happened openly in the previous book, Half-Blood Prince."
+  }
+ },
+ "general-236d912fee": {
+  "why": "The caipirinha, made with cachaça, sugar, lime and ice, is Brazil's best-known cocktail.",
+  "wrong": {
+   "Cuba": "Cuba is known for rum cocktails such as the mojito and daiquiri.",
+   "Mexico": "Mexico's signature cocktail, the margarita, is made with tequila.",
+   "Hawaii": "Hawaii is a US state, not a country."
+  }
+ },
+ "general-acbad6deec": {
+  "why": "Sushi is a signature Japanese cuisine, and the word karaoke is Japanese for \"empty orchestra\".",
+  "wrong": {
+   "China": "Early fermented fish preservation is linked to Asia broadly, but modern sushi is Japanese.",
+   "South Korea": "Its karaoke rooms are called noraebang, and followed Japan's invention."
+  }
+ },
+ "general-82e2e1ab24": {
+  "why": "Each term adds two more X's, so six X's are followed by eight.",
+  "wrong": {
+   "XXXXXXX": "Seven X's adds only one to the previous term.",
+   "XXXXXXXXX": "Nine X's adds three instead of two.",
+   "XXXXXXXXXX": "Ten X's adds four, skipping the eight-X term."
+  }
+ },
+ "general-0c865dacb7": {
+  "why": "The clutch pedal disconnects the engine from the transmission so the driver can change gears.",
+  "wrong": {
+   "Shifter": "The shifter is a hand-operated lever, not the extra pedal.",
+   "Parking Brake": "It holds a parked car and is found on automatics too."
+  }
+ },
+ "general-8ac5a4b172": {
+  "why": "Fawkes is a phoenix, a bird that bursts into flame when it dies and is reborn from the ashes.",
+  "wrong": {
+   "Owl": "Owls such as Hedwig deliver mail in the series, but Fawkes is not one."
+  }
+ },
+ "general-d35bcbb284": {
+  "why": "Microsoft develops Outlook as part of Microsoft 365 and also runs the Outlook.com email service, formerly Hotmail.",
+  "wrong": {
+   "Google": "Its email service is Gmail.",
+   "Apple": "Its email app is simply called Mail.",
+   "Yahoo": "Its email service is Yahoo Mail."
+  }
+ },
+ "general-016cc93d9a": {
+  "why": "Flick's tongue freezes to the flagpole after Schwartz escalates the challenge to a triple dog dare.",
+  "wrong": {
+   "Schwartz": "Schwartz is the friend who dares Flick to do it.",
+   "Scutt": "Scut Farkus is the neighborhood bully, not the friend who gets stuck."
+  }
+ },
+ "general-12e24debe9": {
+  "why": "Multiplying 11 by itself gives exactly 121.",
+  "wrong": {
+   "10": "10 squared is 100.",
+   "12": "12 squared is 144.",
+   "13": "13 squared is 169."
+  }
+ },
+ "general-9fcfe1cd16": {
+  "why": "Harry and Ron begin Divination in their third year, the year covered by Prisoner of Azkaban, and Hermione later walks out.",
+  "wrong": {
+   "Harry potter and the Order of the Phoniex": "This is the fifth year, after the class had already begun.",
+   "Harry Potter and the Half-Blood Prince": "This is the sixth year, well after they started Divination.",
+   "Harry Potter and the Chamber of Secrets": "In the second year they only choose their new subjects."
+  }
+ },
+ "general-f0b6253a92": {
+  "why": "Eustace grabs Reepicheep's tail and swings him around, prompting the offended mouse to challenge him to a duel.",
+  "wrong": {}
+ },
+ "general-e416da3dd4": {
+  "why": "Cortés led the expedition that brought down the Aztec Empire and put much of mainland Mexico under Castilian rule.",
+  "wrong": {
+   "Christopher Columbus": "He voyaged to the Caribbean and Central and South American coasts, not conquering Mexico.",
+   "Vasco Da Gama": "A Portuguese explorer known for the sea route to India.",
+   "Ferdinand Magellan": "A Portuguese-born navigator whose famous expedition crossed the Pacific."
+  }
+ },
+ "general-6a15bf9b8b": {
+  "why": "Love and Death, a 1975 satire of Russian literature, follows Boris and Sonja during the Napoleonic Era.",
+  "wrong": {
+   "Stardust Memories": "It follows a filmmaker in modern times.",
+   "Take the Money and Run": "A mockumentary about a bumbling modern-day criminal.",
+   "Interiors": "A contemporary family drama."
+  }
+ },
+ "general-7397fbe652": {
+  "why": "The Oriental Pearl Tower's spheres evoke Bai Juyi's poem describing pearls, large and small, falling on a jade plate.",
+  "wrong": {
+   "Ostankino Tower": "It is in Moscow, not Shanghai.",
+   "Tianjin Radio and Television Tower": "It is in Tianjin, not Shanghai.",
+   "Milad Tower": "It is in Tehran, Iran."
+  }
+ },
+ "general-fc95a6387e": {
+  "why": "J. K. Rowling's novels place the castle in Scotland, reached by the Hogwarts Express from London.",
+  "wrong": {}
+ },
+ "general-7586327cc8": {
+  "why": "Hubble, launched into low Earth orbit in 1990 and named for astronomer Edwin Hubble, is famous for its images.",
+  "wrong": {
+   "Death Star": "This is the Empire's battle station in Star Wars.",
+   "Millenium Falcon": "This is Han Solo's spaceship in Star Wars."
+  }
+ },
+ "general-843994f193": {
+  "why": "Jones is credited with this defiant reply during the 1779 battle between Bonhomme Richard and HMS Serapis.",
+  "wrong": {
+   "I have a dream.": "Martin Luther King Jr. said this in 1963.",
+   "Give me liberty or give me death.": "This is attributed to Patrick Henry.",
+   "I shall return.": "General Douglas MacArthur said this during World War II."
+  }
+ },
+ "general-542f3d5087": {
+  "why": "The third book centres on Sirius's escape from Azkaban prison and reveals that he is Harry's godfather.",
+  "wrong": {
+   "Harry Potter and The Sorcerers Stone": "Sirius is only mentioned briefly, when Hagrid says he borrowed his motorbike.",
+   "Harry potter and The Chamber of Secrets": "Sirius does not appear in this book.",
+   "Harry Potter and the Deathly Hallows": "Sirius had already died, two books earlier."
+  }
+ },
+ "general-99af5beec1": {
+  "why": "Knopfler was Dire Straits' lead guitarist, singer and songwriter from 1977 to 1995.",
+  "wrong": {
+   "Led Zeppelin": "Jimmy Page formed this band in 1968.",
+   "AC/DC": "Brothers Malcolm and Angus Young founded this band in Australia.",
+   "Deep Purple": "This band formed in 1968, without either Knopfler."
+  }
+ },
+ "general-ee19df9ad6": {
+  "why": "As a child, Stiller made Super 8 films, often with his sister and friends.",
+  "wrong": {}
+ },
+ "general-9e5d516fc7": {
+  "why": "The Miami Dolphins play in the East Division of the NFL's American Football Conference.",
+  "wrong": {
+   "Patriots": "They represent New England, not Miami.",
+   "Yankees": "A New York baseball team.",
+   "Jets": "They represent New York, and are a Dolphins division rival."
+  }
+ },
+ "general-0d24af4709": {
+  "why": "In this sequel to Peter and the Starcatchers, Peter makes his home on Mollusk Island.",
+  "wrong": {}
+ },
+ "general-b5561cbd3e": {
+  "why": "In 2006, North Dakota reelected Democratic Senator Kent Conrad while Republicans held the governorship and legislature.",
+  "wrong": {
+   "Minnesota": "Its 2006 Senate race was for an open seat.",
+   "Deleware": "It had a Democratic governor in 2006.",
+   "Nebraska": "Its legislature is officially nonpartisan."
+  }
+ },
+ "general-6e2903647f": {
+  "why": "Pablo Escobar founded and led the Medellín Cartel, named for the Colombian city.",
+  "wrong": {
+   "Bogotá": "Colombia's capital, but not where Escobar's cartel originated.",
+   "Quito": "It is the capital of Ecuador, not a Colombian city.",
+   "Cali": "Home of the rival Cali Cartel."
+  }
+ },
+ "general-c1411caf35": {
+  "why": "The Eighteenth Amendment established nationwide Prohibition of alcohol until the Twenty-first Amendment repealed it in 1933.",
+  "wrong": {}
+ },
+ "general-9ce1772430": {
+  "why": "The Danish writer is best remembered for literary fairy tales, including \"The Emperor's New Clothes\" and \"The Little Mermaid\".",
+  "wrong": {
+   "Katherine Porter": "American writer known for short stories and the novel Ship of Fools.",
+   "Mark Twain": "American author of The Adventures of Tom Sawyer.",
+   "Franz Kafka": "Author of The Metamorphosis and The Trial."
+  }
+ },
+ "general-2a9a3c1129": {
+  "why": "The United States secured its Oregon lands through the 1846 Oregon Treaty with Britain, not through war with Mexico.",
+  "wrong": {
+   "Arizona": "Its land came from Mexico, partly through the later Gadsden Purchase.",
+   "California": "Ceded by Mexico in 1848.",
+   "Nevada": "Part of the territory Mexico ceded in 1848."
+  }
+ },
+ "general-83747dd7a2": {
+  "why": "Bears typically have 42 teeth and an omnivorous diet that, in brown-furred species, can include fish and honey.",
+  "wrong": {
+   "Fox": "Foxes are fairly small animals, not big ones.",
+   "Cheetah": "Cheetahs have spotted coats and are strict meat-eaters.",
+   "Horse": "Horses are plant-eaters and do not eat fish."
+  }
+ },
+ "general-59c107a95a": {
+  "why": "Ruth's only American League MVP award came in 1923; rules of that era barred previous winners from receiving it again.",
+  "wrong": {}
+ },
+ "general-45f63bce5c": {
+  "why": "Drat! The Cat!, with music by Milton Schafer, follows a police officer pursuing a jewel thief he loves.",
+  "wrong": {
+   "Sweeny Todd": "Stephen Sondheim's musical version opened on Broadway in 1979.",
+   "The Adventures of Pluto Nash": "This is a 2002 Eddie Murphy film."
+  }
+ },
+ "general-a95de07d4f": {
+  "why": "Mr. Toad of Toad Hall leaps from one craze to the next, most famously abandoning earlier hobbies for motorcars.",
+  "wrong": {
+   "Mole": "He is a modest, home-loving animal who befriends Rat."
+  }
+ },
+ "general-ecf561ecbe": {
+  "why": "George loses an ear to Severus Snape's Sectumsempra curse during the Order's flight from Privet Drive in Deathly Hallows.",
+  "wrong": {
+   "Fred": "George's twin keeps his ears but dies in the Battle of Hogwarts.",
+   "Bill": "His injury is facial scarring from the werewolf Fenrir Greyback."
+  }
+ },
+ "general-53dfb70cf7": {
+  "why": "The four Hogwarts Houses are represented by a lion, a serpent, an eagle and a badger, leaving no place for a panda.",
+  "wrong": {
+   "Eagle": "It symbolizes Ravenclaw.",
+   "Serpent": "It symbolizes Slytherin.",
+   "Lion": "It symbolizes Gryffindor."
+  }
+ },
+ "general-3f02bf19cc": {
+  "why": "Adbusters is a magazine and activist organization headquartered in Vancouver, British Columbia.",
+  "wrong": {
+   "the USA": "The protests took place there, but Adbusters is based elsewhere."
+  }
+ },
+ "general-e381ad1809": {
+  "why": "Snape repeatedly sought the Defense Against the Dark Arts post and finally received it in Harry's sixth year.",
+  "wrong": {
+   "Potions": "Snape already taught this for years before getting the job he wanted.",
+   "Care of magical Creatures": "Hagrid is the teacher best known for this subject.",
+   "Divination": "This subject is most associated with Professor Trelawney."
+  }
+ },
+ "general-5f49df9f82": {
+  "why": "Spielberg paid this tribute after Bradbury's death in 2012, crediting the author as a major influence on his science fiction work.",
+  "wrong": {
+   "George Lucas": "His Star Wars saga drew notably on Joseph Campbell and Akira Kurosawa."
+  }
+ },
+ "general-3c45765d83": {
+  "why": "When Dumbledore and Harry arrive, Slughorn has staged a fake attack, using dragon blood to make the scene convincing.",
+  "wrong": {}
+ },
+ "general-f5b5dd085c": {
+  "why": "Lockhart, a celebrity author of books about his supposed exploits, is exposed as a fraud who stole others' achievements.",
+  "wrong": {
+   "Lupin": "He teaches Defense Against the Dark Arts in Prisoner of Azkaban.",
+   "Stan Shunpike": "He is the conductor of the Knight Bus.",
+   "Rowling": "J.K. Rowling is the author of the series, not a character."
+  }
+ },
+ "general-19c5071abc": {
+  "why": "William Whewell coined \"scientist\" in 1833, responding to a challenge from the poet Samuel Taylor Coleridge.",
+  "wrong": {
+   "1933": "The word was already in use during the nineteenth century."
+  }
+ },
+ "general-23d0f499f4": {
+  "why": "Merope Gaunt, a descendant of Salazar Slytherin, married Tom Riddle Sr. and died shortly after giving birth.",
+  "wrong": {
+   "Lily": "Lily Potter is Harry's mother."
+  }
+ },
+ "general-e8c8c0de8c": {
+  "why": "The Roman Hat Mystery, published in 1929, introduced Ellery Queen as both the credited author and the detective.",
+  "wrong": {
+   "Inspector Rebus": "Rebus is Ian Rankin's Scottish detective.",
+   "Henri Bencolin": "Bencolin is a detective created by John Dickson Carr.",
+   "Jim Rockford": "Rockford is the private investigator from TV's The Rockford Files."
+  }
+ },
+ "general-b012dcee8c": {
+  "why": "California's mild coastal climate supports the country's largest cut-flower growing industry.",
+  "wrong": {}
+ },
+ "general-8c7de5d096": {
+  "why": "Avonlea is a fictional Prince Edward Island community where Anne Shirley grows up with Matthew and Marilla Cuthbert.",
+  "wrong": {
+   "Carmody": "Carmody is a neighbouring town in the books, not Anne's home.",
+   "Cavendish": "Cavendish is the real village that inspired the setting.",
+   "White Sands": "White Sands is a nearby community in the story."
+  }
+ },
+ "general-25de3c1074": {
+  "why": "In traditional astrology, Taurus, the second sign of the zodiac, rules the neck and throat.",
+  "wrong": {
+   "stomach": "Astrology usually assigns the stomach to Cancer.",
+   "legs": "Astrology divides the legs among other signs, such as Sagittarius and Aquarius.",
+   "heart": "Astrology assigns the heart to Leo."
+  }
+ },
+ "general-e70af7f81e": {
+  "why": "Hans Christian Andersen wrote it as a literary fairy tale, unlike stories gathered from oral folk tradition.",
+  "wrong": {
+   "Rapunzel": "A version appears in the Brothers Grimm's collected tales.",
+   "Sleeping Beauty": "Older versions were recorded by Perrault and the Brothers Grimm.",
+   "The Wolf and the Seven Young Kids": "A folktale included in the Brothers Grimm's collection."
+  }
+ },
+ "general-09a0342eab": {
+  "why": "A headless cockroach can survive for a while because it breathes through openings in its body rather than through its head.",
+  "wrong": {}
+ },
+ "general-a478a839ec": {
+  "why": "All four sides can face south only at the North Pole, so the passing bear must be a polar bear.",
+  "wrong": {}
+ },
+ "general-e5bb2ec185": {
+  "why": "The Goblet of Fire unexpectedly produced Harry's name after the three school champions had already been chosen.",
+  "wrong": {
+   "Viktor Krum": "He was the Durmstrang champion, one of the original three.",
+   "Fleur Delacour": "She was the Beauxbatons champion, one of the original three.",
+   "Cedric Diggory": "He was the original Hogwarts champion, chosen before Harry's name emerged."
+  }
+ },
+ "general-4b984b74ab": {
+  "why": "Rufus Scrimgeour, formerly head of the Auror Office, replaces Cornelius Fudge as Minister in Half-Blood Prince.",
+  "wrong": {
+   "Weasly": "Arthur Weasley works at the Ministry but never serves as Minister in book six.",
+   "Umbridge": "She served as Senior Undersecretary to the Minister, not as Minister.",
+   "Fudge": "He is forced out of the office before Scrimgeour takes over."
+  }
+ },
+ "general-99761210e6": {
+  "why": "John comes from the Hebrew name Yochanan, meaning that God has shown grace.",
+  "wrong": {
+   "God be with us": "This is close to the meaning of Immanuel, \"God with us.\""
+  }
+ },
+ "general-165817a87e": {
+  "why": "In Order of the Phoenix, Neville explains he can see Thestrals because he saw his grandfather die.",
+  "wrong": {
+   "his Grandmother": "She is alive and raises Neville.",
+   "his parents": "They are alive, though permanently damaged by torture."
+  }
+ },
+ "general-015679c396": {
+  "why": "The 1997 spy comedy follows a 1960s agent, frozen for thirty years, who wakes to a very changed 1990s.",
+  "wrong": {
+   "Pink Floyd The Wall": "A 1982 musical film about a troubled rock star.",
+   "O Brother, Where Art Thou?": "Released in 2000 and set in Depression-era Mississippi.",
+   "Topsy-Turvy": "A 1999 film about Gilbert and Sullivan."
+  }
+ },
+ "general-93b790660c": {
+  "why": "The cake's German name, Schwarzwälder Kirschtorte, literally means \"Black Forest cherry torte\".",
+  "wrong": {}
+ },
+ "general-13ac0ba34f": {
+  "why": "Disney paired it with The Wind in the Willows in The Adventures of Ichabod and Mr. Toad.",
+  "wrong": {
+   "Chicken Little": "Disney's feature-length version came out in 2005.",
+   "Mickey and the Beanstalk": "Appeared in Fun and Fancy Free in 1947.",
+   "Rip Van Winkle": "Also by Washington Irving, but not part of the 1949 film."
+  }
+ },
+ "general-fa59a4c777": {
+  "why": "The symbol Na comes from natrium, the Neo-Latin name for sodium, an alkali metal.",
+  "wrong": {
+   "Carbon": "Its symbol is C and its atomic number is 6.",
+   "Lead": "Its symbol is Pb and its atomic number is 82.",
+   "Nitrogen": "Its symbol is N and its atomic number is 7."
+  }
+ },
+ "general-fe900c03b8": {
+  "why": "Robert Byrd, who represented West Virginia in the Senate from 1959 to 2010, made a cameo in the film.",
+  "wrong": {
+   "Quentin Burdick": "He died in 1992, before the film was made.",
+   "Alan Cranston": "He left the Senate in 1993 and died in 2000."
+  }
+ },
+ "general-5d30367188": {
+  "why": "Anne, who longed for a \"bosom friend,\" found one in Diana, and the two swore a solemn vow of friendship.",
+  "wrong": {}
+ },
+ "general-a91d17818c": {
+  "why": "Addition and subtraction are worked from left to right: 16 minus 4 is 12, then plus 3 makes 15.",
+  "wrong": {}
+ },
+ "general-d3a34653d9": {
+  "why": "In the 1986 comedy, Rodney Dangerfield's character Thornton Melon enrolls at the fictional Grand Lakes University alongside his son.",
+  "wrong": {}
+ },
+ "general-d9482afa48": {
+  "why": "Voldemort is a Parselmouth, able to speak Parseltongue, the language of serpents.",
+  "wrong": {}
+ },
+ "general-0a2883afee": {
+  "why": "The Bee Gees wrote and performed \"Night Fever,\" featured on the Saturday Night Fever soundtrack.",
+  "wrong": {
+   "Chic": "Chic is known for hits such as \"Le Freak\" and \"Good Times.\"",
+   "KC the Sunshine Band": "This group is known for hits such as \"That's the Way (I Like It).\""
+  }
+ },
+ "general-2a62063c6a": {
+  "why": "In Chamber of Secrets, Dobby levitates a pudding at the Dursleys', and Harry is blamed for the magic.",
+  "wrong": {}
+ },
+ "general-f853a02385": {
+  "why": "Jimmy's father is Hugh Neutron, a cheerful man known for his love of ducks and pie.",
+  "wrong": {}
+ },
+ "general-e8b5dd13fb": {
+  "why": "Kennedy made the remark in 1962 at a White House dinner honoring Nobel Prize winners.",
+  "wrong": {}
+ },
+ "general-0f2081227a": {
+  "why": "Counting three steps up from 5 gives 6, 7 and then 8.",
+  "wrong": {
+   "5": "That is the starting number, with nothing added.",
+   "6": "That is 3 plus 3.",
+   "7": "That is 5 plus only 2."
+  }
+ },
+ "general-ed25f94b1b": {
+  "why": "Utopenec, meaning \"drowned man,\" is a Czech sausage pickled in a vinegar marinade with onions.",
+  "wrong": {
+   "Drstkova": "Drstková polévka is a tripe soup.",
+   "Polevka": "Polévka is the Czech word for soup.",
+   "Knedliky": "Knedlíky are Czech dumplings."
+  }
+ },
+ "general-1c61130f48": {
+  "why": "Diego, Dora's cousin, stars in the spin-off Go, Diego, Go!, which premiered on Nickelodeon in 2005.",
+  "wrong": {}
+ },
+ "general-011a3b739c": {
+  "why": "Britain and France fought for control of North America until the 1763 Treaty of Paris, when France ceded Canada.",
+  "wrong": {
+   "Spain": "Spain joined the Seven Years' War late and was not Britain's main rival here."
+  }
+ },
+ "general-f13c5413d1": {
+  "why": "Michelangelo died in 1564, and the dome of Saint Peter's was not finished until 1590, under Giacomo della Porta.",
+  "wrong": {
+   "the Statue of David": "Finished in 1504, during Michelangelo's lifetime.",
+   "Pietà": "Michelangelo completed it as a young man, around 1499.",
+   "The ceiling of the Sistine Chapel": "Michelangelo finished painting it in 1512."
+  }
+ },
+ "general-3e06be8c7f": {
+  "why": "Tom Riddle grew up in a Muggle orphanage, where Dumbledore visited to tell him he was a wizard.",
+  "wrong": {
+   "an run-down shack": "His mother's family, the Gaunts, lived in a shack; Tom did not."
+  }
+ },
+ "general-9eccfc5fa2": {
+  "why": "Carrey plays Joel Barish, a man who undergoes a procedure to erase his memories of Clementine.",
+  "wrong": {
+   "Patrick": "Elijah Wood's character in the film.",
+   "Stan": "Mark Ruffalo's character in the film."
+  }
+ },
+ "general-6b1080bd4f": {
+  "why": "The White Witch, Jadis, has trapped Narnia in endless winter and seeks to stop the four Pevensie children.",
+  "wrong": {
+   "The Terrible Witch of the West": "The Wicked Witch of the West belongs to the Oz stories."
+  }
+ },
+ "general-90a8359bb8": {
+  "why": "The \"Rh\" stands for Rhesus, because early research used red blood cells from rhesus monkeys to identify the factor.",
+  "wrong": {}
+ },
+ "general-5a02b7672b": {
+  "why": "The \"Fourth World\" label describes peoples excluded from political and economic power, such as stateless or marginalized Indigenous groups.",
+  "wrong": {}
+ },
+ "general-cdb562b311": {
+  "why": "The gaps between terms increase by one each time (2, 3, 4, 5, 6), so 11 plus 5 gives 16.",
+  "wrong": {
+   "14": "This would make the gaps 3 then 8, breaking the pattern.",
+   "15": "This would make the gaps 4 then 7, breaking the pattern.",
+   "17": "This would make the gaps 6 then 5, breaking the pattern."
+  }
+ },
+ "general-c2053ef57c": {
+  "why": "A \"play\" is a theatrical performance, and \"play on words\" is another term for punning, so the phrase works both ways.",
+  "wrong": {
+   "complete flop": "Contains no pun linking theatre and wordplay."
+  }
+ },
+ "general-a21c474184": {
+  "why": "Richard Widmark played Jim Bowie, namesake of the Bowie knife, in Wayne's 1960 film The Alamo.",
+  "wrong": {
+   "Richard Boone": "He played Sam Houston in that film."
+  }
+ },
+ "general-47b8b73dff": {
+  "why": "The character's full name is Dolores Jane Umbridge.",
+  "wrong": {}
+ },
+ "general-08da623335": {
+  "why": "The pineapple is native to South America and was cultivated there long before Europeans encountered it.",
+  "wrong": {
+   "Hawaii": "Became famous for pineapple farming, but the plant was introduced there.",
+   "Europe": "Europeans first encountered pineapples after voyages to the Americas.",
+   "Asia": "Pineapples reached Asia after Europeans carried them from the Americas."
+  }
+ },
+ "general-e5082c043c": {
+  "why": "The Soul, sent away without a heart, asks the fisherman to give it his, but he refuses.",
+  "wrong": {}
+ },
+ "general-616f07c447": {
+  "why": "Barrymore, a child star in E.T. the Extra-Terrestrial, had daughter Olive with Kopelman and later a second daughter, Frankie.",
+  "wrong": {
+   "Kate Winslet": "Married Ned Rocknroll in 2012, not Will Kopelman.",
+   "Anne Hathaway": "Married Adam Shulman in 2012.",
+   "Cynthia Nixon": "Married Christine Marinoni in 2012."
+  }
+ },
+ "general-3ffdf966fa": {
+  "why": "The rupee is the common currency name in India, Pakistan, Nepal and Sri Lanka.",
+  "wrong": {
+   "Riyal": "Used in countries such as Saudi Arabia and Qatar.",
+   "Peso": "Used in the Philippines and several Latin American countries, not India.",
+   "Dinar": "Used in countries such as Kuwait and Jordan."
+  }
+ },
+ "general-eb7d5d64d6": {
+  "why": "Watson, who played Hermione Granger, was born in Paris to English parents in April 1990.",
+  "wrong": {
+   "Helena Bonham Carter": "Born in London; she played Bellatrix Lestrange.",
+   "Bonnie Wright": "Born in London; she played Ginny Weasley."
+  }
+ },
+ "general-2396f8a273": {
+  "why": "Modern orchestral flutes are usually made of metal, and players produce sound by blowing across an opening.",
+  "wrong": {
+   "Clarinet": "It uses a single reed.",
+   "Oboe": "It uses a double reed.",
+   "Accordion": "It sounds through reeds and is not a woodwind."
+  }
+ },
+ "general-25a74d8064": {
+  "why": "The Warriors of Hope are a group of children who take over Towa City and serve as the game's antagonists.",
+  "wrong": {
+   "The Monokubs": "They appear in Danganronpa V3: Killing Harmony."
+  }
+ },
+ "general-cefceea47c": {
+  "why": "Libra is the seventh sign of the Western zodiac, following Virgo, the sixth, and preceding Scorpio, the eighth.",
+  "wrong": {
+   "Gemini": "It falls between Taurus and Cancer.",
+   "Taurus": "It falls between Aries and Gemini.",
+   "Capricorn": "It falls between Sagittarius and Aquarius."
+  }
+ },
+ "general-ad21148405": {
+  "why": "The Hall–Héroult process makes aluminum by electrolysis of alumina dissolved in molten cryolite.",
+  "wrong": {
+   "Zirconium": "It is mainly produced by the Kroll process.",
+   "Titanium": "It is mainly produced by the Kroll process.",
+   "Methane": "It is a gas obtained mainly from natural gas, not by this electrolysis."
+  }
+ },
+ "general-19ef7ad276": {
+  "why": "\"The Frog Prince\" appears in Grimms' Fairy Tales, published in 1812, where it is traditionally the first story in the collection.",
+  "wrong": {
+   "The Adventures of Pinocchio": "Written by the Italian author Carlo Collodi."
+  }
+ },
+ "general-bf3bec4104": {
+  "why": "The 1937 disaster killed 35 of the 97 people aboard, so most passengers and crew survived.",
+  "wrong": {
+   "90": "Far too high; most of those aboard survived.",
+   "96": "Would mean only one survivor, but most aboard survived.",
+   "97": "Would mean nobody survived, but most aboard did."
+  }
+ }
+}

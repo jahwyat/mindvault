@@ -1,0 +1,613 @@
+{
+ "pack": "opentriviaqa",
+ "category": "food-drink",
+ "status": "approved",
+ "attribution": "OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0",
+ "questions": [
+  {
+   "category": "food-drink",
+   "difficulty": 3,
+   "question": "Coq Au Vin is a typical dish for this country, and it is prepared in all its regions, though with slight changes in recipe. It is a kind of chicken stew.",
+   "correct": "France",
+   "incorrect": [
+    "Belgium",
+    "Germany",
+    "Switzerland"
+   ]
+  },
+  {
+   "category": "food-drink",
+   "difficulty": 2,
+   "question": "This cocktail is as simple as mixing 1 oz vanilla liqueur and 1/2 fluid ounce cream.",
+   "correct": "Little Beer",
+   "incorrect": [
+    "Good Night",
+    "Creme De Cocoa",
+    "Gimlet"
+   ]
+  },
+  {
+   "category": "food-drink",
+   "difficulty": 3,
+   "question": "Prepare 1 1/2 oz gin, 2 tsp grapefruit juice, 1 tbsp maraschino liqueur. Mix all ingredients and shake them with ice. Then strain into a cocktail glass. Add a sprig of mint.",
+   "correct": "Seventh Heaven",
+   "incorrect": [
+    "Singapore Sling",
+    "Silver Fizz",
+    "Sangria"
+   ]
+  },
+  {
+   "category": "food-drink",
+   "difficulty": 2,
+   "question": "Which of these dishes is a traditional Mexican dish, prepared out of a tortilla dipped in a sauce, containing peppers?",
+   "correct": "Enchilada",
+   "incorrect": [
+    "Polenta",
+    "Baccala",
+    "Jambalaya"
+   ]
+  },
+  {
+   "category": "food-drink",
+   "difficulty": 3,
+   "question": "Mascarpone is a vegetarian Italian cheese, traditionally included in the recipe for what layered dessert?",
+   "correct": "Tiramisu",
+   "incorrect": [
+    "Semlor",
+    "Pepparkakor",
+    "Aebleflaesk"
+   ]
+  },
+  {
+   "category": "food-drink",
+   "difficulty": 3,
+   "question": "Risotto is made with special kinds of rice and is traditionally served with fish products or cheese. What country does this dish come from?",
+   "correct": "Italy",
+   "incorrect": [
+    "Spain",
+    "Greece",
+    "Portugal"
+   ]
+  },
+  {
+   "category": "food-drink",
+   "difficulty": 2,
+   "question": "What is the executive chef of the kitchen called?",
+   "correct": "Chef de Cuisine",
+   "incorrect": [
+    "Sauté Chef",
+    "Chef de Partie",
+    "Sous Chef"
+   ]
+  },
+  {
+   "category": "food-drink",
+   "difficulty": 3,
+   "question": "In Brazil, Argentina, Chile, Paraguay, Uruguay, and Venezuela, where Italian cuisine is especially popular, there is a custom to eat this traditional Italian pasta on the 29th day of each month.",
+   "correct": "gnocchi",
+   "incorrect": [
+    "stelline",
+    "agnolotti",
+    "pastina"
+   ]
+  },
+  {
+   "category": "food-drink",
+   "difficulty": 3,
+   "question": "These are rectangular pasta sheets rolled with a savory stuffing and then covered with a sauce.",
+   "correct": "cannelloni",
+   "incorrect": [
+    "manicotti",
+    "pantalone",
+    "pipe"
+   ]
+  },
+  {
+   "category": "food-drink",
+   "difficulty": 3,
+   "question": "What type of food is the Indonesian dish called Klepon?",
+   "correct": "Dessert",
+   "incorrect": [
+    "Soup",
+    "Salad",
+    "Main dish"
+   ]
+  },
+  {
+   "category": "food-drink",
+   "difficulty": 3,
+   "question": "What is the literal meaning of the name of the dish Pad see ew, very popular in Thailand and Laos?",
+   "correct": "Fried with soy sauce",
+   "incorrect": [
+    "Noddles and meat",
+    "Triple meal",
+    "Hungry tiger"
+   ]
+  },
+  {
+   "category": "food-drink",
+   "difficulty": 3,
+   "question": "What type of food is the popular Arab dish called baklava?",
+   "correct": "Dessert",
+   "incorrect": [
+    "Baked lamb",
+    "Soup",
+    "Stew"
+   ]
+  },
+  {
+   "category": "food-drink",
+   "difficulty": 2,
+   "question": "What kind of dish is the popular South African meal called Melktert?",
+   "correct": "Dessert",
+   "incorrect": [
+    "Soup",
+    "Stew",
+    "Salad"
+   ]
+  },
+  {
+   "category": "food-drink",
+   "difficulty": 3,
+   "question": "To make this dish you would: leave your cheese outside covered with loose cheesecloth, allow flies to lay their eggs inside the cheese, the maggots will hatch and then spread it on toast. Enjoy!",
+   "correct": "Maggot-cheese",
+   "incorrect": [
+    "Blutwurst",
+    "Ricci di mare",
+    "Retsina"
+   ]
+  },
+  {
+   "category": "food-drink",
+   "difficulty": 3,
+   "question": "What type of pasta is used for the making of the popular Spanish dish Fideua?",
+   "correct": "Vermicelli",
+   "incorrect": [
+    "Sheet noodles",
+    "Rice noodles",
+    "Spaghetti"
+   ]
+  },
+  {
+   "category": "food-drink",
+   "difficulty": 4,
+   "question": "The Peach Melba was named in honor of Australian soprano Nellie Melba, who in 1892 was performing in Wagners opera Lohengrin at Covent Garden. The French chef at the Savoy Hotel, London created the new dessert, and to display it, he used an ice sculpture of what animal?",
+   "correct": "swan",
+   "incorrect": [
+    "dolphin",
+    "snake",
+    "horse"
+   ]
+  },
+  {
+   "category": "food-drink",
+   "difficulty": 3,
+   "question": "The cooking technique, whereby meats or vegetables are soaked in a flavoring liquid, such as soy sauce, wine, oil, or vinegar, is known as what?",
+   "correct": "Marinating",
+   "incorrect": [
+    "Drenching",
+    "Stuffing",
+    "Dressing"
+   ]
+  },
+  {
+   "category": "food-drink",
+   "difficulty": 3,
+   "question": "For this cocktail you will need 1/2 oz Irish Cream, 1/2 oz coffee liqueur, 1/2 oz hazelnut liqueur, 6 ounces coffee, whipped cream and cinnamon. Mix ingredients into a tall coffee mug. Pour fresh hot coffee over the mixture. Garnish with whipped cream and cinnamon.",
+   "correct": "Irish Cream Coffee",
+   "incorrect": [
+    "Amaretto Coffee",
+    "An Irish Kiss",
+    "Cafe Don Juan"
+   ]
+  },
+  {
+   "category": "food-drink",
+   "difficulty": 2,
+   "question": "Shake 1/2 oz Vodka, 1/2 oz Kahlua, and 1/4 ozIrish Cream liqueur. Put some cracked ice in the shaker as well. Pour into chilled cocktail glass.",
+   "correct": "Mudslide",
+   "incorrect": [
+    "Caipirinha",
+    "Bronx",
+    "Bullshot"
+   ]
+  },
+  {
+   "category": "food-drink",
+   "difficulty": 4,
+   "question": "Probably the best beer in the...",
+   "correct": "World",
+   "incorrect": [
+    "Neighborhood",
+    "City",
+    "Country"
+   ]
+  },
+  {
+   "category": "food-drink",
+   "difficulty": 2,
+   "question": "What is the main ingredient in Boxty cakes, a traditional Irish dish?",
+   "correct": "Potatoes",
+   "incorrect": [
+    "Vegetables",
+    "Raw meat",
+    "Sausages"
+   ]
+  },
+  {
+   "category": "food-drink",
+   "difficulty": 4,
+   "question": "Which of these is the biggest retail wine store in the USA?",
+   "correct": "Sams Wine and Spirits of Chicago",
+   "incorrect": [
+    "Gallo Wine Store of California",
+    "Costco of New York",
+    "The New Yorker Wine and Liquor Pavillion"
+   ]
+  },
+  {
+   "category": "food-drink",
+   "difficulty": 3,
+   "question": "This Dutch town is famous for its cheese which is usually sold in spheres, and coated in wax.",
+   "correct": "Edam",
+   "incorrect": [
+    "Epicerie",
+    "Emmental",
+    "Eden"
+   ]
+  },
+  {
+   "category": "food-drink",
+   "difficulty": 4,
+   "question": "What do the Costanzas from Seinfeld serve for Festivus Dinner?",
+   "correct": "Meatloaf or spaghetti in a red sauce",
+   "incorrect": [
+    "Tacos",
+    "Pizza",
+    "Take-in Chinese food"
+   ]
+  },
+  {
+   "category": "food-drink",
+   "difficulty": 3,
+   "question": "What French city is known as the “Wine Capital of Alsace”?",
+   "correct": "Colmar",
+   "incorrect": [
+    "Cannes",
+    "Lyon",
+    "Avignon"
+   ]
+  },
+  {
+   "category": "food-drink",
+   "difficulty": 2,
+   "question": "Sushi, the icon of Japanese cuisine, is characterized by which of the following?",
+   "correct": "Specially prepared rice",
+   "incorrect": [
+    "Raw fish",
+    "Soy based dipping sauces and wasabi",
+    "Seaweed wraps"
+   ]
+  },
+  {
+   "category": "food-drink",
+   "difficulty": 4,
+   "question": "The dishes Tom yum soup, hummus, chicken tikka and Nasi goreng belong to the cuisine of what continent?",
+   "correct": "Asia",
+   "incorrect": [
+    "Africa",
+    "South America",
+    "Europe"
+   ]
+  },
+  {
+   "category": "food-drink",
+   "difficulty": 2,
+   "question": "What two foods were the staples of the diet of the Sumerians?",
+   "correct": "Beer and Bread",
+   "incorrect": [
+    "Wheat and Barley",
+    "Falafel and Hummus",
+    "Rice and Olives"
+   ]
+  },
+  {
+   "category": "food-drink",
+   "difficulty": 3,
+   "question": "Which alcoholic beverage is one of the main ingredients in the Sea Breeze cocktail?",
+   "correct": "Vodka",
+   "incorrect": [
+    "Rum",
+    "Wine",
+    "Whisky"
+   ]
+  },
+  {
+   "category": "food-drink",
+   "difficulty": 3,
+   "question": "What is the correct title of Lee Hazlewoods song, which describes a man who awakens to find that his silver spurs a dollar and a dime had been stolen by a mysterious woman?",
+   "correct": "Summer Wine",
+   "incorrect": [
+    "Summer Breeze",
+    "Summer Love",
+    "Summer Time"
+   ]
+  },
+  {
+   "category": "food-drink",
+   "difficulty": 4,
+   "question": "Yorkshire pudding, a dish that originated in Yorkshire, England, is usually served with which of the following?",
+   "correct": "roast meat",
+   "incorrect": [
+    "fish",
+    "ice cream",
+    "strawberry jam"
+   ]
+  },
+  {
+   "category": "food-drink",
+   "difficulty": 2,
+   "question": "Haggis is a traditional Scottish dish, typically associated with this celebration.",
+   "correct": "Burns Night",
+   "incorrect": [
+    "Hogmanay",
+    "Bloomsday",
+    "Christmas"
+   ]
+  },
+  {
+   "category": "food-drink",
+   "difficulty": 3,
+   "question": "This is Puerto Ricos national dish. The cuisine consists of pigeons peas and white rice mixed together; seasoned with a condiment called sofrito.",
+   "correct": "Arroz con Gandules",
+   "incorrect": [
+    "Morcilla",
+    "Arroz con Pollo",
+    "Mofongo"
+   ]
+  },
+  {
+   "category": "food-drink",
+   "difficulty": 3,
+   "question": "Which of the following is not considered a Mexican dish?",
+   "correct": "Mofongo",
+   "incorrect": [
+    "Mole",
+    "Machaca",
+    "Burritos"
+   ]
+  },
+  {
+   "category": "food-drink",
+   "difficulty": 2,
+   "question": "What type of meal is the traditional French dish called Bouillabaisse?",
+   "correct": "Soup",
+   "incorrect": [
+    "Whole roasted pig",
+    "Rooster stew",
+    "Dessert"
+   ]
+  },
+  {
+   "category": "food-drink",
+   "difficulty": 2,
+   "question": "The #1 fictional company on the Forbes List is called CHOAM. Headquartered on Planet Kaitain, they are a leading manufacturer of the spice melange drug. What movie is this drug featured in?",
+   "correct": "Dune",
+   "incorrect": [
+    "Star Wars",
+    "The Fifth Element",
+    "Bladerunner"
+   ]
+  },
+  {
+   "category": "food-drink",
+   "difficulty": 2,
+   "question": "Champ is the name of a popular Irish dish. What does the popular Irish expression to be as thick as champ mean?",
+   "correct": "To be stupid",
+   "incorrect": [
+    "To be inflexible and unwilling to change",
+    "To be very smart",
+    "To be reticent and devoid of emotion"
+   ]
+  },
+  {
+   "category": "food-drink",
+   "difficulty": 2,
+   "question": "What is the English name commonly used to refer to the popular Indian dish Murgh Makhani?",
+   "correct": "Butter chicken",
+   "incorrect": [
+    "The fat duck",
+    "The tired monk",
+    "Sleepy fish"
+   ]
+  },
+  {
+   "category": "food-drink",
+   "difficulty": 2,
+   "question": "What is the meaning of the phrase Ropa vieja, which denotes a traditional dish very popular in Cuba?",
+   "correct": "Old clothes",
+   "incorrect": [
+    "Old woman",
+    "Pregnant sheep",
+    "New socks"
+   ]
+  },
+  {
+   "category": "food-drink",
+   "difficulty": 3,
+   "question": "What type of food is the Filipino meal Halo-halo, also very popular on the island of Hawaii?",
+   "correct": "Dessert",
+   "incorrect": [
+    "Chicken with vegetables",
+    "Appetizer",
+    "Soup"
+   ]
+  },
+  {
+   "category": "food-drink",
+   "difficulty": 2,
+   "question": "The juice of what fruit is used in the preparation of the very popular cocktail Blue Hawaii?",
+   "correct": "Pineapple",
+   "incorrect": [
+    "Watermelon",
+    "Coconut",
+    "Lychee"
+   ]
+  },
+  {
+   "category": "food-drink",
+   "difficulty": 3,
+   "question": "In what country did the recipe for the popular German chocolate cake originate?",
+   "correct": "USA",
+   "incorrect": [
+    "Austria",
+    "Germany",
+    "France"
+   ]
+  },
+  {
+   "category": "food-drink",
+   "difficulty": 4,
+   "question": "The beer served at the famous German festival Octoberfest must be brewed within the limits of this city.",
+   "correct": "Munich",
+   "incorrect": [
+    "Dortmund",
+    "Berlin",
+    "Hamburg"
+   ]
+  },
+  {
+   "category": "food-drink",
+   "difficulty": 3,
+   "question": "What dish is considered a symbol of luck in Austria and is served on Christmas Eve?",
+   "correct": "Roasted pig",
+   "incorrect": [
+    "Roasted lamb",
+    "Roasted turkey",
+    "Roasted rabbit"
+   ]
+  },
+  {
+   "category": "food-drink",
+   "difficulty": 3,
+   "question": "What type of meat is used for the preparation of the traditional Cambodian dish Amok trey?",
+   "correct": "Fish",
+   "incorrect": [
+    "Chicken",
+    "Pork",
+    "Duck"
+   ]
+  },
+  {
+   "category": "food-drink",
+   "difficulty": 3,
+   "question": "What type of meal is the traditional Vietnamese dish called Pho?",
+   "correct": "Soup",
+   "incorrect": [
+    "Grilled pork",
+    "Dessert",
+    "Fried chicken"
+   ]
+  },
+  {
+   "category": "food-drink",
+   "difficulty": 3,
+   "question": "What restaurant-bar of Havana is the birth place of the Mojito cocktail, prepared since its opening in 1942?",
+   "correct": "La Bodeguita del Medio",
+   "incorrect": [
+    "La Mina",
+    "El Palenque",
+    "El Patio"
+   ]
+  },
+  {
+   "category": "food-drink",
+   "difficulty": 3,
+   "question": "On what major holiday is the Venezuelan dish called Hallaca traditionally served?",
+   "correct": "Christmas",
+   "incorrect": [
+    "Venezuela Day",
+    "Easter",
+    "New Years Eve"
+   ]
+  },
+  {
+   "category": "food-drink",
+   "difficulty": 3,
+   "question": "South Africa is among the top ten producers in the world of which of the following?",
+   "correct": "Wine",
+   "incorrect": [
+    "Wool",
+    "Milk",
+    "Sugar"
+   ]
+  },
+  {
+   "category": "food-drink",
+   "difficulty": 2,
+   "question": "What type of meal is the traditional Peruvian dish called Ceviche?",
+   "correct": "Seafood meal",
+   "incorrect": [
+    "Dessert",
+    "Soup",
+    "Roasted pork"
+   ]
+  },
+  {
+   "category": "food-drink",
+   "difficulty": 4,
+   "question": "What type of food is the Pavlova, very popular in Australia and New Zealand?",
+   "correct": "Dessert",
+   "incorrect": [
+    "Stew",
+    "Soup",
+    "Salad"
+   ]
+  },
+  {
+   "category": "food-drink",
+   "difficulty": 4,
+   "question": "What type of dessert is the Pandoro, very popular in Italy around Christmas and New Year?",
+   "correct": "Sweet bread",
+   "incorrect": [
+    "Pudding",
+    "Chocolate cake",
+    "Ice cream"
+   ]
+  },
+  {
+   "category": "food-drink",
+   "difficulty": 2,
+   "question": "The dessert called bibingka is traditionally prepared during Christmas in what country?",
+   "correct": "Philippines",
+   "incorrect": [
+    "Spain",
+    "Russia",
+    "Australia"
+   ]
+  },
+  {
+   "category": "food-drink",
+   "difficulty": 4,
+   "question": "An old Irish Halloween tradition was to serve a dish called ‘colcannon’ with prizes hidden in it. What are the main ingredients of this traditional Irish dish?",
+   "correct": "mashed potatoes and cabbage",
+   "incorrect": [
+    "rice and meat",
+    "dried fruit and nuts",
+    "eggs and milk"
+   ]
+  },
+  {
+   "category": "food-drink",
+   "difficulty": 3,
+   "question": "Tasmania is famous for the production of this alcoholic beverage.",
+   "correct": "Wine",
+   "incorrect": [
+    "Brandy",
+    "Vodka",
+    "Tequila"
+   ]
+  }
+ ]
+}

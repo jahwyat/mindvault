@@ -1,6 +1,7 @@
 // How a player looks everywhere: avatar (icon + frame), name style and title.
 import { COSMETIC_BY_ID, FX_EMOJI, NO_COSMETICS, type Cosmetic, type Equipped } from "../../shared/cosmetics.ts";
 import { cardTrigger } from "./PlayerCard.tsx";
+import { SERVER } from "../lib/native.ts";
 
 export function hue(id: string) {
   let h = 0;
@@ -18,7 +19,7 @@ export function Avatar({ player, size = 28 }: { player: Who; size?: number }) {
   const c = player.cosmetics ?? NO_COSMETICS;
   const icon = c.icon ? COSMETIC_BY_ID.get(c.icon)?.value : null;
   // An equipped case icon wins over a picture (equipping is a deliberate choice); a picture wins over the initial.
-  const picture = !icon && c.picture ? `/api/avatars/${encodeURIComponent(player.id)}?v=${c.picture}` : null;
+  const picture = !icon && c.picture ? `${SERVER}/api/avatars/${encodeURIComponent(player.id)}?v=${c.picture}` : null;
   return (
     <span
       className={`avatar ${icon ? "has-icon" : ""} ${picture ? "has-pic" : ""} ${c.frame ? `fr ${c.frame}` : ""}`}

@@ -1,0 +1,660 @@
+{
+ "music-97fccd701c": {
+  "why": "Coltrane was a saxophonist, bandleader and composer who ranks among the most influential figures in jazz history.",
+  "wrong": {}
+ },
+ "music-75171cb433": {
+  "why": "Passion Pit, fronted by Michael Angelakos, formed in Cambridge, Massachusetts, and released the album Manners in 2009.",
+  "wrong": {
+   "The Chemical Brothers": "This British duo debuted years before \"Sleepyhead\" appeared.",
+   "LadyTron": "This Liverpool band was releasing music years before \"Sleepyhead\".",
+   "Kraftwerk": "This German group formed decades before \"Sleepyhead\" appeared."
+  }
+ },
+ "music-1c6fbd3884": {
+  "why": "Dave Grohl drummed for Nirvana before founding Foo Fighters, where he sings and plays guitar.",
+  "wrong": {
+   "Taylor Hawkins": "He drummed for Foo Fighters, not Nirvana.",
+   "Nate Mendel": "He is the Foo Fighters' bassist.",
+   "Chris Shiflett": "He is a Foo Fighters guitarist."
+  }
+ },
+ "music-a20c88d7d7": {
+  "why": "In the song's hook, \"Atlanta\" sets up a rhyme with \"Fanta\" in the following phrase.",
+  "wrong": {}
+ },
+ "music-25f7e603a3": {
+  "why": "The tuba is a large brass instrument that plays in the bass to contrabass range.",
+  "wrong": {
+   "Trumpet": "A high-pitched brass instrument.",
+   "Saxophone": "Classed as a woodwind, despite its brass body.",
+   "Trombone": "Its usual range sits above the tuba's."
+  }
+ },
+ "music-ca237a1020": {
+  "why": "YYZ is the code for Toronto Pearson International Airport, and Rush was a Canadian band with Toronto roots.",
+  "wrong": {
+   "Vancouver": "Vancouver's airport code is YVR.",
+   "Ottawa": "Ottawa's airport code is YOW.",
+   "Calgary": "Calgary's airport code is YYC."
+  }
+ },
+ "music-4c4c1f14e3": {
+  "why": "Grohl, formerly Nirvana's drummer, wrote Foo Fighters' entire debut album and became the band's frontman.",
+  "wrong": {
+   "Dave Mustaine": "He fronts Megadeth.",
+   "James Hetfield": "He is Metallica's lead singer.",
+   "Little Red Riding Hood": "A fairy-tale character, not a rock singer."
+  }
+ },
+ "music-80f8c4babc": {
+  "why": "Discovery, the duo's second studio album, was released in 2001 and features \"Harder, Better, Faster, Stronger.\"",
+  "wrong": {
+   "Homework": "Daft Punk's debut album, released before the song.",
+   "Random Access Memories": "The 2013 album featuring \"Get Lucky.\"",
+   "Human After All": "The 2005 album, which followed Discovery."
+  }
+ },
+ "music-8c00faed9c": {
+  "why": "\"Heaven Is a Place on Earth\" was a 1987 single that reached number one on the US Billboard Hot 100.",
+  "wrong": {}
+ },
+ "music-3069c9a94f": {
+  "why": "\"Africa\" was the closing track on the band's 1982 album Toto IV.",
+  "wrong": {}
+ },
+ "music-735a840a59": {
+  "why": "Laura Brehm provided the vocals for Feint's drum and bass track, released on the Monstercat label.",
+  "wrong": {}
+ },
+ "music-28de83ffbc": {
+  "why": "\"Basket Case\" is a Green Day song from their 1994 album Dookie.",
+  "wrong": {
+   "Who Can It Be Now?": "This Men at Work hit appears on Business as Usual.",
+   "Be Good Johnny": "This Men at Work song appears on Business as Usual.",
+   "Dr. Heckyll and Mr. Jive": "This Men at Work song appears on their album Cargo."
+  }
+ },
+ "music-e5a0924f26": {
+  "why": "Joe Jackson's \"Steppin' Out\" came from his 1982 album Night and Day, which also features \"Breaking Us in Two.\"",
+  "wrong": {
+   "Howard Jones": "He is known for songs such as \"Things Can Only Get Better.\"",
+   "Gary Numan": "He is best known for \"Cars.\"",
+   "Peter Schilling": "He is best known for \"Major Tom (Coming Home).\""
+  }
+ },
+ "music-f644703578": {
+  "why": "Robert Smith co-founded The Cure and has remained its only constant member.",
+  "wrong": {
+   "The Smiths": "Morrissey was their singer; the band's name is unrelated to Robert Smith.",
+   "Echo & the Bunnymen": "Ian McCulloch is their frontman.",
+   "New Order": "Bernard Sumner is their singer and guitarist."
+  }
+ },
+ "music-1ab04516c2": {
+  "why": "Tim Bergling performed as Avicii, and \"Levels\" was his breakout hit.",
+  "wrong": {
+   "deadmau5": "deadmau5 is the alias of Canadian producer Joel Zimmerman.",
+   "Alesso": "Alesso is a different Swedish DJ, born Alessandro Lindblad.",
+   "Skrillex": "Skrillex is the alias of American producer Sonny Moore."
+  }
+ },
+ "music-cd0918508f": {
+  "why": "Spotify's 2019 year-end rankings placed Post Malone first globally, the year he released Hollywood's Bleeding.",
+  "wrong": {
+   "Billie Eilish": "Eilish was the most-streamed female artist of 2019, behind Post Malone overall.",
+   "Ariana Grande": "Grande ranked behind Post Malone in 2019.",
+   "Drake": "Drake topped Spotify's yearly list in other years, such as 2018."
+  }
+ },
+ "music-afe4795e40": {
+  "why": "Geri Halliwell earned the Ginger Spice nickname after joining the group that rose to fame in the mid-1990s.",
+  "wrong": {
+   "Melanie Brown": "She was known as Scary Spice.",
+   "Emma Bunton": "She was known as Baby Spice.",
+   "Victoria Beckham": "She was known as Posh Spice."
+  }
+ },
+ "music-4a810d065a": {
+  "why": "Elton John performed a rewritten version of \"Candle in the Wind\" at Diana's funeral in Westminster Abbey in 1997.",
+  "wrong": {}
+ },
+ "music-b2a2cd4944": {
+  "why": "Prince wrote the song, which first appeared in 1985 on an album by his side project, The Family.",
+  "wrong": {}
+ },
+ "music-4f0c7735bb": {
+  "why": "Eddie Vedder joined as vocalist after receiving a demo tape and writing lyrics for its instrumentals.",
+  "wrong": {
+   "Ozzy Osbourne": "Known as the singer of Black Sabbath.",
+   "Stone Gossard": "Pearl Jam's guitarist, not its lead singer.",
+   "Kurt Cobain": "Fronted Nirvana."
+  }
+ },
+ "music-94e63e513b": {
+  "why": "West interrupted Swift's acceptance speech after she won Best Female Video for \"You Belong With Me.\"",
+  "wrong": {
+   "Beyonce": "West interrupted to praise Beyoncé's video; she was not the one interrupted."
+  }
+ },
+ "music-278746fa6a": {
+  "why": "The Police formed in London in 1977, with Sting on bass, Summers on guitar and Copeland on drums.",
+  "wrong": {}
+ },
+ "music-8d9dfa5510": {
+  "why": "\"Sandstorm\" was first released in Finland in October 1999 and became a worldwide hit in 2000.",
+  "wrong": {}
+ },
+ "music-08133fd6f9": {
+  "why": "K-pop is an abbreviation of \"Korean popular music\" and originates in South Korea.",
+  "wrong": {}
+ },
+ "music-e24b6f5ecc": {
+  "why": "Moving Pictures is a 1981 studio album by the Canadian rock band Rush, not Pink Floyd.",
+  "wrong": {
+   "The Dark Side of the Moon": "This is Pink Floyd's 1973 studio album.",
+   "Wish You Were Here": "Pink Floyd released this studio album in 1975.",
+   "Animals": "Pink Floyd released this studio album in 1977."
+  }
+ },
+ "music-1da6f5d02a": {
+  "why": "A mandolin belongs to the lute family and is generally played by plucking its strings with a pick.",
+  "wrong": {
+   "Brass": "Brass instruments are sounded by buzzing the lips into a mouthpiece.",
+   "Percussion": "Percussion instruments are mainly struck, shaken or scraped.",
+   "Woodwind": "Woodwinds produce sound from vibrating air, often using a reed."
+  }
+ },
+ "music-d08478104d": {
+  "why": "Mike Posner wrote and recorded the song, which became an international hit after an EDM remix in 2015.",
+  "wrong": {
+   "Avicii": "The song mentions Avicii in its opening line, but he did not perform it."
+  }
+ },
+ "music-8c7d1a25b9": {
+  "why": "Aqua, a Danish-Norwegian group fronted by singer Lene Nystrøm, had all three hits from their album Aquarium.",
+  "wrong": {
+   "Vengaboys": "A Dutch group, known for \"Boom, Boom, Boom, Boom!!\"",
+   "Eiffel 65": "An Italian group, known for \"Blue (Da Ba Dee)\".",
+   "Sash!": "A German act, known for \"Encore Une Fois\"."
+  }
+ },
+ "music-1363724c56": {
+  "why": "Nevermind, released in 1991, shows a naked baby swimming underwater toward a dollar bill on a fishhook.",
+  "wrong": {
+   "Bleach": "Its cover is a negative-effect photo of the band performing.",
+   "In Utero": "Its cover shows a winged anatomical figure."
+  }
+ },
+ "music-0dcc8e8bb2": {
+  "why": "Derek, Ray and Phil Shulman played in Simon Dupree and the Big Sound, known for the hit \"Kites.\"",
+  "wrong": {}
+ },
+ "music-018c6b2039": {
+  "why": "The Danish-Norwegian group Aqua released \"Barbie Girl\" in 1997 from their debut album, Aquarium.",
+  "wrong": {
+   "The Spice Girls": "A British group known for hits such as \"Wannabe.\""
+  }
+ },
+ "music-cd9a8447d5": {
+  "why": "\"Love Song\" was the lead single from Sara Bareilles's album Little Voice.",
+  "wrong": {
+   "Sarah Silverman": "Best known as a comedian and actress."
+  }
+ },
+ "music-a07f4c11c8": {
+  "why": "Nirvana's best-known lineup was a trio: Kurt Cobain, Krist Novoselic and Dave Grohl.",
+  "wrong": {}
+ },
+ "music-0e3485e3ad": {
+  "why": "The Jamaican-born singer's disco hit, produced by Biddu, topped both the British and American charts.",
+  "wrong": {
+   "The Bee Gees": "Their disco hits include \"Stayin' Alive\", not \"Kung Fu Fighting\".",
+   "Heatwave": "Known for \"Boogie Nights\".",
+   "Kool & the Gang": "Known for hits such as \"Celebration\"."
+  }
+ },
+ "music-da44f6df26": {
+  "why": "In the 1950 film, Cinderella, voiced by Ilene Woods, sings it to encourage her animal friends never to stop dreaming.",
+  "wrong": {
+   "Belle": "The heroine of Beauty and the Beast.",
+   "Snow White": "Her songs include \"Someday My Prince Will Come\".",
+   "Pocahontas": "Her signature song is \"Colors of the Wind\"."
+  }
+ },
+ "music-0118132215": {
+  "why": "The Australian band released Back in Black with singer Brian Johnson in 1980, and Ballbreaker in 1995.",
+  "wrong": {
+   "Iron Maiden": "English metal band whose albums include The Number of the Beast.",
+   "Black Sabbath": "English band whose albums include Paranoid.",
+   "Metallica": "American band whose albums include Master of Puppets."
+  }
+ },
+ "music-e0017b47bf": {
+  "why": "Snow, born Darrin O'Brien, released \"Informer\" in 1992, and it spent seven weeks atop the US Billboard Hot 100.",
+  "wrong": {}
+ },
+ "music-dbf98edc0f": {
+  "why": "Chris Brown made his film debut in Stomp the Yard in 2007 and also starred in This Christmas that year.",
+  "wrong": {}
+ },
+ "music-765bcb99c4": {
+  "why": "The French electronic duo Daft Punk is featured on \"Starboy\", which topped the US Billboard Hot 100.",
+  "wrong": {}
+ },
+ "music-a8c1f8adf7": {
+  "why": "A tuba player produces sound by buzzing the lips into a mouthpiece, the defining technique of brass instruments.",
+  "wrong": {
+   "Percussion": "Percussion instruments are typically struck, shaken or scraped.",
+   "Strings": "String instruments sound through vibrating strings.",
+   "Woodwind": "Woodwinds use reeds or air blown across an edge, not buzzing lips."
+  }
+ },
+ "music-a26fdd632b": {
+  "why": "The \"Moonlight\" is the popular name for Beethoven's Piano Sonata No. 14 in C-sharp minor.",
+  "wrong": {
+   "Chief Keef": "Chief Keef is a modern American rapper.",
+   "Wolfgang Amadeus Mozart": "Mozart died in 1791, before this sonata was composed."
+  }
+ },
+ "music-a70544c51c": {
+  "why": "Bobby Shmurda, who formed the GS9 collective that includes Rowdy Rebel, features on \"Computers\".",
+  "wrong": {}
+ },
+ "music-52adb5e4ca": {
+  "why": "In music, a bridge is a transitional passage that links two sections of a piece.",
+  "wrong": {
+   "Coda": "A coda is the concluding passage of a piece.",
+   "Capo": "A capo is a clamp that raises a stringed instrument's pitch.",
+   "Binary Form": "Binary form is a two-part structure, not a transitional passage."
+  }
+ },
+ "music-4beb8c798e": {
+  "why": "Adele's 25, released in November 2015, sold 17.4 million copies worldwide before the year ended.",
+  "wrong": {
+   "Taylor Swift, 1989": "It was released in 2014 and sold fewer copies than 25 in 2015."
+  }
+ },
+ "music-0e04fc9471": {
+  "why": "V, the Roman numeral for five, was Maroon 5's fifth studio album and came out through 222 and Interscope.",
+  "wrong": {}
+ },
+ "music-ad5010c8b0": {
+  "why": "Dave Mustaine formed Megadeth as its guitarist and vocalist after being fired from Metallica.",
+  "wrong": {
+   "Rob Halford": "He is the singer of Judas Priest.",
+   "Vince Neil": "He is the singer of Mötley Crüe.",
+   "James Hetfield": "He is the frontman of Metallica."
+  }
+ },
+ "music-b798be4e62": {
+  "why": "Paranoid was Black Sabbath's second album, released in 1970.",
+  "wrong": {}
+ },
+ "music-dc9df8c4ad": {
+  "why": "\"(Don't Fear) The Reaper\" appeared on Blue Öyster Cult's 1976 album Agents of Fortune.",
+  "wrong": {}
+ },
+ "music-68ec0f33f6": {
+  "why": "Wilson Phillips, the trio of Carnie Wilson, Wendy Wilson and Chynna Phillips, topped the Billboard Hot 100 with \"You're in Love\".",
+  "wrong": {
+   "The Divinyls": "Their best-known American hit was \"I Touch Myself\".",
+   "SWV": "Their biggest hit was \"Weak\".",
+   "En Vogue": "Known for hits such as \"Hold On\" and \"My Lovin'\"."
+  }
+ },
+ "music-57833d372b": {
+  "why": "A Fever You Can't Sweat Out was Panic! at the Disco's debut, released through Decaydance and Fueled by Ramen.",
+  "wrong": {
+   "Twenty One Pilots": "Their self-titled debut album came out in 2009.",
+   "My Chemical Romance": "Their debut was I Brought You My Bullets, You Brought Me Your Love.",
+   "Fall Out Boy": "Their debut studio album was Take This to Your Grave."
+  }
+ },
+ "music-1edf26ade5": {
+  "why": "The White Album has a plain white sleeve, with no pictures of the band, just its embossed name.",
+  "wrong": {
+   "Rubber Soul": "Its cover is a photograph of the four Beatles.",
+   "Abbey Road": "Its cover shows all four walking across a zebra crossing.",
+   "Magical Mystery Tour": "Its cover shows the band dressed in animal costumes."
+  }
+ },
+ "music-526c3a0252": {
+  "why": "Dylan wrote \"Knockin' on Heaven's Door\" for the soundtrack of the film Pat Garrett and Billy the Kid.",
+  "wrong": {}
+ },
+ "music-829efb3477": {
+  "why": "\"Photograph\" was the first single from Nickelback's album All the Right Reasons.",
+  "wrong": {}
+ },
+ "music-1118e7ea25": {
+  "why": "Chris Martin co-founded Coldplay at University College London and is also the band's pianist.",
+  "wrong": {
+   "Chris Isaak": "American solo singer known for \"Wicked Game\".",
+   "Chris Wallace": "American television journalist."
+  }
+ },
+ "music-524b9b419b": {
+  "why": "\"Give It Away\" was the lead single from Blood Sugar Sex Magik, released by Warner Bros. in 1991.",
+  "wrong": {
+   "One Hot Minute": "This 1995 album came after the song's release.",
+   "By the Way": "This album was released in 2002.",
+   "Stadium Arcadium": "This double album was released in 2006."
+  }
+ },
+ "music-25bcbff2b2": {
+  "why": "The viola is a bowed string instrument of the violin family, slightly larger than the violin.",
+  "wrong": {
+   "Oboe": "A woodwind played by blowing through a double reed.",
+   "Trombone": "A brass instrument sounded by the player's breath and buzzing lips.",
+   "Duduk": "An Armenian double-reed woodwind."
+  }
+ },
+ "music-af0d2a4c49": {
+  "why": "Brian May co-founded Queen and played guitar alongside Freddie Mercury, Roger Taylor and John Deacon.",
+  "wrong": {
+   "Pink Floyd": "Its best-known guitarists were Syd Barrett and David Gilmour.",
+   "Rolling Stones": "Its guitarists have included Keith Richards, Brian Jones and Ronnie Wood.",
+   "The Doors": "Robby Krieger was the band's guitarist."
+  }
+ },
+ "music-105e5c15bb": {
+  "why": "Phil Collins wrote and recorded \"You'll Be In My Heart\" for Disney's Tarzan.",
+  "wrong": {
+   "Crocodile Rock": "An Elton John hit from the early 1970s.",
+   "Candle in the Wind": "Elton John released it on Goodbye Yellow Brick Road.",
+   "I Don't Wanna Go On With You Like That": "Elton John released it on Reg Strikes Back."
+  }
+ },
+ "music-6ce3450199": {
+  "why": "Anita Baker's \"Witchcraft\" duet appears on Frank Sinatra's 1993 album Duets.",
+  "wrong": {
+   "Luther Vandross": "His song on Sinatra's Duets was \"The Lady Is a Tramp.\""
+  }
+ },
+ "music-4b83be3606": {
+  "why": "Homework, released in January 1997 by Virgin Records and Soma, was the French duo's debut studio album.",
+  "wrong": {
+   "Discovery": "Daft Punk's second studio album, released in 2001.",
+   "Random Access Memories": "Released in 2013, well after the duo's debut.",
+   "Human After All": "Released in 2005, as the duo's third studio album."
+  }
+ },
+ "music-f4aec73a4c": {
+  "why": "\"The Joker,\" a 1973 hit by the Steve Miller Band, opens with the space cowboy line.",
+  "wrong": {
+   "Take The Money and Run": "A Steve Miller Band song about Billy Joe and Bobbie Sue.",
+   "Fly Like an Eagle": "A Steve Miller Band song that opens with \"Time keeps on slippin'.\""
+  }
+ },
+ "music-0b62551f2f": {
+  "why": "Blonde arrived on August 20, 2016, a day after Ocean's video album Endless.",
+  "wrong": {}
+ },
+ "music-2c5c6262fa": {
+  "why": "The trumpet is a brass instrument, sounded by buzzing the lips into a cup-shaped mouthpiece.",
+  "wrong": {
+   "Clarinet": "It is a single-reed woodwind.",
+   "Oboe": "It is a double-reed woodwind.",
+   "Alto Saxophone": "Though made of brass, its single reed makes it a woodwind."
+  }
+ },
+ "music-2f1fbf6c7f": {
+  "why": "Nelly's 2002 hit \"Hot in Herre\" answers the heat with the hook \"take off all your clothes\".",
+  "wrong": {}
+ },
+ "music-6cf60023b1": {
+  "why": "The line comes from \"The Bad Touch\", which continues by referencing the Discovery Channel.",
+  "wrong": {}
+ },
+ "music-c9992e541d": {
+  "why": "Barry White was known for his deep bass-baritone voice and lush, romantic soul arrangements.",
+  "wrong": {
+   "Luther Vandross": "His solo hits came later, beginning in the 1980s.",
+   "Al Green": "His signature hits include \"Let's Stay Together,\" not these two songs.",
+   "Isaac Hayes": "Best known for \"Theme from Shaft.\""
+  }
+ },
+ "music-704c577f59": {
+  "why": "\"Get Lucky,\" the album's lead single, features Pharrell Williams along with guitarist Nile Rodgers.",
+  "wrong": {
+   "Doin' It Right": "This track features Panda Bear.",
+   "Instant Crush": "This track features Julian Casablancas."
+  }
+ },
+ "music-fcd5209596": {
+  "why": "Billie Joe Armstrong, Green Day's lead vocalist, guitarist and primary songwriter, co-founded the band with Mike Dirnt.",
+  "wrong": {
+   "Mike Dirnt": "He is Green Day's bassist.",
+   "Tré Cool": "He is Green Day's drummer."
+  }
+ },
+ "music-8992c0fa8f": {
+  "why": "\"Crash into Me\" appears on the band's 1996 album Crash and was released as a single.",
+  "wrong": {
+   "Destiny's Child": "They were an R&B group; this song is by a rock band."
+  }
+ },
+ "music-0c129219e3": {
+  "why": "\"River in the Rain\" comes from Big River, Roger Miller's musical based on Mark Twain's Adventures of Huckleberry Finn.",
+  "wrong": {
+   "Showboat": "Its score is by Jerome Kern and Oscar Hammerstein II.",
+   "The Boy Friend": "This musical is by Sandy Wilson."
+  }
+ },
+ "music-656f900f02": {
+  "why": "\"Gangnam Style\" is by South Korean singer Psy and refers to Seoul's Gangnam district.",
+  "wrong": {
+   "Japan": "Psy is South Korean, and Gangnam is in Seoul.",
+   "North Korea": "Gangnam is a district of Seoul, in South Korea."
+  }
+ },
+ "music-8bfb6b74e2": {
+  "why": "\"Recess,\" by Skrillex and Kill the Noise, features vocals from Fatman Scoop and Michael Angelakos.",
+  "wrong": {}
+ },
+ "music-bf480f1ab0": {
+  "why": "22, A Million, the band's third studio album, came out on September 30, 2016.",
+  "wrong": {
+   "Bon Iver, Bon Iver": "Released in 2011.",
+   "Blood Bank EP": "An EP released in 2009.",
+   "For Emma, Forever Ago": "The band's debut album, from before 2016."
+  }
+ },
+ "music-9b9db9e099": {
+  "why": "Stefan Burnett performs as MC Ride, providing the vocals for the experimental hip hop group from Sacramento.",
+  "wrong": {
+   "Zach Hill": "Death Grips' drummer and producer.",
+   "Andy Morin": "A Death Grips producer, not the front man.",
+   "Stanley Burrell": "The real name of MC Hammer."
+  }
+ },
+ "music-04c648e7a2": {
+  "why": "Michael Jackson's Thriller, released in 1982, is widely recognized as the best-selling album worldwide.",
+  "wrong": {
+   "Abbey Road": "Released in 1969, and has sold fewer copies than Thriller.",
+   "Back in Black": "A huge seller, but behind Thriller worldwide.",
+   "The Dark Side of the Moon": "Released in 1973, and trails Thriller in sales."
+  }
+ },
+ "music-787d7dbe45": {
+  "why": "Watch the Throne paired Jay-Z and Kanye West and was followed by a co-headlining tour.",
+  "wrong": {
+   "Distant Relatives": "A collaboration between Nas and Damian Marley.",
+   "What a Time to be Alive": "A collaboration between Drake and Future."
+  }
+ },
+ "music-7e385e0343": {
+  "why": "Robbie Williams, formerly of Take That, released \"Angels\" from his debut solo album, Life thru a Lens.",
+  "wrong": {
+   "Justin Timberlake": "Timberlake's solo career began in the 2000s.",
+   "Harry Styles": "Styles found fame with One Direction, formed in 2010.",
+   "Gary Barlow": "Barlow was Williams's Take That bandmate; \"Angels\" is not his single."
+  }
+ },
+ "music-99993d7818": {
+  "why": "Rammstein is a Neue Deutsche Härte band formed in Berlin in 1994.",
+  "wrong": {}
+ },
+ "music-883299820a": {
+  "why": "The Brooklyn band, fronted by Peter Steele, blended heavy, doom-laden metal with gothic atmosphere and themes.",
+  "wrong": {
+   "Thrash Metal": "Thrash is built on speed, unlike the band's signature brooding, doom-influenced sound."
+  }
+ },
+ "music-0874825fde": {
+  "why": "Justin Bieber sang on the track, which became a US top-ten hit and also appears on his album Purpose.",
+  "wrong": {}
+ },
+ "music-68f56b4c43": {
+  "why": "Clapton's 1977 solo album Slowhand took its title from his nickname.",
+  "wrong": {
+   "Mark Knopfler": "Knopfler is the Dire Straits guitarist, not known as \"Slowhand.\"",
+   "Jeff Beck": "Beck followed Clapton in the Yardbirds but did not carry this nickname.",
+   "Jimmy Page": "Page, of Led Zeppelin, is not the guitarist nicknamed \"Slowhand.\""
+  }
+ },
+ "music-d99ccb6844": {
+  "why": "Vinny of Vinesauce is the lead vocalist of the band Red Vox.",
+  "wrong": {}
+ },
+ "music-d4cd4cb83d": {
+  "why": "Billy Ray Cyrus, father of Miley Cyrus, broke through with \"Achy Breaky Heart\" from his debut album Some Gave All.",
+  "wrong": {}
+ },
+ "music-8154d42c93": {
+  "why": "At the first ceremony in 1977, held during the Queen's Silver Jubilee year, The Beatles were named best British group.",
+  "wrong": {}
+ },
+ "music-8a9ed058ca": {
+  "why": "The trombone belongs to the brass family and typically uses a sliding tube to change pitch.",
+  "wrong": {
+   "Oboe": "A double-reed woodwind.",
+   "Clarinet": "A single-reed woodwind.",
+   "Bassoon": "A low-pitched double-reed woodwind."
+  }
+ },
+ "music-576a10c9e8": {
+  "why": "Straight Outta Compton was N.W.A's debut studio album, released through Priority and Ruthless Records.",
+  "wrong": {
+   "Wu-Tang Clan": "Their debut album was Enter the Wu-Tang (36 Chambers).",
+   "Run-D.M.C.": "This group came from Queens, New York; its albums include Raising Hell.",
+   "Beastie Boys": "This New York group's debut album was Licensed to Ill."
+  }
+ },
+ "music-731f08b091": {
+  "why": "Bing Crosby introduced and first recorded \"White Christmas,\" written by Irving Berlin.",
+  "wrong": {
+   "Frosty the Snowman": "Gene Autry made the first recording of this song.",
+   "Rudolph the Red-Nosed Reindeer": "Autry's recording was the original hit version.",
+   "Here Comes Santa Claus": "Autry co-wrote this song and first recorded it."
+  }
+ },
+ "music-3b17a5c9d0": {
+  "why": "\"Never Gonna Give You Up\" was the debut single of English singer Rick Astley.",
+  "wrong": {
+   "It's Not Unusual": "This is one of Tom Jones's signature hits.",
+   "What's New Pussycat": "Tom Jones sang this title song for the 1965 film.",
+   "Delilah": "Tom Jones had a major hit with this song in 1968."
+  }
+ },
+ "music-1aea850334": {
+  "why": "Jared Leto is the lead singer of the band, which he co-founded in 1998 with his brother Shannon.",
+  "wrong": {
+   "Gerard Way": "He fronted My Chemical Romance.",
+   "Matthew Bellamy": "He fronts Muse.",
+   "Mike Shinoda": "He is known as a member of Linkin Park."
+  }
+ },
+ "music-bf0232d15d": {
+  "why": "Roy Orbison recorded these hits for Monument Records during his most successful era in the early 1960s.",
+  "wrong": {}
+ },
+ "music-e52a1654fd": {
+  "why": "Elton John wrote \"Crocodile Rock\" with Bernie Taupin and recorded it in France in 1972.",
+  "wrong": {}
+ },
+ "music-aca155db1f": {
+  "why": "\"Paint It Black\" by the Rolling Stones is notable for its prominent sitar.",
+  "wrong": {
+   "Black Sabbath": "Their debut album came out in 1970.",
+   "Led Zeppelin": "The band did not form until 1968."
+  }
+ },
+ "music-34620e55bc": {
+  "why": "Cleopatra is the band's second studio album, and its title track was released as a single.",
+  "wrong": {
+   "The Lumineers": "This was their self-titled debut, released in 2012."
+  }
+ },
+ "music-006c9b0179": {
+  "why": "Cash recorded the Shel Silverstein song live at San Quentin State Prison in February 1969 for his At San Quentin album.",
+  "wrong": {}
+ },
+ "music-32710547a0": {
+  "why": "Mathangi \"Maya\" Arulpragasam performs as M.I.A., and \"Paper Planes\" appears on her 2007 album Kala.",
+  "wrong": {}
+ },
+ "music-3c8d3e4f14": {
+  "why": "The line comes from \"Sex and Candy,\" inspired by a woman's remark to singer John Wozniak about a room's smell.",
+  "wrong": {}
+ },
+ "music-2fcf571176": {
+  "why": "Men Without Hats, a new wave band from Montreal, scored a worldwide hit with \"The Safety Dance.\"",
+  "wrong": {
+   "Crash Test Dummies": "They are best known for \"Mmm Mmm Mmm Mmm.\""
+  }
+ },
+ "music-9956d29a4e": {
+  "why": "Presley's hip-swinging performance of \"Hound Dog\" on Berle's show in 1956 provoked outrage from critics.",
+  "wrong": {
+   "Viva Las Vegas": "Dates from the 1960s, well after the Berle appearance."
+  }
+ },
+ "music-2fab382043": {
+  "why": "Lennon was the song's principal writer, although it is credited to Lennon–McCartney, and the Beatles performed it on the Our World broadcast.",
+  "wrong": {
+   "George Harrison": "His songs include \"Something\" and \"Here Comes the Sun\".",
+   "Paul McCartney": "Shares the official credit, but Lennon was the main writer.",
+   "Ringo Starr": "His Beatles compositions include \"Octopus's Garden\"."
+  }
+ },
+ "music-92d150bed9": {
+  "why": "Starr, born Richard Starkey, achieved international fame as the Beatles' drummer after playing with Rory Storm and the Hurricanes.",
+  "wrong": {
+   "Bass": "Paul McCartney was the band's bassist.",
+   "Guitar": "George Harrison was the lead guitarist, and John Lennon played rhythm guitar."
+  }
+ },
+ "music-be6172262f": {
+  "why": "NME began in 1952 as a British music newspaper, and its initials stand for New Musical Express.",
+  "wrong": {}
+ },
+ "music-93e1914c47": {
+  "why": "2 Chainz, the Georgia rapper born Tauheed Epps, provides the guest verses on Jack Ü's \"Febreze\".",
+  "wrong": {}
+ },
+ "music-87a1e499b6": {
+  "why": "Townshend, the Who's guitarist and principal songwriter, is famous for swinging his strumming arm in large circles.",
+  "wrong": {
+   "Jimmy Page": "Led Zeppelin's guitarist, associated with playing guitar using a violin bow.",
+   "Eddie Van Halen": "He is best known for popularizing two-handed tapping.",
+   "Jimi Hendrix": "Famous for tricks such as playing with his teeth."
+  }
+ },
+ "music-20ab397078": {
+  "why": "Megaforce Records released Kill 'Em All in July 1983, after recording sessions in Rochester, New York.",
+  "wrong": {
+   "...And Justice for All": "Metallica's fourth studio album, released in 1988.",
+   "Master of Puppets": "Metallica's third studio album, released in 1986.",
+   "Countdown to Extinction": "A Megadeth album, released in 1992."
+  }
+ },
+ "music-bfaeeadcd6": {
+  "why": "Sting sang lead while playing bass in The Police, a trio with guitarist Andy Summers and drummer Stewart Copeland.",
+  "wrong": {
+   "Drums": "Stewart Copeland was the band's drummer.",
+   "Guitar": "Andy Summers was the band's guitarist."
+  }
+ }
+}

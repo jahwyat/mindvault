@@ -1,6 +1,7 @@
 // 1v1 VS: both players answer the same 10 questions whenever suits them; higher score wins.
 // Wagers are taken from each player's balance when they commit (challenger on sending, opponent on
 // accepting) and the winner takes the pot. Ties, declines and expiries refund.
+import { pickedNote } from "./notes.ts";
 import { randomUUID } from "node:crypto";
 import { LATE_GRACE_MS, readTimeMs } from "../shared/ladder.ts";
 import { VS_BASE_POINTS, VS_EXPIRY_MS, VS_QUESTIONS, VS_TIME_MS, type VsAnswerResult, type VsMatch, type VsQuestion, type VsSide } from "../shared/social.ts";
@@ -103,6 +104,8 @@ export function cancel(db: DB, me: string, id: string): VsMatch {
   const m = row(db, id);
   if (!m || m.challenger !== me) throw new GameError("No such challenge.", 404);
   if (m.status !== "pending") throw new GameError("They already accepted.");
+  // Otherwise you could play first and withdraw any challenge you scored badly on.
+  if (answersOf(db, id, me).length) throw new GameError("You've started playing it, so it stands.");
   tx(db, () => {
     credit(db, me, m.wager);
     db.prepare("UPDATE vs_matches SET status = 'cancelled', finished_at = ? WHERE id = ?").run(Date.now(), id);
@@ -200,6 +203,7 @@ export function answer(db: DB, me: string, id: string, choice: number | null): V
     timedOut,
     correctIndex: a.correct_index,
     explanation: q.explanation,
+    pickedNote: !correct && !timedOut ? pickedNote(db, a.question_id, JSON.parse(a.answers)[choice!]) : undefined,
     points,
     totalPoints: after.reduce((s, x) => s + x.points, 0),
     done: after.length >= VS_QUESTIONS && after.every((x) => x.answered_at !== null),

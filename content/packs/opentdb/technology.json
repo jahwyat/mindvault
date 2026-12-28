@@ -336,17 +336,6 @@
   },
   {
    "category": "technology",
-   "difficulty": 4,
-   "question": "Which of the following computer components can be built using only NAND gates?",
-   "correct": "ALU",
-   "incorrect": [
-    "CPU",
-    "RAM",
-    "Register"
-   ]
-  },
-  {
-   "category": "technology",
    "difficulty": 3,
    "question": "What was the name of the image that features as the default background wallpaper for Windows XP?",
    "correct": "Bliss",
@@ -963,17 +952,6 @@
   },
   {
    "category": "technology",
-   "difficulty": 3,
-   "question": "What does the acronym CDN stand for in terms of networking?",
-   "correct": "Content Delivery Network",
-   "incorrect": [
-    "Content Distribution Network",
-    "Computational Data Network",
-    "Compressed Data Network"
-   ]
-  },
-  {
-   "category": "technology",
    "difficulty": 2,
    "question": "In networking, what does OSPF stand for?",
    "correct": "Open Shortest Path First",
@@ -1548,9 +1526,9 @@
    "category": "technology",
    "difficulty": 2,
    "question": "This mobile OS held the largest market share in 2012.",
-   "correct": "iOS",
+   "correct": "Android",
    "incorrect": [
-    "Android",
+    "iOS",
     "BlackBerry",
     "Symbian"
    ]
@@ -1562,7 +1540,7 @@
    "correct": "Shellshock",
    "incorrect": [
     "Heartbleed",
-    "Bashbug",
+    "Ghost",
     "Stagefright"
    ]
   },

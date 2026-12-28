@@ -1,0 +1,779 @@
+{
+ "pack": "opentriviaqa",
+ "category": "technology",
+ "status": "approved",
+ "attribution": "OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0",
+ "questions": [
+  {
+   "category": "technology",
+   "difficulty": 3,
+   "question": "This programming language that allowed non-scientists to use computers was developed in 1963 by John Kemeny and Thomas Kurtz.",
+   "correct": "BASIC",
+   "incorrect": [
+    "PASCAL",
+    "COBOL",
+    "Visual BASIC"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 4,
+   "question": "We all hate spam on our computers. What is the computer term for sending spam as an instant messenger message?",
+   "correct": "Spim",
+   "incorrect": [
+    "Inspam",
+    "Spamage",
+    "InstaSpam"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 4,
+   "question": "Windows runs most computers. When the first version of the Windows Operating System released?",
+   "correct": "1985",
+   "incorrect": [
+    "1961",
+    "1991",
+    "1971"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 3,
+   "question": "U.S. antitrust lawyers took Microsoft to court claiming that the company tried to use its monopolistic power to destroy this computer language.",
+   "correct": "JAVA",
+   "incorrect": [
+    "LINUS",
+    "LOTUS",
+    "COBOL"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 4,
+   "question": "He is an American businessman, who studied at the University of Texas at Austin with the intention to become a physicist. It was then, that he got interested in computers and even started a computer company called PCs Limited in his dorm room. The company soon became very prosperous.",
+   "correct": "Michael Dell",
+   "incorrect": [
+    "Friedrich Engels",
+    "William Gates",
+    "Larry Ellison"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 4,
+   "question": "This programming language was invented by Grace Murray Hopper, who in 1973 became the first person from the United States and the first woman of any nationality, to be made a Distinguished Fellow of the British Computer Society.",
+   "correct": "COBOL",
+   "incorrect": [
+    "FORTRAN",
+    "VISUAL BASIC",
+    "BASIC"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 3,
+   "question": "An icon or animation to represent a participant used in Internet chat and games is referred to as this.",
+   "correct": "Avatar",
+   "incorrect": [
+    "Bitmap",
+    "Cookie",
+    "Applet"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 4,
+   "question": "If you and I are chatting over the Internet and I write LOL, that means that I am doing this.",
+   "correct": "Laughing",
+   "incorrect": [
+    "Crying",
+    "Sleeping",
+    "Eating"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 3,
+   "question": "Which part of a building is also a computer operating system name?",
+   "correct": "Windows",
+   "incorrect": [
+    "Doors",
+    "Balcony",
+    "Loggia"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 4,
+   "question": "Which animal can be connected to a computer USB port?",
+   "correct": "Mouse",
+   "incorrect": [
+    "Dog",
+    "Rat",
+    "Cat"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 2,
+   "question": "Which wall is used for computer protection in the Internet or other networks?",
+   "correct": "Firewall",
+   "incorrect": [
+    "Wooden wall",
+    "Brickwall",
+    "Protective wall"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 2,
+   "question": "Which celestial body is also a name of a big American vendor of computers, computer components and software?",
+   "correct": "Sun",
+   "incorrect": [
+    "Venus",
+    "Moon",
+    "Pluto"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 3,
+   "question": "The name of which animal group is also a collective name for software errors?",
+   "correct": "Bugs",
+   "incorrect": [
+    "Insects",
+    "Spiders",
+    "Ants"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 4,
+   "question": "Which of these is a computer for bulk data processing?",
+   "correct": "Mainframe",
+   "incorrect": [
+    "A-frame",
+    "Body-on-frame",
+    "Window-frame"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 3,
+   "question": "Which hat is a distribution of the Linux operating system?",
+   "correct": "Red Hat",
+   "incorrect": [
+    "Black Hat",
+    "White Hat",
+    "Blue Hat"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 2,
+   "question": "The name of which island is also a computer programming language name?",
+   "correct": "Java",
+   "incorrect": [
+    "Cuba",
+    "Jamaica",
+    "Malta"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 4,
+   "question": "This country has more Internet Service Providers than any other non-English speaking country.",
+   "correct": "Czech republic",
+   "incorrect": [
+    "Russia",
+    "Romania",
+    "Brazil"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 2,
+   "question": "This was the first popular WWW browser. Microsofts Internet Explorer is also based on it.",
+   "correct": "NCSA Mosaic",
+   "incorrect": [
+    "Opera",
+    "lynx",
+    "Netscape Navigator"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 2,
+   "question": "This is how long it took the Internet to attract 50 million users.",
+   "correct": "4 years",
+   "incorrect": [
+    "20 years",
+    "10 years",
+    "5 years"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 3,
+   "question": "In 1995, this famous American computer outlaw was caught while stealing electronic mail and software. In 1996 he released the book Takedown: The Pursuit and Capture of Americas Most Wanted Computer Outlaw -- By The Man?",
+   "correct": "Kevin Mitnick",
+   "incorrect": [
+    "Robert Morris",
+    "Vladimir Levin",
+    "Tsutomu Shimomura"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 3,
+   "question": "Where is the main Internet computer located?",
+   "correct": "Nowhere",
+   "incorrect": [
+    "Greenwich, England",
+    "New York, New York, USA",
+    "Geneva, Switzerland"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 2,
+   "question": "On the Internet, who or what is a server?",
+   "correct": "The computer on which the programs of a web site run",
+   "incorrect": [
+    "The person who serves the hors doeuvres.",
+    "The person who serves the customers of an Internet Service Provider",
+    "The program which controls a web page"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 3,
+   "question": "ICQ is a type of what?",
+   "correct": "An instant messaging computer program",
+   "incorrect": [
+    "ISP",
+    "Bulletin Board",
+    "Intelligence"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 4,
+   "question": "In Internet parlance, what is a cookie?",
+   "correct": "Something stored on the client computer by a web pages program",
+   "incorrect": [
+    "Something tasty on a web page",
+    "Something made up (or cooked) on a web page",
+    "A portion of a program governing a web page"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 3,
+   "question": "Internet Explorer, Opera and Mozilla are examples of what?",
+   "correct": "Web browsers",
+   "incorrect": [
+    "Internet service providers",
+    "Hypertext transfer protocols",
+    "Search engines"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 4,
+   "question": "In the web address http://www.microsoft.com, the com at the end means what?",
+   "correct": "Commercial",
+   "incorrect": [
+    "Complicated",
+    "Communication",
+    "Compensated"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 3,
+   "question": "What does AFK mean in Internet slang?",
+   "correct": "away from computer keyboard",
+   "incorrect": [
+    "almost french kissed",
+    "as far as i know",
+    "all friends are kooks"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 4,
+   "question": "What does ZZZ mean in Internet slang?",
+   "correct": "tired or bored",
+   "incorrect": [
+    "zz top is great",
+    "zero, zilch, zip",
+    "theres a bee in my house"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 4,
+   "question": "Which of these statements regarding the mathematical constant, pi is incorrect?",
+   "correct": "By using larger and larger computers we can one day find the exact value of pi",
+   "incorrect": [
+    "Pi is transcendental",
+    "People compete to see who can memorize the most digits of pi",
+    "Lars Erickson wrote a symphony based on pi"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 4,
+   "question": "What does IC stand for in a computer?",
+   "correct": "Integrated Circuit",
+   "incorrect": [
+    "Integrated Chip",
+    "InterChip",
+    "InterCircuit"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 2,
+   "question": "What is the big green board in the computer called?",
+   "correct": "motherboard",
+   "incorrect": [
+    "daughter card",
+    "father card",
+    "son board"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 3,
+   "question": "What are the little green boards in the computer called?",
+   "correct": "daughter cards",
+   "incorrect": [
+    "son boards",
+    "father cards",
+    "motherboards"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 3,
+   "question": "What is the hottest part of the computer?",
+   "correct": "CPU",
+   "incorrect": [
+    "Fan",
+    "RAM",
+    "Hard Drive"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 4,
+   "question": "What is the long term memory of the computer?",
+   "correct": "Hard Drive",
+   "incorrect": [
+    "Networking Cards",
+    "RAM",
+    "Motherboards"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 3,
+   "question": "What is the name for a port used to connect peripheral devices (such as keyboards, mouses and digital cameras) to a computer?",
+   "correct": "USB",
+   "incorrect": [
+    "Jack",
+    "Floppy Drive",
+    "BUS"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 3,
+   "question": "Which one of these is an operating system?",
+   "correct": "Vista",
+   "incorrect": [
+    "Norton Anti-Virus",
+    "Office - Professional edition",
+    "Microsoft"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 2,
+   "question": "What capabilities are indicated when the specifications read DVD±RW/CD-RW?",
+   "correct": "The computer is able to read and rewrite to CDs and DVDs.",
+   "incorrect": [
+    "No capabilities are indicated. This is a programming language.",
+    "There are two disc drives, one for DVD and one for CD.",
+    "The DVD and CD drive is removable"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 4,
+   "question": "Which programming language is based on Horn clauses?",
+   "correct": "Prolog",
+   "incorrect": [
+    "Erlang",
+    "Lisp",
+    "PL/I"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 3,
+   "question": "The fundamental book The C Programming Language was written in 1978 by BWK and what other computer scientist?",
+   "correct": "DMR",
+   "incorrect": [
+    "DRM",
+    "MDR",
+    "RMD"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 4,
+   "question": "This person is considered as the Father of Computer, as he invented a counting machine called The Difference Engine.",
+   "correct": "Charles Babbage",
+   "incorrect": [
+    "John Vincent Atanasoff",
+    "Blaise Pascal",
+    "Argani Alunan"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 3,
+   "question": "Many computer drives have a capacity of a terabit. How many bits are in one terabit?",
+   "correct": "1,000,000,000,000",
+   "incorrect": [
+    "1,000",
+    "10",
+    "8"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 3,
+   "question": "When buying a prebuilt (Dell, Gateway, Acer, HP etc...) computer with a hard drive capacity of 250 GB, what will the functional capacity of the hard drive display as when looking at the properties of C drive?",
+   "correct": "232.8 GB",
+   "incorrect": [
+    "240 GB",
+    "250 GB",
+    "249.9 GB"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 2,
+   "question": "When running a 32-bit operating system which amount of RAM can you not functionally upgrade your system to?",
+   "correct": "4 GB",
+   "incorrect": [
+    "3.5 GB",
+    "1 GB",
+    "3 GB"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 4,
+   "question": "This Microsoft operating system, formerly codenamed Blackcomb and Vienna, is intended to succeed Windows Vista.",
+   "correct": "7",
+   "incorrect": [
+    "Mojave",
+    "Vista",
+    "Mac OS X Leopard"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 2,
+   "question": "One famous analog computer was the water integrator, which functioned by manipulation of water through a room of pipes and pumps, where the water levels represented numbers, and the rate of flow represented mathematical operations. Which country built the water integrator?",
+   "correct": "Soviet Union",
+   "incorrect": [
+    "Great Britain",
+    "USA",
+    "Germany"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 3,
+   "question": "This English mathematician, logician and cryptographer is widely regarded as the father of modern computer science.",
+   "correct": "Alan Turing",
+   "incorrect": [
+    "Max Newman",
+    "Ada Lovelace",
+    "John Atanasoff"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 3,
+   "question": "Which was the first implemented high-level general purpose programming language?",
+   "correct": "Fortran",
+   "incorrect": [
+    "Cobol",
+    "BASIC",
+    "Pascal"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 3,
+   "question": "In the 1950s, these electronic components replaced vacuum tubes in the production of computers.",
+   "correct": "transistors",
+   "incorrect": [
+    "diodes",
+    "chips",
+    "processors"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 2,
+   "question": "In their third generation computers flourished, thanks Jack St. Clair Kilbys and Robert Noyces independent invention. What did they invent?",
+   "correct": "integrated circuit (or microchip)",
+   "incorrect": [
+    "the transistor",
+    "the first computer program",
+    "computer memory"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 2,
+   "question": "This computer engineer and co-founder of Apple Computer is often credited with developing the first mass-market home computers.",
+   "correct": "Steve Woz Wozniak",
+   "incorrect": [
+    "Steve Jobs",
+    "Bill Gates",
+    "John Vincent Atanasoff"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 3,
+   "question": "Which was the first version of Microsoft Windows to support Plug and Play?",
+   "correct": "Windows 95",
+   "incorrect": [
+    "Windows 3.11",
+    "Windows XP",
+    "Windows 3.0"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 3,
+   "question": "This person is given credit for coining the term surfing the internet.",
+   "correct": "Jean Armour Polly",
+   "incorrect": [
+    "Marvin Minsky",
+    "Tim Lee-Berniers",
+    "Gregory Chaitin"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 3,
+   "question": "Which of these commands will return a Windows® computers node IP address, Subnet mask and information on whether it was assigned via DHCP and how long the lease is?",
+   "correct": "ipconfig /all",
+   "incorrect": [
+    "ifconfig /all",
+    "ipconfig",
+    "ipsec /total"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 3,
+   "question": "USB connectors let you attach everything from printers to cameras to your computer quickly and easily. What does the abbreviation USB actually stand for?",
+   "correct": "Universal Serial Bus",
+   "incorrect": [
+    "Universal Service Bus",
+    "Ultra Sensitive Bus",
+    "Utility Service Bus"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 2,
+   "question": "In the world of computers, what does PC stand for?",
+   "correct": "Personal Computer",
+   "incorrect": [
+    "Private Computer",
+    "Privileged Computing",
+    "Programmable Computer"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 3,
+   "question": "WWW, an abbreviation well known to Internet lovers, actually stands for what?",
+   "correct": "World Wide Web",
+   "incorrect": [
+    "World Wild Web",
+    "Windows World Wide",
+    "Wonderful World of Web-casting"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 3,
+   "question": "Windows NT is a family of operating systems produced by Microsoft. What does NT stand for?",
+   "correct": "New Technology",
+   "incorrect": [
+    "Network Technology",
+    "Network Terminal",
+    "Networking and Troubleshooting"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 3,
+   "question": "FAT, a file system developed by Microsoft, is the shortened form of what?",
+   "correct": "File Allocation Table",
+   "incorrect": [
+    "File Accessible Table",
+    "File Array Table",
+    "File Acceptance Table"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 4,
+   "question": "The division of a company or university that deals with software technology is often called the IT department. What does IT stand for?",
+   "correct": "Information Technology",
+   "incorrect": [
+    "Inter-networking Technology",
+    "Informatics and Technology",
+    "Internet Technology"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 3,
+   "question": "Use an IMAP server to get advanced mail features. What does IMAP stand for?",
+   "correct": "Internet Message Access Protocol",
+   "incorrect": [
+    "Intelligent Message Account Process",
+    "Internet Massive Access Peak",
+    "Intelligent Messaging Account Protocol"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 3,
+   "question": "Most of the pages on the Web are written in HTML. It stands for this.",
+   "correct": "Hyper Text Markup Language",
+   "incorrect": [
+    "Hillarious Text Message Language",
+    "Hardened Text Message Language",
+    "Hyper Text Make-up Language"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 4,
+   "question": "IRC lets people all over the world chat in virtual rooms, called channels.",
+   "correct": "Internet Relay Chat",
+   "incorrect": [
+    "Internet Rough Chat",
+    "Internet Reality Chat",
+    "Internet Real Chat"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 3,
+   "question": "Which astronomical phenomenon is also a popular programming environment?",
+   "correct": "Eclipse",
+   "incorrect": [
+    "Polar lights",
+    "Equinox",
+    "Comet"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 4,
+   "question": "Which girls name is also a the name of a computer programming language?",
+   "correct": "Ada",
+   "incorrect": [
+    "Amelia",
+    "Anna",
+    "Agnes"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 3,
+   "question": "Which sweets are stored by an Internet browser?",
+   "correct": "Cookies",
+   "incorrect": [
+    "Biscuits",
+    "Candy bars",
+    "Chocolates"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 4,
+   "question": "Which art term is also used to refer to dependencies between computer applications or processes?",
+   "correct": "Choreography",
+   "incorrect": [
+    "Screenplay",
+    "Directing",
+    "Libretto"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 3,
+   "question": "Which small software is actually a software giant from Redmond?",
+   "correct": "Microsoft",
+   "incorrect": [
+    "Milisoft",
+    "Nanosoft",
+    "Minisoft"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 2,
+   "question": "Which letter of the alphabet is also the name of a popular computer programming language?",
+   "correct": "C",
+   "incorrect": [
+    "E",
+    "B",
+    "A"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 3,
+   "question": "In 2002 Ericsson signed a joint agreement with a vendor, whose advanced silicon technology would be used in the core components for Ericssons GPRS and 3G reference design platforms. Who was that vendor?",
+   "correct": "Texas Instruments",
+   "incorrect": [
+    "IBM",
+    "Motorola",
+    "Intel"
+   ]
+  },
+  {
+   "category": "technology",
+   "difficulty": 4,
+   "question": "The subject that studies the solution of a system of linear inequalities is called Linear Programming. Which of these men was most instrumental in its development?",
+   "correct": "George B. Dantzig",
+   "incorrect": [
+    "Sir Isaac Barrow",
+    "Sir Isaac Newton",
+    "Alfred Whitehead"
+   ]
+  }
+  
+ ]
+}

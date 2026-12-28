@@ -1,0 +1,7 @@
+[Unit]
+Description=Back up the Mindvault database
+
+[Service]
+Type=oneshot
+User=jahwyat
+ExecStart=/usr/bin/python3 /home/jahwyat/mindvault/app/deploy/pi/backup.py

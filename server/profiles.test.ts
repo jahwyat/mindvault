@@ -1,6 +1,6 @@
-import { describe, expect, it } from "vitest";
+import { describe, expect, it, vi } from "vitest";
 import { openDb } from "./db.ts";
-import { PIN_MAX_FAILURES, authenticate, createProfile, loginWithPin, lookupPlayer } from "./profiles.ts";
+import { ACCOUNT_MAX_FAILURES, PIN_MAX_FAILURES, authenticate, createProfile, loginWithPin, lookupPlayer } from "./profiles.ts";
 
 const setup = () => {
   const db = openDb(":memory:");
@@ -43,6 +43,16 @@ describe("name + PIN accounts", () => {
   });
 });
 
+describe("guessing from many connections", () => {
+  it("pauses PIN sign-in for that account, without signing anyone out", () => {
+    const db = openDb(":memory:");
+    const kim = createProfile(db, "Kim", "4821", "PC");
+    for (let i = 0; i < ACCOUNT_MAX_FAILURES; i++) fail(() => loginWithPin(db, "Kim", "0000", "x", `7.7.${i}.1`));
+    expect(fail(() => loginWithPin(db, "Kim", "4821", "x", "8.8.8.8"))).toBe("locked");
+    expect(authenticate(db, kim.profile.id, kim.token)).toBe(kim.profile.id);
+  });
+});
+
 describe("display names", () => {
   it("changing your display name keeps the sign-in name, so name + PIN still works", async () => {
     const { db, josh } = setup();
@@ -53,5 +63,21 @@ describe("display names", () => {
     expect(p.accountName).toBe("Josh");
     expect(loginWithPin(db, "josh", "4821", "phone", "10.0.0.9").profile.id).toBe(josh.profile.id);
     expect(lookupPlayer(db, "The Quizfather").exists).toBe(false);
+  });
+});
+
+describe("one connection guessing", () => {
+  it("waits longer each time, so it can't use up the account's daily allowance", () => {
+    vi.useFakeTimers();
+    const db = openDb(":memory:");
+    createProfile(db, "Lee", "4821", "PC");
+    let tried = 0;
+    for (let minute = 0; minute < 24 * 60; minute += 5) {
+      while (fail(() => loginWithPin(db, "Lee", "0000", "x", "9.9.9.9")) === "wrong_pin") tried++;
+      vi.advanceTimersByTime(5 * 60_000);
+    }
+    expect(tried).toBeLessThan(ACCOUNT_MAX_FAILURES / 2);
+    expect(loginWithPin(db, "Lee", "4821", "x", "10.0.0.3").profile.name).toBe("Lee");
+    vi.useRealTimers();
   });
 });

@@ -1,0 +1,1647 @@
+{
+ "pack": "opentriviaqa",
+ "category": "astronomy",
+ "status": "approved",
+ "attribution": "OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0",
+ "questions": [
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "Which of the following astronauts was not among the first human beings to orbit the moon?",
+   "correct": "John Young",
+   "incorrect": [
+    "James Lovell",
+    "Frank Borman",
+    "William Anders"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 2,
+   "question": "What NASA astronauts made the first untethered space walk in history in 1984?",
+   "correct": "Bruce McCandless II and Robert L. Stewart",
+   "incorrect": [
+    "Terence T. Henricks and Bruce E. Melnick",
+    "Aleksandr Balandin and Vladimir Dzhanibekov",
+    "Anna Lee Fisher and Frederick D. Gregory"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 2,
+   "question": "How many planets are in the Solar System?",
+   "correct": "8",
+   "incorrect": [
+    "10",
+    "15",
+    "12"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 4,
+   "question": "On August 6, 2012, the Curiosity rover, which is part of a NASA mission, successfully landed on this planet.",
+   "correct": "Mars",
+   "incorrect": [
+    "Venus",
+    "Neptune",
+    "Mercury"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 2,
+   "question": "On what other planet of the Solar System have scientist observed a phenomenon similar to snow?",
+   "correct": "Venus",
+   "incorrect": [
+    "Mercury",
+    "Uranus",
+    "Neptune"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "Which of the planets in the solar system has a storm on it that scientists have dubbed the Big Red Spot?",
+   "correct": "Jupiter",
+   "incorrect": [
+    "Neptune",
+    "Uranus",
+    "Saturn"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 2,
+   "question": "The home planet of Ford Prefect (from The Hitchhikers Guide to the Galaxy) is said to be somewhere in the vicinity of this star. The star is also the second-brightest one in the constellation Orion.",
+   "correct": "Betelgeuse",
+   "incorrect": [
+    "Rigel",
+    "Aldebaran",
+    "Sirius"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "The Andromeda Galaxy, also known as M31, is visible to the naked eye, but only when the sky is very dark. The Persian astronomer Abd-al-Rahman Al Sufi described it as a small cloud in 964, but years later it became clear that it was a galaxy of this kind.",
+   "correct": "Spiral",
+   "incorrect": [
+    "Elliptical",
+    "Cubic",
+    "Irregular"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "This dog was the first living being to orbit planet Earth. She went into space aboard the Soviet Unions Sputnik 2 on November 3, 1957.",
+   "correct": "Laika",
+   "incorrect": [
+    "Goofy",
+    "Ch. Bolero Dolce Sinfonia",
+    "Orbits"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "These small bodies are considered left overs from the formation of the Solar system some 4.6 billion years ago.",
+   "correct": "Asteroids",
+   "incorrect": [
+    "Nebulae",
+    "Stars",
+    "Planets"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "This planet is slightly smaller than Earth and its closest neighbor (excluding the Moon).",
+   "correct": "Venus",
+   "incorrect": [
+    "Uranus",
+    "Mars",
+    "Saturn"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "This planet is has the largest group of moons - 31, but it is best known for its ring system.",
+   "correct": "Saturn",
+   "incorrect": [
+    "Neptune",
+    "Mars",
+    "Venus"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "This planet of the Solar System was named after a Greek god of the sea and earthquakes. The name is actually the Roman translation of the gods name.",
+   "correct": "Neptune",
+   "incorrect": [
+    "Mercury",
+    "Pluto",
+    "Uranus"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "As this is the closest planet to the Sun, its temperatures at the surface range between -300 and 800 F (hot enough for lead to melt).",
+   "correct": "Mercury",
+   "incorrect": [
+    "Neptune",
+    "Pluto",
+    "Venus"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "The surface of this planet is unique, it is the only one which has water in large quantities.",
+   "correct": "Earth",
+   "incorrect": [
+    "Saturn",
+    "Pluto",
+    "Mars"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 4,
+   "question": "Which Solar System celestial bodys revolution around the Sun takes 248 years?",
+   "correct": "Pluto",
+   "incorrect": [
+    "Saturn",
+    "Neptune",
+    "Uranus"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "This is the largest planet in our solar system. It is most famous for its Great Red Spot.",
+   "correct": "Jupiter",
+   "incorrect": [
+    "Mars",
+    "Neptune",
+    "Saturn"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "Miranda, Ariel, Umbriel, Titania, Oberon, Caliban, and Sycorax are names of the icy moons of this planet.",
+   "correct": "Uranus",
+   "incorrect": [
+    "Jupiter",
+    "Saturn",
+    "Venus"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "What term do scientists use to denote the gradual warming of the planet due to absorption of infrared radiation by the atmosphere?",
+   "correct": "Greenhouse effect",
+   "incorrect": [
+    "Ozone depletion",
+    "Atmospheric termoincrease",
+    "Global dimming"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 4,
+   "question": "This moon is the most volcanic object in the solar system. Its volcanoes erupt sulfur, sulfur dioxide and silicate rock, constantly resurfacing it.",
+   "correct": "Io",
+   "incorrect": [
+    "Titania",
+    "Ganymede",
+    "Europa"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 4,
+   "question": "Contrary to this celestial bodys true nature, the term asteroid means what according to its greek origins?",
+   "correct": "Star-like",
+   "incorrect": [
+    "Cone-shaped",
+    "Planet-like",
+    "Drifting freely"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 4,
+   "question": "Where can an asteroid belt, a region of greatest concentration of orbiting asteroids, be found nearest to Earth?",
+   "correct": "Between Mars and Jupiter",
+   "incorrect": [
+    "Between Jupiter and Saturn",
+    "Between Uranus and Neptune",
+    "Beyond Pluto"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "Distances in the universe are enormous compared to those we are used to, so scientists use light years for measurement. Approximately how many miles does a light year represent?",
+   "correct": "Six trillion miles",
+   "incorrect": [
+    "Six zillion miles",
+    "Six million miles",
+    "Six billion miles"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "The discovery of cosmic object 2003 UB313 caused much stir in astronomers circles. Its discoverers declared 2003 UB313 to be what?",
+   "correct": "The tenth planet in the Solar system",
+   "incorrect": [
+    "A new galaxy",
+    "A possible black hole near the edge of the Solar system",
+    "A planetary system with signs of intelligent life"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 4,
+   "question": "On May 5, 1961, this man became the first U.S. astronaut in space.",
+   "correct": "Alan Shepard",
+   "incorrect": [
+    "Buzz Aldrin",
+    "Neil Armstrong",
+    "John Glenn"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "In 2001, NASA sent this unmanned spacecraft to orbit Mars in search of signs of water and volcanic activity on the surface.",
+   "correct": "Mars Odyssey",
+   "incorrect": [
+    "Mars Exploration Rover",
+    "Mars Reconnaissance Orbiter",
+    "Mars Pathfinder"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "On January 19, 2006 NASA launched the unmanned mission New Horizons to explore Pluto, on a one-way trip of how many years?",
+   "correct": "9",
+   "incorrect": [
+    "4",
+    "15",
+    "13"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "The International Space Station is a joint project of five space agencies, including NASA. Which Space Agency is not part of the project?",
+   "correct": "China National Space Administration",
+   "incorrect": [
+    "Russian Federal Space Agency",
+    "Canadian Space Agency",
+    "Japan Aerospace Exploration Agency"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 2,
+   "question": "Which is the largest planet in the Solar System?",
+   "correct": "Jupiter",
+   "incorrect": [
+    "Mars",
+    "Saturn",
+    "Venus"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 2,
+   "question": "Which planet has been described as a sister planet to Earth?",
+   "correct": "Venus",
+   "incorrect": [
+    "Mercury",
+    "Saturn",
+    "Mars"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "Which planet has been demoted from its planet status by scientists like Neil Tyson, Director of the Hayden Planetarium?",
+   "correct": "Pluto",
+   "incorrect": [
+    "Neptune",
+    "Uranus",
+    "Mercury"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 4,
+   "question": "Which planet was named after the ancient Romans’ king of the gods?",
+   "correct": "Jupiter",
+   "incorrect": [
+    "Mars",
+    "Neptune",
+    "Saturn"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "Which planet of the Solar System has been nicknamed The Red Planet?",
+   "correct": "Mars",
+   "incorrect": [
+    "Mercury",
+    "Neptune",
+    "Venus"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "Which planet was named after the Roman god of war?",
+   "correct": "Mars",
+   "incorrect": [
+    "Uranus",
+    "Mercury",
+    "Saturn"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "Io and Europa are two of the larger satellites of which Solar System planet?",
+   "correct": "Jupiter",
+   "incorrect": [
+    "Pluto",
+    "Venus",
+    "Saturn"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "Which planet of the Solar System is nicknamed the Blue Planet?",
+   "correct": "Earth",
+   "incorrect": [
+    "Neptune",
+    "Venus",
+    "Saturn"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "Which of the following planets is closest to the Sun?",
+   "correct": "Mercury",
+   "incorrect": [
+    "Venus",
+    "Mars",
+    "Earth"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "What is the distinctive feature of the sixth planet of the Solar System (counted from the Sun)?",
+   "correct": "Its equatorial rings",
+   "incorrect": [
+    "Its gigantic craters",
+    "Its active volcanoes",
+    "Its silver coloring"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "Which planet of the Solar System is also known as The Evening Star?",
+   "correct": "Venus",
+   "incorrect": [
+    "Mars",
+    "Earth",
+    "Uranus"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 4,
+   "question": "Which of the following Solar System planets was not named after a Greek or Roman God?",
+   "correct": "Earth",
+   "incorrect": [
+    "Mercury",
+    "Saturn",
+    "Uranus"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 2,
+   "question": "Which is the largest of the so-called terrestrial planets of the Solar System?",
+   "correct": "Earth",
+   "incorrect": [
+    "Mars",
+    "Venus",
+    "Jupiter"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 2,
+   "question": "2007 marked what approximate number of people living on our planet?",
+   "correct": "6,600,000,000",
+   "incorrect": [
+    "60,000,000,000",
+    "660,000,000,000",
+    "6,600,000,000,000"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "How often does Halleys comet appear?",
+   "correct": "Every 76 years",
+   "incorrect": [
+    "Every 100 years",
+    "Every 30 years",
+    "Every 25 years"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "English physicist, mathematician, and astronomer Sir Isaac Newton presented his findings on the universal law of gravity in his work commonly referred to as Principia Mathematica, which was published in what year?",
+   "correct": "1687",
+   "incorrect": [
+    "1535",
+    "1720",
+    "1477"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 4,
+   "question": "High surface tension, one of waters properties, is crucial for the survival of life on the planet, because it enables what vital process?",
+   "correct": "Transport of nutrients",
+   "incorrect": [
+    "Dissolving of nutrients",
+    "Recycling of nutrients",
+    "Formation of nutrients"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "This star, the second brightest star in the constellation Orion, is a red supergiant.",
+   "correct": "Betelgeuse",
+   "incorrect": [
+    "Spica",
+    "Pollux",
+    "Sirius"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "This constellation in the Northern Hemisphere was named after a Greek mythological figure, whose name is translated as ruler over men.",
+   "correct": "Andromeda",
+   "incorrect": [
+    "Centaurus",
+    "Cassiopeia",
+    "Hercules"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "How long does it take for the planet Earth to orbit the Sun once?",
+   "correct": "365 Days",
+   "incorrect": [
+    "2 Years",
+    "8 Months",
+    "24 Hours"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "How long is one day on planet Earth?",
+   "correct": "About 24 hours",
+   "incorrect": [
+    "About 26 hours",
+    "About 36 hours",
+    "About 22 hours"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "Which planet in the Solar System is sometimes referred to as Earths sister planet?",
+   "correct": "Venus",
+   "incorrect": [
+    "Mercury",
+    "Mars",
+    "Pluto"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 4,
+   "question": "The Earth orbits the Sun at an average distance of how many million miles?",
+   "correct": "93",
+   "incorrect": [
+    "42",
+    "89",
+    "101"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 2,
+   "question": "Scientists estimate that the Earth and the Solar System were formed how long ago?",
+   "correct": "4.5 billion years",
+   "incorrect": [
+    "100 million years",
+    "10 billion years",
+    "3.5 billion years"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 2,
+   "question": "Name the point where an objects orbit passes through the plane of Earths orbit.",
+   "correct": "Node",
+   "incorrect": [
+    "Apogee",
+    "Prominence",
+    "Perigee"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 4,
+   "question": "Because of the lack of atmosphere, the craters on most celestial bodies from the solar system remain preserved for hundreds of millions or billions of years. The largest known crater within the solar system is located on which natural satellite?",
+   "correct": "The Moon",
+   "incorrect": [
+    "Titan",
+    "Deimos",
+    "Io"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 2,
+   "question": "Larger than Pluto and Mercury, this natural satellite is the largest moon of the entire solar system.",
+   "correct": "Ganymede",
+   "incorrect": [
+    "Titan",
+    "Callisto",
+    "Europa"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 4,
+   "question": "Which is the planet with the biggest number of natural satellites in the solar system?",
+   "correct": "Saturn",
+   "incorrect": [
+    "Uranus",
+    "Neptune",
+    "Jupiter"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "Which of these characteristics makes Saturns moon Titan unique among all moons in the solar system?",
+   "correct": "It is the only moon to have a dense atmosphere.",
+   "incorrect": [
+    "It is the only moon that is considered a captured object.",
+    "It is the only moon with active volcanoes on its surface.",
+    "It is the only moon to have a retrograde orbit."
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 2,
+   "question": "There have been numerous debates over whether this moon, discovered in 1978, should be considered a satellite or a separate planet.",
+   "correct": "Charon",
+   "incorrect": [
+    "Nereid",
+    "Nix",
+    "Umbriel"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 4,
+   "question": "Which of the four Galilean moons of Jupiter is noted as the most volcanically active body in the solar system?",
+   "correct": "Io",
+   "incorrect": [
+    "Europa",
+    "Callisto",
+    "Ganymede"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "Named after the leading sylph in Alexander Popes poem Rape of the Lock, the moon Ariel is the natural satellite of which planet of the solar system?",
+   "correct": "Uranus",
+   "incorrect": [
+    "Jupiter",
+    "Neptune",
+    "Saturn"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "This celestial body is the darkest of Uranus larger moons and its most distinctive feature is a large equatorial ring of bright material (supposedly a crater) named Wunda, which contrasts with the rest of the planet’s dark surface.",
+   "correct": "Umbriel",
+   "incorrect": [
+    "Oberon",
+    "Titania",
+    "Ariel"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 4,
+   "question": "The earliest trees on the planet were a type of ferns and are considered to have appeared in which period of Earths geological history?",
+   "correct": "Paleozoic",
+   "incorrect": [
+    "Cenozoic",
+    "Precambrian",
+    "Mesozoic"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 4,
+   "question": "Mark the incorrect statement about sequoias, which are among the largest and oldest trees on the planet.",
+   "correct": "Sequoias can reach up to 150 m (490 ft) in height.",
+   "incorrect": [
+    "Sequoias are evergreen trees.",
+    "Sequoias are monoecious trees.",
+    "Sequoias can live for more than 2000 years."
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 4,
+   "question": "The water cycle is the continuous movement of water above and below the surface of the planet. What is this process also known as?",
+   "correct": "Hydrologic cycle",
+   "incorrect": [
+    "Hydroscopic cycle",
+    "Hydrographic cycle",
+    "Hydrodynamic cycle"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 4,
+   "question": "Ice caps and glaciers are the second largest water reservoirs on Earth after oceans. What percent of the planet’s water do they hold?",
+   "correct": "2 %",
+   "incorrect": [
+    "18 %",
+    "10 %",
+    "5 %"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "This defect of Earths atmosphere, caused by industrial pollution, lets more radiation reach the surface of our planet.",
+   "correct": "The Ozone Hole",
+   "incorrect": [
+    "The Greenhouse Hole",
+    "The Smoke Hole",
+    "Smog Tear"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "What is the closest point to the sun in the Earths orbit called?",
+   "correct": "Perihelion",
+   "incorrect": [
+    "Aphelion",
+    "Summer Solstice",
+    "Autumnal Equinox"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "When was the Hubble Space Telescope put into orbit by the Space Shuttle?",
+   "correct": "1990",
+   "incorrect": [
+    "1991",
+    "1992",
+    "1993"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 4,
+   "question": "Who was the first person to orbit the Earth?",
+   "correct": "Yuri Gagarin",
+   "incorrect": [
+    "Georgi Dobrovolski",
+    "Neil Armstrong",
+    "Kerim Kerimov"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 2,
+   "question": "What is the name of the dog, that became the first earthling to enter orbit?",
+   "correct": "Laika",
+   "incorrect": [
+    "Lisichka",
+    "Rover",
+    "Belka"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "Which Russian astronaut became the first person to be married in space, while he was on the International Space Station?",
+   "correct": "Yuri Malenchenko",
+   "incorrect": [
+    "Vladimir Dezhurov",
+    "Yuri Gidzenko",
+    "Sergei K. Krikalev"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 4,
+   "question": "Name the first four planets of the Solar System in order of their distance from the Sun?",
+   "correct": "Mercury, Venus, Earth, Mars",
+   "incorrect": [
+    "Mars, Venus, Earth, Mercury",
+    "Jupiter, Venus, Mars, Earth",
+    "Saturn, Pluto, Jupiter, Earth"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 4,
+   "question": "What is the largest planet in the solar system?",
+   "correct": "Jupiter",
+   "incorrect": [
+    "Neptune",
+    "Mars",
+    "Venus"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 2,
+   "question": "Fill in the missing letter in this chain that has to do with the Solar System we live in: M, V, E, M, J, _, U, N.",
+   "correct": "S",
+   "incorrect": [
+    "R",
+    "P",
+    "B"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "What is the name of the Galaxy that our Solar System is a part of?",
+   "correct": "Milky Way",
+   "incorrect": [
+    "The Large Magellanic Cloud",
+    "Andromeda",
+    "Hollywood"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "What is the weight of the smallest known bird egg on the planet?",
+   "correct": "0,5 grams",
+   "incorrect": [
+    "2,5 grams",
+    "5 grams",
+    "1 gram"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 2,
+   "question": "The Arecibo Observatory, located approximately 12 miles south-southwest from Arecibo, Puerto Rico, is notable for owning the worlds largest single-aperture telescope of this type.",
+   "correct": "Radio telescope",
+   "incorrect": [
+    "Dioptric telescope",
+    "Catadioptric telescope",
+    "Catoptric telescope"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 4,
+   "question": "The Hubble Space Telescope in orbit around the Earth has become one of the most important telescopes in the history of astronomy since its launch in 1990. It doesnt work in which one of these wavelength regimes?",
+   "correct": "Radio",
+   "incorrect": [
+    "Optical",
+    "Ultraviolet",
+    "Near-infrared"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 4,
+   "question": "All planets, comets and asteroids orbit around the Sun. What percentage of the Solar Systems mass does the Sun account for?",
+   "correct": "99.8%",
+   "incorrect": [
+    "around one-half",
+    "86.2%",
+    "around 10%"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "Ancient Greek astronomer Aristarchus was the first person to present the theory that the sun is at the center of the solar system (heliocentrism). However in the 16th century, this Polish astronomer was first to formulate a scientifically based heliocentric study.",
+   "correct": "Nicolaus Copernicus",
+   "incorrect": [
+    "Giovanni Cassini",
+    "Thomas Harriot",
+    "Galileo Galilei"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "The planet Mars is named after which of the following?",
+   "correct": "Roman God of War",
+   "incorrect": [
+    "A Candy Bar",
+    "Roman God of Peace",
+    "Greek God of the Sea"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "What was the name of the first spacecraft to study Mars?",
+   "correct": "Mariner 4",
+   "incorrect": [
+    "Viking 1",
+    "Mars 2",
+    "Viking 2"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 2,
+   "question": "Mars has the tallest known mountain in the Solar System. What is its name?",
+   "correct": "Olympus Mons",
+   "incorrect": [
+    "Arsia Mons",
+    "Syrtis Major",
+    "Tharsis"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "What astronomer was the first to see canali on the surface of Mars?",
+   "correct": "Giovanni Shiaparelli",
+   "incorrect": [
+    "Sir Isaac Newton",
+    "Galileo",
+    "Percival Lowell"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 4,
+   "question": "What kind of Galaxy is the Milky Way?",
+   "correct": "Barred Spiral",
+   "incorrect": [
+    "Elliptical",
+    "Spiral",
+    "Irregular"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 2,
+   "question": "What is the most distant object you can see unaided under the best possible conditions?",
+   "correct": "Triangulum Galaxy(M33)",
+   "incorrect": [
+    "Andromeda Galaxy(M31)",
+    "The Large Magellanic Cloud",
+    "The Whirlpool Galaxy(M51)"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 4,
+   "question": "Which ancient Greek astronomer cataloged 48 of the constellations?",
+   "correct": "Ptolemy",
+   "incorrect": [
+    "Plato",
+    "Aristotle",
+    "Aristarchus"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "Which transit of planets against the Sun obscures the most of its disk?",
+   "correct": "Transit of Jupiter, viewed from Saturn",
+   "incorrect": [
+    "Transit of Earth, viewed from Mars",
+    "Transit of Uranus, viewed from Neptune",
+    "Transit of Saturn, viewed from Uranus"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "In which constellation did the brightest (Apparent magnitude -9) supernova occur?",
+   "correct": "Lupus",
+   "incorrect": [
+    "Crater",
+    "Antlia",
+    "Hydra"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "Which planet has an apparent magnitude of -2.8 to -1.6?",
+   "correct": "Jupiter",
+   "incorrect": [
+    "Venus",
+    "Mercury",
+    "Mars"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "The Planet Venus orbits the Sun once every how many days?",
+   "correct": "225",
+   "incorrect": [
+    "325",
+    "200",
+    "125"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "Venus has the densest atmosphere of the Solar System. What gaseous element comprises the bulk of the atmosphere?",
+   "correct": "Carbon Dioxide",
+   "incorrect": [
+    "Oxygen",
+    "Neon",
+    "Helium"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 2,
+   "question": "Because of the Greenhouse Effect, Venus has the hottest surface temperature in the Solar System. What is the average temperature on Venus?",
+   "correct": "460 Degrees C.",
+   "incorrect": [
+    "1,200 Degrees C.",
+    "135 Degrees C.",
+    "800 Degrees C."
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 4,
+   "question": "Who was the first US Senator to fly on the Space Shuttle?",
+   "correct": "Jake Garn",
+   "incorrect": [
+    "Bill Bradley",
+    "Tom McMillan",
+    "John Glenn"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "Which of the three astronauts from Apollo 11 has lost a child in 1962?",
+   "correct": "Neil Armstrong",
+   "incorrect": [
+    "Both Collins and Armstrong",
+    "Edwin Eugene Buzz Aldrin, Jr.",
+    "Michael Collins"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 2,
+   "question": "How much time did the astronauts from Apollo 11 spend on the lunar surface?",
+   "correct": "2½ hours",
+   "incorrect": [
+    "About 60 minutes",
+    "5 hours",
+    "35 minutes"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 4,
+   "question": "The North Star, Polaris, is located within which constellation?",
+   "correct": "Ursa Minor",
+   "incorrect": [
+    "Ursa Major",
+    "Canis Lupus",
+    "Canis Minor"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 4,
+   "question": "What is the constellation Ursa Major commonly known as?",
+   "correct": "The Big Dipper",
+   "incorrect": [
+    "The Great Fisherman",
+    "The Lion",
+    "Hercules"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 2,
+   "question": "Which of the following is NOT a constellation of the Zodiac (the ring of constellations that the sun passes through each year)?",
+   "correct": "The Winged Horse",
+   "incorrect": [
+    "The Fish",
+    "The Crab",
+    "The Archer"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "In what year did 23-year-old American Clyde Tombough discover Pluto, or Planet X, as it was termed then?",
+   "correct": "1930",
+   "incorrect": [
+    "1878",
+    "1910",
+    "1754"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 4,
+   "question": "Which of these statements is NOT true about Pluto?",
+   "correct": "It is the largest object of the Solar Systems asteroid belt.",
+   "incorrect": [
+    "It is a dwarf-planet.",
+    "It is a binary planet.",
+    "It is a member of the Kupier belt."
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 4,
+   "question": "Which is the wrong statement about the features of Plutos orbit?",
+   "correct": "At certain moments in time, it crosses Neptunes orbit.",
+   "incorrect": [
+    "In the long term, it is chaotic.",
+    "It is inclined compared to the plane of other planets orbits.",
+    "It is elliptical."
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 2,
+   "question": "The reclassification of Pluto as a dwarf planet in 2006 caused the emerging of what?",
+   "correct": "New word in English",
+   "incorrect": [
+    "Risings among astronomy teaches in the USA",
+    "New ethnical conflicts in the Middle East",
+    "A sect of violent Pluto followers"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 2,
+   "question": "The planet Jupiter was named after the chief God in Roman Mythology. What is the name of his Greek counterpart?",
+   "correct": "Zeus",
+   "incorrect": [
+    "Apollo",
+    "Ares",
+    "Hara"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 2,
+   "question": "How many Earth years does it take for Jupiter to complete one orbit around the Sun?",
+   "correct": "11.8 years",
+   "incorrect": [
+    "10.5 years",
+    "22.4 years",
+    "5.5 years"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 4,
+   "question": "The planet Jupiter orbits the Sun at an average distance of how many kilometers?",
+   "correct": "778,000,000",
+   "incorrect": [
+    "77,800,000",
+    "778,000",
+    "7,780,000"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "How long is one day on the planet Jupiter?",
+   "correct": "Just under 10 hours",
+   "incorrect": [
+    "Just over 12 hours",
+    "24 hours",
+    "55 hours"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "What was the first spacecraft to fly by Jupiter?",
+   "correct": "Pioneer 10",
+   "incorrect": [
+    "Voyager 1",
+    "Pioneer 11",
+    "Voyager 2"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 4,
+   "question": "German astronomer Johannes Kepler showed that the planets circle the Sun in this type of path.",
+   "correct": "Ellipse",
+   "incorrect": [
+    "Ray",
+    "Circle",
+    "Hyperbola"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "What is the diameter of planet Mercury?",
+   "correct": "4,878 km / 3 031 miles",
+   "incorrect": [
+    "10,787 km / 6,702 miles",
+    "983 km / 610 miles",
+    "3,576 km / 2 222 miles"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 2,
+   "question": "What was the first spacecraft to study the planet Mercury?",
+   "correct": "Mariner 10",
+   "incorrect": [
+    "Voyager 2",
+    "Mariner 11",
+    "Mariner 9"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "How long does it take for the planet Mercury to orbit the Sun once?",
+   "correct": "88 days",
+   "incorrect": [
+    "2 years",
+    "44 days",
+    "365 days"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "What was the star at the center of the Solar System called by the Romans?",
+   "correct": "Sol",
+   "incorrect": [
+    "Helios",
+    "Aredid",
+    "Sun"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 2,
+   "question": "How long is a day on the planet Mars?",
+   "correct": "24.6 Earth hours",
+   "incorrect": [
+    "48 Earth hours",
+    "26 Earth hours",
+    "12.6 Earth hours"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 2,
+   "question": "How long does it take Saturn to complete one orbit around the Sun?",
+   "correct": "just under 30 years",
+   "incorrect": [
+    "just over 20 years",
+    "18 years exactly",
+    "about 15 years"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "What is the name of the spacecraft that entered Saturns orbit in 2004?",
+   "correct": "Cassini",
+   "incorrect": [
+    "Pioneer 11",
+    "Voyager 2",
+    "Galileo"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 2,
+   "question": "On what date was the planet Neptune discovered?",
+   "correct": "September 23, 1846.",
+   "incorrect": [
+    "August 19, 1901.",
+    "May 3, 1865.",
+    "December 19, 1888."
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 4,
+   "question": "How long does it take Neptune to orbit the Sun once?",
+   "correct": "165 years",
+   "incorrect": [
+    "211 years",
+    "89 years",
+    "128 years"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "How long is one day on the planet Neptune?",
+   "correct": "Just over 16 hours",
+   "incorrect": [
+    "Just over 23 hours",
+    "Just under 17 hours",
+    "Just under 10 hours"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 4,
+   "question": "What was the name of the first spacecraft that visited Neptune?",
+   "correct": "Voyager 2",
+   "incorrect": [
+    "Voyager 1",
+    "Pioneer 10",
+    "Pioneer 11"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "How many major planets are there in the Solar System?",
+   "correct": "8",
+   "incorrect": [
+    "10",
+    "9",
+    "11"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "How are the orbits in which the electrons of the atom reside called?",
+   "correct": "Electron shells",
+   "incorrect": [
+    "Electron orbits",
+    "Electron paths",
+    "Electron circles"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "By what name was the closest planet to the Sun called by the Greeks?",
+   "correct": "Hermes",
+   "incorrect": [
+    "Kokhav Hamah",
+    "Hermaon",
+    "Mercury"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 4,
+   "question": "What is Mercurys spin-orbit resonance?",
+   "correct": "3:2",
+   "incorrect": [
+    "1:1",
+    "8:5",
+    "3:4"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 2,
+   "question": "What is the planet Uranus named after?",
+   "correct": "The Greek god of the sky",
+   "incorrect": [
+    "The Egyptian god of the sky",
+    "The Roman god of the sky",
+    "The Babylonian god of the sky"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "How many years does it take for the planet Uranus to orbit the Sun once?",
+   "correct": "84",
+   "incorrect": [
+    "104",
+    "64",
+    "44"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 4,
+   "question": "What is the name of the first spacecraft to study the planet Uranus?",
+   "correct": "Voyager 2",
+   "incorrect": [
+    "Pioneer 11",
+    "Pioneer 10",
+    "Voyager 1"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 4,
+   "question": "How many separate rings does the planet Uranus have according to observations made with the Hubble Space Telescope in 2005?",
+   "correct": "13 rings",
+   "incorrect": [
+    "7 rings",
+    "Uranus does not have any rings.",
+    "5 rings"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "Who was Charles Darwins second son and fifth child, who became a prominent astronomer and mathematician?",
+   "correct": "George Howard Darwin",
+   "incorrect": [
+    "Leonard Darwin",
+    "Francis Darwin",
+    "William Erasmus Darwin"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 2,
+   "question": "What did alchemists associate the planets with?",
+   "correct": "Metals",
+   "incorrect": [
+    "Women",
+    "Animals",
+    "Dreams"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 4,
+   "question": "Which of these orders the terrestrial planets from smallest to largest by diameter?",
+   "correct": "Mercury, Mars, Venus, Earth",
+   "incorrect": [
+    "Mars, Mercury, Earth, Venus",
+    "Venus, Mercury, Mars, Earth",
+    "Mars, Mercury, Venus, Earth"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "Jupiter, the fifth planet from the Sun, has atmosphere composed of what gases?",
+   "correct": "Hydrogen and helium",
+   "incorrect": [
+    "Oxygen and hydrogen",
+    "Hydrogen and nitrogen",
+    "Oxygen and nitrogen"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 4,
+   "question": "According to the distance between the planets and the Sun, Jupiter is situated between which two planets in the Solar system?",
+   "correct": "Mars and Saturn",
+   "incorrect": [
+    "Mercury and Venus",
+    "Venus and Earth",
+    "Neptune and Pluto"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 2,
+   "question": "The first directly-observed collision between two solar system bodies was between Jupiter and which comet?",
+   "correct": "Shoemaker-Levy 9",
+   "incorrect": [
+    "Hale-Bopp",
+    "Schwassmann-Wachmann",
+    "Tuttle-Giacobini-Kresak"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 2,
+   "question": "The four Jovian planets in the Solar system are Jupiter, Saturn, Neptune and which other planet?",
+   "correct": "Uranus",
+   "incorrect": [
+    "Mars",
+    "Venus",
+    "Earth"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "Jupiter, the largest planet in the Solar system, is the ruling planet of which astrological sign?",
+   "correct": "Sagittarius",
+   "incorrect": [
+    "Aries",
+    "Gemini",
+    "Libra"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "Which of these names refers to a large group of asteroids in Jupiters orbit?",
+   "correct": "The Trojan asteroids",
+   "incorrect": [
+    "The Hellenic asteroids",
+    "The Roman asteroids",
+    "The Martian asteroids"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "Which is the hottest planet of the Solar System?",
+   "correct": "Venus",
+   "incorrect": [
+    "Mars",
+    "Mercury",
+    "Uranus"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "Which planet of the Solar System has the most moons?",
+   "correct": "Saturn",
+   "incorrect": [
+    "Mars",
+    "Jupiter",
+    "Pluto"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "This type of orchid, discovered by Charles Darwin, is pollinated by the hawkmoth, an insect with a long tongue.",
+   "correct": "The Comet Orchid",
+   "incorrect": [
+    "Stargaser",
+    "Clivia miniata",
+    "Sundew"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "Which two planets of the Solar System, characterized by a low magnetic field, have no moons at all?",
+   "correct": "Mercury and Venus",
+   "incorrect": [
+    "Mercury and Mars",
+    "Venus and Jupiter",
+    "Venus and Mars"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 4,
+   "question": "Which natural satellite is Jupiters largest moon as well as the largest moon in the whole Solar System?",
+   "correct": "Ganymede",
+   "incorrect": [
+    "Titan",
+    "Io",
+    "Europa"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "This space object, named after the mythological son of Ares (Mars), is the larger and innermost of Mars two moons, orbiting closer to its major planet than any other satellite in the Solar System.",
+   "correct": "Phobos",
+   "incorrect": [
+    "Thebe",
+    "Elara",
+    "Deimos"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 2,
+   "question": "What is the name of the largest moon of Saturn and the second largest moon in the Solar System, which was the first satellite to be discovered after the discovery of the four Galilean moons?",
+   "correct": "Titan",
+   "incorrect": [
+    "Io",
+    "Rhea",
+    "Triton"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 2,
+   "question": "This asteroid, orbiting around the sun, is sometimes called the second moon of the Earth but it is not a real satellite.",
+   "correct": "Cruithne",
+   "incorrect": [
+    "Vesta",
+    "Pallas",
+    "Davida"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "This natural satellite, named after Neptunes son from the Greek Mythology, is the largest moon of the planet Neptune.",
+   "correct": "Triton",
+   "incorrect": [
+    "Nereid",
+    "Phoebe",
+    "Proteus"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "A joint NASA/ESA/ASI robotic spacecraft mission to Saturn and its moons was launched in 1997. What is the spacecraft known as?",
+   "correct": "Cassini–Huygens",
+   "incorrect": [
+    "Voyager 15",
+    "Titan IV",
+    "Ulysses"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 3,
+   "question": "In about how many years does the planet Saturn finish one revolution around the Sun?",
+   "correct": "29 1/2 years",
+   "incorrect": [
+    "30 years",
+    "29 years",
+    "28 1/2 years"
+   ]
+  },
+  {
+   "category": "astronomy",
+   "difficulty": 4,
+   "question": "If the planet Mars, with a diameter of 6772 kilometers, is at a distance of 80,000,000 kilometers, what is its angular diameter in arc seconds?",
+   "correct": "17.46",
+   "incorrect": [
+    "16.27",
+    "14.64",
+    "18.92"
+   ]
+  }
+ ]
+}

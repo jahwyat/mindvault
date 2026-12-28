@@ -824,6 +824,18 @@ function difficultyFor(t: Table, tplKey: string, fame: number, d: number): numbe
   return t.name.startsWith("wd-") && STRICT_CATEGORIES.has(t.category) ? strictDifficulty(key, fame, d) : d;
 }
 
+/** The question's own fact, then whatever else the table knows about the same row, so a blurb teaches something. */
+function fuller(t: Table, tpl: Template, row: Record<string, string | number>, note: string): string {
+  let text = (fill(tpl.explain, row) + note).trim();
+  for (const other of t.templates) {
+    const has = [other.answer, ...fieldsIn(other.explain)].every((f) => row[f] !== undefined && row[f] !== "");
+    if (other === tpl || !has) continue;
+    const fact = fill(other.explain, row).trim();
+    if (!text.includes(fact) && text.length + fact.length + 1 <= 400) text += ` ${fact}`;
+  }
+  return text;
+}
+
 function tables(): Record<string, Q[]> {
   const out: Record<string, Q[]> = {};
   let files: string[] = [];
@@ -878,7 +890,7 @@ function tables(): Record<string, Q[]> {
           question: fill(tpl.q, row),
           correct,
           incorrect,
-          explanation: (fill(tpl.explain, row) + note).trim(),
+          explanation: fuller(t, tpl, row, note),
         });
       }
     }

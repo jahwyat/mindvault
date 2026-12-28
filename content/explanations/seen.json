@@ -1,0 +1,4032 @@
+{
+ "ancient-history-3d3d638109": {
+  "why": "Gustav is usually traced to Old Norse words meaning \"staff of the Geats or Goths\", a people tied to southern Sweden.",
+  "wrong": {
+   "Huns": "The Huns were steppe nomads; the name is Germanic.",
+   "Scythians": "The Scythians spoke an Iranian language, not a Germanic one.",
+   "Vikings": "\"Viking\" describes seafaring raiders, not the nation in the name."
+  }
+ },
+ "animals-0ac966269f": {
+  "why": "A flicking tongue picks up scent particles and carries them to the Jacobson's organ in the roof of the mouth.",
+  "wrong": {
+   "Taste the sweet air": "The tongue is gathering smells, not tasting for sweetness.",
+   "Threaten other species": "Flicking is mainly for sensing, not for warning off others.",
+   "Attract female mates": "Both sexes flick their tongues all the time, not just to court."
+  }
+ },
+ "animals-3aa01b6645": {
+  "why": "The Nemean Lion is a monster of Greek myth, killed by Heracles.",
+  "wrong": {
+   "Sea Dragon": "Seadragons are real fish related to seahorses.",
+   "Tasmanian Devil": "The Tasmanian devil is a real marsupial.",
+   "Giant Squid": "The giant squid is real and lives in the deep ocean."
+  }
+ },
+ "animals-76186c40a6": {
+  "why": "Wild wombats live only in Australia, including Tasmania.",
+  "wrong": {
+   "New Zealand": "New Zealand has no native wombats.",
+   "Papua New Guinea": "Papua New Guinea has other marsupials, but no wombats.",
+   "Palau": "Palau is a small Pacific island nation with no wombats."
+  }
+ },
+ "animals-ccbc890122": {
+  "why": "Hippocampus is the seahorse genus, from Greek words for \"horse\" and \"sea monster\".",
+  "wrong": {
+   "Dolphin": "Dolphins belong to other genera, such as Delphinus.",
+   "Octopus": "The octopus genus is Octopus."
+  }
+ },
+ "animals-f4a7ba6a44": {
+  "why": "Modern humans are Homo sapiens, Latin for \"wise man\".",
+  "wrong": {
+   "Homo Ergaster": "Homo ergaster is an extinct early human from Africa.",
+   "Homo Erectus": "Homo erectus is an extinct ancestor or relative.",
+   "Homo Neanderthalensis": "Neanderthals were a separate, extinct human group."
+  }
+ },
+ "gaming-003f6af911": {
+  "why": "The character was nicknamed Willie the Wombat during development before becoming Crash Bandicoot.",
+  "wrong": {
+   "Coco Bandicoot": "Coco is Crash's sister."
+  }
+ },
+ "gaming-01a3ae1452": {
+  "why": "Epic Games made Fortnite, whose free Battle Royale mode launched in 2017.",
+  "wrong": {
+   "Valve": "Valve makes Counter-Strike and Dota 2.",
+   "Ubisoft": "Ubisoft makes series such as Assassin's Creed.",
+   "Square Enix": "Square Enix makes Final Fantasy."
+  }
+ },
+ "gaming-104c6de9b0": {
+  "why": "Sonic the Hedgehog became SEGA's mascot with his 1991 debut.",
+  "wrong": {
+   "Dynamite Headdy": "Dynamite Headdy starred in one SEGA platformer.",
+   "Alex Kidd": "Alex Kidd was an earlier mascot that Sonic replaced.",
+   "Opa-Opa": "Opa-Opa is the ship from Fantasy Zone."
+  }
+ },
+ "gaming-37b27d66bd": {
+  "why": "Most of Dark Souls takes place in Lordran.",
+  "wrong": {
+   "Drangleic": "Drangleic is the setting of Dark Souls II.",
+   "Oolacile": "Oolacile is visited only in the Artorias of the Abyss expansion.",
+   "Catarina": "Catarina is Siegmeyer's homeland, which you don't visit."
+  }
+ },
+ "gaming-4a98e5dd79": {
+  "why": "HM05 in Red and Blue is Flash, used to light up dark caves.",
+  "wrong": {
+   "Strength": "Strength is HM04."
+  }
+ },
+ "gaming-5f2429a57e": {
+  "why": "Megalovania plays during the fight with Sans.",
+  "wrong": {
+   "Flowey": "Flowey has his own themes.",
+   "Papyrus": "Papyrus fights to \"Bonetrousle\".",
+   "Undyne": "Undyne's fight uses \"Spear of Justice\"."
+  }
+ },
+ "gaming-7328ec9fa4": {
+  "why": "The six origins don't include a Human Commoner.",
+  "wrong": {
+   "Dwarf Commoner": "Dwarf Commoner is one of the origins.",
+   "Dwarf Noble": "Dwarf Noble is one of the origins.",
+   "Human Noble": "Human Noble is one of the origins."
+  }
+ },
+ "gaming-7dec696751": {
+  "why": "Max discovers she can rewind time, which drives the game's choices.",
+  "wrong": {}
+ },
+ "gaming-80d9ba539c": {
+  "why": "\"They Went That-a-Way\" is a stock phrase from Westerns rather than a song title.",
+  "wrong": {
+   "Come Fly With Me": "\"Come Fly With Me\" is a Frank Sinatra song.",
+   "Ain't That a Kick in the Head": "\"Ain't That a Kick in the Head\" is a Dean Martin song.",
+   "Ring-a-Ding Ding": "\"Ring-a-Ding Ding\" is a Frank Sinatra song."
+  }
+ },
+ "gaming-af6b0a41c5": {
+  "why": "The Lucky 38 is Mr. House's closed casino tower, so you can't gamble there.",
+  "wrong": {
+   "The Tops": "The Tops lets you gamble.",
+   "Gammorah": "Gomorrah lets you gamble.",
+   "Ultra-Luxe": "The Ultra-Luxe lets you gamble."
+  }
+ },
+ "gaming-b0c53e6ec2": {
+  "why": "Mists of Pandaria raised the level cap to 90.",
+  "wrong": {
+   "75": "75 was not an expansion cap.",
+   "80": "80 was the cap in Wrath of the Lich King.",
+   "85": "85 was the cap in Cataclysm."
+  }
+ },
+ "gaming-d6e544977c": {
+  "why": "The Half-Life logo is the lambda, also used for the Lambda Complex.",
+  "wrong": {}
+ },
+ "gaming-dec06a6f54": {
+  "why": "Charizard is a Fire and Flying type.",
+  "wrong": {
+   "Fire": "It has a second type, Flying.",
+   "Dragon": "Despite looking like one, it isn't a Dragon type.",
+   "Fire/Dragon": "Only Mega Charizard X is Fire and Dragon."
+  }
+ },
+ "gaming-e5f491da37": {
+  "why": "Battle for Azeroth capped characters at level 120.",
+  "wrong": {
+   "90": "90 was the cap in Mists of Pandaria.",
+   "100": "100 was the cap in Warlords of Draenor."
+  }
+ },
+ "gaming-e8e5af30ec": {
+  "why": "Minecraft was first released publicly on May 17, 2009, as an early development version.",
+  "wrong": {
+   "September 17th, 2009": "By September 2009 it was already public.",
+   "November 18th, 2011": "November 18, 2011 was the full 1.0 release."
+  }
+ },
+ "gaming-f0903dbe02": {
+  "why": "Deltarune puts you in control of Kris.",
+  "wrong": {
+   "Frisk": "Frisk is the child in Undertale.",
+   "Chara": "Chara is the fallen child in Undertale.",
+   "Gaster": "Gaster is a mysterious hidden character."
+  }
+ },
+ "gaming-f3027a8975": {
+  "why": "Scoot, a duck villager, has the catchphrase \"zip zoom\".",
+  "wrong": {}
+ },
+ "gaming-f50ad199da": {
+  "why": "The four elemental staffs were introduced in Origins, from Black Ops II.",
+  "wrong": {
+   "Revelations": "Revelations came later and reuses older ideas."
+  }
+ },
+ "general-0002abb16e": {
+  "why": "Mr. Meaty is a puppet comedy about Josh and Parker, who work at a fast food place.",
+  "wrong": {}
+ },
+ "general-04c76d10a6": {
+  "why": "Benjamin Franklin is on the $100 bill.",
+  "wrong": {
+   "George Washington": "Washington is on the $1 bill.",
+   "Abraham Lincoln": "Lincoln is on the $5 bill.",
+   "Thomas Jefferson": "Jefferson is on the $2 bill."
+  }
+ },
+ "general-0860900f1d": {
+  "why": "Poland is called Polska in Polish.",
+  "wrong": {
+   "Polszka": "The spelling has no z."
+  }
+ },
+ "general-0d980b83f8": {
+  "why": "Gemini is Latin for \"twins\", tied to Castor and Pollux.",
+  "wrong": {
+   "Fish": "Fish are Pisces.",
+   "Scales": "Scales are Libra.",
+   "Maiden": "The maiden is Virgo."
+  }
+ },
+ "general-10187a8c45": {
+  "why": "Red Vines are a well known brand of red licorice-style twists.",
+  "wrong": {}
+ },
+ "general-10bfff48ee": {
+  "why": "Trypophobia is a strong aversion to clusters of small holes.",
+  "wrong": {
+   "swimming in deep water": "Fear of deep water is usually called thalassophobia.",
+   "public speaking": "Fear of public speaking is glossophobia."
+  }
+ },
+ "general-16bc3906fe": {
+  "why": "Dabbing is a dance move: you drop your head into a bent arm while raising the other.",
+  "wrong": {}
+ },
+ "general-1c57f9addd": {
+  "why": "The Sorting Hat placed Harry in Gryffindor.",
+  "wrong": {
+   "Slytherin": "Harry asked not to be put in Slytherin.",
+   "Ravenclaw": "Ravenclaw is Luna Lovegood's house.",
+   "Hufflepuffs": "Hufflepuff is Cedric Diggory's house."
+  }
+ },
+ "general-1cb1eb9ae9": {
+  "why": "Headcrabs latch onto heads and turn hosts into zombies.",
+  "wrong": {
+   "Bullsquid": "Bullsquids spit acid.",
+   "Vortigaunt": "Vortigaunts are humanoid aliens.",
+   "Facehugger": "Facehuggers are from the Alien films."
+  }
+ },
+ "general-1ed8b37219": {
+  "why": "Marzipan is made from ground almonds and sugar.",
+  "wrong": {
+   "Peanuts": "Peanuts are not used in true marzipan.",
+   "Pistachios": "Pistachio paste is a variation, not the base."
+  }
+ },
+ "general-27deb158df": {
+  "why": "Jane Seymour died of complications soon after giving birth to the future Edward VI.",
+  "wrong": {
+   "She was executed.": "Anne Boleyn and Catherine Howard were the wives executed.",
+   "She committed suicide.": "There is no evidence of suicide."
+  }
+ },
+ "general-27f89b87ac": {
+  "why": "Fred and George gave Harry the map so he could sneak into Hogsmeade.",
+  "wrong": {
+   "Remus Lupin": "Lupin takes the map from Harry later.",
+   "Rubeus Hagrid": "Hagrid never had it."
+  }
+ },
+ "general-28c8733b03": {
+  "why": "Norbert was a Norwegian Ridgeback dragon Hagrid hatched from an egg.",
+  "wrong": {
+   "A three-headed dog": "The three-headed dog was Fluffy.",
+   "A giant Spider": "The giant spider was Aragog.",
+   "A hippogriff": "The hippogriff was Buckbeak."
+  }
+ },
+ "general-2ad6805577": {
+  "why": "L. Ron Hubbard, a science fiction writer, founded Scientology in the 1950s.",
+  "wrong": {
+   "Jason Beghue": "Jason Beghe is an actor who left Scientology."
+  }
+ },
+ "general-2f6b4cfa3a": {
+  "why": "Starboard is the right side when facing forward, from the old steering oar.",
+  "wrong": {
+   "Port": "Port is the left side.",
+   "Stern": "The stern is the back.",
+   "Bow": "The bow is the front."
+  }
+ },
+ "general-34879234d8": {
+  "why": "Socrates drank a brew of poison hemlock in 399 BC.",
+  "wrong": {
+   "Belladonna": "Belladonna is deadly nightshade."
+  }
+ },
+ "general-3b758db509": {
+  "why": "The Quran is Islam's holy book.",
+  "wrong": {
+   "Christianity": "Christians use the Bible.",
+   "Judaism": "Judaism's core scripture is the Hebrew Bible, including the Torah.",
+   "Rastafarianism": "Rastafarians mainly use the Bible."
+  }
+ },
+ "general-411ee31c56": {
+  "why": "India Pale Ale is known for heavy hopping.",
+  "wrong": {
+   "Stout": "Stout is defined by roasted malt.",
+   "Extra Special Bitter": "ESB is more balanced.",
+   "Scotch Ale": "Scotch Ale is malty and low in hops."
+  }
+ },
+ "general-43bce61efb": {
+  "why": "The line ends \"must be the truth\", from The Sign of the Four.",
+  "wrong": {}
+ },
+ "general-47e0b2ca04": {
+  "why": "Ron's full name is Ronald Bilius Weasley.",
+  "wrong": {
+   "Ronald Arthur Weasley": "Arthur is his father's name.",
+   "Ronald J. Weasley": "His middle name is Bilius."
+  }
+ },
+ "general-499a9e1eba": {
+  "why": "Those neighbors live in Maycomb in To Kill a Mockingbird.",
+  "wrong": {
+   "The Ritual Bath": "The Ritual Bath is a mystery novel by Faye Kellerman.",
+   "Fried Green Tomatoes at the Whistle Stop Cafe": "That book follows Idgie and Ruth in Alabama."
+  }
+ },
+ "general-4eb36d9cd1": {
+  "why": "Nietzsche wrote the line in Twilight of the Idols.",
+  "wrong": {
+   "G. Gordon Liddy": "Liddy quoted it but didn't coin it.",
+   "Kelly Clarkson": "Kelly Clarkson's song \"Stronger\" borrowed it.",
+   "Christopher Hitchens": "Hitchens discussed the line much later."
+  }
+ },
+ "general-50e866beb5": {
+  "why": "The liver makes bile.",
+  "wrong": {
+   "Gallbladder": "The gallbladder only stores and concentrates it.",
+   "Pancreas": "The pancreas makes digestive enzymes and insulin.",
+   "Stomach": "The stomach makes acid and enzymes."
+  }
+ },
+ "general-52b999791e": {
+  "why": "Minnesota has by far the largest wolf population in the lower 48.",
+  "wrong": {
+   "Montana": "Montana has many wolves, but fewer.",
+   "Wyoming": "Wyoming has only a few hundred.",
+   "Maine": "Maine has no established wolf population."
+  }
+ },
+ "general-5ac04af3e5": {
+  "why": "VR stands for virtual reality.",
+  "wrong": {
+   "Voice Recognition": "Voice recognition is a different technology."
+  }
+ },
+ "general-5c39f29bc4": {
+  "why": "Joseph Fry's firm made the first molded eating chocolate bar in 1847.",
+  "wrong": {
+   "Andrew Johnson": "Andrew Johnson was a US president.",
+   "John Cadbury": "John Cadbury's firm was a rival that came to bars later.",
+   "John Tyler": "John Tyler was a US president."
+  }
+ },
+ "general-5cd5ff6455": {
+  "why": "The stern is the back of a boat.",
+  "wrong": {
+   "Bow": "The bow is the front.",
+   "Starboard": "Starboard is the right side.",
+   "Port": "Port is the left side."
+  }
+ },
+ "general-62a25e59c3": {
+  "why": "The universe has a finite age, so light from only a limited region has reached us.",
+  "wrong": {
+   "Dust clouds absorb light": "Dust that absorbed light would heat up and glow itself.",
+   "Redshift doesn't let us see distant stars": "Redshift dims distant light, but it is not the main reason."
+  }
+ },
+ "general-657f8c5b12": {
+  "why": "Earth's name comes from Old English and Germanic words for ground.",
+  "wrong": {
+   "Jupiter": "Jupiter is named for the Roman king of the gods.",
+   "Mars": "Mars is the Roman god of war.",
+   "Mercury": "Mercury is the Roman messenger god."
+  }
+ },
+ "general-66d9672b55": {
+  "why": "A Parselmouth can speak and understand snake language.",
+  "wrong": {
+   "Centaurs": "Centaurs speak human language.",
+   "Elfs": "Elves speak human language."
+  }
+ },
+ "general-6b97186835": {
+  "why": "The Lincoln Memorial is in Washington, D.C.",
+  "wrong": {
+   "Empire State Building": "The Empire State Building is in Manhattan.",
+   "Times Square": "Times Square is in Manhattan.",
+   "Central Park": "Central Park is in Manhattan."
+  }
+ },
+ "general-6d4a5e1159": {
+  "why": "Harmonix developed Rock Band, after making the first Guitar Hero games.",
+  "wrong": {
+   "Meat Beat Mania": "Beatmania is by Konami.",
+   "Guitar Hero Live": "Guitar Hero Live was made by FreeStyleGames.",
+   "Dance Dance Revolution": "Dance Dance Revolution is by Konami."
+  }
+ },
+ "general-6db785399d": {
+  "why": "I. M. Pei designed the Louvre pyramid, completed in 1989.",
+  "wrong": {
+   "Frank Gehry": "Frank Gehry designed the Guggenheim Bilbao.",
+   "Wang Shu": "Wang Shu is a Chinese architect born in 1963."
+  }
+ },
+ "general-71fbf2c95b": {
+  "why": "Sirius Black is Harry's godfather.",
+  "wrong": {
+   "Remus Lupin": "Lupin was a friend of Harry's parents, not his godfather.",
+   "Peter Pettigrew": "Pettigrew betrayed the Potters.",
+   "James Potter": "James is Harry's father."
+  }
+ },
+ "general-73691aad70": {
+  "why": "Skin is the body's largest organ.",
+  "wrong": {
+   "Heart": "The heart is about the size of a fist.",
+   "large Intestine": "The large intestine is far smaller than the skin.",
+   "Liver": "The liver is the largest internal organ."
+  }
+ },
+ "general-736e419b45": {
+  "why": "Ben Shapiro is a conservative podcaster, not an NPR host.",
+  "wrong": {
+   "Terry Gross": "Terry Gross hosted Fresh Air on NPR stations.",
+   "Ira Glass": "Ira Glass hosts This American Life, heard on NPR stations.",
+   "Peter Sagal": "Peter Sagal hosts Wait Wait... Don't Tell Me!"
+  }
+ },
+ "general-76145bdee5": {
+  "why": "In Harry Potter, the chief of the giants is called the Gurg.",
+  "wrong": {}
+ },
+ "general-7b0948bb24": {
+  "why": "James Potter's nickname was Prongs, for his antlered stag form, not \"Antlers\".",
+  "wrong": {
+   "Pettigrew - Wormtail": "Pettigrew was Wormtail.",
+   "Lupin - Moony": "Lupin was Moony.",
+   "Sirius - Padfoot": "Sirius was Padfoot."
+  }
+ },
+ "general-7b4a241615": {
+  "why": "Edmund sides with the White Witch, tempted by Turkish Delight.",
+  "wrong": {
+   "Lucy": "Lucy is the first to find Narnia and stays loyal.",
+   "Susan": "Susan stays with her siblings.",
+   "Peter": "Peter leads the fight against the Witch."
+  }
+ },
+ "general-803ac737ee": {
+  "why": "Platelets clump together to plug a wound and help clotting.",
+  "wrong": {
+   "Red blood cells": "Red blood cells carry oxygen.",
+   "White blood cells": "White blood cells fight infection.",
+   "Blood plasma": "Plasma is the liquid that carries the cells."
+  }
+ },
+ "general-8239315d16": {
+  "why": "Ax and Smash wrestled as Demolition.",
+  "wrong": {
+   "The Dream Team": "The Dream Team was Greg Valentine and Brutus Beefcake.",
+   "The Bushwhackers": "The Bushwhackers were Luke and Butch.",
+   "The British Bulldogs": "The British Bulldogs were Davey Boy Smith and Dynamite Kid."
+  }
+ },
+ "general-82e1d31672": {
+  "why": "A mile is eight furlongs of 220 yards each.",
+  "wrong": {
+   "Two": "Two furlongs are a quarter mile.",
+   "Four": "Four furlongs are half a mile.",
+   "Six": "Six furlongs are three quarters of a mile."
+  }
+ },
+ "general-842622b6df": {
+  "why": "Andrew Jackson of Tennessee won at New Orleans and became the seventh president.",
+  "wrong": {
+   "James Polk": "Polk, also from Tennessee, was the 11th president.",
+   "Thomas Jefferson": "Jefferson was the third, from Virginia.",
+   "John Adams": "John Adams was the second, from Massachusetts."
+  }
+ },
+ "general-843965f73d": {
+  "why": "The musical premiered at the Charlottetown Festival in Prince Edward Island in 1965.",
+  "wrong": {}
+ },
+ "general-882d8fd2af": {
+  "why": "Harambe was a western lowland gorilla, shot in 2016.",
+  "wrong": {}
+ },
+ "general-88533dc4d1": {
+  "why": "Rum is distilled from molasses or sugarcane juice.",
+  "wrong": {
+   "Vodka": "Vodka is usually made from grain or potatoes.",
+   "Whisky": "Whisky is made from grain."
+  }
+ },
+ "general-8e3162b5a6": {
+  "why": "A ball bearing in the center lets a fidget spinner spin freely.",
+  "wrong": {
+   "Axles": "An axle alone would not spin so smoothly.",
+   "Gears": "Spinners don't need gears.",
+   "Belts": "There are no belts inside."
+  }
+ },
+ "general-9059150666": {
+  "why": "Chapeau is French for hat.",
+  "wrong": {
+   "Bonnet": "A bonnet is a brimless cap or beanie.",
+   "Écharpe": "An écharpe is a scarf.",
+   "Casque": "A casque is a helmet."
+  }
+ },
+ "general-9452ffc2e5": {
+  "why": "Terry Gilliam made the animations for Monty Python and was a member of the group.",
+  "wrong": {
+   "The Goodies‎": "The Goodies were a different comedy trio.",
+   "The League of Gentlemen‎": "The League of Gentlemen came in the 1990s."
+  }
+ },
+ "general-980507d2c8": {
+  "why": "George Washington is on the $1 bill.",
+  "wrong": {
+   "Thomas Jefferson": "Jefferson is on the $2 bill.",
+   "Abraham Lincoln": "Lincoln is on the $5 bill.",
+   "Benjamin Franklin": "Franklin, on the $100, was never president."
+  }
+ },
+ "general-987fbd4296": {
+  "why": "KFC stands for Kentucky Fried Chicken.",
+  "wrong": {}
+ },
+ "general-9cd796f555": {
+  "why": "Mount Rushmore shows Washington, Jefferson, Theodore Roosevelt and Lincoln, not Kennedy.",
+  "wrong": {
+   "Theodore Roosevelt": "Theodore Roosevelt is on the mountain.",
+   "Abraham Lincoln": "Lincoln is on the mountain.",
+   "Thomas Jefferson": "Jefferson is on the mountain."
+  }
+ },
+ "general-9ecf646ca5": {
+  "why": "A full house is three cards of one rank plus a pair.",
+  "wrong": {
+   "Flush": "A flush is five cards of one suit.",
+   "Straight": "A straight is five ranks in a row.",
+   "High card": "High card means no combination at all."
+  }
+ },
+ "general-a21c1ca615": {
+  "why": "Hermione's Patronus is an otter and Cho's is a swan.",
+  "wrong": {
+   "Stag and Frog": "A stag is Harry's Patronus."
+  }
+ },
+ "general-a39931c801": {
+  "why": "\"Huge\" means very big, so it is a synonym rather than an opposite.",
+  "wrong": {
+   "small": "Small is an opposite of big.",
+   "little": "Little is an opposite of big.",
+   "miniscule": "Miniscule means tiny, an opposite of big."
+  }
+ },
+ "general-a7f298503f": {
+  "why": "FBI stands for Federal Bureau of Investigation.",
+  "wrong": {
+   "Foreign": "It isn't a foreign agency; that work is the CIA's."
+  }
+ },
+ "general-a7fe3ab7c6": {
+  "why": "Tim Berners-Lee invented the World Wide Web in 1989 while at CERN.",
+  "wrong": {
+   "He was the first RAF pilot to shoot down a plane.": "He was born in 1955, long after early air combat.",
+   "He made the first cell phone call.": "Martin Cooper made the first handheld cell phone call."
+  }
+ },
+ "general-a8cadb1492": {
+  "why": "His full name is Albus Percival Wulfric Brian Dumbledore.",
+  "wrong": {
+   "Albus Abelforth Wulfric Brian Dumbledore": "Aberforth is his brother, not a middle name.",
+   "Albus Nicholas Abelforth Dumbledore": "Nicholas Flamel was his friend; it isn't his name.",
+   "Albus Wulfric Nicholas Dumbledore": "It leaves out Percival and Brian."
+  }
+ },
+ "general-b0dd54e2f3": {
+  "why": "Penn Jillette of Penn and Teller named a daughter Moxie CrimeFighter.",
+  "wrong": {}
+ },
+ "general-b3e4a3e296": {
+  "why": "Rocky II was released in 1979.",
+  "wrong": {
+   "1977": "The first Rocky was released in 1976.",
+   "1980": "Rocky III came in 1982, and 1980 had no Rocky film."
+  }
+ },
+ "general-b40e3ce713": {
+  "why": "The jailer's daughter takes pity on Toad and helps him escape dressed as a washerwoman.",
+  "wrong": {}
+ },
+ "general-b75b37f6ee": {
+  "why": "Cynophobia is the fear of dogs, from the Greek word for dog.",
+  "wrong": {
+   "Birds": "Fear of birds is ornithophobia.",
+   "Flying": "Fear of flying is aviophobia.",
+   "Germs": "Fear of germs is mysophobia."
+  }
+ },
+ "general-b7a5a726b7": {
+  "why": "Dudley Dursley is Harry's bullying cousin.",
+  "wrong": {
+   "Malfoy": "Malfoy is a school rival, not a relative.",
+   "Hagrid": "Hagrid is Harry's friend.",
+   "Ronald": "Ron is his best friend."
+  }
+ },
+ "general-ba3fcdb701": {
+  "why": "Cabbage Patch Kids set off store scuffles in the 1983 holiday season.",
+  "wrong": {
+   "Transformers": "Transformers arrived in 1984.",
+   "Rubik’s Cube": "The Rubik's Cube craze peaked earlier."
+  }
+ },
+ "general-bcdfc9156d": {
+  "why": "Ronald McDonald, McDonald's mascot, is a clown.",
+  "wrong": {
+   "Whataburger": "Whataburger is known for its flying W.",
+   "Burger King": "Burger King's mascot is a king.",
+   "Sonic": "Sonic is known for carhops."
+  }
+ },
+ "general-bf1115fa90": {
+  "why": "Bluetooth is named after King Harald \"Bluetooth\" Gormsson, who united Danish tribes.",
+  "wrong": {
+   "Wi-Fi": "Wi-Fi is just a brand name.",
+   "GPS": "GPS stands for Global Positioning System.",
+   "Internet": "\"Internet\" comes from internetworking."
+  }
+ },
+ "general-c130863239": {
+  "why": "Rubik's invention is the cube puzzle.",
+  "wrong": {
+   "Pyramid": "The Pyraminx is a different puzzle."
+  }
+ },
+ "general-c26abe851d": {
+  "why": "On a standard dartboard, 19 sits directly opposite 1.",
+  "wrong": {
+   "12": "12 is opposite 2.",
+   "15": "15 is opposite 9.",
+   "20": "20 is at the top, opposite 3."
+  }
+ },
+ "general-c43100f0b7": {
+  "why": "Matthew Flinders, who circumnavigated Australia, was found during rail works near Euston station.",
+  "wrong": {
+   "William Bourke": "Burke died in the Australian outback.",
+   "Abel Tasman": "Tasman was Dutch.",
+   "Dirk Hartog": "Hartog was Dutch."
+  }
+ },
+ "general-c478e790be": {
+  "why": "Sacha Baron Cohen played General Aladeen.",
+  "wrong": {}
+ },
+ "general-c5925c0ed5": {
+  "why": "You play the tiny Prince, sent by the King of All Cosmos to roll up objects.",
+  "wrong": {
+   "Foomin": "Foomin is one of the Prince's cousins."
+  }
+ },
+ "general-c77756e6e9": {
+  "why": "Scabbers was Percy's rat before being handed down to Ron.",
+  "wrong": {}
+ },
+ "general-c8dc80b1d8": {
+  "why": "Green Arrow protects Star City.",
+  "wrong": {
+   "Central City": "Central City is the Flash's home.",
+   "Gotham City": "Gotham is Batman's city.",
+   "Metropolis": "Metropolis is Superman's city."
+  }
+ },
+ "general-c9e8306450": {
+  "why": "Genesis describes creation in six days, with God resting on the seventh.",
+  "wrong": {
+   "Seven": "The seventh day is the day of rest.",
+   "One": "Creation is spread over several days."
+  }
+ },
+ "general-cc8e64aa22": {
+  "why": "Thomas Jefferson is on the $2 bill.",
+  "wrong": {
+   "Martin Van Buren": "Van Buren isn't on current currency.",
+   "Ulysses Grant": "Grant is on the $50.",
+   "John Quincy Adams": "John Quincy Adams isn't on current paper money."
+  }
+ },
+ "general-d0b3cee7f4": {
+  "why": "Sikorsky's R-4, first flown in 1942, became the first mass-produced helicopter.",
+  "wrong": {
+   "Jet": "The jet engine was developed by others.",
+   "Space Capsule": "Space capsules came much later."
+  }
+ },
+ "general-d0f079869f": {
+  "why": "Yuengling, founded in 1829 in Pottsville, Pennsylvania, is America's oldest operating brewery.",
+  "wrong": {
+   "Brooklyn Brewery": "Brooklyn Brewery dates from the 1980s.",
+   "Boston Beer Company": "Boston Beer Company dates from 1984."
+  }
+ },
+ "general-d8bfe2ace9": {
+  "why": "A3, B1 and Legal are paper sizes.",
+  "wrong": {
+   "Airplanes": "Airbus jet names look similar, but these are paper.",
+   "Phone screens": "Phone screens are measured diagonally."
+  }
+ },
+ "general-e0f7fae4fb": {
+  "why": "Almond Joy is made under the Hershey company.",
+  "wrong": {
+   "M&M's": "M&M's are a Mars candy.",
+   "Twix": "Twix is made by Mars.",
+   "Snickers": "Snickers is made by Mars."
+  }
+ },
+ "general-e19b0e319f": {
+  "why": "The scimitar is a curved sword associated with the Middle East.",
+  "wrong": {
+   "Falchion": "The falchion was a European blade.",
+   "Ulfberht": "Ulfberht swords were Frankish-made European swords.",
+   "Flamberge": "The flamberge was a wavy European sword."
+  }
+ },
+ "general-e33e32e08e": {
+  "why": "California is the Golden State.",
+  "wrong": {
+   "Sunshine State": "Florida is the Sunshine State.",
+   "Bay State": "Massachusetts is the Bay State.",
+   "Treasure State": "Montana is the Treasure State."
+  }
+ },
+ "general-e4bd72753b": {
+  "why": "Harry kisses Ginny after Gryffindor wins the cup.",
+  "wrong": {
+   "Cho Chang": "He kissed Cho in the previous book.",
+   "Hermione Granger": "Hermione is just his friend."
+  }
+ },
+ "general-e4d80dfcbc": {
+  "why": "Sirius Black is an Animagus who becomes a big black dog.",
+  "wrong": {
+   "A snake": "Snakes are tied to Voldemort.",
+   "A cat": "McGonagall is the one who turns into a cat."
+  }
+ },
+ "general-e5ad8ddf55": {
+  "why": "Sirius went by Padfoot, after his dog form.",
+  "wrong": {}
+ },
+ "general-e995b9e0e5": {
+  "why": "Wednesday's headless doll is named Marie Antoinette, after the beheaded queen.",
+  "wrong": {
+   "Chatty Cathy": "Chatty Cathy was a real talking doll."
+  }
+ },
+ "general-edd120a0ee": {
+  "why": "Belle's father picked a rose from the Beast's garden, and she went in his place.",
+  "wrong": {
+   "because she picked up a flower from the Beasts garden": "Her father picked it, not her."
+  }
+ },
+ "general-eead90884e": {
+  "why": "Campbell's is famous for canned soup.",
+  "wrong": {}
+ },
+ "general-fb638574ca": {
+  "why": "RAM stands for random access memory, which can be read in any order.",
+  "wrong": {}
+ },
+ "general-feb1d774af": {
+  "why": "Veritaserum is the truth potion Snape says needs only three drops.",
+  "wrong": {
+   "Memory Potion": "A memory potion affects recall, not honesty.",
+   "Babbling Beverage": "Babbling Beverage causes nonsense talk.",
+   "Polyjuice Potion": "Polyjuice changes your appearance."
+  }
+ },
+ "general-ff21e5300e": {
+  "why": "The press nicknamed the huge wooden flying boat the Spruce Goose, though it was mostly birch.",
+  "wrong": {
+   "Fat Man": "Fat Man was an atomic bomb."
+  }
+ },
+ "geography-00e2ed91fa": {
+  "why": "Venezuela uses the bolivar.",
+  "wrong": {
+   "Argentina": "Argentina uses the peso.",
+   "Cuba": "Cuba uses the peso.",
+   "Mexico": "Mexico uses the peso."
+  }
+ },
+ "geography-013110a0d6": {
+  "why": "Omicron is the 15th letter.",
+  "wrong": {
+   "Sigma (Σ)": "Sigma is the 18th.",
+   "Pi (Π)": "Pi is the 16th.",
+   "Nu (Ν)": "Nu is the 13th."
+  }
+ },
+ "geography-05873514db": {
+  "why": "Seiza is the formal way of sitting on your knees.",
+  "wrong": {
+   "Suimono": "Suimono is a clear soup.",
+   "Tokonoma": "A tokonoma is a display alcove.",
+   "Hassun": "Hassun is a course in the tea meal."
+  }
+ },
+ "geography-05ba630c00": {
+  "why": "Canada is second only to Russia in total area.",
+  "wrong": {
+   "Russia": "Russia is the largest.",
+   "China": "China ranks behind Canada.",
+   "United States of America": "The United States ranks behind Canada."
+  }
+ },
+ "geography-05bad146a7": {
+  "why": "Zimbabwe was known as Rhodesia until 1979 to 1980.",
+  "wrong": {
+   "Zambia": "Zambia was Northern Rhodesia, a different country.",
+   "Mozambique": "Mozambique is a neighbor.",
+   "Bulawayo": "Bulawayo is a city in Zimbabwe."
+  }
+ },
+ "geography-076499b425": {
+  "why": "Gibraltar is a British territory at the southern tip of Iberia.",
+  "wrong": {
+   "Ireland": "Ireland is not on the peninsula.",
+   "Sudan": "Sudan is in Africa.",
+   "Florida": "Florida is a US state."
+  }
+ },
+ "geography-0cac683325": {
+  "why": "Rotterdam is Europe's busiest port.",
+  "wrong": {
+   "Port of Antwerp": "Antwerp is second.",
+   "Port of Hamburg": "Hamburg ranks below Rotterdam.",
+   "Port of Amsterdam": "Amsterdam is much smaller."
+  }
+ },
+ "geography-0d51c8a32a": {
+  "why": "Somalia's flag is light blue with a white star.",
+  "wrong": {}
+ },
+ "geography-0e1ea4e9f9": {
+  "why": "Istanbul was long known as Constantinople, after Emperor Constantine.",
+  "wrong": {
+   "Hüdavendigar": "Hudavendigar was an Ottoman name tied to Bursa.",
+   "Söğüt": "Sogut is an early Ottoman town.",
+   "Adrianople": "Adrianople is today's Edirne."
+  }
+ },
+ "geography-0e376177c7": {
+  "why": "The triangle is usually drawn between Florida, Bermuda and Puerto Rico in the North Atlantic.",
+  "wrong": {
+   "North Pacific Ocean, between Japan and the USA": "The Pacific has its own \"Devil's Sea\" legend.",
+   "In the Caribbean Sea": "It is mainly Atlantic, not the Caribbean."
+  }
+ },
+ "geography-0e6b545280": {
+  "why": "Kaliningrad is a Russian exclave on the Baltic that borders Poland.",
+  "wrong": {
+   "Samara": "Samara is on the Volga.",
+   "Nizhny Novgorod": "Nizhny Novgorod is in central Russia.",
+   "Omsk": "Omsk is in Siberia."
+  }
+ },
+ "geography-0fa3c733ec": {
+  "why": "The Alps are in Europe.",
+  "wrong": {
+   "North America": "North America has the Rockies.",
+   "Asia": "Asia has the Himalayas.",
+   "Africa": "Africa has the Atlas."
+  }
+ },
+ "geography-103b8fd0fe": {
+  "why": "The Welsh flag shows a red dragon.",
+  "wrong": {
+   "England": "England's flag is St George's red cross.",
+   "North Ireland": "Northern Ireland uses the Union Flag officially.",
+   "Scotland": "Scotland's flag is a white saltire on blue."
+  }
+ },
+ "geography-12263ff2b3": {
+  "why": "Asia is the largest continent by both area and population.",
+  "wrong": {
+   "Africa": "Africa is second in both.",
+   "Europe": "Europe is much smaller.",
+   "North America": "North America is third in area."
+  }
+ },
+ "geography-126bb2ab15": {
+  "why": "South America has 12 independent countries.",
+  "wrong": {}
+ },
+ "geography-12d70ed9b2": {
+  "why": "In Syria, tradition says the youngest camel of the Three Wise Men brings gifts.",
+  "wrong": {}
+ },
+ "geography-133bf258c7": {
+  "why": "Dzongkha is Bhutan's official language.",
+  "wrong": {
+   "Ladakhi": "Ladakhi is spoken in Ladakh, India.",
+   "Karen": "Karen languages are spoken in Myanmar.",
+   "Groma": "Groma is a small regional language."
+  }
+ },
+ "geography-1375065ce0": {
+  "why": "Maine is the northeasternmost state.",
+  "wrong": {
+   "New York": "New York lies southwest of Maine.",
+   "Georgia": "Georgia is in the Southeast.",
+   "Florida": "Florida is in the far Southeast."
+  }
+ },
+ "geography-154097f6ef": {
+  "why": "Paris is called the City of Light.",
+  "wrong": {
+   "Rome": "Rome is the Eternal City.",
+   "London": "London is nicknamed the Big Smoke."
+  }
+ },
+ "geography-167712504b": {
+  "why": "Georgian has its own script.",
+  "wrong": {
+   "Turkish": "Turkish switched to Latin letters in 1928.",
+   "Swahili": "Swahili is written in Latin letters.",
+   "Vietnamese": "Vietnamese uses a Latin alphabet with marks."
+  }
+ },
+ "geography-177bb83c17": {
+  "why": "Cairo's Arabic name is Al-Qahirah, \"the victorious\".",
+  "wrong": {
+   "Geezeh": "Giza is a neighboring city.",
+   "Gedarif": "Gedaref is a city in Sudan."
+  }
+ },
+ "geography-17e72a2484": {
+  "why": "Corsica is a French island.",
+  "wrong": {
+   "Majorca": "Majorca belongs to Spain.",
+   "Sardinia": "Sardinia belongs to Italy.",
+   "Malta": "Malta is independent."
+  }
+ },
+ "geography-17f0a12321": {
+  "why": "Lough Neagh in Northern Ireland is the largest by area.",
+  "wrong": {
+   "Strangford Lough": "Strangford Lough is a sea inlet.",
+   "Loch Lomond": "Loch Lomond is the largest in Great Britain.",
+   "Lake Windermere": "Windermere is England's largest."
+  }
+ },
+ "geography-1845aedd22": {
+  "why": "Purdue's colors are old gold and black.",
+  "wrong": {}
+ },
+ "geography-1a224aa6e4": {
+  "why": "The Canada and US border is the world's longest, about 5,500 miles.",
+  "wrong": {
+   "Chile and Argentina": "Chile and Argentina's border is long but shorter.",
+   "Russia and China": "Russia and China's border is shorter.",
+   "India and Pakistan": "India and Pakistan's is much shorter."
+  }
+ },
+ "geography-1a470f7421": {
+  "why": "Basque has no known relatives.",
+  "wrong": {
+   "Galician": "Galician is a Romance language.",
+   "Maltese": "Maltese is a Semitic language.",
+   "Hungarian": "Hungarian belongs to the Uralic family."
+  }
+ },
+ "geography-1ea038e001": {
+  "why": "Blount was the last Postmaster General in the cabinet, before the Post Office reorganized in 1971.",
+  "wrong": {
+   "She was the first woman Postmaster General.": "Blount was a man, and not the first woman.",
+   "He held the position of Postmaster General for 18 years.": "He served only a few years."
+  }
+ },
+ "geography-20ef1f68ba": {
+  "why": "Two 747s collided on the runway at Tenerife in 1977.",
+  "wrong": {
+   "Gran Canaria": "The planes had been diverted from Gran Canaria, but crashed on Tenerife.",
+   "Maui": "Maui is in Hawaii, not the Canaries."
+  }
+ },
+ "geography-22f0b9d3d3": {
+  "why": "The capital is spelled Budapest.",
+  "wrong": {}
+ },
+ "geography-232ea68388": {
+  "why": "Echo Canyon is a well known canyon in Utah.",
+  "wrong": {}
+ },
+ "geography-23d9d2403c": {
+  "why": "Truman was named Man of the Year twice, for 1945 and 1948.",
+  "wrong": {}
+ },
+ "geography-23feefd73f": {
+  "why": "Haifa is home to the University of Haifa and the Technion.",
+  "wrong": {
+   "Haifa University and Ben Gurion Universitry.": "Ben-Gurion University is in Beersheba.",
+   "Haifa University and Bar Ilan University.": "Bar-Ilan is in Ramat Gan.",
+   "Bar Ilan University and the Weitzmann Institute.": "Neither of those is in Haifa."
+  }
+ },
+ "geography-2414a928e3": {
+  "why": "Sri Lanka's flag shows a golden lion holding a sword on dark red.",
+  "wrong": {
+   "Kiribati": "Kiribati's flag shows a bird over the sea.",
+   "Scotland": "Scotland's lion banner has no sword.",
+   "Bhutan": "Bhutan's flag shows a dragon."
+  }
+ },
+ "geography-24d476e403": {
+  "why": "The trail crosses the Hudson on the Bear Mountain Bridge.",
+  "wrong": {
+   "The Patroon Island Bridge at Albany": "The trail doesn't pass through Albany.",
+   "The Mid-Hudson Bridge at Poughkeepsie": "Poughkeepsie is north of the crossing.",
+   "The Tappan Zee Bridge in Westchester County": "The Tappan Zee is south of the trail."
+  }
+ },
+ "geography-255d24e706": {
+  "why": "In an open shop, workers aren't required to join or pay a union.",
+  "wrong": {
+   "A company in which you have a set an amount of time to join a union after you are hired": "That describes a union shop.",
+   "A company which only hires non-union employees": "Hiring isn't limited to non-members.",
+   "A company in which you have a choice of more than one union to join": "It isn't about choosing between unions."
+  }
+ },
+ "geography-27412ad1b8": {
+  "why": "King was Time's Man of the Year for 1963.",
+  "wrong": {
+   "1968": "The year he died, not the year of the award.",
+   "1973": "He had died in 1968.",
+   "1978": "He had died in 1968."
+  }
+ },
+ "geography-2840f942a8": {
+  "why": "Pakistan is the one UN member that has not recognized Armenia, largely out of support for Azerbaijan.",
+  "wrong": {
+   "Iran": "Iran recognizes Armenia and borders it.",
+   "Turkey": "Turkey recognized Armenia in 1991, though relations are strained."
+  }
+ },
+ "geography-29116a4eda": {
+  "why": "The Netherlands has 12 provinces.",
+  "wrong": {}
+ },
+ "geography-2c32c552ec": {
+  "why": "China uses a single time zone despite its width.",
+  "wrong": {
+   "Canada": "Canada has six time zones.",
+   "India": "India also has one zone, but is much smaller than China.",
+   "Russia": "Russia has eleven."
+  }
+ },
+ "geography-2de5a44a8b": {
+  "why": "Riga is Latvia's capital.",
+  "wrong": {
+   "Minsk": "Minsk is the capital of Belarus.",
+   "Tallinn": "Tallinn is the capital of Estonia.",
+   "Vilnius": "Vilnius is the capital of Lithuania."
+  }
+ },
+ "geography-2e386f9753": {
+  "why": "The Asian part of Turkey is called Anatolia.",
+  "wrong": {
+   "Ismuth of Ottoma": "Not a real geographic name.",
+   "Ottoma": "Ottoman refers to the empire.",
+   "Ismuth of Anatolia": "Not a real geographic name."
+  }
+ },
+ "geography-2e595b7876": {
+  "why": "Kisho Kurokawa designed the first capsule hotel, which opened in Osaka in 1979.",
+  "wrong": {
+   "Kisho": "Kisho is the architect's given name.",
+   "Umeda": "Umeda is the Osaka district where it opened.",
+   "Cave hotel": "Cave hotels are built into rock."
+  }
+ },
+ "geography-2f6f0d7489": {
+  "why": "Edinburgh is the capital of Scotland.",
+  "wrong": {
+   "Oxford": "Oxford is in England.",
+   "Manchester": "Manchester is in England.",
+   "Southampton": "Southampton is in England."
+  }
+ },
+ "geography-2fbca66d55": {
+  "why": "Woodrow Wilson was New Jersey's governor, then president, and won the 1919 Peace Prize.",
+  "wrong": {
+   "William McKinley": "McKinley had been governor of Ohio.",
+   "Calvin Coolidge": "Coolidge had been governor of Massachusetts.",
+   "Teddy Roosevelt": "Theodore Roosevelt won the prize but had governed New York."
+  }
+ },
+ "geography-3152374382": {
+  "why": "Guinness listed a flag of 505 by 255 feet, the Superflag.",
+  "wrong": {}
+ },
+ "geography-31c5388649": {
+  "why": "The name is usually explained as coming from Tupi words for a turtle nesting hole.",
+  "wrong": {
+   "Hole of the Crocodiles": "Jacare means caiman, but the usual reading is turtles."
+  }
+ },
+ "geography-31d8533b57": {
+  "why": "Romeo and Juliet both stand for letters, R and J, in the NATO alphabet.",
+  "wrong": {
+   "Romeo and Mary": "Mary is not a code word.",
+   "Charlie and Emma": "Charlie is used, but Emma is not.",
+   "Juliet and Mary": "Mary is not a code word."
+  }
+ },
+ "geography-33e60eee15": {
+  "why": "The Bunny Man Bridge legend is tied to Fairfax County, Virginia.",
+  "wrong": {}
+ },
+ "geography-361c62675c": {
+  "why": "There is no barking cat among the misfit toys.",
+  "wrong": {
+   "A polka dotted elephant": "The spotted elephant is one of the misfits.",
+   "A bird that can swim but not fly": "A bird that swims instead of flying is one.",
+   "A boat that cannot float": "The boat that can't float is one."
+  }
+ },
+ "geography-362a474935": {
+  "why": "California is the Golden State.",
+  "wrong": {
+   "Florida": "Florida is the Sunshine State.",
+   "New Mexico": "New Mexico is the Land of Enchantment.",
+   "Alaska": "Alaska is the Last Frontier."
+  }
+ },
+ "geography-39705a2a10": {
+  "why": "Equatorial Guinea, a former Spanish colony, has Spanish as an official language.",
+  "wrong": {
+   "Guinea": "Guinea's official language is French.",
+   "Cameroon": "Cameroon uses French and English.",
+   "Angola": "Angola uses Portuguese."
+  }
+ },
+ "geography-398efaff1d": {
+  "why": "Tajikistan's emblem has a crown above the rising sun.",
+  "wrong": {
+   "Sickle": "A sickle was Soviet imagery."
+  }
+ },
+ "geography-39f25c497d": {
+  "why": "The wave of 1845 to 1852 is Ireland's Great Famine, caused largely by potato blight.",
+  "wrong": {
+   "the Little Ice Age": "The Little Ice Age was a centuries-long cool period.",
+   "the Great Plague": "The Great Plague struck London in the 1660s.",
+   "the Black Death": "The Black Death was in the 1300s."
+  }
+ },
+ "geography-3bc0efeab8": {
+  "why": "PLUTO was the WWII Pipe-Line Under The Ocean, a project to carry fuel across the English Channel, so all three descriptions fit.",
+  "wrong": {}
+ },
+ "geography-3effdc143f": {
+  "why": "Saint Petersburg is Russia's second-largest city.",
+  "wrong": {
+   "Minsk": "Minsk is the capital of Belarus.",
+   "Nizhny Novgorod": "Nizhny Novgorod is smaller.",
+   "Vladivostok": "Vladivostok is far smaller."
+  }
+ },
+ "geography-3f35f2f565": {
+  "why": "The US west coast faces the Pacific.",
+  "wrong": {
+   "Atlantic": "The Atlantic is on the east coast.",
+   "Indian": "The Indian Ocean doesn't touch the US.",
+   "Arctic": "The Arctic borders northern Alaska."
+  }
+ },
+ "geography-41b4737980": {
+  "why": "Guyana planned municipal elections for 2010, long overdue since the 1990s.",
+  "wrong": {}
+ },
+ "geography-4225789381": {
+  "why": "New Zealand's flag shows four red stars of the Southern Cross.",
+  "wrong": {
+   "5": "Australia's flag has more stars."
+  }
+ },
+ "geography-42d7708087": {
+  "why": "Suriname is in South America.",
+  "wrong": {
+   "Burkina Faso": "Burkina Faso is in West Africa.",
+   "Mozambique": "Mozambique is in southeast Africa.",
+   "Algeria": "Algeria is in North Africa."
+  }
+ },
+ "geography-430b836868": {
+  "why": "Casablanca is Morocco's largest city.",
+  "wrong": {
+   "Rabat": "Rabat is the capital but smaller.",
+   "Fes": "Fes is smaller.",
+   "Sale": "Sale is a neighbor of Rabat."
+  }
+ },
+ "geography-449cf0dac5": {
+  "why": "Java belongs to Indonesia.",
+  "wrong": {
+   "Luzon": "Luzon is the largest Philippine island.",
+   "Mindanao": "Mindanao is the second largest.",
+   "Palawan": "Palawan is a Philippine island."
+  }
+ },
+ "geography-44f6e1241a": {
+  "why": "GM's headquarters was in the Renaissance Center.",
+  "wrong": {}
+ },
+ "geography-48103a74bc": {
+  "why": "Holyrood holds both the Scottish Parliament and the Palace of Holyroodhouse.",
+  "wrong": {
+   "Hollywood": "Hollywood is in Los Angeles.",
+   "Holyhead": "Holyhead is a port in Wales.",
+   "Hollyrood": "That is a misspelling."
+  }
+ },
+ "geography-494258bceb": {
+  "why": "The Canadian Shield is the vast ancient rock covering much of eastern and central Canada.",
+  "wrong": {
+   "Rocky Mountains": "The Rockies are in the west.",
+   "Appalachian Mountains": "The Appalachians only reach the far east.",
+   "Himalayas": "The Himalayas are in Asia."
+  }
+ },
+ "geography-4e0dbf9083": {
+  "why": "Illinois is the Prairie State.",
+  "wrong": {
+   "Sunflower State": "Kansas is the Sunflower State."
+  }
+ },
+ "geography-4e8dd024b5": {
+  "why": "Quintilis means fifth, since the old Roman year began in March.",
+  "wrong": {
+   "seventh": "Seventh is its position today.",
+   "sixth": "Sixth was Sextilis, later August."
+  }
+ },
+ "geography-50814b206a": {
+  "why": "Suomi is the Finnish name for Finland.",
+  "wrong": {
+   "Switzerland": "Switzerland appears as Helvetia on coins.",
+   "Sweden": "Sweden is Sverige.",
+   "Norway": "Norway is Norge."
+  }
+ },
+ "geography-529e9152c1": {
+  "why": "Jaipur, founded in 1727, is painted pink.",
+  "wrong": {
+   "Delhi": "Delhi is far older.",
+   "Bengal": "Bengal is a region, not a city.",
+   "Agra": "Agra is home of the Taj Mahal."
+  }
+ },
+ "geography-541d3ec9c3": {
+  "why": "In the 1964 special, Comet is the coach.",
+  "wrong": {
+   "Donner": "Donner is Rudolph's father."
+  }
+ },
+ "geography-54627a9486": {
+  "why": "Bucharest, or Bucuresti in Romanian, is the capital.",
+  "wrong": {
+   "Belgrade": "Belgrade is Serbia's capital.",
+   "Budapest": "Budapest is Hungary's capital.",
+   "Bratislava": "Bratislava is Slovakia's capital."
+  }
+ },
+ "geography-562e6d720e": {
+  "why": "Sao Paulo is Brazil's largest and wealthiest city.",
+  "wrong": {
+   "Salvador": "Salvador is smaller.",
+   "Rio de Janeiro": "Rio is second.",
+   "Brasilia": "Brasilia is the capital, not the largest."
+  }
+ },
+ "geography-567673ad94": {
+  "why": "Turkey's flag is red with a white crescent and star.",
+  "wrong": {
+   "Tunisia": "Tunisia's has the symbols inside a white circle.",
+   "Iran": "Iran's is green, white and red.",
+   "Singapore": "Singapore's is red over white."
+  }
+ },
+ "geography-57671baff9": {
+  "why": "The Circle line is yellow.",
+  "wrong": {
+   "Red": "Red is the Central line.",
+   "Blue": "Dark blue is the Piccadilly line.",
+   "Green": "Green is the District line."
+  }
+ },
+ "geography-58859166aa": {
+  "why": "France doesn't touch Austria.",
+  "wrong": {
+   "Slovenia": "Slovenia borders Austria to the south.",
+   "Switzerland": "Switzerland borders it to the west.",
+   "Slovakia": "Slovakia borders it to the east."
+  }
+ },
+ "geography-5947db1ecd": {
+  "why": "Lake Superior is usually called the largest freshwater lake by area.",
+  "wrong": {
+   "Caspian Sea": "The Caspian is salty.",
+   "Lake Michigan": "Michigan is smaller.",
+   "Lake Huron": "Huron is smaller."
+  }
+ },
+ "geography-5a2e3f2b69": {
+  "why": "Phoenix is Arizona's capital.",
+  "wrong": {
+   "Montgomery": "Montgomery is Alabama's.",
+   "Tallahassee": "Tallahassee is Florida's.",
+   "Raleigh": "Raleigh is North Carolina's."
+  }
+ },
+ "geography-5b60585165": {
+  "why": "PIIGS stands for Portugal, Ireland, Italy, Greece and Spain.",
+  "wrong": {
+   "Poland, Iceland, Italy, Greece, Serbia": "Poland, Iceland and Serbia aren't in it.",
+   "Poland, Iceland, Italy, Greenland, Spain": "Poland and Greenland aren't in it.",
+   "Portugal, Iceland, Ireland, Greece, Serbia": "Iceland and Serbia aren't in it."
+  }
+ },
+ "geography-5b962b4f91": {
+  "why": "The US borders Canada and Mexico.",
+  "wrong": {}
+ },
+ "geography-5d03001282": {
+  "why": "Andorra sits in the Pyrenees between France and Spain.",
+  "wrong": {
+   "Liechtenstein": "Liechtenstein is between Switzerland and Austria.",
+   "Monaco": "Monaco is on the French Riviera.",
+   "San Marino": "San Marino is inside Italy."
+  }
+ },
+ "geography-5e09c68987": {
+  "why": "German is Liechtenstein's official language.",
+  "wrong": {}
+ },
+ "geography-5ea2e43a7a": {
+  "why": "Serbia still claims Kosovo, which declared independence in 2008.",
+  "wrong": {
+   "Albania": "Albania recognizes Kosovo's independence."
+  }
+ },
+ "geography-61b3d74428": {
+  "why": "Spain and Portugal share the Iberian Peninsula.",
+  "wrong": {
+   "Peloponnesian Peninsula": "The Peloponnese is in Greece.",
+   "Scandinavian Peninsula": "Scandinavia is in the north."
+  }
+ },
+ "geography-674ea37139": {
+  "why": "Borneo is the largest of the four.",
+  "wrong": {
+   "Great Britain": "Great Britain is much smaller.",
+   "Cuba": "Cuba is the smallest here.",
+   "Madagascar": "Madagascar is second to Borneo."
+  }
+ },
+ "geography-6c00c0c27f": {
+  "why": "Samoyedic is the other branch of Uralic, alongside Finno-Ugric.",
+  "wrong": {
+   "Hungarian": "Hungarian is Ugric.",
+   "Finnish": "Finnish is Finnic.",
+   "Estonian": "Estonian is Finnic."
+  }
+ },
+ "geography-6c02a73e99": {
+  "why": "Dubai is in the United Arab Emirates.",
+  "wrong": {
+   "Riyadh": "Riyadh is the Saudi capital.",
+   "Mecca": "Mecca is in Saudi Arabia.",
+   "Medina": "Medina is in Saudi Arabia."
+  }
+ },
+ "geography-6cd23506ba": {
+  "why": "Dunster Castle's ghost stories tell of a man in green.",
+  "wrong": {}
+ },
+ "geography-6d24222bba": {
+  "why": "Atlanta's airport has long been the busiest by passengers.",
+  "wrong": {
+   "London, England": "Heathrow handles fewer.",
+   "Chicago,Illinois ISA": "O'Hare handles fewer.",
+   "Tokyo,Japan": "Tokyo Haneda handles fewer."
+  }
+ },
+ "geography-6d493d9a6a": {
+  "why": "One World Trade Center is 1,776 feet, matching the year of independence.",
+  "wrong": {}
+ },
+ "geography-6da799b953": {
+  "why": "The Air Force demonstration team is the Thunderbirds.",
+  "wrong": {
+   "Blue Angles": "The Blue Angels are the Navy team.",
+   "Thunderchiefs": "The Thunderchief was a fighter jet.",
+   "Golden Knights": "The Golden Knights are the Army parachute team."
+  }
+ },
+ "geography-6e49b9875f": {
+  "why": "Saudi Arabia has no permanent rivers.",
+  "wrong": {
+   "1": "There is no year-round river.",
+   "2": "There is no year-round river.",
+   "3": "There is no year-round river."
+  }
+ },
+ "geography-6ee77c2c56": {
+  "why": "The Netherlands is famous for tulips.",
+  "wrong": {
+   "Hyacinth": "Hyacinths are grown but less iconic."
+  }
+ },
+ "geography-703f06f839": {
+  "why": "D.C. is the District of Columbia.",
+  "wrong": {}
+ },
+ "geography-71173e7b24": {
+  "why": "Laos is a country in Southeast Asia.",
+  "wrong": {
+   "Region": "It is a sovereign state, not just a region.",
+   "River": "The Mekong is the river there.",
+   "City": "Its capital is the city Vientiane."
+  }
+ },
+ "geography-7154d2e9b9": {
+  "why": "Greenland is part of the Kingdom of Denmark.",
+  "wrong": {
+   "Norway": "Norway once claimed parts but doesn't hold it."
+  }
+ },
+ "geography-72eac14303": {
+  "why": "The Great Sphinx has a lion's body and a human head.",
+  "wrong": {}
+ },
+ "geography-738217509b": {
+  "why": "Carson City is Nevada's capital.",
+  "wrong": {
+   "Elko": "Elko is a small city.",
+   "Las Vegas": "Las Vegas is the largest city, not the capital."
+  }
+ },
+ "geography-742c77e59a": {
+  "why": "Calvary comes from the Latin for \"skull\", the meaning of Golgotha.",
+  "wrong": {
+   "Gethsemane": "Gethsemane is the garden where Jesus was arrested.",
+   "Sinai": "Sinai is where Moses received the law.",
+   "Egeria": "Egeria was an early pilgrim."
+  }
+ },
+ "geography-74624e9b1d": {
+  "why": "Amarillo, Spanish for yellow, goes by \"The Yellow Rose of Texas\".",
+  "wrong": {
+   "Houston": "Houston is Space City."
+  }
+ },
+ "geography-74dfcec10d": {
+  "why": "Spanish is Costa Rica's official language.",
+  "wrong": {
+   "English": "English is spoken but not official.",
+   "Portuguese": "Portuguese is Brazil's language.",
+   "Creole": "Creole is spoken locally, not official."
+  }
+ },
+ "geography-7768570eea": {
+  "why": "The word comes from German \"Arbeit\", meaning work.",
+  "wrong": {}
+ },
+ "geography-7a1bb439a0": {
+  "why": "The Maori are New Zealand's indigenous people.",
+  "wrong": {
+   "Vikings": "Vikings were Scandinavians.",
+   "Polynesians": "Polynesian is the broader family, not the specific people.",
+   "Samoans": "Samoans are from Samoa."
+  }
+ },
+ "geography-7beea56070": {
+  "why": "The Menomonee Valley is often described as U-shaped.",
+  "wrong": {}
+ },
+ "geography-7e4ac70531": {
+  "why": "The Mississippi forms Iowa's eastern border.",
+  "wrong": {
+   "Missouri River": "The Missouri is on the west.",
+   "Big Sioux River": "The Big Sioux is on the northwest.",
+   "Tennessee River": "The Tennessee doesn't touch Iowa."
+  }
+ },
+ "geography-80296fae92": {
+  "why": "Adams and Jefferson died on July 4, 1826, and Monroe on July 4, 1831.",
+  "wrong": {
+   "They all died on 2 July.": "The date was July 4.",
+   "They were all born on 4 July.": "None of the three was born that day.",
+   "They all signed the Declaration of Independence.": "Monroe did not sign the Declaration."
+  }
+ },
+ "geography-82265b6234": {
+  "why": "At the 1936 Olympics Liechtenstein found its flag matched Haiti's, so it added a crown.",
+  "wrong": {}
+ },
+ "geography-8301638bb3": {
+  "why": "Saint Vincent and the Grenadines, about 389 square km, long relied on bananas.",
+  "wrong": {
+   "St. Kitts and Nevis": "St. Kitts and Nevis is smaller and grew sugar.",
+   "Maldives": "The Maldives is in the Indian Ocean.",
+   "Barbados": "Barbados is larger and known for sugar."
+  }
+ },
+ "geography-8341d4a976": {
+  "why": "Thailand is not on the usual list of 17 megadiverse countries.",
+  "wrong": {
+   "Peru": "Peru is on the list.",
+   "Mexico": "Mexico is on the list.",
+   "South Africa": "South Africa is on the list."
+  }
+ },
+ "geography-83b9349dd2": {
+  "why": "Roughly 86 percent of Papua New Guineans live in rural areas.",
+  "wrong": {}
+ },
+ "geography-863c104e61": {
+  "why": "Tasmania's flag uses blue, white and red.",
+  "wrong": {
+   "Yellow and Green": "Green and gold are Australia's sporting colors.",
+   "White and red": "It also includes blue."
+  }
+ },
+ "geography-875737ac2c": {
+  "why": "The Playboy Bunny costume was the first service uniform registered as a trademark with the US patent office.",
+  "wrong": {}
+ },
+ "geography-87ed7bade2": {
+  "why": "Altaic, grouping Turkic, Mongolic and others, is widely doubted as a true family.",
+  "wrong": {
+   "Sino-Tibetan": "Sino-Tibetan is broadly accepted.",
+   "Dravidian": "Dravidian is well established.",
+   "Indo-European": "Indo-European is the best established of all."
+  }
+ },
+ "geography-87fb1347b8": {
+  "why": "The Bronx is the northernmost borough.",
+  "wrong": {
+   "Queens": "Queens lies southeast of the Bronx.",
+   "Brooklyn": "Brooklyn is farther south.",
+   "Manhattan": "Manhattan mostly lies south of the Bronx."
+  }
+ },
+ "geography-8ab5cea2f2": {
+  "why": "The Andes run along western South America.",
+  "wrong": {
+   "Europe": "Europe's great range is the Alps.",
+   "Asia": "Asia has the Himalayas.",
+   "Africa": "Africa has the Atlas."
+  }
+ },
+ "geography-8ad410850d": {
+  "why": "United American Indians of New England have marked Thanksgiving as a National Day of Mourning since 1970.",
+  "wrong": {}
+ },
+ "geography-8befe0859e": {
+  "why": "Slovakia, with about 5.4 million people, has the fewest of the four.",
+  "wrong": {
+   "Finland": "Finland has slightly more, about 5.6 million.",
+   "Hong Kong": "Hong Kong has over 7 million and is a territory of China."
+  }
+ },
+ "geography-8c82b0c24b": {
+  "why": "Germany has 16 federal states.",
+  "wrong": {}
+ },
+ "geography-8cd346db44": {
+  "why": "Japan's flag shows a red disc for the sun.",
+  "wrong": {
+   "White": "The background is white, the disc red."
+  }
+ },
+ "geography-8ee476c907": {
+  "why": "The WHO is headquartered in Geneva, Switzerland.",
+  "wrong": {
+   "France": "UNESCO is in France.",
+   "Belgium": "Belgium hosts EU institutions."
+  }
+ },
+ "geography-8eea42f4a3": {
+  "why": "Baikonur in Kazakhstan, opened in the 1950s, is the oldest space launch site still in use.",
+  "wrong": {
+   "Russia": "Russia leases Baikonur, but it sits in Kazakhstan.",
+   "Iran": "Iran's sites are much newer.",
+   "United States": "Cape Canaveral's space launches began after Baikonur's Sputnik."
+  }
+ },
+ "geography-8eff97e06a": {
+  "why": "California is the most populous state.",
+  "wrong": {
+   "New York": "New York ranks fourth.",
+   "Texas": "Texas is second.",
+   "Florida": "Florida is third."
+  }
+ },
+ "geography-8f094038bb": {
+  "why": "Bolivia has Sucre as constitutional capital and La Paz as seat of government.",
+  "wrong": {
+   "Argentina": "Argentina has only Buenos Aires.",
+   "Suriname": "Suriname has only Paramaribo.",
+   "Guyana": "Guyana has only Georgetown."
+  }
+ },
+ "geography-8faa485d3d": {
+  "why": "Interstate 405 is officially the San Diego Freeway.",
+  "wrong": {
+   "The Parking Lot": "A common joke about traffic, not the name."
+  }
+ },
+ "geography-901e9f29ca": {
+  "why": "The Great Aletsch Glacier is usually given as about 23 km long, and it is slowly shrinking.",
+  "wrong": {}
+ },
+ "geography-9024316e06": {
+  "why": "The Taj Mahal is in Agra.",
+  "wrong": {
+   "Mumbai": "Mumbai is on the west coast.",
+   "Faridabad": "Faridabad is near Delhi.",
+   "Thane": "Thane is near Mumbai."
+  }
+ },
+ "geography-90d2714162": {
+  "why": "Sierra Leone means roughly \"lion mountains\" in Portuguese.",
+  "wrong": {
+   "Sudan": "Sudan refers to the land of Black peoples.",
+   "Kiribati": "Kiribati is the local form of \"Gilberts\".",
+   "Cape Verde": "Cape Verde means \"green cape\"."
+  }
+ },
+ "geography-9242c9e6d8": {
+  "why": "The Jordan River ends in the Dead Sea.",
+  "wrong": {
+   "Aral Sea": "The Aral Sea is in Central Asia.",
+   "Caspian Sea": "The Caspian is fed mainly by the Volga.",
+   "Salton Sea": "The Salton Sea is in California."
+  }
+ },
+ "geography-955a624ec7": {
+  "why": "Mozambique is a former Portuguese colony.",
+  "wrong": {
+   "Botswana": "Botswana uses English.",
+   "Gabon": "Gabon uses French.",
+   "Togo": "Togo uses French."
+  }
+ },
+ "geography-95e03549cf": {
+  "why": "The Terracotta Army is near Xi'an.",
+  "wrong": {
+   "Beijing": "Beijing is the capital, far away.",
+   "Shanghai": "Shanghai is on the coast.",
+   "Hong Kong": "Hong Kong is in the far south."
+  }
+ },
+ "geography-96db665fce": {
+  "why": "Colonel Sanders' first name was Harland.",
+  "wrong": {}
+ },
+ "geography-994b631279": {
+  "why": "Hamilton is Bermuda's capital.",
+  "wrong": {
+   "Santo Dominigo": "Santo Domingo is in the Dominican Republic.",
+   "San Juan": "San Juan is Puerto Rico's.",
+   "Havana": "Havana is Cuba's."
+  }
+ },
+ "geography-9a18d6dbb6": {
+  "why": "There are roughly 195 to 200 countries.",
+  "wrong": {
+   "100": "About half the real number.",
+   "500": "Far too many."
+  }
+ },
+ "geography-9a2aa818f5": {
+  "why": "Russia is the largest country by area.",
+  "wrong": {
+   "China": "China ranks third or fourth.",
+   "Canada": "Canada is second.",
+   "Brazil": "Brazil is fifth."
+  }
+ },
+ "geography-9dcb9f42d1": {
+  "why": "Danzig is the German name for Gdansk.",
+  "wrong": {
+   "Warsaw": "Warsaw is Warschau in German.",
+   "Zakopane": "Zakopane is a mountain resort.",
+   "Poznań": "Poznan is Posen."
+  }
+ },
+ "geography-9eed196c02": {
+  "why": "Sao Paulo was the largest city proper in the Americas.",
+  "wrong": {
+   "New York": "New York's city population is smaller.",
+   "Mexico City": "Mexico City proper is smaller.",
+   "Los Angeles": "Los Angeles is smaller."
+  }
+ },
+ "geography-a098854d69": {
+  "why": "Five countries are larger: Russia, Canada, the US, China and Brazil.",
+  "wrong": {
+   "6": "Australia is sixth, so only five are larger."
+  }
+ },
+ "geography-a2d731f1c6": {
+  "why": "Harvard is in Cambridge, Massachusetts.",
+  "wrong": {
+   "Providence": "Providence has Brown.",
+   "New York": "New York has Columbia.",
+   "Washington D.C.": "Washington has Georgetown."
+  }
+ },
+ "geography-a3d8a79fdb": {
+  "why": "King John II renamed it the Cape of Good Hope for the sea route it promised.",
+  "wrong": {
+   "Cape Cod Bay": "Cape Cod is in Massachusetts."
+  }
+ },
+ "geography-a40ff254dc": {
+  "why": "In Japan, Christmas is mostly a romantic or festive occasion, and New Year is the family holiday.",
+  "wrong": {}
+ },
+ "geography-a4574c65cb": {
+  "why": "Indonesia has the largest Muslim population.",
+  "wrong": {
+   "Pakistan": "Pakistan is close behind.",
+   "Saudi Arabia": "Saudi Arabia is much smaller.",
+   "Iran": "Iran is smaller."
+  }
+ },
+ "geography-a4d960bac6": {
+  "why": "The Strait of Gibraltar links the Atlantic and Mediterranean.",
+  "wrong": {}
+ },
+ "geography-a679845a4d": {
+  "why": "Bikini Atoll, a US nuclear test site, is in the Marshall Islands.",
+  "wrong": {
+   "Fiji": "Fiji is farther south.",
+   "Christmas Islands": "Christmas Island is Australian.",
+   "Bahamas": "The Bahamas are in the Atlantic."
+  }
+ },
+ "geography-a679ad9461": {
+  "why": "CH stands for Confoederatio Helvetica, Switzerland.",
+  "wrong": {
+   "China": "China's code is CN.",
+   "Canada": "Canada's code is CA."
+  }
+ },
+ "geography-a69c0cb8c0": {
+  "why": "The University of East Anglia is in Norwich, Norfolk.",
+  "wrong": {
+   "Suffolk": "Suffolk is just south.",
+   "Essex": "Essex has its own university.",
+   "Cambridgeshire": "Cambridge is in Cambridgeshire."
+  }
+ },
+ "geography-a751beefd3": {
+  "why": "The Spanish Steps are in Rome.",
+  "wrong": {
+   "Barcelona, Spain": "They are named for the nearby Spanish embassy, not located in Spain."
+  }
+ },
+ "geography-a89c2c17da": {
+  "why": "Belize borders Guatemala and Mexico.",
+  "wrong": {
+   "Laos": "Laos is in Asia.",
+   "Perú": "Peru is in South America.",
+   "Kenya": "Kenya is in Africa."
+  }
+ },
+ "geography-aa3ed6c644": {
+  "why": "Ohio's flag is a swallowtail pennant.",
+  "wrong": {
+   "Florida": "Florida's is rectangular.",
+   "Idaho": "Idaho's is rectangular.",
+   "New Mexico": "New Mexico's is rectangular."
+  }
+ },
+ "geography-aceb2b26d8": {
+  "why": "Brazil has the largest Japanese community outside Japan.",
+  "wrong": {
+   "China": "China's is much smaller.",
+   "Russia": "Russia's is small.",
+   "The United States": "The US community is second."
+  }
+ },
+ "geography-af2557f937": {
+  "why": "Hawaii is in the Pacific.",
+  "wrong": {
+   "Atlantic": "The Atlantic is on the US east coast.",
+   "Indian": "The Indian Ocean is far away.",
+   "Arctic": "The Arctic is far north."
+  }
+ },
+ "geography-b0bc41e535": {
+  "why": "The country is on the island of Madagascar itself.",
+  "wrong": {
+   "Nias Island": "Nias is in Indonesia.",
+   "Simeulue Island": "Simeulue is in Indonesia.",
+   "Christmas Island": "Christmas Island is Australian."
+  }
+ },
+ "geography-b26eb7e98b": {
+  "why": "Canada's flag has a red maple leaf.",
+  "wrong": {
+   "Mexico": "Mexico's shows an eagle.",
+   "Brazil": "Brazil's shows a starry globe.",
+   "India": "India's shows a wheel."
+  }
+ },
+ "geography-b4d7cb7860": {
+  "why": "Toronto is Canada's largest city.",
+  "wrong": {
+   "Montreal": "Montreal is second.",
+   "Vancouver": "Vancouver is smaller.",
+   "Ottawa": "Ottawa is the capital."
+  }
+ },
+ "geography-b4ecde45e7": {
+  "why": "Vatican City lies within Rome, Italy.",
+  "wrong": {
+   "France": "France doesn't border it.",
+   "Spain": "Spain doesn't border it.",
+   "Germany": "Germany doesn't border it."
+  }
+ },
+ "geography-b4f8e58838": {
+  "why": "Alberta is a Canadian province.",
+  "wrong": {
+   "New South Wales": "New South Wales is an Australian state.",
+   "Victoria": "Victoria is an Australian state.",
+   "Queensland": "Queensland is an Australian state."
+  }
+ },
+ "geography-b6856dcf7b": {
+  "why": "Arteixo, or Arteijo, is in Galicia, Spain, home of Zara's parent company.",
+  "wrong": {}
+ },
+ "geography-b882685314": {
+  "why": "Treasure Island is named for Stevenson's novel.",
+  "wrong": {
+   "The Beach at Falesá": "That is a Stevenson story, not the hotel.",
+   "The Wrecker": "That is a Stevenson novel, not the hotel.",
+   "The Isle of Voices": "That is a Stevenson story, not the hotel."
+  }
+ },
+ "geography-b89f4c41c3": {
+  "why": "Idaho is the Gem State.",
+  "wrong": {
+   "Texas": "Texas is the Lone Star State.",
+   "Rhode Island": "Rhode Island is the Ocean State.",
+   "Vermont": "Vermont is the Green Mountain State."
+  }
+ },
+ "geography-bb63263301": {
+  "why": "Barcelona is also the name of a small hamlet in Cornwall.",
+  "wrong": {
+   "Madrid": "Madrid is Spain's capital.",
+   "Alicante": "Alicante is in Spain.",
+   "Lisbon": "Lisbon is Portugal's capital."
+  }
+ },
+ "geography-bb981a311c": {
+  "why": "The Yangtze is a river, not a province.",
+  "wrong": {
+   "Fujian": "Fujian is a province.",
+   "Sichuan": "Sichuan is a province.",
+   "Guangdong": "Guangdong is a province."
+  }
+ },
+ "geography-bc72e1ba75": {
+  "why": "Kyrgyzstan borders Kazakhstan, Uzbekistan, Tajikistan and China.",
+  "wrong": {}
+ },
+ "geography-bd4b673fec": {
+  "why": "Fort Marlborough is a British-built fort in Bengkulu, Sumatra.",
+  "wrong": {}
+ },
+ "geography-bf75924c67": {
+  "why": "George VI was Duke of York and never Prince of Wales.",
+  "wrong": {
+   "Edward David (Edward VIII)": "Edward VIII held the title.",
+   "Prince Charles": "Charles held it for decades.",
+   "George V": "George V held it."
+  }
+ },
+ "geography-c049452af2": {
+  "why": "Petra is in Jordan.",
+  "wrong": {
+   "Israel": "Israel borders Jordan but Petra isn't there.",
+   "Italy": "Italy is far away."
+  }
+ },
+ "geography-c1b4018513": {
+  "why": "Cambodia's flag shows Angkor Wat. A few other flags include structures, but this is the famous one.",
+  "wrong": {
+   "Guatemala": "Guatemala's shows a bird and scroll.",
+   "Egypt": "Egypt's shows an eagle.",
+   "Dominica": "Dominica's shows a parrot."
+  }
+ },
+ "geography-c25185edc2": {
+  "why": "All three towns are in Belgium.",
+  "wrong": {
+   "Luxembourg": "Arlon is near Luxembourg but is in Belgium."
+  }
+ },
+ "geography-c3cb5b6827": {
+  "why": "Newton was born on December 25, 1642, by the old calendar.",
+  "wrong": {
+   "John Henry Pratt": "Pratt was not born on Christmas."
+  }
+ },
+ "geography-c3ea2438d3": {
+  "why": "Myra, home of Saint Nicholas, is in modern Turkey.",
+  "wrong": {
+   "Finland": "Finland claims Santa's home, but Myra is in Turkey."
+  }
+ },
+ "geography-c4ad16f1f7": {
+  "why": "China officially uses one time zone.",
+  "wrong": {
+   "2": "Only one is official.",
+   "3": "It could span several, but uses one.",
+   "4": "Only one is official."
+  }
+ },
+ "geography-c7fdc6a1d4": {
+  "why": "Their capitals are Jefferson City, Madison, Lincoln and Jackson, all named for presidents.",
+  "wrong": {
+   "Their largest cities are named after famous Americans.": "Their largest cities aren't all named for people.",
+   "They have one and the same bird for state bird.": "They don't share a state bird."
+  }
+ },
+ "geography-c83e2a99a7": {
+  "why": "Urdu is Pakistan's national language.",
+  "wrong": {
+   "Indian": "There is no language called Indian.",
+   "Punjabi": "Punjabi is widely spoken but not the national language.",
+   "Pashto": "Pashto is a regional language."
+  }
+ },
+ "geography-c8b22a9ff7": {
+  "why": "Newark is in New Jersey, whose capital is Trenton.",
+  "wrong": {
+   "Bismarck": "Bismarck is North Dakota's.",
+   "Salem": "Salem is Oregon's.",
+   "Raleigh": "Raleigh is North Carolina's."
+  }
+ },
+ "geography-cb5764e4f0": {
+  "why": "Sydney is the largest city in Australia, but Canberra is the capital.",
+  "wrong": {
+   "Cairo": "Cairo is Egypt's capital.",
+   "Moscow": "Moscow is Russia's.",
+   "Beijing": "Beijing is China's."
+  }
+ },
+ "geography-cbeb392fe0": {
+  "why": "The Republic of Ireland has 26 traditional counties.",
+  "wrong": {
+   "28": "There are more than 26 local authorities, but 26 counties.",
+   "32": "32 is the whole island."
+  }
+ },
+ "geography-cda0950c73": {
+  "why": "Alaska is by far the largest state.",
+  "wrong": {
+   "California": "California is third.",
+   "Texas": "Texas is second.",
+   "Washington": "Washington is much smaller."
+  }
+ },
+ "geography-cf32d8a563": {
+  "why": "Marine officers wear a quatrefoil cross-shaped braid on top of the cover.",
+  "wrong": {}
+ },
+ "geography-d08b8da535": {
+  "why": "Jonathan Swift wrote both satires.",
+  "wrong": {
+   "William Golding": "Golding wrote Lord of the Flies.",
+   "Roger Bannister": "Bannister ran the first four-minute mile.",
+   "Adam Smith": "Adam Smith wrote The Wealth of Nations."
+  }
+ },
+ "geography-d0c383ec36": {
+  "why": "The Space Needle is in Seattle, Washington.",
+  "wrong": {}
+ },
+ "geography-d0d47178eb": {
+  "why": "Colorado is usually said to have 54 peaks over 14,000 feet.",
+  "wrong": {}
+ },
+ "geography-d1cb9b31c3": {
+  "why": "Ouachita Baptist's teams are the Tigers.",
+  "wrong": {}
+ },
+ "geography-d2455406a8": {
+  "why": "Ho Chi Minh City was long known as Saigon.",
+  "wrong": {
+   "Hanoi": "Hanoi is the capital.",
+   "Dar Es Salaam": "Dar es Salaam is in Tanzania.",
+   "Angkor Wat": "Angkor Wat is a temple in Cambodia."
+  }
+ },
+ "geography-d277a45140": {
+  "why": "Carnival traditionally starts on Twelfth Night, January 6.",
+  "wrong": {
+   "The day before Ash Wednesday": "The day before Ash Wednesday is Mardi Gras, the finale.",
+   "Two weeks before Ash Wednesday": "It begins much earlier.",
+   "Easter Sunday": "Easter comes after Lent."
+  }
+ },
+ "geography-d2db8b3bd9": {
+  "why": "New York State and Romania had populations close to 19 or 20 million.",
+  "wrong": {
+   "Poland": "Poland has about twice as many.",
+   "Germany": "Germany has over four times as many.",
+   "Hungary": "Hungary has about half."
+  }
+ },
+ "geography-d31d940ac3": {
+  "why": "Buckingham House, the core of the palace, was built in 1703 for the Duke of Buckingham.",
+  "wrong": {
+   "1762": "George III bought it around this time.",
+   "1837": "Victoria moved in that year.",
+   "1913": "The east front was remodeled then."
+  }
+ },
+ "geography-d4e452a2e1": {
+  "why": "Munich stands on the Isar.",
+  "wrong": {
+   "Berlin": "Berlin is on the Spree.",
+   "Hamburg": "Hamburg is on the Elbe.",
+   "Dortmund": "Dortmund is on the Emscher."
+  }
+ },
+ "geography-d547968c9b": {
+  "why": "The White Cliffs of Dover are on England's southeast coast.",
+  "wrong": {}
+ },
+ "geography-d85e4eabed": {
+  "why": "Mexico borders the United States, Guatemala and Belize.",
+  "wrong": {
+   "2": "There are three, counting Belize."
+  }
+ },
+ "geography-da9eb4c593": {
+  "why": "Pompeii was a Roman city near Naples, buried by Vesuvius in AD 79.",
+  "wrong": {}
+ },
+ "geography-dac166e10a": {
+  "why": "Transylvania, in Romania, is linked to vampires through Dracula.",
+  "wrong": {}
+ },
+ "geography-dadbdb45dd": {
+  "why": "No nation owns Antarctica; several have claims that the Antarctic Treaty puts on hold.",
+  "wrong": {
+   "United States of America": "The US makes no formal claim.",
+   "Australia": "Australia claims a large sector but that is not ownership."
+  }
+ },
+ "geography-db4248fe75": {
+  "why": "Andorra sits in the Pyrenees between France and Spain.",
+  "wrong": {
+   "San Marino": "San Marino is inside Italy.",
+   "Vatican City": "Vatican City is inside Rome.",
+   "Lichtenstein": "Liechtenstein is between Austria and Switzerland."
+  }
+ },
+ "geography-dbc53db64c": {
+  "why": "Sinterklaas is the Dutch figure of Saint Nicholas.",
+  "wrong": {}
+ },
+ "geography-dd3200be6e": {
+  "why": "An atoll is a ring-shaped coral reef around a lagoon.",
+  "wrong": {
+   "Peninsula": "A peninsula is land with water on three sides.",
+   "Isthmus": "An isthmus is a narrow land bridge.",
+   "Delta": "A delta is sediment at a river mouth."
+  }
+ },
+ "geography-dde8314cf2": {
+  "why": "Beirut is the capital of Lebanon.",
+  "wrong": {
+   "Jordan": "Jordan's capital is Amman.",
+   "Kuwait": "Kuwait's is Kuwait City.",
+   "Qatar": "Qatar's is Doha."
+  }
+ },
+ "geography-df950fe027": {
+  "why": "The Volga is Europe's longest river and ends in the Caspian.",
+  "wrong": {
+   "Danube": "The Danube flows to the Black Sea.",
+   "Ural": "The Ural is shorter.",
+   "Dnieper": "The Dnieper flows to the Black Sea."
+  }
+ },
+ "geography-e9ce46ae2e": {
+  "why": "Delaware is the First State because it ratified the Constitution first.",
+  "wrong": {
+   "The Fiftieth State": "The fiftieth state is Hawaii.",
+   "The Second State": "The second was Pennsylvania.",
+   "The Sixteenth State": "The sixteenth was Tennessee."
+  }
+ },
+ "geography-ec8bec51d5": {
+  "why": "Reunion is a French island in the Indian Ocean, east of Madagascar.",
+  "wrong": {}
+ },
+ "geography-ee2d6f7cae": {
+  "why": "Niue is self-governing in free association with New Zealand and is not a UN member.",
+  "wrong": {
+   "Tuvalu": "Tuvalu is a member.",
+   "South Sudan": "South Sudan joined in 2011.",
+   "Montenegro": "Montenegro joined in 2006."
+  }
+ },
+ "geography-efcbad3f94": {
+  "why": "Honshu is by far Japan's largest island.",
+  "wrong": {
+   "Hokkaido": "Hokkaido is second.",
+   "Shikoku": "Shikoku is the smallest of the main four.",
+   "Kyushu": "Kyushu is third."
+  }
+ },
+ "geography-f2f10ed5d6": {
+  "why": "Gotland is a large island, not a strait.",
+  "wrong": {
+   "Kattegat": "The Kattegat is part of the passage.",
+   "Skagerrak": "The Skagerrak is part of it.",
+   "Great Belt": "The Great Belt is a Danish strait."
+  }
+ },
+ "geography-f31217868a": {
+  "why": "Missouri's flag has red, white and blue stripes around the state seal.",
+  "wrong": {
+   "White and blue": "It also includes red.",
+   "Red and white": "It also includes blue."
+  }
+ },
+ "geography-f73ecba9b5": {
+  "why": "Gotland is Sweden's largest island.",
+  "wrong": {
+   "Denmark": "Denmark has Bornholm."
+  }
+ },
+ "geography-f7437e1856": {
+  "why": "Romania was a Soviet-bloc country but not a Soviet republic.",
+  "wrong": {
+   "Turkmenistan": "Turkmenistan was a Soviet republic.",
+   "Belarus": "Belarus was a Soviet republic.",
+   "Tajikistan": "Tajikistan was a Soviet republic."
+  }
+ },
+ "geography-f772ff6116": {
+  "why": "Macy's replaced live zoo animals with large balloons in 1927.",
+  "wrong": {
+   "1925": "The parade began in 1924 with live animals.",
+   "1930": "Balloons had already appeared by then."
+  }
+ },
+ "geography-f7dde3b969": {
+  "why": "Five EU members are landlocked: Austria, Czechia, Hungary, Luxembourg and Slovakia.",
+  "wrong": {}
+ },
+ "geography-f999dcc285": {
+  "why": "Prince Edward Island is the smallest province.",
+  "wrong": {
+   "New Brunswick": "New Brunswick is much bigger.",
+   "Nova Scotia": "Nova Scotia is bigger.",
+   "Yukon": "Yukon is a territory and huge."
+  }
+ },
+ "geography-fa79ae7e51": {
+  "why": "Sudan has a Red Sea coast, so it is not landlocked.",
+  "wrong": {
+   "Uganda": "Uganda is landlocked.",
+   "Burundi": "Burundi is landlocked.",
+   "Rwanda": "Rwanda is landlocked."
+  }
+ },
+ "geography-fc23fc3f0b": {
+  "why": "Kona coffee grows on the slopes of the Big Island.",
+  "wrong": {}
+ },
+ "geography-ff25e1d735": {
+  "why": "Capybaras are native to South America.",
+  "wrong": {}
+ },
+ "geography-ff5b529c9d": {
+  "why": "Lovebirds are small parrots.",
+  "wrong": {
+   "dove": "Doves are linked with love but aren't lovebirds."
+  }
+ },
+ "history-015f662701": {
+  "why": "June 6, 1944 was D-Day, the Allied landings in Normandy.",
+  "wrong": {
+   "Atomic bombings of Hiroshima and Nagasaki": "The atomic bombings were in August 1945.",
+   "Attack on Pearl Harbor": "Pearl Harbor was December 7, 1941.",
+   "The Liberation of Paris": "Paris was liberated in August 1944."
+  }
+ },
+ "history-037aed8e09": {
+  "why": "Hannibal of Carthage crossed the Alps with elephants in 218 BC.",
+  "wrong": {
+   "Garmanicus": "Germanicus fought in Germany much later.",
+   "Alexander the Great": "Alexander died before the Punic Wars.",
+   "Tiberius": "Tiberius was a later Roman emperor."
+  }
+ },
+ "history-055b2c51f5": {
+  "why": "Mao proclaimed the People's Republic on October 1, 1949.",
+  "wrong": {
+   "May 7, 1945": "That is around VE Day.",
+   "December 6, 1950": "A year after the founding."
+  }
+ },
+ "history-05f447b4b3": {
+  "why": "The Peace of Westphalia ended the war in 1648.",
+  "wrong": {
+   "Treaty of Versailles": "Versailles ended World War I.",
+   "Treaty of Paris": "Treaties of Paris ended other wars.",
+   "Peace of Prague": "The 1635 Peace of Prague did not end the war."
+  }
+ },
+ "history-0ab6bad345": {
+  "why": "Hitler served his sentence at Landsberg, where he dictated Mein Kampf.",
+  "wrong": {
+   "Spandau Prison": "Spandau held Nazi leaders after 1945."
+  }
+ },
+ "history-0b6fe1e0fe": {
+  "why": "Titanic was bound for New York.",
+  "wrong": {}
+ },
+ "history-0b8a541f08": {
+  "why": "Josip Broz Tito led Yugoslavia's Communists.",
+  "wrong": {
+   "Karadjordje Petrovic": "Karadjordje led an 1804 Serbian uprising.",
+   "Milos Obilic": "Obilic was a medieval knight."
+  }
+ },
+ "history-0ba9047620": {
+  "why": "Phrygia was in central Anatolia, today's Turkey.",
+  "wrong": {}
+ },
+ "history-0c8fa76524": {
+  "why": "James Monroe was the fifth president.",
+  "wrong": {
+   "Alexander Hamilton": "Hamilton was never president.",
+   "Samuel Adams": "Samuel Adams was not, though his cousin John was.",
+   "Roger Sherman": "Sherman was never president."
+  }
+ },
+ "history-0d367a4f2f": {
+  "why": "The 1942 landings in North Africa were Operation Torch.",
+  "wrong": {}
+ },
+ "history-0eea9f98b6": {
+  "why": "The empire was broken up after its defeat in World War I.",
+  "wrong": {
+   "Crimean War": "The Ottomans were on the winning side in Crimea.",
+   "Serbian Revolution": "Serbia's revolt did not end the empire.",
+   "Second Balkan War": "The empire survived the Balkan Wars."
+  }
+ },
+ "history-15acdb730e": {
+  "why": "Henry V won at Agincourt in 1415.",
+  "wrong": {
+   "1422": "1422 is when Henry V died."
+  }
+ },
+ "history-16ca37ba7c": {
+  "why": "John Glover's mariners from Marblehead ferried Washington's army across.",
+  "wrong": {}
+ },
+ "history-1b78835bb7": {
+  "why": "Germany from 1919 to 1933 is known as the Weimar Republic.",
+  "wrong": {
+   "German Democratic Republic": "That was East Germany after 1949.",
+   "Federal Republic of Germany": "That is West and modern Germany.",
+   "Oesterreich": "That is the German name for Austria."
+  }
+ },
+ "history-1b9e2ceb95": {
+  "why": "Jordin Sparks, born in Phoenix in 1989, won season six.",
+  "wrong": {
+   "Carrie Underwood": "Underwood was born in Oklahoma.",
+   "Kelly Clarkson": "Clarkson was born in Texas in 1982.",
+   "Kris Allen": "Kris Allen is from Arkansas."
+  }
+ },
+ "history-1db89a707c": {
+  "why": "Bucky Barnes was Captain America's wartime partner.",
+  "wrong": {
+   "Miss America": "Miss America was a separate hero.",
+   "Union Jack": "Union Jack is a British hero."
+  }
+ },
+ "history-1f23781507": {
+  "why": "Alan Shepard hit golf balls on the moon during Apollo 14.",
+  "wrong": {
+   "Football": "No football was played there.",
+   "Tennis": "No tennis was played there.",
+   "Soccer": "No soccer was played there."
+  }
+ },
+ "history-1f9b72c662": {
+  "why": "Catherine of Aragon was Henry's first wife.",
+  "wrong": {
+   "Jane Seymour": "Jane Seymour was the third.",
+   "Anne Boleyn": "Anne Boleyn was the second.",
+   "Anne of Cleves": "Anne of Cleves was the fourth."
+  }
+ },
+ "history-2201aa8a90": {
+  "why": "British troops burned the White House on August 24, 1814, during the War of 1812.",
+  "wrong": {
+   "Parliament Building": "The Capitol burned too, but it is not called the Parliament Building.",
+   "Grand National Assembly Building": "That is not a US building.",
+   "Palace of the Nation": "That is not a US building."
+  }
+ },
+ "history-2211584774": {
+  "why": "The war ran from June 25, 1950 to the armistice of July 27, 1953.",
+  "wrong": {
+   "June 25, 1950 - July 27, 1952": "The armistice came in 1953."
+  }
+ },
+ "history-23280cad74": {
+  "why": "Germany's invasion of Poland on September 1, 1939 led to the declarations.",
+  "wrong": {
+   "Czechoslovakia": "Czechoslovakia was occupied without war declarations.",
+   "Austria": "Austria was annexed in 1938."
+  }
+ },
+ "history-232b797bb6": {
+  "why": "Reactor four at Chernobyl exploded in April 1986.",
+  "wrong": {
+   "1975": "Before the accident.",
+   "1991": "The Soviet Union's last year."
+  }
+ },
+ "history-243072929a": {
+  "why": "Germany's V-2 rocket reached space in 1944.",
+  "wrong": {
+   "USA": "The US came later.",
+   "Russia": "The Soviets put the first satellite in orbit, not the first object in space.",
+   "China": "China came much later."
+  }
+ },
+ "history-270dff88f7": {
+  "why": "The five beaches were Utah, Omaha, Gold, Juno and Sword, with no Silver.",
+  "wrong": {
+   "Gold": "Gold was British.",
+   "Juno": "Juno was Canadian.",
+   "Sword": "Sword was British."
+  }
+ },
+ "history-27152b03be": {
+  "why": "Sumerian is a language isolate, unrelated to Semitic tongues.",
+  "wrong": {
+   "Maltese": "Maltese is Semitic.",
+   "Akkadian": "Akkadian is Semitic.",
+   "Mandaic": "Mandaic is a form of Aramaic."
+  }
+ },
+ "history-274ed42169": {
+  "why": "Socrates was sentenced to drink poison hemlock.",
+  "wrong": {
+   "Firing squad": "Firearms did not exist."
+  }
+ },
+ "history-2b52820838": {
+  "why": "Tutankhamun died at about 19.",
+  "wrong": {}
+ },
+ "history-2ddb1eb346": {
+  "why": "The first Legoland opened in Billund, Lego's hometown.",
+  "wrong": {
+   "Carlsbad, California": "Legoland California opened in 1999.",
+   "Winter Haven, Florida": "Legoland Florida opened in 2011.",
+   "Nagoya, Japan": "Legoland Japan opened in 2017."
+  }
+ },
+ "history-2ebed2a003": {
+  "why": "Seppuku is ritual suicide by disembowelment.",
+  "wrong": {}
+ },
+ "history-340d7ffe65": {
+  "why": "Hideki Tojo was prime minister in December 1941.",
+  "wrong": {
+   "Michinomiya Hirohito": "Hirohito was the emperor.",
+   "Isoroku Yamamoto": "Yamamoto commanded the fleet.",
+   "Fumimaro Konoe": "Konoe resigned in October 1941."
+  }
+ },
+ "history-3417296dc6": {
+  "why": "It is called the Harlem Renaissance.",
+  "wrong": {
+   "Inwood Renaissance": "Inwood is farther north.",
+   "Bed-Stuy Renaissance": "Bed-Stuy is in Brooklyn."
+  }
+ },
+ "history-347599592e": {
+  "why": "Joseph Smith founded the Latter Day Saint movement, known as Mormonism.",
+  "wrong": {
+   "Buddhism": "Buddhism began with Siddhartha Gautama.",
+   "Christianity": "Christianity is centered on Jesus.",
+   "Hinduism": "Hinduism has no single founder."
+  }
+ },
+ "history-358f0d33b7": {
+  "why": "Potatoes were first domesticated in the Andes of Peru.",
+  "wrong": {
+   "United States": "They reached North America later.",
+   "Ireland": "Ireland got them from the Americas."
+  }
+ },
+ "history-35c0fbe2a7": {
+  "why": "Gaius Marius's army reforms date to 107 BC.",
+  "wrong": {
+   "264 BCE": "The First Punic War began then.",
+   "102 CE": "The Republic had ended."
+  }
+ },
+ "history-396f341f6c": {
+  "why": "Lenin led the 1917 Bolshevik Revolution.",
+  "wrong": {
+   "Joseph Stalin": "Stalin took power after Lenin.",
+   "Vladimir Putin": "Putin was born in 1952.",
+   "Mikhail Gorbachev": "Gorbachev was the last Soviet leader."
+  }
+ },
+ "history-3ac145674c": {
+  "why": "IRA stands for Irish Republican Army.",
+  "wrong": {}
+ },
+ "history-3b4bd507b1": {
+  "why": "The Soviet Union dissolved in December 1991.",
+  "wrong": {
+   "1891": "Before the USSR existed.",
+   "1992": "It was already gone."
+  }
+ },
+ "history-3e942e3cb7": {
+  "why": "Descartes wrote the line.",
+  "wrong": {
+   "Plato": "Plato lived long before.",
+   "Shakespeare": "Shakespeare wrote \"To be or not to be\"."
+  }
+ },
+ "history-40870fa62a": {
+  "why": "Alexander Fleming discovered penicillin in 1928.",
+  "wrong": {
+   "Marie Curie": "Curie studied radioactivity.",
+   "Alfred Nobel": "Nobel invented dynamite.",
+   "Louis Pasteur": "Pasteur worked on germs and vaccines."
+  }
+ },
+ "history-42d55d0d59": {
+  "why": "The Gallipoli campaign ran from 1915 into January 1916.",
+  "wrong": {
+   "1914 - 1918": "Those are the war's years.",
+   "1915 - 1918": "It ended in early 1916."
+  }
+ },
+ "history-433d1b54c6": {
+  "why": "York and Lancaster fought the Wars of the Roses.",
+  "wrong": {}
+ },
+ "history-460eae4ee0": {
+  "why": "Rommel earned the name in North Africa.",
+  "wrong": {}
+ },
+ "history-473633a807": {
+  "why": "Texas declared independence in 1836.",
+  "wrong": {
+   "1844": "The annexation treaty year.",
+   "1845": "That is when it joined the US."
+  }
+ },
+ "history-475752561d": {
+  "why": "John A. Macdonald was Canada's first prime minister in 1867.",
+  "wrong": {
+   "John Abbott": "Abbott served in the 1890s.",
+   "Alexander Mackenzie": "Mackenzie was the second.",
+   "Robert Borden": "Borden served in the 1910s."
+  }
+ },
+ "history-4a96466567": {
+  "why": "Japan signed the surrender on September 2, 1945.",
+  "wrong": {}
+ },
+ "history-4afef38af1": {
+  "why": "Charles Strite patented the pop-up toaster.",
+  "wrong": {}
+ },
+ "history-4b631230fc": {
+  "why": "The invasion plan was Operation Downfall.",
+  "wrong": {}
+ },
+ "history-4d12467dfa": {
+  "why": "The bombings were in August 1945, at the end of World War II.",
+  "wrong": {
+   "World War I": "World War I ended in 1918.",
+   "Russo-Japanese War": "That war was in 1904 to 1905.",
+   "First Sino-Japanese War": "That war was in the 1890s."
+  }
+ },
+ "history-520c40c195": {
+  "why": "Gavrilo Princip shot the Archduke in Sarajevo in June 1914.",
+  "wrong": {
+   "Nedeljko Čabrinović": "Cabrinovic threw a bomb that missed earlier that day.",
+   "Oskar Potiorek": "Potiorek was the governor riding with them.",
+   "Ferdinand Cohen-Blind": "Cohen-Blind tried to kill Bismarck in 1866."
+  }
+ },
+ "history-521bc781c2": {
+  "why": "The Vedas are Hinduism's oldest sacred texts.",
+  "wrong": {
+   "Judaism": "Judaism's core text is the Torah.",
+   "Islam": "Islam's is the Quran.",
+   "Buddhism": "Buddhism grew up partly in reaction to Vedic tradition."
+  }
+ },
+ "history-52c571527a": {
+  "why": "Franco led the Nationalist side.",
+  "wrong": {
+   "Republican Spain": "The Republicans were his enemies.",
+   "Popular Front": "The Popular Front was the elected left coalition.",
+   "Papal State": "The Papal States no longer existed."
+  }
+ },
+ "history-532045ecfd": {
+  "why": "Magellan was killed at Mactan in the Philippines.",
+  "wrong": {
+   "Canary Islands": "He passed the Canaries early in the voyage.",
+   "Guam": "He stopped at Guam before reaching the Philippines.",
+   "Argentina": "He sailed past Argentina and lived."
+  }
+ },
+ "history-54387d00ad": {
+  "why": "The Greeks built the Trojan Horse.",
+  "wrong": {}
+ },
+ "history-5503bfc1a6": {
+  "why": "Alan Shepard flew a suborbital flight in May 1961.",
+  "wrong": {
+   "Neil Armstrong": "Armstrong was first on the moon.",
+   "John Glenn": "Glenn was the first American to orbit.",
+   "Jim Lovell": "Lovell flew later."
+  }
+ },
+ "history-563102b84c": {
+  "why": "Orwell fought in the Spanish Civil War and was shot in the throat.",
+  "wrong": {
+   "World War I": "He was a child during World War I.",
+   "World War II": "He broadcast for the BBC in World War II.",
+   "Russian Civil War": "He did not serve in Russia."
+  }
+ },
+ "history-5815da5552": {
+  "why": "Finland declared independence in 1917, so 2017 marked 100 years.",
+  "wrong": {}
+ },
+ "history-58202b5145": {
+  "why": "The overture marks Russia's defense against Napoleon's 1812 invasion.",
+  "wrong": {
+   "The American War of 1812": "It has nothing to do with the American war.",
+   "The Russian Revolution": "It predates the Revolution.",
+   "The Charge of the Light Brigade (Crimean War)": "The charge was in 1854."
+  }
+ },
+ "history-598eb5b5f7": {
+  "why": "God of War won Game of the Year at the 2018 Game Awards.",
+  "wrong": {
+   "Red Dead Redemption 2": "Red Dead Redemption 2 was nominated but lost that award."
+  }
+ },
+ "history-5a78b63b5a": {
+  "why": "William III was Prince of Orange before taking the throne in 1689.",
+  "wrong": {
+   "William I": "William I was the Conqueror.",
+   "William II": "William II was the Conqueror's son.",
+   "William IV": "William IV reigned in the 1830s."
+  }
+ },
+ "history-5b6c25a3e9": {
+  "why": "The network is known as the Silk Road.",
+  "wrong": {
+   "Spice Road": "The spice routes were mainly by sea."
+  }
+ },
+ "history-62348e7c69": {
+  "why": "The cherry tree story is told of George Washington, though it was invented by a biographer.",
+  "wrong": {
+   "Abraham Lincoln": "Lincoln's nickname was Honest Abe, but the tree story isn't his."
+  }
+ },
+ "history-635ccfc6cd": {
+  "why": "Apollo 17, in December 1972, was the last.",
+  "wrong": {
+   "Apollo 13": "Apollo 13 aborted its landing.",
+   "Apollo 11": "Apollo 11 was the first landing.",
+   "Apollo 15": "Apollo 15 was followed by two more."
+  }
+ },
+ "history-63be819ef5": {
+  "why": "The Empire State Building opened in 1931.",
+  "wrong": {
+   "Sears Tower": "The Sears Tower opened in the 1970s.",
+   "CN Tower": "The CN Tower is in Toronto and from the 1970s.",
+   "World Trade Center": "The World Trade Center opened in the 1970s."
+  }
+ },
+ "history-63cb9972b0": {
+  "why": "Spain stayed neutral.",
+  "wrong": {
+   "Austria-Hungary": "Austria-Hungary was a Central Power.",
+   "Turkey": "The Ottoman Empire joined them.",
+   "Germany": "Germany led them."
+  }
+ },
+ "history-69a1ab6def": {
+  "why": "Germany carried out the genocide in South West Africa from 1904.",
+  "wrong": {
+   "Belgium": "Belgium's abuses were in the Congo."
+  }
+ },
+ "history-6a05521111": {
+  "why": "Assyrians still exist as a people today.",
+  "wrong": {
+   "Babylonians": "Babylonians no longer exist as a group.",
+   "Hittites": "The Hittites vanished in antiquity.",
+   "Elamites": "The Elamites were absorbed long ago."
+  }
+ },
+ "history-6afb7ce9e9": {
+  "why": "Hitler was 56 when he died in April 1945.",
+  "wrong": {}
+ },
+ "history-6d91774d85": {
+  "why": "The Somme is a river in northern France.",
+  "wrong": {}
+ },
+ "history-6e092019e5": {
+  "why": "Germany invaded Poland on September 1, 1939.",
+  "wrong": {
+   "December 7, 1941": "That was Pearl Harbor.",
+   "June 22, 1941": "That was the invasion of the Soviet Union.",
+   "July 7, 1937": "That was the start of Japan's full war with China."
+  }
+ },
+ "history-6e3993b477": {
+  "why": "Truman represented the US at Potsdam in 1945.",
+  "wrong": {
+   "Dwight D. Eisenhower": "Eisenhower was a general then.",
+   "Franklin D. Roosevelt": "Roosevelt had died in April.",
+   "Herbert Hoover": "Hoover had left office in 1933."
+  }
+ },
+ "history-6e4f660d81": {
+  "why": "World War II began in September 1939 and formally ended in September 1945.",
+  "wrong": {
+   "WWI": "World War I ran from July 1914 to November 1918.",
+   "Vietnam War": "Vietnam lasted far longer.",
+   "Korean War": "Korea lasted three years."
+  }
+ },
+ "history-717f5355b3": {
+  "why": "The statue was built in France and shipped to New York.",
+  "wrong": {}
+ },
+ "history-730ad1d861": {
+  "why": "Poland and Lithuania formed a commonwealth from 1569 to 1795.",
+  "wrong": {
+   "Hutu and Rwanda": "Hutu is a people, not a country.",
+   "North Korea and South Korea": "Korea split in the 20th century."
+  }
+ },
+ "history-7333c1f537": {
+  "why": "Robespierre dominated the government during the Terror.",
+  "wrong": {
+   "Napoleon Bonaparte": "Napoleon rose afterward.",
+   "Jean-Paul Marat": "Marat was assassinated as the Terror was beginning.",
+   "Louis XVI": "Louis XVI was executed before it."
+  }
+ },
+ "history-73f592e5c9": {
+  "why": "Kingston was the first capital of the united Province of Canada in 1841.",
+  "wrong": {
+   "Toronto": "Toronto served later.",
+   "Ottawa": "Ottawa was chosen in 1857.",
+   "Montreal": "Montreal came after Kingston."
+  }
+ },
+ "history-76645417a8": {
+  "why": "The handover of Hong Kong in 1997 is often taken as the Empire's end.",
+  "wrong": {}
+ },
+ "history-77cffa8a85": {
+  "why": "Rodrigo Borgia became Pope Alexander VI in 1492.",
+  "wrong": {
+   "Rodrigo I": "There was no Pope Rodrigo.",
+   "John Paul II": "John Paul II reigned in modern times.",
+   "Pius VII": "Pius VII reigned around 1800."
+  }
+ },
+ "history-79cc7a59a4": {
+  "why": "Nevada is the Battle Born State.",
+  "wrong": {
+   "Arizona": "Arizona's capital is Phoenix.",
+   "California": "California's is Sacramento.",
+   "Utah": "Utah's is Salt Lake City."
+  }
+ },
+ "history-7cb5b1ca15": {
+  "why": "The Soviet Union ended up fighting on the Allied side.",
+  "wrong": {
+   "Italy": "Italy was an Axis power.",
+   "Germany": "Germany led the Axis.",
+   "Japan": "Japan was an Axis power."
+  }
+ },
+ "history-7edc3c4c94": {
+  "why": "Norway's constitution dates to May 17, 1814.",
+  "wrong": {
+   "1905": "1905 is when the union with Sweden ended."
+  }
+ },
+ "history-8042a06bbe": {
+  "why": "Congress declared war on December 8, 1941, the day after Pearl Harbor.",
+  "wrong": {
+   "June 6, 1944": "That was D-Day.",
+   "June 22, 1941": "That was Germany's invasion of the USSR.",
+   "September 1, 1939": "That was the invasion of Poland."
+  }
+ },
+ "history-81a83c8cea": {
+  "why": "Ferdinand was heir to Aragon.",
+  "wrong": {
+   "Galicia": "Galicia was part of Castile.",
+   "León": "Leon was already joined to Castile.",
+   "Navarre": "Navarre was annexed later."
+  }
+ },
+ "history-83db97945c": {
+  "why": "Nostradamus wrote a treatise with recipes for jams and preserves.",
+  "wrong": {}
+ },
+ "history-862049a47b": {
+  "why": "Constantinople fell to the Ottomans in 1453.",
+  "wrong": {
+   "1299": "The traditional start of the Ottoman state."
+  }
+ },
+ "history-8732900f99": {
+  "why": "The 1961 B-52 breakup happened near Goldsboro.",
+  "wrong": {}
+ },
+ "history-87d917d10e": {
+  "why": "July 4 marks the adoption of the Declaration of Independence.",
+  "wrong": {
+   "The anniversary of the Battle of Gettysburg": "Gettysburg ended around July 3, 1863, but isn't the holiday.",
+   "The crossing of the Delaware River": "The crossing was at Christmas.",
+   "The ratification of the Constitution": "Ratification was in 1788."
+  }
+ },
+ "history-888a64032a": {
+  "why": "The plague struck in 1665 and the fire in 1666.",
+  "wrong": {}
+ },
+ "history-88e99d093e": {
+  "why": "Six Apollo missions landed people on the moon.",
+  "wrong": {}
+ },
+ "history-89214432d9": {
+  "why": "The TOG II was a British experimental heavy tank.",
+  "wrong": {
+   "M4 Sherman": "The Sherman was American.",
+   "Tiger H1": "The Tiger was German.",
+   "T-34": "The T-34 was Soviet."
+  }
+ },
+ "history-894010a564": {
+  "why": "Pope Julius II commissioned the ceiling in 1508.",
+  "wrong": {
+   "Pope Linus": "Linus was one of the first popes.",
+   "Pope Alexander I": "Alexander I was an early pope.",
+   "Pope Silvester I": "Sylvester I was pope in the 300s."
+  }
+ },
+ "history-8a509b0e82": {
+  "why": "Ethiopia defeated Italy at Adwa and stayed independent, apart from a 1936 to 1941 occupation.",
+  "wrong": {
+   "Côte d’Ivoire": "Ivory Coast was a French colony.",
+   "Congo": "The Congo was a Belgian colony.",
+   "Namibia": "Namibia was a German colony."
+  }
+ },
+ "history-8b490002af": {
+  "why": "Ukraine's protests over the 2004 election became the Orange Revolution.",
+  "wrong": {}
+ },
+ "history-8cdc28d12e": {
+  "why": "The coup began on August 19, 1991.",
+  "wrong": {
+   "August 21": "That is about when it collapsed.",
+   "December 26": "Around when the USSR dissolved."
+  }
+ },
+ "history-8df2970957": {
+  "why": "The full design could have yielded about 100 megatons.",
+  "wrong": {
+   "200 Megatons": "Twice the design figure."
+  }
+ },
+ "history-8e49d1e48e": {
+  "why": "Electronic Arts was founded in 1982.",
+  "wrong": {}
+ },
+ "history-9011db1615": {
+  "why": "Titanic had two sisters, Olympic and Britannic.",
+  "wrong": {}
+ },
+ "history-927dde86e1": {
+  "why": "Reagan said it after being shot in 1981.",
+  "wrong": {
+   "Nixon": "Nixon was not shot.",
+   "Carter": "Carter was not shot.",
+   "Ford": "Ford survived attempts but was not hit."
+  }
+ },
+ "history-974146d949": {
+  "why": "The fire began at a bakery on Pudding Lane.",
+  "wrong": {
+   "Houses of Parliament": "That is Parliament, not a street.",
+   "St Paul's Cathedral": "The cathedral burned but didn't start it."
+  }
+ },
+ "history-98907edc6b": {
+  "why": "Los Angeles was the only bidder for 1984.",
+  "wrong": {
+   "Moscow": "Moscow hosted 1980.",
+   "Tehran": "Tehran withdrew before bidding.",
+   "Montreal": "Montreal hosted 1976."
+  }
+ },
+ "history-99d5031630": {
+  "why": "Croatia joined in 2013.",
+  "wrong": {
+   "Bulgaria": "Bulgaria joined in 2007.",
+   "Slovenia": "Slovenia joined in 2004.",
+   "Turkey": "Turkey has not joined."
+  }
+ },
+ "history-9a2ff77163": {
+  "why": "Stalin was born in Gori, Georgia.",
+  "wrong": {
+   "Russia": "He ruled Russia but wasn't born there."
+  }
+ },
+ "history-9a3871f610": {
+  "why": "The Avengers found Cap frozen in Avengers issue 4.",
+  "wrong": {
+   "The Teen Titans": "The Teen Titans are DC.",
+   "Justice league of America": "The Justice League is DC."
+  }
+ },
+ "history-9acaaad811": {
+  "why": "Harold Holt vanished while swimming in 1967.",
+  "wrong": {
+   "Paul Keating": "Keating served in the 1990s.",
+   "Edmund Barton": "Barton was the first prime minister.",
+   "Scott Morrison": "Morrison served from 2018."
+  }
+ },
+ "history-a3f414b5ba": {
+  "why": "The rhyme is divorced, beheaded, died, divorced, beheaded, survived.",
+  "wrong": {}
+ },
+ "history-a69f45741e": {
+  "why": "President Lech Kaczynski died in the Smolensk crash.",
+  "wrong": {
+   "Pope John Paul II": "John Paul II died in 2005."
+  }
+ },
+ "history-a74f82a707": {
+  "why": "Delaware was the first state to ratify the Constitution.",
+  "wrong": {
+   "Rhode Island": "Rhode Island was the last of the original 13.",
+   "Maine": "Maine joined in 1820.",
+   "Virginia": "Virginia ratified later."
+  }
+ },
+ "history-a7b88cba3b": {
+  "why": "George H. W. Bush was president in 1990 and 1991.",
+  "wrong": {
+   "Richard Nixon": "Nixon left in 1974.",
+   "George W. Bush": "George W. Bush led the later Iraq War.",
+   "Ronald Regan": "Reagan left office in 1989."
+  }
+ },
+ "history-a8e099a5f0": {
+  "why": "Vesuvius buried Pompeii in AD 79.",
+  "wrong": {
+   "62 AD": "A major earthquake hit that year."
+  }
+ },
+ "history-aab69dd659": {
+  "why": "The empire was largest under Trajan, around AD 117.",
+  "wrong": {
+   "Julius Caesar": "Caesar was never emperor and it was smaller then.",
+   "Claudius": "Claudius added Britain but not the maximum.",
+   "Constantine the Great": "Constantine ruled two centuries later."
+  }
+ },
+ "history-ab5352e068": {
+  "why": "The Somme offensive opened on July 1, 1916.",
+  "wrong": {}
+ },
+ "history-ab64076103": {
+  "why": "Genghis Khan was born Temujin.",
+  "wrong": {
+   "Möngke": "Mongke was his grandson.",
+   "Ögedei": "Ogedei was his son.",
+   "Temür": "Temur, or Tamerlane, lived much later."
+  }
+ },
+ "history-ac1c86a076": {
+  "why": "Abel Tasman sighted New Zealand in 1642.",
+  "wrong": {
+   "Christopher Columbus": "Columbus went to the Americas.",
+   "Jeanne Baré": "Baret sailed in the 1760s.",
+   "John Cabot": "Cabot explored North America."
+  }
+ },
+ "history-ad43dc2fe2": {
+  "why": "Typhoons, the \"kamikaze\", wrecked the Mongol fleets.",
+  "wrong": {
+   "Samurai": "Samurai resisted, but the storms did the most damage to the boats."
+  }
+ },
+ "history-add2b1e10a": {
+  "why": "The 1997 return of Hong Kong is commonly seen as the end of the Empire.",
+  "wrong": {
+   "India": "India left in 1947.",
+   "Australia": "Australia became independent gradually.",
+   "Ireland": "Ireland left long before."
+  }
+ },
+ "history-b1d33ca367": {
+  "why": "Portugal had no lasting North American colony.",
+  "wrong": {
+   "Spain": "Spain held large territories.",
+   "Sweden": "New Sweden was on the Delaware.",
+   "Netherlands": "New Netherland included New York."
+  }
+ },
+ "history-b2a8198e58": {
+  "why": "Charles XII led Sweden in the war.",
+  "wrong": {
+   "Per Albin Hansson": "Hansson was a 20th century prime minister.",
+   "Peter the Great": "Peter the Great led Russia.",
+   "Gustavus Adolphus": "Gustavus Adolphus died in 1632."
+  }
+ },
+ "history-b3f99c0016": {
+  "why": "It is called the Columbian Exchange.",
+  "wrong": {
+   "Triangle Trade": "The triangle trade was a shipping pattern.",
+   "Transatlantic Slave Trade": "The slave trade was one part of Atlantic movement.",
+   "The Silk Road": "The Silk Road linked Asia and Europe."
+  }
+ },
+ "history-b55fcd0cb8": {
+  "why": "Henry VIII was the second Tudor monarch.",
+  "wrong": {
+   "York": "His mother was of York.",
+   "Stuart": "The Stuarts came after the Tudors.",
+   "Lancaster": "Lancaster ruled earlier."
+  }
+ },
+ "history-b66b8b56bb": {
+  "why": "Louis XIV was the Sun King.",
+  "wrong": {
+   "Louis XIII": "He was the Sun King's father.",
+   "Louis XV": "His great-grandson.",
+   "Louis XVI": "Executed in the Revolution."
+  }
+ },
+ "history-b6c657efea": {
+  "why": "Richthofen was the Red Baron.",
+  "wrong": {}
+ },
+ "history-b73ab8104c": {
+  "why": "Arthur Scherbius, a German, invented Enigma.",
+  "wrong": {
+   "British": "The British broke it.",
+   "Polish": "The Poles first cracked it."
+  }
+ },
+ "history-b74b7c173f": {
+  "why": "At Petersburg, miners blew up a tunnel, leading to the Battle of the Crater.",
+  "wrong": {
+   "Siege of Vicksburg": "Vicksburg had smaller mining, but the famous blast was at Petersburg."
+  }
+ },
+ "history-b7990cb78b": {
+  "why": "Einstein married twice, to Mileva Maric and Elsa.",
+  "wrong": {
+   "Once": "He married again after divorcing."
+  }
+ },
+ "history-b7b5b44121": {
+  "why": "London's Great Stink came from sewage in the Thames.",
+  "wrong": {}
+ },
+ "history-ba7aef30fe": {
+  "why": "Admiral Samuel Graves commanded British naval forces and was not one of the raiders.",
+  "wrong": {
+   "William Molineux": "Molineux was a Sons of Liberty leader tied to the event.",
+   "Samuel Adams": "Adams was central to the protest."
+  }
+ },
+ "history-bbb416949a": {
+  "why": "Verdun lasted from February to December 1916.",
+  "wrong": {
+   "Battle of Passchendaele": "Passchendaele ran a few months in 1917.",
+   "Battle of Amiens": "Amiens was a short 1918 offensive.",
+   "Battle of Stalingrad": "Stalingrad was in World War II."
+  }
+ },
+ "history-bf13ccdc7a": {
+  "why": "Shamshi-Adad III ruled long before the Neo-Assyrian period.",
+  "wrong": {
+   "Shalmaneser V": "Shalmaneser V was Neo-Assyrian.",
+   "Esharhaddon": "Esarhaddon was Neo-Assyrian.",
+   "Ashur-nasir-pal II": "Ashurnasirpal II was Neo-Assyrian."
+  }
+ },
+ "history-bf3aa638cf": {
+  "why": "Tiberius died in March AD 37 and Caligula followed.",
+  "wrong": {
+   "Claudius": "Claudius came after Caligula.",
+   "Nero": "Nero came after Claudius.",
+   "Augustus": "Augustus died in AD 14."
+  }
+ },
+ "history-c2225ab31e": {
+  "why": "Afghanistan earned the nickname for resisting foreign powers.",
+  "wrong": {}
+ },
+ "history-c2c6ddccd8": {
+  "why": "Germany's 1939 invasion of Poland started the war.",
+  "wrong": {
+   "Invasion of Russia (1942)": "Russia was invaded in 1941.",
+   "Battle of Britain (1940)": "The Battle of Britain came after the war began.",
+   "Invasion of Normandy (1944)": "Normandy was near the end."
+  }
+ },
+ "history-c4787e25b1": {
+  "why": "World War II lasted six years, 1939 to 1945.",
+  "wrong": {
+   "4 years": "That is about the US involvement."
+  }
+ },
+ "history-c4d5561598": {
+  "why": "Jethro Tull designed a horse-drawn seed drill around 1700.",
+  "wrong": {
+   "Charles Babbage": "Babbage designed early computers.",
+   "Isaac Newton": "Newton is known for physics.",
+   "J.J Thomson": "Thomson discovered the electron."
+  }
+ },
+ "history-c61a0c934f": {
+  "why": "Young Stalin helped organize robberies, including holdups, to fund the Bolsheviks.",
+  "wrong": {}
+ },
+ "history-c6cb270975": {
+  "why": "The Great Wall was not on the ancient list.",
+  "wrong": {
+   "Great Pyramid of Giza": "The Great Pyramid is the one that still stands.",
+   "Colossus of Rhodes": "The Colossus was on the list.",
+   "Hanging Gardens of Babylon": "The Hanging Gardens were on the list."
+  }
+ },
+ "history-c7dba978a9": {
+  "why": "The invasion was Operation Barbarossa.",
+  "wrong": {
+   "Operation Kaiserschlact": "That was a 1918 offensive.",
+   "Operation Unthinkable": "That was a British plan against the Soviets."
+  }
+ },
+ "history-c910802c2e": {
+  "why": "Constantinople fell to the Ottomans in 1453.",
+  "wrong": {}
+ },
+ "history-cac2e8bd26": {
+  "why": "Iraq invaded Kuwait in August 1990.",
+  "wrong": {
+   "1992": "After it was liberated in 1991."
+  }
+ },
+ "history-cbfc755adc": {
+  "why": "The spire was designed as a mooring mast for airships.",
+  "wrong": {
+   "Lightning Rod": "It serves as one, but that wasn't the purpose.",
+   "Antennae": "Antennas were added later."
+  }
+ },
+ "history-cc8c8b3936": {
+  "why": "Chopin was a Romantic composer.",
+  "wrong": {
+   "Classic": "The Classical era came before.",
+   "Baroque": "Baroque was earlier still.",
+   "Renaissance": "Renaissance was centuries earlier."
+  }
+ },
+ "history-cd26a5d448": {
+  "why": "Brazil was a Portuguese colony until 1822.",
+  "wrong": {
+   "Spain": "Spain held most of the rest of South America.",
+   "The Netherlands": "The Dutch held only part for a time.",
+   "France": "France had brief footholds only."
+  }
+ },
+ "history-cf251efe37": {
+  "why": "The Trinity test was on July 16, 1945.",
+  "wrong": {
+   "August 6, 1945": "That was the Hiroshima bombing."
+  }
+ },
+ "history-d2503fd1eb": {
+  "why": "Cody was Buffalo Bill, showman of the Wild West.",
+  "wrong": {
+   "Billy the Kid": "Billy the Kid was an outlaw.",
+   "Wild Bill Hickok": "Hickok was a lawman and gunfighter.",
+   "Pawnee Bill": "Pawnee Bill was another showman."
+  }
+ },
+ "history-d30d46aef3": {
+  "why": "Rommel was the Desert Fox.",
+  "wrong": {
+   "Gerd von Rundstadt": "Rundstedt commanded in the west and east.",
+   "Wilhelm Keitel": "Keitel headed the high command.",
+   "Heinz Guderian": "Guderian was a tank theorist."
+  }
+ },
+ "history-d526ba1c3c": {
+  "why": "The second bomb fell on Nagasaki on August 9.",
+  "wrong": {
+   "Tokyo": "Tokyo was firebombed, not atom bombed."
+  }
+ },
+ "history-d63755ee60": {
+  "why": "The 1962 crisis was a peak of the Cold War.",
+  "wrong": {}
+ },
+ "history-d66cb6d7ba": {
+  "why": "Google was incorporated in early September 1998 and celebrates that month.",
+  "wrong": {}
+ },
+ "history-d6ac9d0d5d": {
+  "why": "The Somme began on July 1, 1916.",
+  "wrong": {
+   "Battle of Ypres": "The Ypres battles started at other dates.",
+   "Battle of Verdun": "Verdun began in February.",
+   "Battle of Galipoli": "Gallipoli was in 1915."
+  }
+ },
+ "history-d89d6f5622": {
+  "why": "Jimmy Carter shooed away a swimming rabbit in 1979.",
+  "wrong": {}
+ },
+ "history-d8a6bf0202": {
+  "why": "Mayflower mostly carried wine before the voyage.",
+  "wrong": {}
+ },
+ "history-d9ed49039a": {
+  "why": "Robert E. Lee led Confederate forces.",
+  "wrong": {
+   "George A. Custer": "Custer fought for the Union.",
+   "Ulysses S. Grant": "Grant was the Union's top general.",
+   "George B. McClellan": "McClellan was a Union general."
+  }
+ },
+ "history-db776857b4": {
+  "why": "Of these, X was used in Latin.",
+  "wrong": {
+   "W": "W came much later.",
+   "U": "U was not separate from V.",
+   "J": "J was not separate from I."
+  }
+ },
+ "history-dcea46e2db": {
+  "why": "John Blunt, a director of the South Sea Company, drove the scheme.",
+  "wrong": {
+   "Daniel Defoe": "Defoe wrote about finance.",
+   "Robert Harley": "Harley helped found the company but didn't drive the bubble.",
+   "John Churchill": "Churchill was the Duke of Marlborough."
+  }
+ },
+ "history-de9991f972": {
+  "why": "Andrew Jackson signed the Indian Removal Act in 1830.",
+  "wrong": {
+   "Harry S. Truman": "Truman served in the 1940s.",
+   "Martin Van Buren": "Van Buren oversaw the march, but the policy was Jackson's.",
+   "John Quincy Adams": "Adams preceded Jackson."
+  }
+ },
+ "history-df8ff3da58": {
+  "why": "The tsunami struck on December 26, 2004.",
+  "wrong": {}
+ },
+ "history-e01b2bf6b7": {
+  "why": "Argentina and Britain fought over the Falklands.",
+  "wrong": {
+   "Brazil": "Brazil stayed out."
+  }
+ },
+ "history-e02925a11c": {
+  "why": "Switzerland stayed neutral.",
+  "wrong": {
+   "United Kingdom": "The UK fought from 1939.",
+   "France": "France fought and was occupied.",
+   "Italy": "Italy joined the Axis."
+  }
+ },
+ "history-e3911bf20e": {
+  "why": "\"Let them eat cake\" is attributed to Marie Antoinette, with no good evidence she said it.",
+  "wrong": {}
+ },
+ "history-ea3ad4501b": {
+  "why": "Frank Lloyd Wright designed Fallingwater.",
+  "wrong": {
+   "Antoni Gaudi": "Gaudi worked in Spain.",
+   "Frank Gehry": "Gehry designed later works like Bilbao."
+  }
+ },
+ "history-eaa9858991": {
+  "why": "Afghanistan was invaded by the USSR but never part of it.",
+  "wrong": {
+   "Turkmenistan": "Turkmenistan was a republic.",
+   "Kazakhstan": "Kazakhstan was a republic.",
+   "Uzbekistan": "Uzbekistan was a republic."
+  }
+ },
+ "history-ebaa96db41": {
+  "why": "The Battle of the Bulge ended in late January 1945.",
+  "wrong": {
+   "August 6, 1945": "Hiroshima's date.",
+   "December 7, 1941": "Pearl Harbor's date.",
+   "December 16, 1944": "That is when it began."
+  }
+ },
+ "history-ec4756ba75": {
+  "why": "Antietam is the bloodiest single day in US history.",
+  "wrong": {
+   "Pearl Harbor": "Fewer casualties.",
+   "September 11th": "Fewer casualties.",
+   "D-Day": "Fewer American deaths than Antietam."
+  }
+ },
+ "history-ec6a2f34a9": {
+  "why": "The Daughters of Bilitis began in San Francisco in 1955.",
+  "wrong": {
+   "New York": "Chapters came later."
+  }
+ },
+ "history-ecb9ccd57f": {
+  "why": "McKinley was assassinated in 1901.",
+  "wrong": {
+   "Lyndon Johnson": "Johnson died of natural causes.",
+   "Chester Arthur": "Arthur died of illness.",
+   "Franklin Roosevelt": "Roosevelt died of a stroke."
+  }
+ },
+ "history-eccbed9b33": {
+  "why": "Pol Pot led the Khmer Rouge in Cambodia.",
+  "wrong": {}
+ },
+ "history-ede953d1bb": {
+  "why": "The Ides of March is March 15.",
+  "wrong": {
+   "March 31": "The end of the month.",
+   "March 1": "That was the Kalends."
+  }
+ },
+ "history-f01ffba371": {
+  "why": "The sarin attack was in March 1995.",
+  "wrong": {
+   "2001": "The year of 9/11.",
+   "2011": "The year of the Tohoku disaster."
+  }
+ },
+ "history-f049086259": {
+  "why": "Dessalines declared independence in 1804 and became its first ruler.",
+  "wrong": {
+   "Toussaint Louverture": "Louverture died before independence.",
+   "Henri Christophe": "Christophe ruled later.",
+   "Alexandre Petion": "Petion ruled part of the country later."
+  }
+ },
+ "history-f17c490f1c": {
+  "why": "Germany used the Mark until the euro in 2002.",
+  "wrong": {
+   "Frank": "The franc was French and Swiss.",
+   "Pound sterling": "The pound is British."
+  }
+ },
+ "history-f340803a6d": {
+  "why": "Burma-Shave was famous for rhyming roadside signs.",
+  "wrong": {}
+ },
+ "history-f623197063": {
+  "why": "Sri Lanka was called Ceylon.",
+  "wrong": {
+   "Myanmar": "Myanmar was Burma.",
+   "Colombo": "Colombo is its largest city.",
+   "Badulla": "Badulla is a town there."
+  }
+ },
+ "history-f69daf3de0": {
+  "why": "Catherine of Aragon was married to him for over 20 years.",
+  "wrong": {
+   "Anne Boleyn": "Anne Boleyn lasted about three.",
+   "Jane Seymour": "Jane Seymour lasted about a year and a half.",
+   "Catherine Parr": "Catherine Parr lasted under four years."
+  }
+ },
+ "history-f71f0c1bea": {
+  "why": "Confederation on July 1, 1867 made Canada a self-governing dominion.",
+  "wrong": {
+   "July 1st, 1763": "That was the era of the British conquest."
+  }
+ },
+ "history-fa6e3354b2": {
+  "why": "Bugsy Siegel opened the Flamingo.",
+  "wrong": {
+   "The MGM Grand": "MGM Grand is much newer."
+  }
+ },
+ "history-fba037225d": {
+  "why": "The Illyrians were a separate Balkan people.",
+  "wrong": {
+   "Dorians": "The Dorians were Greek.",
+   "Achaeans": "The Achaeans were Greek.",
+   "Ionians": "The Ionians were Greek."
+  }
+ },
+ "history-fd185e4350": {
+  "why": "Jomo Kenyatta was Kenya's first president.",
+  "wrong": {
+   "Daniel Moi": "Moi was the second.",
+   "Tom Mboya": "Mboya was a minister.",
+   "Oginga Odinga": "Odinga was the first vice president."
+  }
+ },
+ "history-fd59ed25c0": {
+  "why": "Sumer is usually named as the oldest civilization.",
+  "wrong": {
+   "Babylon": "Babylon rose later.",
+   "Assyria": "Assyria rose later.",
+   "Phoenicia": "Phoenicia rose later."
+  }
+ },
+ "history-ff50a3f564": {
+  "why": "John Brown raided Harper's Ferry in 1859.",
+  "wrong": {}
+ },
+ "history-ff7924b624": {
+  "why": "Browning was raised in and belonged to the Mormon church.",
+  "wrong": {}
+ },
+ "history-ffab1196c4": {
+  "why": "Paul Revere rode to warn that the British were coming.",
+  "wrong": {
+   "Thomas Paine": "Paine wrote Common Sense.",
+   "Henry Longfellow": "Longfellow wrote the poem much later.",
+   "Nathan Hale": "Hale was a spy."
+  }
+ },
+ "movies-0a0c4ea8e6": {
+  "why": "Keegan-Michael Key voices Toad.",
+  "wrong": {
+   "Seth Rogan": "Seth Rogen voices Donkey Kong.",
+   "Charlie Day": "Charlie Day voices Luigi.",
+   "Jack Black": "Jack Black voices Bowser."
+  }
+ },
+ "movies-0df57f4ec4": {
+  "why": "It is the first rule of Fight Club.",
+  "wrong": {}
+ },
+ "movies-0ff6f29351": {
+  "why": "Adele sang Skyfall.",
+  "wrong": {
+   "Casino Royale": "Casino Royale's theme was Chris Cornell.",
+   "Quantum Solace": "Quantum of Solace had Jack White and Alicia Keys.",
+   "Spectre": "Spectre's theme was Sam Smith."
+  }
+ },
+ "movies-1fa5542db1": {
+  "why": "Tom Hanks's companion is a volleyball he names Wilson.",
+  "wrong": {}
+ },
+ "movies-28ca1c6b6a": {
+  "why": "Rogue One leads directly into A New Hope.",
+  "wrong": {
+   "After Episode 6": "That is where the sequels sit.",
+   "Before Episode 1": "The prequels start the saga.",
+   "Between Episode 4 and 5": "That would be after the Death Star theft."
+  }
+ },
+ "movies-2a22afc42f": {
+  "why": "Jack Black voices Po.",
+  "wrong": {}
+ },
+ "movies-33eff3e7a8": {
+  "why": "Ralph Fiennes is not in the film.",
+  "wrong": {
+   "Tom Hanks": "Hanks plays Captain Miller.",
+   "Vin Diesel": "Vin Diesel plays Caparzo.",
+   "Matt Damon": "Damon plays Ryan."
+  }
+ },
+ "movies-5f12762f19": {
+  "why": "Ash says \"Groovy.\"",
+  "wrong": {}
+ },
+ "movies-6122a93b9c": {
+  "why": "Inarritu directed The Revenant and won an Oscar for it.",
+  "wrong": {}
+ },
+ "movies-98ee129b08": {
+  "why": "Karen claims her breasts can tell when it's raining.",
+  "wrong": {
+   "Gretchen Weiners": "Gretchen is the gossip.",
+   "Janice Ian": "Janice is the outsider.",
+   "Cady Heron": "Cady is the new girl."
+  }
+ },
+ "movies-b4aceb933b": {
+  "why": "Michael Cera has not played Spider-Man.",
+  "wrong": {
+   "Tobey Maguire": "Maguire played him from 2002.",
+   "Andrew Garfield": "Garfield starred in the Amazing films.",
+   "Tom Holland": "Holland plays him in the MCU."
+  }
+ },
+ "movies-dbc4db6d82": {
+  "why": "Tom Cruise plays Ethan Hunt.",
+  "wrong": {
+   "Sean Connery": "Connery played Bond.",
+   "Pierce Brosnan": "Brosnan played Bond."
+  }
+ },
+ "movies-e3e6739705": {
+  "why": "Tarantino directed all three.",
+  "wrong": {}
+ },
+ "movies-f89ea838c4": {
+  "why": "Queen's song was made for Highlander.",
+  "wrong": {
+   "Flash Gordon": "Queen scored Flash Gordon in 1980.",
+   "Labyrinth": "Labyrinth used David Bowie."
+  }
+ },
+ "music-1e08f49989": {
+  "why": "Ozzy fronted Black Sabbath.",
+  "wrong": {
+   "Iron Maiden": "Iron Maiden's best known is Bruce Dickinson.",
+   "Judas Priest": "Judas Priest's is Rob Halford."
+  }
+ },
+ "music-33573899c2": {
+  "why": "The tuba is the lowest brass instrument.",
+  "wrong": {
+   "Trombone": "The trombone sits higher.",
+   "Contrabass": "The contrabass is a string instrument.",
+   "Bassoon": "The bassoon is a woodwind."
+  }
+ },
+ "music-3a139d1b24": {
+  "why": "Eminem is Marshall Mathers.",
+  "wrong": {
+   "Calvin Broadus": "That is Snoop Dogg.",
+   "Shawn Carter": "That is Jay-Z."
+  }
+ },
+ "music-611d25730d": {
+  "why": "Those are Duran Duran hits.",
+  "wrong": {}
+ },
+ "music-67c7f83183": {
+  "why": "The band took \"Mac\" from bassist John McVie.",
+  "wrong": {
+   "Christine McVie": "She joined later."
+  }
+ },
+ "music-9abe496f89": {
+  "why": "For Blood and Empire is by Anti-Flag.",
+  "wrong": {
+   "Infinity On High": "That is Fall Out Boy.",
+   "21st Century Breakdown": "That is Green Day.",
+   "No Pads, No Helmets...Just Balls": "That is Simple Plan."
+  }
+ },
+ "music-9be1133f19": {
+  "why": "Those are Red Hot Chili Peppers songs.",
+  "wrong": {}
+ },
+ "music-9df7d4e8e0": {
+  "why": "Chris Martin sings lead.",
+  "wrong": {
+   "Jonny Buckland": "Buckland is the guitarist.",
+   "Guy Berryman": "Berryman is the bassist.",
+   "Will Champion": "Champion is the drummer."
+  }
+ },
+ "music-b4335d55fd": {
+  "why": "Parallel Lines is by Blondie.",
+  "wrong": {}
+ },
+ "music-b901755e99": {
+  "why": "'74-'75 was a hit for The Connells, from the album Ring.",
+  "wrong": {}
+ },
+ "music-bcaa2e63c2": {
+  "why": "Adele's albums are titled 19, 21, 25 and 30, so there is no 12.",
+  "wrong": {
+   "19": "19 was her debut.",
+   "21": "21 was her second album.",
+   "25": "25 was her third."
+  }
+ },
+ "music-ea6637dce7": {
+  "why": "Jamie Foxx, who won an Oscar for Ray, sings the hook on Gold Digger.",
+  "wrong": {}
+ },
+ "music-f414abbf7a": {
+  "why": "The British Invasion was in the 1960s, led by the Beatles.",
+  "wrong": {
+   "50's": "The 1950s were the birth of rock and roll in the US.",
+   "40's": "That was the swing era."
+  }
+ },
+ "science-0babc4342f": {
+  "why": "Curium is named for Marie and Pierre Curie.",
+  "wrong": {
+   "Curious George": "Curious George is a storybook monkey.",
+   "Stephen Curry": "Curry is a basketball player."
+  }
+ },
+ "science-0bb17d45da": {
+  "why": "Water is two hydrogen atoms and one oxygen, H2O.",
+  "wrong": {
+   "CO2": "CO2 is carbon dioxide.",
+   "H": "H is just hydrogen."
+  }
+ },
+ "science-1b617ebece": {
+  "why": "Venus is hottest because its thick atmosphere traps heat.",
+  "wrong": {
+   "Mars": "Mars is cold.",
+   "Jupiter": "Jupiter is far from the Sun."
+  }
+ },
+ "science-207d175601": {
+  "why": "Antimony is a metalloid.",
+  "wrong": {
+   "Tin": "Tin is a metal.",
+   "Bromine": "Bromine is a nonmetal.",
+   "Rubidium": "Rubidium is a metal."
+  }
+ },
+ "science-4753137763": {
+  "why": "The main asteroid belt lies between Mars and Jupiter.",
+  "wrong": {
+   "Mercury and Venus": "Too close to the Sun.",
+   "Earth and Mars": "The belt is beyond Mars."
+  }
+ },
+ "science-5ac4d74431": {
+  "why": "DNA is copied in the cell nucleus.",
+  "wrong": {
+   "Ribosomes": "Ribosomes make proteins, not DNA.",
+   "Lysosomes": "Lysosomes break down waste.",
+   "Mitochondria": "Mitochondria mainly produce energy, though they hold a little DNA of their own."
+  }
+ },
+ "science-79fcc12341": {
+  "why": "The iron in hemoglobin gives blood its red color.",
+  "wrong": {
+   "Copper": "Copper-based blood, as in octopuses, is blue.",
+   "Cobalt": "Cobalt is in vitamin B12, not hemoglobin."
+  }
+ },
+ "science-814c6005cf": {
+  "why": "The second is the SI base unit of time.",
+  "wrong": {
+   "Minute": "A minute is accepted for use but isn't the base unit."
+  }
+ },
+ "science-9f406d979e": {
+  "why": "The most stable plutonium isotope has mass 244.",
+  "wrong": {
+   "94": "94 is its atomic number.",
+   "128": "Far too light.",
+   "481": "Far too heavy."
+  }
+ },
+ "science-a8f8f6c194": {
+  "why": "Rhinoplasty is surgery on the nose.",
+  "wrong": {
+   "Ears": "Ear surgery is otoplasty.",
+   "Chin": "Chin surgery is genioplasty."
+  }
+ },
+ "science-afd4f72f2e": {
+  "why": "Hydrogen has atomic number 1.",
+  "wrong": {
+   "Helium": "Helium is number 2.",
+   "Oxygen": "Oxygen is number 8.",
+   "Lithium": "Lithium is number 3."
+  }
+ },
+ "science-da64f34fcc": {
+  "why": "The femur, or thighbone, is the longest bone.",
+  "wrong": {
+   "Scapula": "The scapula is the shoulder blade.",
+   "Fibula": "The fibula is a thinner lower-leg bone.",
+   "Ulna": "The ulna is in the forearm."
+  }
+ },
+ "science-dc98ddbfae": {
+  "why": "Dry ice is frozen carbon dioxide.",
+  "wrong": {
+   "Nitrogen": "Liquid nitrogen is a different coolant."
+  }
+ },
+ "sports-0092b43bf4": {
+  "why": "Mike Tyson bit Holyfield's ear in 1997.",
+  "wrong": {
+   "Evander Holyfield": "Holyfield was the one bitten."
+  }
+ },
+ "sports-07bf8e5c01": {
+  "why": "England beat West Germany 4-2.",
+  "wrong": {
+   "Soviet Union": "The Soviet Union lost the semifinal and third place game.",
+   "Portugal": "Portugal lost to England in the semifinal.",
+   "Brazil": "Brazil went out in the group stage."
+  }
+ },
+ "sports-0821f39fc5": {
+  "why": "Portugal won the first Nations League in 2019.",
+  "wrong": {
+   "Netherlands": "The Netherlands lost the final.",
+   "England": "England finished third.",
+   "Switzerland": "Switzerland finished fourth."
+  }
+ },
+ "sports-08286aed09": {
+  "why": "Real Madrid beat Juventus in the 2017 final.",
+  "wrong": {
+   "Atletico Madrid": "Atletico lost the semifinal to Real.",
+   "AS Monaco FC": "Monaco lost the semifinal to Juventus.",
+   "Juventus F.C.": "Juventus lost the final."
+  }
+ },
+ "sports-13cb94ea93": {
+  "why": "Lewis Hamilton won the 2015 title.",
+  "wrong": {
+   "Nico Rosberg": "Rosberg finished second.",
+   "Sebastian Vettel": "Vettel finished third.",
+   "Jenson Button": "Button did not contend that year."
+  }
+ },
+ "sports-19fe096460": {
+  "why": "Nico Rosberg won the 2016 title.",
+  "wrong": {
+   "Lewis Hamilton": "Hamilton finished second."
+  }
+ },
+ "sports-1e9a1d0918": {
+  "why": "The stick is called a cue.",
+  "wrong": {
+   "Racquet": "Racquets are used in tennis.",
+   "Bat": "Bats are used in cricket and baseball.",
+   "Mallet": "Mallets are used in croquet and polo."
+  }
+ },
+ "sports-361a2c61d2": {
+  "why": "Wayne Gretzky holds the points record at 2,857.",
+  "wrong": {}
+ },
+ "sports-3ce2fc5916": {
+  "why": "Three strikes in a row is a turkey.",
+  "wrong": {
+   "Birdie": "Birdie is a golf term.",
+   "Eagle": "Eagle is a golf term."
+  }
+ },
+ "sports-43e77e64f3": {
+  "why": "The Stadium of Light is Sunderland's ground.",
+  "wrong": {
+   "Barcelona FC": "Barcelona plays at Camp Nou.",
+   "Paris Saints-Germain": "Paris plays at Parc des Princes.",
+   "Manchester United": "Manchester United plays at Old Trafford."
+  }
+ },
+ "sports-451e2e3adb": {
+  "why": "Manchester United won in 1999 with two stoppage-time goals.",
+  "wrong": {
+   "Barcelona": "Barcelona did not reach the final.",
+   "Bayern Munich": "Bayern lost that final."
+  }
+ },
+ "sports-4ca0f24324": {
+  "why": "The Rio Games closed on August 21.",
+  "wrong": {}
+ },
+ "sports-4efa5d82be": {
+  "why": "The Champions League is for European clubs.",
+  "wrong": {
+   "South America": "South America has the Copa Libertadores.",
+   "Africa": "Africa has its own Champions League.",
+   "Asia": "Asia has its own competition."
+  }
+ },
+ "sports-50acaf65dc": {
+  "why": "Tiki and Ronde are both nicknames; the twins were born with other given names.",
+  "wrong": {
+   "They are fraternal, not identical twins.": "They are identical twins."
+  }
+ },
+ "sports-556208c397": {
+  "why": "Lewis Hamilton won the 2017 title.",
+  "wrong": {
+   "Sebastian Vettel": "Vettel finished second.",
+   "Nico Rosberg": "Rosberg had retired.",
+   "Max Verstappen": "Verstappen finished sixth."
+  }
+ },
+ "sports-5a65a12f71": {
+  "why": "The Montreal Canadiens have the most Stanley Cups.",
+  "wrong": {
+   "Chicago Blackhawks": "Chicago has far fewer.",
+   "Toronto Maple Leafs": "Toronto is second.",
+   "Detroit Red Wings": "Detroit is third."
+  }
+ },
+ "sports-5b30aaeb9c": {
+  "why": "Manchester United play at Old Trafford.",
+  "wrong": {
+   "Anfield": "Anfield is Liverpool's.",
+   "City of Manchester Stadium": "That is Manchester City's.",
+   "St James Park": "St James' Park is Newcastle's."
+  }
+ },
+ "sports-64d17f96f6": {
+  "why": "Love, deuce, match and volley are tennis terms.",
+  "wrong": {
+   "Cricket": "Cricket doesn't use love or deuce."
+  }
+ },
+ "sports-8133022d14": {
+  "why": "Two under par is an eagle.",
+  "wrong": {
+   "Birdie": "A birdie is one under.",
+   "Bogey": "A bogey is one over.",
+   "Albatross": "An albatross is three under."
+  }
+ },
+ "sports-85e268509e": {
+  "why": "Carlos Sainz moved from Toro Rosso to Renault late in 2017.",
+  "wrong": {
+   "Daniil Kvyat": "Kvyat was dropped, not transferred.",
+   "Jolyon Palmer": "Palmer lost his seat to Sainz.",
+   "Rio Haryanto": "Haryanto did not race in 2017."
+  }
+ },
+ "sports-8d5a70eb34": {
+  "why": "Triathlon is swimming, cycling and running.",
+  "wrong": {
+   "Cycling": "Cycling is included.",
+   "Swimming": "Swimming is included.",
+   "Running": "Running is included."
+  }
+ },
+ "sports-9def59feb3": {
+  "why": "Leicester City won the 2015-16 title despite long odds.",
+  "wrong": {
+   "Tottenham Hotspur": "Tottenham finished third.",
+   "Watford": "Watford finished mid-table.",
+   "Stoke City": "Stoke finished mid-table."
+  }
+ },
+ "sports-9f6ed986d8": {
+  "why": "Jackie Robinson broke the color line in 1947.",
+  "wrong": {
+   "Curt Flood": "Flood is known for challenging the reserve clause.",
+   "Roy Campanella": "Campanella followed Robinson.",
+   "Satchell Paige": "Paige joined the majors after Robinson."
+  }
+ },
+ "sports-badebc5e75": {
+  "why": "Gerrard won it with Liverpool in 2005.",
+  "wrong": {
+   "Real Madrid": "He never played for Real Madrid.",
+   "Chelsea": "He never played for Chelsea.",
+   "Man City": "He never played for Manchester City."
+  }
+ },
+ "sports-c13866de8c": {
+  "why": "A shuttlecock is used in badminton.",
+  "wrong": {
+   "Table Tennis": "Table tennis uses a small ball.",
+   "Rugby": "Rugby uses an oval ball.",
+   "Cricket": "Cricket uses a hard ball."
+  }
+ },
+ "sports-c62be8daa3": {
+  "why": "Germany beat Argentina in the final.",
+  "wrong": {
+   "Argentina": "Argentina lost the final.",
+   "Brazil": "Brazil lost the semifinal 7-1.",
+   "Netherlands": "The Netherlands finished third."
+  }
+ },
+ "sports-d9aec8135b": {
+  "why": "France beat Croatia 4-2 in the final.",
+  "wrong": {
+   "Croatia": "Croatia lost the final.",
+   "Belgium": "Belgium finished third.",
+   "England": "England finished fourth."
+  }
+ },
+ "sports-f0ed2b4441": {
+  "why": "Russia hosted the 2018 World Cup.",
+  "wrong": {
+   "Germany": "Germany hosted in 2006.",
+   "United States": "The US hosted in 1994.",
+   "Saudi Arabia": "Saudi Arabia played in it but did not host."
+  }
+ },
+ "sports-f112cfac59": {
+  "why": "Leicester City won the 2015-16 title.",
+  "wrong": {
+   "Cheslea": "Chelsea finished mid-table.",
+   "Manchester United": "Manchester United finished fifth."
+  }
+ },
+ "sports-f5c571ce89": {
+  "why": "The Dodgers moved from Brooklyn to Los Angeles in 1958.",
+  "wrong": {
+   "Boston": "Boston has the Red Sox.",
+   "Seattle": "Seattle has the Mariners."
+  }
+ },
+ "sports-f7ed5e5716": {
+  "why": "The Giants beat the Patriots in Super Bowl XLII.",
+  "wrong": {
+   "The Green Bay Packers & The Pittsburgh Steelers": "That was Super Bowl XLV.",
+   "The Philadelphia Eagles & The New England Patriots": "That was Super Bowl XXXIX or LII.",
+   "The Seattle Seahawks & The Denver Broncos": "That was Super Bowl XLVIII."
+  }
+ },
+ "technology-254c2083b3": {
+  "why": "A byte is commonly 8 bits.",
+  "wrong": {}
+ },
+ "technology-5449945b74": {
+  "why": "A for loop is the usual way to step through an array.",
+  "wrong": {
+   "'If' Statements": "An if statement does not repeat.",
+   "'Do-while' loops": "Do-while loops are less common for this.",
+   "'While' loops": "While loops work but are less usual."
+  }
+ },
+ "technology-5f6a471bab": {
+  "why": "The classic AK-47 fires 7.62x39mm.",
+  "wrong": {
+   "7.62x51mm": "That is the NATO rifle round.",
+   "5.56x45mm": "That is used by the M16.",
+   "5.45x39mm": "That is used by the later AK-74."
+  }
+ },
+ "technology-94a7485932": {
+  "why": "Dennis Ritchie created C at Bell Labs.",
+  "wrong": {
+   "Tim Berners Lee": "Berners-Lee invented the Web.",
+   "al-Khwārizmī": "Al-Khwarizmi was a medieval mathematician.",
+   "Willis Ware": "Willis Ware was a computing pioneer, but not C's creator."
+  }
+ },
+ "technology-a66434044b": {
+  "why": "Sony makes the PlayStation.",
+  "wrong": {
+   "Xbox": "Xbox is Microsoft's.",
+   "Atari": "Atari is its own company.",
+   "Nintendo Switch": "The Switch is Nintendo's."
+  }
+ },
+ "technology-af0ea2116a": {
+  "why": "Writing only 0s and 1s is binary machine code.",
+  "wrong": {
+   "JavaScript": "JavaScript uses words and symbols.",
+   "C++": "C++ uses words and symbols.",
+   "Python": "Python uses words and symbols."
+  }
+ },
+ "technology-b2ee3b9c1a": {
+  "why": "JVM stands for Java Virtual Machine.",
+  "wrong": {
+   "Just Virtual Machine": "The J stands for Java."
+  }
+ },
+ "television-0e4b05fda8": {
+  "why": "Fawlty Towers was set in Torquay.",
+  "wrong": {}
+ },
+ "television-219300ffea": {
+  "why": "Mr Pringle is the teacher in Postman Pat.",
+  "wrong": {}
+ },
+ "television-4d5222aae0": {
+  "why": "Everest's favorite food is liver.",
+  "wrong": {}
+ },
+ "television-63ae44294e": {
+  "why": "Officer Dibble is Top Cat's police officer.",
+  "wrong": {
+   "Barbrady": "Barbrady is from South Park."
+  }
+ },
+ "television-7eb6756497": {
+  "why": "The Flintstones live in Bedrock.",
+  "wrong": {
+   "Rockhampton": "Rockhampton is a real city in Australia.",
+   "Boulder City": "Boulder City is a real town in Nevada."
+  }
+ },
+ "television-8a48273f8c": {
+  "why": "Stan's surname is Marsh.",
+  "wrong": {
+   "Stotch": "That is Butters.",
+   "Broflovski": "That is Kyle.",
+   "Tweak": "That is Tweek."
+  }
+ },
+ "television-8caf22cf06": {
+  "why": "The Flash series follows Barry Allen.",
+  "wrong": {
+   "Oliver Queen": "Oliver Queen is Green Arrow.",
+   "Bart Allen": "Bart Allen is a later Flash.",
+   "Bruce Wayne": "Bruce Wayne is Batman."
+  }
+ },
+ "television-a379718cb4": {
+  "why": "Lindsay Jones voices Ruby.",
+  "wrong": {}
+ },
+ "television-af6fdaa570": {
+  "why": "Chris's brother is Drew.",
+  "wrong": {
+   "Greg": "Greg is Chris's friend."
+  }
+ },
+ "television-ba5a4564bc": {
+  "why": "Bonkers' second partner is Miranda Wright.",
+  "wrong": {
+   "Dick Tracy": "Dick Tracy is a comic detective.",
+   "Eddie Valiant": "Valiant is from Roger Rabbit.",
+   "Dr. Ludwig von Drake": "Von Drake is a Disney professor."
+  }
+ },
+ "television-c61b73753c": {
+  "why": "Eeyore is the gloomy donkey.",
+  "wrong": {
+   "Piglet": "Piglet is a pig.",
+   "Tigger": "Tigger is a tiger.",
+   "Kanga": "Kanga is a kangaroo."
+  }
+ },
+ "television-e170e923a7": {
+  "why": "Grant Gustin plays The Flash.",
+  "wrong": {
+   "The Arrow": "Arrow is played by Stephen Amell.",
+   "Daredevil": "Daredevil is Marvel."
+  }
+ },
+ "television-eb782fe041": {
+  "why": "David Duchovny played Fox Mulder.",
+  "wrong": {
+   "Gillian Anderson": "Anderson played Scully.",
+   "Robert Patrick": "Patrick played Doggett.",
+   "Mitch Pileggi": "Pileggi played Skinner."
+  }
+ },
+ "television-f2cfd3c86e": {
+  "why": "Radar was O'Reilly's nickname.",
+  "wrong": {
+   "Hawkeye": "Hawkeye is Pierce.",
+   "Hot Lips": "Hot Lips is Houlihan.",
+   "Trapper": "Trapper is McIntyre."
+  }
+ }
+}

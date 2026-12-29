@@ -959,7 +959,8 @@
     "New York",
     "Detroit",
     "Atlanta"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "music",
@@ -1025,7 +1026,8 @@
     "Wish You Were Here",
     "Have A Cigar",
     "Welcome to the Machine"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "music",
@@ -1894,7 +1896,8 @@
     "Chuck Berry",
     "The Beatles",
     "Elvis"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "music",
@@ -2180,7 +2183,8 @@
     "Bottomless Pit",
     "The Money Store",
     "The Powers That B"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "music",

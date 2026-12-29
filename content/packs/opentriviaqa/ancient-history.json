@@ -981,7 +981,8 @@
     "Copper",
     "Gold",
     "Marble"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "ancient-history",
@@ -1168,7 +1169,8 @@
     "Code of Justinian",
     "Codex of Lipit-Ishtar of Isun",
     "Codex of Eshnunna"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "ancient-history",

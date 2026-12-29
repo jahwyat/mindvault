@@ -1,1799 +1,1801 @@
 {
- "pack": "core-easy",
- "category": "science",
- "questions": [
-  {
-   "difficulty": 1,
-   "question": "What is the chemical formula for water?",
-   "correct": "H2O",
-   "incorrect": [
-    "CO2",
-    "O2",
-    "NaCl"
-   ],
-   "explanation": "Two hydrogen atoms and one oxygen atom."
-  },
-  {
-   "difficulty": 1,
-   "question": "What gas do humans need to breathe to live?",
-   "correct": "Oxygen",
-   "incorrect": [
-    "Carbon dioxide",
-    "Nitrogen",
-    "Helium"
-   ],
-   "explanation": "Our cells use oxygen to release energy from food."
-  },
-  {
-   "difficulty": 1,
-   "question": "What gas do plants take in from the air to make food?",
-   "correct": "Carbon dioxide",
-   "incorrect": [
-    "Oxygen",
-    "Nitrogen",
-    "Hydrogen"
-   ],
-   "explanation": "Plants turn carbon dioxide and water into sugar using sunlight."
-  },
-  {
-   "difficulty": 1,
-   "question": "What is the process plants use to make food from sunlight?",
-   "correct": "Photosynthesis",
-   "incorrect": [
-    "Respiration",
-    "Digestion",
-    "Evaporation"
-   ],
-   "explanation": "It happens mainly in the leaves."
-  },
-  {
-   "difficulty": 1,
-   "question": "What part of a plant takes in water from the soil?",
-   "correct": "The roots",
-   "incorrect": [
-    "The leaves",
-    "The flowers",
-    "The stem"
-   ],
-   "explanation": "Roots also anchor the plant."
-  },
-  {
-   "difficulty": 1,
-   "question": "What green substance in leaves captures sunlight?",
-   "correct": "Chlorophyll",
-   "incorrect": [
-    "Chloroform",
-    "Cellulose",
-    "Keratin"
-   ],
-   "explanation": "It's why leaves are green."
-  },
-  {
-   "difficulty": 1,
-   "question": "At what temperature does water freeze in Fahrenheit?",
-   "correct": "32°F",
-   "incorrect": [
-    "0°F",
-    "100°F",
-    "212°F"
-   ],
-   "explanation": "That's 0°C."
-  },
-  {
-   "difficulty": 1,
-   "question": "At what temperature does water boil at sea level in Celsius?",
-   "correct": "100°C",
-   "incorrect": [
-    "212°C",
-    "50°C",
-    "0°C"
-   ],
-   "explanation": "That's 212°F."
-  },
-  {
-   "difficulty": 1,
-   "question": "What are the three common states of matter?",
-   "correct": "Solid, liquid and gas",
-   "incorrect": [
-    "Hot, warm and cold",
-    "Rock, water and air",
-    "Ice, steam and fire"
-   ],
-   "explanation": "Plasma is a fourth state found in stars and lightning."
-  },
-  {
-   "difficulty": 1,
-   "question": "What do we call water in its solid form?",
-   "correct": "Ice",
-   "incorrect": [
-    "Steam",
-    "Vapor",
-    "Dew"
-   ],
-   "explanation": "Ice floats because it's less dense than liquid water."
-  },
-  {
-   "difficulty": 1,
-   "question": "What do we call water turning into a gas?",
-   "correct": "Evaporation",
-   "incorrect": [
-    "Condensation",
-    "Freezing",
-    "Melting"
-   ],
-   "explanation": "Condensation is the reverse: gas turning to liquid."
-  },
-  {
-   "difficulty": 1,
-   "question": "What organ pumps blood through the body?",
-   "correct": "The heart",
-   "incorrect": [
-    "The lungs",
-    "The liver",
-    "The brain"
-   ],
-   "explanation": "An adult heart beats about 100,000 times a day."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which organ do we use to breathe?",
-   "correct": "The lungs",
-   "incorrect": [
-    "The heart",
-    "The kidneys",
-    "The stomach"
-   ],
-   "explanation": "Most people have two lungs."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which organ controls the body and lets us think?",
-   "correct": "The brain",
-   "incorrect": [
-    "The heart",
-    "The liver",
-    "The spine"
-   ],
-   "explanation": "The brain has about 86 billion neurons."
-  },
-  {
-   "difficulty": 1,
-   "question": "What is the largest organ of the human body?",
-   "correct": "The skin",
-   "incorrect": [
-    "The liver",
-    "The brain",
-    "The lungs"
-   ],
-   "explanation": "Skin covers about 20 square feet on an adult."
-  },
-  {
-   "difficulty": 1,
-   "question": "What is the hardest natural substance?",
-   "correct": "Diamond",
-   "incorrect": [
-    "Gold",
-    "Iron",
-    "Granite"
-   ],
-   "explanation": "Diamond is pure carbon."
-  },
-  {
-   "difficulty": 1,
-   "question": "What are the bones in your back called?",
-   "correct": "The spine (vertebrae)",
-   "incorrect": [
-    "The ribs",
-    "The pelvis",
-    "The skull"
-   ],
-   "explanation": "The spine protects the spinal cord."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which bones protect the heart and lungs?",
-   "correct": "The ribs",
-   "incorrect": [
-    "The skull",
-    "The pelvis",
-    "The femur"
-   ],
-   "explanation": "Most people have 12 pairs of ribs."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which part of the body protects the brain?",
-   "correct": "The skull",
-   "incorrect": [
-    "The ribs",
-    "The spine",
-    "The jaw"
-   ],
-   "explanation": "The skull is made of 22 bones."
-  },
-  {
-   "difficulty": 1,
-   "question": "What do red blood cells carry around the body?",
-   "correct": "Oxygen",
-   "incorrect": [
-    "Food",
-    "Germs",
-    "Hormones only"
-   ],
-   "explanation": "Hemoglobin in red cells binds oxygen."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which blood cells fight infections?",
-   "correct": "White blood cells",
-   "incorrect": [
-    "Red blood cells",
-    "Platelets",
-    "Plasma"
-   ],
-   "explanation": "They're part of the immune system."
-  },
-  {
-   "difficulty": 1,
-   "question": "What do we call tiny living things that can cause disease, like bacteria and viruses?",
-   "correct": "Germs",
-   "incorrect": [
-    "Atoms",
-    "Cells",
-    "Molecules"
-   ],
-   "explanation": "Washing hands removes many germs."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which scientist is famous for E = mc²?",
-   "correct": "Albert Einstein",
-   "incorrect": [
-    "Isaac Newton",
-    "Stephen Hawking",
-    "Nikola Tesla"
-   ],
-   "explanation": "The equation links mass and energy."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which scientist supposedly got an idea about gravity from a falling apple?",
-   "correct": "Isaac Newton",
-   "incorrect": [
-    "Albert Einstein",
-    "Galileo Galilei",
-    "Charles Darwin"
-   ],
-   "explanation": "The story may be embellished, but Newton told a version of it himself."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which scientist is famous for the theory of evolution by natural selection?",
-   "correct": "Charles Darwin",
-   "incorrect": [
-    "Gregor Mendel",
-    "Louis Pasteur",
-    "Isaac Newton"
-   ],
-   "explanation": "He published 'On the Origin of Species' in 1859."
-  },
-  {
-   "difficulty": 1,
-   "question": "What force pulls objects toward Earth?",
-   "correct": "Gravity",
-   "incorrect": [
-    "Magnetism",
-    "Friction",
-    "Electricity"
-   ],
-   "explanation": "Gravity keeps the Moon in orbit too."
-  },
-  {
-   "difficulty": 1,
-   "question": "What force slows down things sliding against each other?",
-   "correct": "Friction",
-   "incorrect": [
-    "Gravity",
-    "Magnetism",
-    "Inertia"
-   ],
-   "explanation": "Friction turns motion into heat."
-  },
-  {
-   "difficulty": 1,
-   "question": "What does a magnet attract?",
-   "correct": "Iron",
-   "incorrect": [
-    "Wood",
-    "Plastic",
-    "Glass"
-   ],
-   "explanation": "Nickel and cobalt are magnetic too."
-  },
-  {
-   "difficulty": 1,
-   "question": "What are the two poles of a magnet called?",
-   "correct": "North and south",
-   "incorrect": [
-    "Positive and negative",
-    "Up and down",
-    "East and west"
-   ],
-   "explanation": "Opposite poles attract; like poles repel."
-  },
-  {
-   "difficulty": 1,
-   "question": "What is the center of an atom called?",
-   "correct": "The nucleus",
-   "incorrect": [
-    "The electron",
-    "The shell",
-    "The core"
-   ],
-   "explanation": "It holds protons and neutrons."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which particle in an atom has a negative charge?",
-   "correct": "The electron",
-   "incorrect": [
-    "The proton",
-    "The neutron",
-    "The nucleus"
-   ],
-   "explanation": "Protons are positive; neutrons have no charge."
-  },
-  {
-   "difficulty": 1,
-   "question": "What is the chemical symbol for gold?",
-   "correct": "Au",
-   "incorrect": [
-    "Go",
-    "Gd",
-    "Ag"
-   ],
-   "explanation": "It comes from the Latin 'aurum'."
-  },
-  {
-   "difficulty": 1,
-   "question": "What is the chemical symbol for oxygen?",
-   "correct": "O",
-   "incorrect": [
-    "Ox",
-    "Om",
-    "Oy"
-   ],
-   "explanation": "Oxygen is element number 8."
-  },
-  {
-   "difficulty": 1,
-   "question": "What element does 'C' stand for on the periodic table?",
-   "correct": "Carbon",
-   "incorrect": [
-    "Calcium",
-    "Copper",
-    "Chlorine"
-   ],
-   "explanation": "All known life is based on carbon."
-  },
-  {
-   "difficulty": 1,
-   "question": "What is table salt's chemical name?",
-   "correct": "Sodium chloride",
-   "incorrect": [
-    "Sodium bicarbonate",
-    "Calcium carbonate",
-    "Potassium chloride"
-   ],
-   "explanation": "Its formula is NaCl."
-  },
-  {
-   "difficulty": 1,
-   "question": "What is the chart of all the chemical elements called?",
-   "correct": "The periodic table",
-   "incorrect": [
-    "The element chart",
-    "The atomic list",
-    "The chemical map"
-   ],
-   "explanation": "Dmitri Mendeleev created an early version in 1869."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which gas makes balloons float?",
-   "correct": "Helium",
-   "incorrect": [
-    "Oxygen",
-    "Nitrogen",
-    "Carbon dioxide"
-   ],
-   "explanation": "Helium is lighter than air."
-  },
-  {
-   "difficulty": 1,
-   "question": "What do we call animals that eat only plants?",
-   "correct": "Herbivores",
-   "incorrect": [
-    "Carnivores",
-    "Omnivores",
-    "Insectivores"
-   ],
-   "explanation": "Cows and deer are herbivores."
-  },
-  {
-   "difficulty": 1,
-   "question": "What do we call animals that eat only meat?",
-   "correct": "Carnivores",
-   "incorrect": [
-    "Herbivores",
-    "Omnivores",
-    "Decomposers"
-   ],
-   "explanation": "Lions and wolves are carnivores."
-  },
-  {
-   "difficulty": 1,
-   "question": "What do we call animals that eat both plants and meat?",
-   "correct": "Omnivores",
-   "incorrect": [
-    "Herbivores",
-    "Carnivores",
-    "Scavengers"
-   ],
-   "explanation": "Humans and bears are omnivores."
-  },
-  {
-   "difficulty": 1,
-   "question": "What do caterpillars turn into?",
-   "correct": "Butterflies or moths",
-   "incorrect": [
-    "Beetles",
-    "Spiders",
-    "Bees"
-   ],
-   "explanation": "The change is called metamorphosis."
-  },
-  {
-   "difficulty": 1,
-   "question": "What do tadpoles grow up to become?",
-   "correct": "Frogs",
-   "incorrect": [
-    "Fish",
-    "Lizards",
-    "Snakes"
-   ],
-   "explanation": "Frogs are amphibians."
-  },
-  {
-   "difficulty": 1,
-   "question": "What is the closest star to Earth?",
-   "correct": "The Sun",
-   "incorrect": [
-    "Polaris",
-    "Sirius",
-    "Alpha Centauri"
-   ],
-   "explanation": "Light from the Sun takes about 8 minutes to reach us."
-  },
-  {
-   "difficulty": 1,
-   "question": "What is the basic unit of life?",
-   "correct": "The cell",
-   "incorrect": [
-    "The atom",
-    "The organ",
-    "The molecule"
-   ],
-   "explanation": "All living things are made of cells."
-  },
-  {
-   "difficulty": 1,
-   "question": "What does DNA carry?",
-   "correct": "Genetic instructions",
-   "incorrect": [
-    "Oxygen",
-    "Electricity",
-    "Food"
-   ],
-   "explanation": "DNA is shaped like a double helix."
-  },
-  {
-   "difficulty": 1,
-   "question": "What shape is a DNA molecule?",
-   "correct": "A double helix",
-   "incorrect": [
-    "A single circle",
-    "A cube",
-    "A straight line"
-   ],
-   "explanation": "Watson and Crick described it in 1953."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which scientist discovered penicillin?",
-   "correct": "Alexander Fleming",
-   "incorrect": [
-    "Louis Pasteur",
-    "Marie Curie",
-    "Edward Jenner"
-   ],
-   "explanation": "He noticed mold killing bacteria in 1928."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which scientist developed the first vaccine, against smallpox?",
-   "correct": "Edward Jenner",
-   "incorrect": [
-    "Louis Pasteur",
-    "Jonas Salk",
-    "Alexander Fleming"
-   ],
-   "explanation": "He used cowpox to protect people in 1796."
-  },
-  {
-   "difficulty": 1,
-   "question": "Who developed the polio vaccine in the 1950s?",
-   "correct": "Jonas Salk",
-   "incorrect": [
-    "Albert Sabin",
-    "Louis Pasteur",
-    "Edward Jenner"
-   ],
-   "explanation": "Salk's vaccine was announced as safe in 1955."
-  },
-  {
-   "difficulty": 1,
-   "question": "What do we call the study of living things?",
-   "correct": "Biology",
-   "incorrect": [
-    "Geology",
-    "Chemistry",
-    "Physics"
-   ],
-   "explanation": "Bio means life."
-  },
-  {
-   "difficulty": 1,
-   "question": "What do we call the study of rocks and the Earth?",
-   "correct": "Geology",
-   "incorrect": [
-    "Biology",
-    "Astronomy",
-    "Ecology"
-   ],
-   "explanation": "Geologists study how Earth formed and changes."
-  },
-  {
-   "difficulty": 1,
-   "question": "What do we call scientists who study dinosaurs and fossils?",
-   "correct": "Paleontologists",
-   "incorrect": [
-    "Archaeologists",
-    "Geologists",
-    "Zoologists"
-   ],
-   "explanation": "Archaeologists study human history instead."
-  },
-  {
-   "difficulty": 1,
-   "question": "What do we call the remains of ancient life preserved in rock?",
-   "correct": "Fossils",
-   "incorrect": [
-    "Crystals",
-    "Minerals",
-    "Gems"
-   ],
-   "explanation": "Most fossils form in sedimentary rock."
-  },
-  {
-   "difficulty": 1,
-   "question": "What do we call melted rock that comes out of a volcano?",
-   "correct": "Lava",
-   "incorrect": [
-    "Magma",
-    "Ash",
-    "Obsidian"
-   ],
-   "explanation": "It's called magma while still underground."
-  },
-  {
-   "difficulty": 1,
-   "question": "What do we call a scale that measures earthquakes?",
-   "correct": "The Richter scale",
-   "incorrect": [
-    "The Beaufort scale",
-    "The Kelvin scale",
-    "The pH scale"
-   ],
-   "explanation": "Today scientists usually use the moment magnitude scale."
-  },
-  {
-   "difficulty": 1,
-   "question": "What do we call a scientist who studies weather?",
-   "correct": "A meteorologist",
-   "incorrect": [
-    "A geologist",
-    "An astronomer",
-    "A biologist"
-   ],
-   "explanation": "The name comes from Greek 'meteoron', things in the air."
-  },
-  {
-   "difficulty": 1,
-   "question": "What instrument measures temperature?",
-   "correct": "A thermometer",
-   "incorrect": [
-    "A barometer",
-    "A speedometer",
-    "A telescope"
-   ],
-   "explanation": "Thermo means heat."
-  },
-  {
-   "difficulty": 1,
-   "question": "What instrument makes tiny things look bigger?",
-   "correct": "A microscope",
-   "incorrect": [
-    "A telescope",
-    "A periscope",
-    "A stethoscope"
-   ],
-   "explanation": "Antonie van Leeuwenhoek first saw bacteria with one."
-  },
-  {
-   "difficulty": 1,
-   "question": "What does a doctor use to listen to your heart?",
-   "correct": "A stethoscope",
-   "incorrect": [
-    "A microscope",
-    "A thermometer",
-    "An X-ray"
-   ],
-   "explanation": "René Laennec invented it in 1816."
-  },
-  {
-   "difficulty": 1,
-   "question": "What color do you get by mixing blue and yellow paint?",
-   "correct": "Green",
-   "incorrect": [
-    "Purple",
-    "Orange",
-    "Brown"
-   ],
-   "explanation": "Blue and yellow are primary paint colors."
-  },
-  {
-   "difficulty": 1,
-   "question": "What do we call the colors of light split by a prism?",
-   "correct": "A spectrum",
-   "incorrect": [
-    "A rainbow only",
-    "A reflection",
-    "A shadow"
-   ],
-   "explanation": "Newton showed white light is a mix of colors."
-  },
-  {
-   "difficulty": 1,
-   "question": "What is the order of colors in a rainbow, starting with red?",
-   "correct": "Red, orange, yellow, green, blue, indigo, violet",
-   "incorrect": [
-    "Red, yellow, blue, green, orange, purple, pink",
-    "Violet, blue, red, green, yellow, orange, indigo",
-    "Red, green, blue, yellow, orange, violet, indigo"
-   ],
-   "explanation": "The mnemonic is ROY G. BIV."
-  },
-  {
-   "difficulty": 1,
-   "question": "In a thunderstorm, which reaches you first?",
-   "correct": "The flash of lightning",
-   "incorrect": [
-    "The sound of thunder",
-    "They arrive together",
-    "It depends on the weather"
-   ],
-   "explanation": "That's why you see lightning before you hear thunder."
-  },
-  {
-   "difficulty": 1,
-   "question": "What do we call the energy of moving electrons through a wire?",
-   "correct": "Electricity",
-   "incorrect": [
-    "Magnetism",
-    "Gravity",
-    "Heat"
-   ],
-   "explanation": "Moving electric charge is called current."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which famous inventor is linked to flying a kite in a thunderstorm?",
-   "correct": "Benjamin Franklin",
-   "incorrect": [
-    "Thomas Edison",
-    "Nikola Tesla",
-    "Alexander Graham Bell"
-   ],
-   "explanation": "He showed lightning is electricity in 1752."
-  },
-  {
-   "difficulty": 1,
-   "question": "What do we call materials that let electricity flow easily, like copper?",
-   "correct": "Conductors",
-   "incorrect": [
-    "Insulators",
-    "Magnets",
-    "Resistors"
-   ],
-   "explanation": "Rubber and plastic are insulators."
-  },
-  {
-   "difficulty": 1,
-   "question": "What gives most of Earth's energy?",
-   "correct": "The Sun",
-   "incorrect": [
-    "The Moon",
-    "Volcanoes",
-    "The ocean"
-   ],
-   "explanation": "Sunlight drives weather and plant growth."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which kind of energy comes from moving air?",
-   "correct": "Wind energy",
-   "incorrect": [
-    "Solar energy",
-    "Nuclear energy",
-    "Geothermal energy"
-   ],
-   "explanation": "Wind turbines turn it into electricity."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which fuel is formed from ancient plants and animals?",
-   "correct": "Fossil fuels",
-   "incorrect": [
-    "Solar fuel",
-    "Hydrogen fuel",
-    "Nuclear fuel"
-   ],
-   "explanation": "Coal, oil and natural gas are fossil fuels."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which layer of gas around Earth protects us from UV rays?",
-   "correct": "The ozone layer",
-   "incorrect": [
-    "The cloud layer",
-    "The crust",
-    "The magnetosphere only"
-   ],
-   "explanation": "It's in the stratosphere."
-  },
-  {
-   "difficulty": 1,
-   "question": "What do we call an animal with a backbone?",
-   "correct": "A vertebrate",
-   "incorrect": [
-    "An invertebrate",
-    "An insect",
-    "A mollusk"
-   ],
-   "explanation": "Fish, birds and mammals are vertebrates."
-  },
-  {
-   "difficulty": 1,
-   "question": "How many legs does an insect have?",
-   "correct": "Six",
-   "incorrect": [
-    "Eight",
-    "Four",
-    "Ten"
-   ],
-   "explanation": "Spiders have eight, so they're not insects."
-  },
-  {
-   "difficulty": 1,
-   "question": "How many legs does a spider have?",
-   "correct": "Eight",
-   "incorrect": [
-    "Six",
-    "Ten",
-    "Four"
-   ],
-   "explanation": "Spiders are arachnids."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which animal group do whales belong to?",
-   "correct": "Mammals",
-   "incorrect": [
-    "Fish",
-    "Reptiles",
-    "Amphibians"
-   ],
-   "explanation": "Whales breathe air and feed their young milk."
-  },
-  {
-   "difficulty": 1,
-   "question": "What do bees make?",
-   "correct": "Honey",
-   "incorrect": [
-    "Milk",
-    "Silk",
-    "Wax only"
-   ],
-   "explanation": "They also make beeswax."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which animals lay eggs and have feathers?",
-   "correct": "Birds",
-   "incorrect": [
-    "Reptiles",
-    "Mammals",
-    "Fish"
-   ],
-   "explanation": "All birds have feathers."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which part of the eye controls how much light gets in?",
-   "correct": "The iris",
-   "incorrect": [
-    "The retina",
-    "The lens",
-    "The cornea"
-   ],
-   "explanation": "The iris widens or narrows the pupil."
-  },
-  {
-   "difficulty": 1,
-   "question": "How many senses do humans traditionally have?",
-   "correct": "Five",
-   "incorrect": [
-    "Three",
-    "Seven",
-    "Ten"
-   ],
-   "explanation": "Sight, hearing, smell, taste and touch."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which sense do we use our tongue for?",
-   "correct": "Taste",
-   "incorrect": [
-    "Smell",
-    "Touch",
-    "Hearing"
-   ],
-   "explanation": "Taste buds are on the tongue."
-  },
-  {
-   "difficulty": 1,
-   "question": "Where does digestion of food mainly happen?",
-   "correct": "The stomach and intestines",
-   "incorrect": [
-    "The lungs",
-    "The heart",
-    "The brain"
-   ],
-   "explanation": "Most nutrients are absorbed in the small intestine."
-  },
-  {
-   "difficulty": 1,
-   "question": "What is the human body's longest bone?",
-   "correct": "The femur",
-   "incorrect": [
-    "The spine",
-    "The humerus",
-    "The tibia"
-   ],
-   "explanation": "The femur is the thigh bone."
-  },
-  {
-   "difficulty": 1,
-   "question": "About how many bones does an adult human have?",
-   "correct": "206",
-   "incorrect": [
-    "106",
-    "306",
-    "500"
-   ],
-   "explanation": "Babies are born with around 270 that fuse together."
-  },
-  {
-   "difficulty": 1,
-   "question": "What kind of animal is a Tyrannosaurus rex?",
-   "correct": "A dinosaur",
-   "incorrect": [
-    "A mammal",
-    "A crocodile",
-    "A bird of prey"
-   ],
-   "explanation": "T. rex lived about 68 to 66 million years ago."
-  },
-  {
-   "difficulty": 1,
-   "question": "What most likely wiped out the dinosaurs?",
-   "correct": "An asteroid impact",
-   "incorrect": [
-    "An ice age",
-    "Humans hunting them",
-    "A flood"
-   ],
-   "explanation": "The impact crater is at Chicxulub in Mexico."
-  },
-  {
-   "difficulty": 1,
-   "question": "What is the boiling point of water in Fahrenheit at sea level?",
-   "correct": "212°F",
-   "incorrect": [
-    "100°F",
-    "180°F",
-    "32°F"
-   ],
-   "explanation": "That's 100°C."
-  },
-  {
-   "difficulty": 1,
-   "question": "What is the chemical symbol for silver?",
-   "correct": "Ag",
-   "incorrect": [
-    "Si",
-    "Sv",
-    "Au"
-   ],
-   "explanation": "From the Latin 'argentum'."
-  },
-  {
-   "difficulty": 1,
-   "question": "What metal is liquid at room temperature?",
-   "correct": "Mercury",
-   "incorrect": [
-    "Lead",
-    "Aluminum",
-    "Iron"
-   ],
-   "explanation": "Mercury was once used in thermometers."
-  },
-  {
-   "difficulty": 1,
-   "question": "What do we call a substance with a pH below 7?",
-   "correct": "An acid",
-   "incorrect": [
-    "A base",
-    "A salt",
-    "A metal"
-   ],
-   "explanation": "Lemon juice and vinegar are acids."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which vitamin do our bodies make from sunlight?",
-   "correct": "Vitamin D",
-   "incorrect": [
-    "Vitamin C",
-    "Vitamin A",
-    "Vitamin B12"
-   ],
-   "explanation": "Vitamin D helps keep bones strong."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which vitamin is found in oranges and prevents scurvy?",
-   "correct": "Vitamin C",
-   "incorrect": [
-    "Vitamin D",
-    "Vitamin K",
-    "Vitamin A"
-   ],
-   "explanation": "Sailors once got scurvy on long voyages without fresh fruit."
-  },
-  {
-   "difficulty": 1,
-   "question": "What do we call the tiny building blocks of all matter?",
-   "correct": "Atoms",
-   "incorrect": [
-    "Cells",
-    "Germs",
-    "Crystals"
-   ],
-   "explanation": "Atoms combine to make molecules."
-  },
-  {
-   "difficulty": 1,
-   "question": "What is the name for a baby frog?",
-   "correct": "A tadpole",
-   "incorrect": [
-    "A cub",
-    "A fry",
-    "A larva only"
-   ],
-   "explanation": "Tadpoles breathe with gills."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which scientist won Nobel Prizes in both physics and chemistry?",
-   "correct": "Marie Curie",
-   "incorrect": [
-    "Albert Einstein",
-    "Linus Pauling",
-    "Niels Bohr"
-   ],
-   "explanation": "She won in 1903 and 1911."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which elements did Marie Curie discover?",
-   "correct": "Polonium and radium",
-   "incorrect": [
-    "Uranium and plutonium",
-    "Helium and neon",
-    "Radon and thorium"
-   ],
-   "explanation": "Polonium is named after her native Poland."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which monk's pea plant experiments founded genetics?",
-   "correct": "Gregor Mendel",
-   "incorrect": [
-    "Charles Darwin",
-    "Louis Pasteur",
-    "Francis Crick"
-   ],
-   "explanation": "He published his results in 1866."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which French scientist developed a way to kill germs in milk with heat?",
-   "correct": "Louis Pasteur",
-   "incorrect": [
-    "Marie Curie",
-    "Antoine Lavoisier",
-    "Edward Jenner"
-   ],
-   "explanation": "The process is called pasteurization."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which two scientists are credited with discovering DNA's double helix in 1953?",
-   "correct": "Watson and Crick",
-   "incorrect": [
-    "Darwin and Wallace",
-    "Curie and Curie",
-    "Lewis and Clark"
-   ],
-   "explanation": "Rosalind Franklin's X-ray images were key."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which scientist's X-ray photo of DNA helped reveal its structure?",
-   "correct": "Rosalind Franklin",
-   "incorrect": [
-    "Marie Curie",
-    "Barbara McClintock",
-    "Dorothy Hodgkin"
-   ],
-   "explanation": "Her 'Photo 51' showed the helix shape."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which ship did Charles Darwin sail on?",
-   "correct": "HMS Beagle",
-   "incorrect": [
-    "HMS Bounty",
-    "HMS Victory",
-    "The Endeavour"
-   ],
-   "explanation": "The voyage lasted five years."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which islands' finches and tortoises inspired Darwin?",
-   "correct": "The Galápagos Islands",
-   "incorrect": [
-    "Hawaii",
-    "Madagascar",
-    "The Canary Islands"
-   ],
-   "explanation": "They belong to Ecuador."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is the most abundant gas in Earth's atmosphere?",
-   "correct": "Nitrogen",
-   "incorrect": [
-    "Oxygen",
-    "Carbon dioxide",
-    "Argon"
-   ],
-   "explanation": "Nitrogen is about 78% of the air."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is the most abundant element in the universe?",
-   "correct": "Hydrogen",
-   "incorrect": [
-    "Helium",
-    "Oxygen",
-    "Carbon"
-   ],
-   "explanation": "About three-quarters of normal matter is hydrogen."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is the powerhouse of the cell?",
-   "correct": "The mitochondria",
-   "incorrect": [
-    "The nucleus",
-    "The ribosome",
-    "The cell wall"
-   ],
-   "explanation": "Mitochondria make most of a cell's energy."
-  },
-  {
-   "difficulty": 2,
-   "question": "What part of the cell holds the DNA?",
-   "correct": "The nucleus",
-   "incorrect": [
-    "The mitochondria",
-    "The membrane",
-    "The cytoplasm"
-   ],
-   "explanation": "Bacteria don't have one; their DNA floats freely."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which organ cleans the blood and makes urine?",
-   "correct": "The kidneys",
-   "incorrect": [
-    "The liver",
-    "The lungs",
-    "The pancreas"
-   ],
-   "explanation": "Most people have two kidneys."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which organ makes insulin?",
-   "correct": "The pancreas",
-   "incorrect": [
-    "The liver",
-    "The kidneys",
-    "The stomach"
-   ],
-   "explanation": "Insulin controls blood sugar."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which organ makes bile and filters toxins?",
-   "correct": "The liver",
-   "incorrect": [
-    "The pancreas",
-    "The kidneys",
-    "The spleen"
-   ],
-   "explanation": "The liver can regrow after damage."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is the smallest bone in the human body?",
-   "correct": "The stapes (in the ear)",
-   "incorrect": [
-    "The pinky toe bone",
-    "The tailbone",
-    "The kneecap"
-   ],
-   "explanation": "The stapes is about 3 mm long."
-  },
-  {
-   "difficulty": 2,
-   "question": "What are the four blood types in the ABO system?",
-   "correct": "A, B, AB and O",
-   "incorrect": [
-    "A, B, C and D",
-    "1, 2, 3 and 4",
-    "Positive, negative, AB and O"
-   ],
-   "explanation": "O-negative is the universal donor."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which blood type is called the universal donor?",
-   "correct": "O negative",
-   "incorrect": [
-    "AB positive",
-    "A positive",
-    "B negative"
-   ],
-   "explanation": "AB positive is the universal recipient."
-  },
-  {
-   "difficulty": 2,
-   "question": "What does the 'pH' scale measure?",
-   "correct": "How acidic or basic something is",
-   "incorrect": [
-    "How hot something is",
-    "How heavy something is",
-    "How bright something is"
-   ],
-   "explanation": "7 is neutral."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is the pH of pure water?",
-   "correct": "7",
-   "incorrect": [
-    "0",
-    "14",
-    "1"
-   ],
-   "explanation": "It's neutral: neither acid nor base."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which gas do humans breathe out more of than they breathe in?",
-   "correct": "Carbon dioxide",
-   "incorrect": [
-    "Oxygen",
-    "Nitrogen",
-    "Helium"
-   ],
-   "explanation": "Cells make it as waste."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is the speed of light, approximately?",
-   "correct": "186,000 miles per second",
-   "incorrect": [
-    "186,000 miles per hour",
-    "1,000 miles per second",
-    "760 miles per hour"
-   ],
-   "explanation": "That's about 300,000 km per second."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is it called when a plane flies faster than sound?",
-   "correct": "Breaking the sound barrier",
-   "incorrect": [
-    "Light speed",
-    "Escape velocity",
-    "Terminal velocity"
-   ],
-   "explanation": "Chuck Yeager did it first in 1947."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is the unit of electrical power?",
-   "correct": "The watt",
-   "incorrect": [
-    "The volt",
-    "The amp",
-    "The ohm"
-   ],
-   "explanation": "Named after James Watt."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is the unit of electrical resistance?",
-   "correct": "The ohm",
-   "incorrect": [
-    "The watt",
-    "The volt",
-    "The joule"
-   ],
-   "explanation": "Named after Georg Ohm."
-  },
-  {
-   "difficulty": 2,
-   "question": "What are Newton's three laws about?",
-   "correct": "Motion",
-   "incorrect": [
-    "Light",
-    "Heat",
-    "Electricity"
-   ],
-   "explanation": "The third: every action has an equal and opposite reaction."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which of Newton's laws says every action has an equal and opposite reaction?",
-   "correct": "The third law",
-   "incorrect": [
-    "The first law",
-    "The second law",
-    "The law of gravity"
-   ],
-   "explanation": "It's why rockets push forward by throwing gas back."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is the tendency of an object to keep doing what it's doing called?",
-   "correct": "Inertia",
-   "incorrect": [
-    "Friction",
-    "Momentum",
-    "Gravity"
-   ],
-   "explanation": "That's Newton's first law."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is the temperature at which all motion of particles is lowest, 0 Kelvin, called?",
-   "correct": "Absolute zero",
-   "incorrect": [
-    "Freezing point",
-    "Triple point",
-    "Dew point"
-   ],
-   "explanation": "It's −273.15°C."
-  },
-  {
-   "difficulty": 2,
-   "question": "What scale starts at absolute zero?",
-   "correct": "Kelvin",
-   "incorrect": [
-    "Celsius",
-    "Fahrenheit",
-    "Rankine only"
-   ],
-   "explanation": "Named after Lord Kelvin."
-  },
-  {
-   "difficulty": 2,
-   "question": "What type of rock forms from cooled lava or magma?",
-   "correct": "Igneous rock",
-   "incorrect": [
-    "Sedimentary rock",
-    "Metamorphic rock",
-    "Limestone"
-   ],
-   "explanation": "Granite and basalt are igneous."
-  },
-  {
-   "difficulty": 2,
-   "question": "What type of rock forms in layers, often with fossils?",
-   "correct": "Sedimentary rock",
-   "incorrect": [
-    "Igneous rock",
-    "Metamorphic rock",
-    "Volcanic glass"
-   ],
-   "explanation": "Sandstone and limestone are sedimentary."
-  },
-  {
-   "difficulty": 2,
-   "question": "What type of rock is changed by heat and pressure, like marble?",
-   "correct": "Metamorphic rock",
-   "incorrect": [
-    "Igneous rock",
-    "Sedimentary rock",
-    "Pumice"
-   ],
-   "explanation": "Marble forms from limestone."
-  },
-  {
-   "difficulty": 2,
-   "question": "What are the giant moving pieces of Earth's crust called?",
-   "correct": "Tectonic plates",
-   "incorrect": [
-    "Fault lines",
-    "Continents only",
-    "Magma chambers"
-   ],
-   "explanation": "Their movement causes earthquakes."
-  },
-  {
-   "difficulty": 2,
-   "question": "What was the supercontinent called when all land was joined?",
-   "correct": "Pangaea",
-   "incorrect": [
-    "Gondwana",
-    "Atlantis",
-    "Laurasia"
-   ],
-   "explanation": "It broke apart about 200 million years ago."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is the layer of Earth under the crust called?",
-   "correct": "The mantle",
-   "incorrect": [
-    "The core",
-    "The lithosphere only",
-    "The magma layer"
-   ],
-   "explanation": "The mantle is mostly solid rock that flows very slowly."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which element has the atomic number 1?",
-   "correct": "Hydrogen",
-   "incorrect": [
-    "Helium",
-    "Oxygen",
-    "Carbon"
-   ],
-   "explanation": "It has one proton."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is the chemical symbol for iron?",
-   "correct": "Fe",
-   "incorrect": [
-    "Ir",
-    "In",
-    "I"
-   ],
-   "explanation": "From the Latin 'ferrum'."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is the chemical symbol for sodium?",
-   "correct": "Na",
-   "incorrect": [
-    "So",
-    "Sd",
-    "S"
-   ],
-   "explanation": "From the Latin 'natrium'."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is the chemical symbol for potassium?",
-   "correct": "K",
-   "incorrect": [
-    "P",
-    "Po",
-    "Pt"
-   ],
-   "explanation": "From the Latin 'kalium'."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is the chemical symbol for lead?",
-   "correct": "Pb",
-   "incorrect": [
-    "Le",
-    "Ld",
-    "L"
-   ],
-   "explanation": "From the Latin 'plumbum', which also gives us 'plumber'."
-  },
-  {
-   "difficulty": 2,
-   "question": "What are the noble gases known for?",
-   "correct": "Hardly reacting with anything",
-   "incorrect": [
-    "Being very explosive",
-    "Being metals",
-    "Being radioactive"
-   ],
-   "explanation": "Helium, neon and argon are noble gases."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which gas glows red-orange in classic signs?",
-   "correct": "Neon",
-   "incorrect": [
-    "Helium",
-    "Argon",
-    "Hydrogen"
-   ],
-   "explanation": "Other colors use other gases or coatings."
-  },
-  {
-   "difficulty": 2,
-   "question": "What do we call a chemical that speeds up a reaction without being used up?",
-   "correct": "A catalyst",
-   "incorrect": [
-    "A solvent",
-    "An acid",
-    "A reactant"
-   ],
-   "explanation": "Enzymes are biological catalysts."
-  },
-  {
-   "difficulty": 2,
-   "question": "What are proteins that speed up reactions in the body called?",
-   "correct": "Enzymes",
-   "incorrect": [
-    "Hormones",
-    "Antibodies",
-    "Vitamins"
-   ],
-   "explanation": "Saliva has an enzyme that starts breaking down starch."
-  },
-  {
-   "difficulty": 2,
-   "question": "What do antibiotics kill?",
-   "correct": "Bacteria",
-   "incorrect": [
-    "Viruses",
-    "Fungi only",
-    "Allergies"
-   ],
-   "explanation": "Antibiotics don't work on viruses like the flu."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is the name for a disease spreading worldwide?",
-   "correct": "A pandemic",
-   "incorrect": [
-    "An epidemic",
-    "An outbreak",
-    "An endemic"
-   ],
-   "explanation": "An epidemic is more local."
-  },
-  {
-   "difficulty": 2,
-   "question": "What does 'H' stand for in H2O?",
-   "correct": "Hydrogen",
-   "incorrect": [
-    "Helium",
-    "Heat",
-    "Hydroxide"
-   ],
-   "explanation": "O stands for oxygen."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is dry ice made of?",
-   "correct": "Frozen carbon dioxide",
-   "incorrect": [
-    "Frozen water",
-    "Frozen nitrogen",
-    "Frozen oxygen"
-   ],
-   "explanation": "It turns straight from solid to gas."
-  },
-  {
-   "difficulty": 2,
-   "question": "What do we call a solid turning directly into a gas?",
-   "correct": "Sublimation",
-   "incorrect": [
-    "Evaporation",
-    "Condensation",
-    "Melting"
-   ],
-   "explanation": "Dry ice sublimates."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which part of the brain is the largest?",
-   "correct": "The cerebrum",
-   "incorrect": [
-    "The cerebellum",
-    "The brainstem",
-    "The hypothalamus"
-   ],
-   "explanation": "It handles thinking, memory and senses."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is the colored part of the eye called?",
-   "correct": "The iris",
-   "incorrect": [
-    "The pupil",
-    "The retina",
-    "The cornea"
-   ],
-   "explanation": "Iris is Greek for rainbow."
-  },
-  {
-   "difficulty": 2,
-   "question": "What carries signals from the eye to the brain?",
-   "correct": "The optic nerve",
-   "incorrect": [
-    "The spinal cord",
-    "The retina",
-    "The cochlea"
-   ],
-   "explanation": "Where it leaves the eye, there's a blind spot."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is the snail-shaped part of the inner ear?",
-   "correct": "The cochlea",
-   "incorrect": [
-    "The stapes",
-    "The eardrum",
-    "The retina"
-   ],
-   "explanation": "It turns sound vibrations into nerve signals."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is the study of heredity and genes called?",
-   "correct": "Genetics",
-   "incorrect": [
-    "Ecology",
-    "Botany",
-    "Anatomy"
-   ],
-   "explanation": "Gregor Mendel founded it."
-  },
-  {
-   "difficulty": 2,
-   "question": "What do we call the study of plants?",
-   "correct": "Botany",
-   "incorrect": [
-    "Zoology",
-    "Ecology",
-    "Geology"
-   ],
-   "explanation": "Botanists classify and study plants."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which animal group are frogs and salamanders in?",
-   "correct": "Amphibians",
-   "incorrect": [
-    "Reptiles",
-    "Fish",
-    "Mammals"
-   ],
-   "explanation": "They usually start life in water."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which mammal can truly fly?",
-   "correct": "The bat",
-   "incorrect": [
-    "The flying squirrel",
-    "The sugar glider",
-    "The colugo"
-   ],
-   "explanation": "Others only glide."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which mammals lay eggs?",
-   "correct": "The platypus and echidnas",
-   "incorrect": [
-    "Bats and whales",
-    "Kangaroos and koalas",
-    "Dolphins and seals"
-   ],
-   "explanation": "They're called monotremes."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which scientist proposed the three laws of planetary motion?",
-   "correct": "Johannes Kepler",
-   "incorrect": [
-    "Isaac Newton",
-    "Galileo Galilei",
-    "Copernicus"
-   ],
-   "explanation": "Planets move in ellipses."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which inventor is famous for alternating current (AC) electricity?",
-   "correct": "Nikola Tesla",
-   "incorrect": [
-    "Thomas Edison",
-    "Benjamin Franklin",
-    "Michael Faraday"
-   ],
-   "explanation": "Edison backed direct current (DC)."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which scientist discovered electromagnetic induction, the basis of generators?",
-   "correct": "Michael Faraday",
-   "incorrect": [
-    "James Clerk Maxwell",
-    "Thomas Edison",
-    "Alessandro Volta"
-   ],
-   "explanation": "He showed a moving magnet makes electric current in 1831."
-  },
-  {
-   "difficulty": 2,
-   "question": "Who is the 'volt' named after?",
-   "correct": "Alessandro Volta",
-   "incorrect": [
-    "James Watt",
-    "André-Marie Ampère",
-    "Georg Ohm"
-   ],
-   "explanation": "Volta built the first battery around 1800."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which physicist is known for the uncertainty principle?",
-   "correct": "Werner Heisenberg",
-   "incorrect": [
-    "Niels Bohr",
-    "Erwin Schrödinger",
-    "Max Planck"
-   ],
-   "explanation": "You can't know a particle's position and momentum exactly at once."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which physicist's thought experiment involves a cat that's both alive and dead?",
-   "correct": "Erwin Schrödinger",
-   "incorrect": [
-    "Werner Heisenberg",
-    "Albert Einstein",
-    "Niels Bohr"
-   ],
-   "explanation": "He meant it to show how strange quantum theory is."
-  },
-  {
-   "difficulty": 2,
-   "question": "Who led the Manhattan Project's lab at Los Alamos?",
-   "correct": "J. Robert Oppenheimer",
-   "incorrect": [
-    "Albert Einstein",
-    "Enrico Fermi",
-    "Edward Teller"
-   ],
-   "explanation": "He was called the father of the atomic bomb."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is the closest relative of humans among living animals?",
-   "correct": "The chimpanzee (and bonobo)",
-   "incorrect": [
-    "The gorilla",
-    "The orangutan",
-    "The gibbon"
-   ],
-   "explanation": "We share about 98% of our DNA with them."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is the largest animal ever known to have lived?",
-   "correct": "The blue whale",
-   "incorrect": [
-    "The T. rex",
-    "The African elephant",
-    "The megalodon"
-   ],
-   "explanation": "It can be about 100 feet long."
-  },
-  {
-   "difficulty": 2,
-   "question": "What do we call the gradual warming of Earth from greenhouse gases?",
-   "correct": "Global warming",
-   "incorrect": [
-    "Ozone depletion",
-    "Acid rain",
-    "El Niño"
-   ],
-   "explanation": "Carbon dioxide is the main greenhouse gas from human activity."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which weather pattern of warm Pacific water affects climate worldwide?",
-   "correct": "El Niño",
-   "incorrect": [
-    "La Mancha",
-    "The Gulf Stream",
-    "The jet stream"
-   ],
-   "explanation": "La Niña is its cooler counterpart."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which ocean current carries warm water up the U.S. East Coast to Europe?",
-   "correct": "The Gulf Stream",
-   "incorrect": [
-    "The Humboldt Current",
-    "The California Current",
-    "El Niño"
-   ],
-   "explanation": "It keeps Western Europe milder."
-  }
- ]
+  "pack": "core-easy",
+  "category": "science",
+  "questions": [
+    {
+      "difficulty": 1,
+      "question": "What is the chemical formula for water?",
+      "correct": "H2O",
+      "incorrect": [
+        "CO2",
+        "O2",
+        "NaCl"
+      ],
+      "explanation": "Two hydrogen atoms and one oxygen atom."
+    },
+    {
+      "difficulty": 1,
+      "question": "What gas do humans need to breathe to live?",
+      "correct": "Oxygen",
+      "incorrect": [
+        "Carbon dioxide",
+        "Nitrogen",
+        "Helium"
+      ],
+      "explanation": "Our cells use oxygen to release energy from food."
+    },
+    {
+      "difficulty": 1,
+      "question": "What gas do plants take in from the air to make food?",
+      "correct": "Carbon dioxide",
+      "incorrect": [
+        "Oxygen",
+        "Nitrogen",
+        "Hydrogen"
+      ],
+      "explanation": "Plants turn carbon dioxide and water into sugar using sunlight."
+    },
+    {
+      "difficulty": 1,
+      "question": "What is the process plants use to make food from sunlight?",
+      "correct": "Photosynthesis",
+      "incorrect": [
+        "Respiration",
+        "Digestion",
+        "Evaporation"
+      ],
+      "explanation": "It happens mainly in the leaves."
+    },
+    {
+      "difficulty": 1,
+      "question": "What part of a plant takes in water from the soil?",
+      "correct": "The roots",
+      "incorrect": [
+        "The leaves",
+        "The flowers",
+        "The stem"
+      ],
+      "explanation": "Roots also anchor the plant."
+    },
+    {
+      "difficulty": 1,
+      "question": "What green substance in leaves captures sunlight?",
+      "correct": "Chlorophyll",
+      "incorrect": [
+        "Chloroform",
+        "Cellulose",
+        "Keratin"
+      ],
+      "explanation": "It's why leaves are green."
+    },
+    {
+      "difficulty": 1,
+      "question": "At what temperature does water freeze in Fahrenheit?",
+      "correct": "32°F",
+      "incorrect": [
+        "0°F",
+        "100°F",
+        "212°F"
+      ],
+      "explanation": "That's 0°C."
+    },
+    {
+      "difficulty": 1,
+      "question": "At what temperature does water boil at sea level in Celsius?",
+      "correct": "100°C",
+      "incorrect": [
+        "212°C",
+        "50°C",
+        "0°C"
+      ],
+      "explanation": "That's 212°F."
+    },
+    {
+      "difficulty": 1,
+      "question": "What are the three common states of matter?",
+      "correct": "Solid, liquid and gas",
+      "incorrect": [
+        "Hot, warm and cold",
+        "Rock, water and air",
+        "Ice, steam and fire"
+      ],
+      "explanation": "Plasma is a fourth state found in stars and lightning."
+    },
+    {
+      "difficulty": 1,
+      "question": "What do we call water in its solid form?",
+      "correct": "Ice",
+      "incorrect": [
+        "Steam",
+        "Vapor",
+        "Dew"
+      ],
+      "explanation": "Ice floats because it's less dense than liquid water."
+    },
+    {
+      "difficulty": 1,
+      "question": "What do we call water turning into a gas?",
+      "correct": "Evaporation",
+      "incorrect": [
+        "Condensation",
+        "Freezing",
+        "Melting"
+      ],
+      "explanation": "Condensation is the reverse: gas turning to liquid."
+    },
+    {
+      "difficulty": 1,
+      "question": "What organ pumps blood through the body?",
+      "correct": "The heart",
+      "incorrect": [
+        "The lungs",
+        "The liver",
+        "The brain"
+      ],
+      "explanation": "An adult heart beats about 100,000 times a day."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which organ do we use to breathe?",
+      "correct": "The lungs",
+      "incorrect": [
+        "The heart",
+        "The kidneys",
+        "The stomach"
+      ],
+      "explanation": "Most people have two lungs."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which organ controls the body and lets us think?",
+      "correct": "The brain",
+      "incorrect": [
+        "The heart",
+        "The liver",
+        "The spine"
+      ],
+      "explanation": "The brain has about 86 billion neurons."
+    },
+    {
+      "difficulty": 1,
+      "question": "What is the largest organ of the human body?",
+      "correct": "The skin",
+      "incorrect": [
+        "The liver",
+        "The brain",
+        "The lungs"
+      ],
+      "explanation": "Skin covers about 20 square feet on an adult."
+    },
+    {
+      "difficulty": 1,
+      "question": "What is the hardest natural substance?",
+      "correct": "Diamond",
+      "incorrect": [
+        "Gold",
+        "Iron",
+        "Granite"
+      ],
+      "explanation": "Diamond is pure carbon."
+    },
+    {
+      "difficulty": 1,
+      "question": "What are the bones in your back called?",
+      "correct": "The spine (vertebrae)",
+      "incorrect": [
+        "The ribs",
+        "The pelvis",
+        "The skull"
+      ],
+      "explanation": "The spine protects the spinal cord."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which bones protect the heart and lungs?",
+      "correct": "The ribs",
+      "incorrect": [
+        "The skull",
+        "The pelvis",
+        "The femur"
+      ],
+      "explanation": "Most people have 12 pairs of ribs."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which part of the body protects the brain?",
+      "correct": "The skull",
+      "incorrect": [
+        "The ribs",
+        "The spine",
+        "The jaw"
+      ],
+      "explanation": "The skull is made of 22 bones."
+    },
+    {
+      "difficulty": 1,
+      "question": "What do red blood cells carry around the body?",
+      "correct": "Oxygen",
+      "incorrect": [
+        "Food",
+        "Germs",
+        "Hormones only"
+      ],
+      "explanation": "Hemoglobin in red cells binds oxygen."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which blood cells fight infections?",
+      "correct": "White blood cells",
+      "incorrect": [
+        "Red blood cells",
+        "Platelets",
+        "Plasma"
+      ],
+      "explanation": "They're part of the immune system."
+    },
+    {
+      "difficulty": 1,
+      "question": "What do we call tiny living things that can cause disease, like bacteria and viruses?",
+      "correct": "Germs",
+      "incorrect": [
+        "Atoms",
+        "Cells",
+        "Molecules"
+      ],
+      "explanation": "Washing hands removes many germs."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which scientist is famous for E = mc²?",
+      "correct": "Albert Einstein",
+      "incorrect": [
+        "Isaac Newton",
+        "Stephen Hawking",
+        "Nikola Tesla"
+      ],
+      "explanation": "The equation links mass and energy."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which scientist supposedly got an idea about gravity from a falling apple?",
+      "correct": "Isaac Newton",
+      "incorrect": [
+        "Albert Einstein",
+        "Galileo Galilei",
+        "Charles Darwin"
+      ],
+      "explanation": "The story may be embellished, but Newton told a version of it himself."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which scientist is famous for the theory of evolution by natural selection?",
+      "correct": "Charles Darwin",
+      "incorrect": [
+        "Gregor Mendel",
+        "Louis Pasteur",
+        "Isaac Newton"
+      ],
+      "explanation": "He published 'On the Origin of Species' in 1859."
+    },
+    {
+      "difficulty": 1,
+      "question": "What force pulls objects toward Earth?",
+      "correct": "Gravity",
+      "incorrect": [
+        "Magnetism",
+        "Friction",
+        "Electricity"
+      ],
+      "explanation": "Gravity keeps the Moon in orbit too."
+    },
+    {
+      "difficulty": 1,
+      "question": "What force slows down things sliding against each other?",
+      "correct": "Friction",
+      "incorrect": [
+        "Gravity",
+        "Magnetism",
+        "Inertia"
+      ],
+      "explanation": "Friction turns motion into heat."
+    },
+    {
+      "difficulty": 1,
+      "question": "What does a magnet attract?",
+      "correct": "Iron",
+      "incorrect": [
+        "Wood",
+        "Plastic",
+        "Glass"
+      ],
+      "explanation": "Nickel and cobalt are magnetic too."
+    },
+    {
+      "difficulty": 1,
+      "question": "What are the two poles of a magnet called?",
+      "correct": "North and south",
+      "incorrect": [
+        "Positive and negative",
+        "Up and down",
+        "East and west"
+      ],
+      "explanation": "Opposite poles attract; like poles repel."
+    },
+    {
+      "difficulty": 1,
+      "question": "What is the center of an atom called?",
+      "correct": "The nucleus",
+      "incorrect": [
+        "The electron",
+        "The shell",
+        "The core"
+      ],
+      "explanation": "It holds protons and neutrons."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which particle in an atom has a negative charge?",
+      "correct": "The electron",
+      "incorrect": [
+        "The proton",
+        "The neutron",
+        "The nucleus"
+      ],
+      "explanation": "Protons are positive; neutrons have no charge."
+    },
+    {
+      "difficulty": 1,
+      "question": "What is the chemical symbol for gold?",
+      "correct": "Au",
+      "incorrect": [
+        "Go",
+        "Gd",
+        "Ag"
+      ],
+      "explanation": "It comes from the Latin 'aurum'."
+    },
+    {
+      "difficulty": 1,
+      "question": "What is the chemical symbol for oxygen?",
+      "correct": "O",
+      "incorrect": [
+        "Ox",
+        "Om",
+        "Oy"
+      ],
+      "explanation": "Oxygen is element number 8."
+    },
+    {
+      "difficulty": 1,
+      "question": "What element does 'C' stand for on the periodic table?",
+      "correct": "Carbon",
+      "incorrect": [
+        "Calcium",
+        "Copper",
+        "Chlorine"
+      ],
+      "explanation": "All known life is based on carbon."
+    },
+    {
+      "difficulty": 1,
+      "question": "What is table salt's chemical name?",
+      "correct": "Sodium chloride",
+      "incorrect": [
+        "Sodium bicarbonate",
+        "Calcium carbonate",
+        "Potassium chloride"
+      ],
+      "explanation": "Its formula is NaCl."
+    },
+    {
+      "difficulty": 1,
+      "question": "What is the chart of all the chemical elements called?",
+      "correct": "The periodic table",
+      "incorrect": [
+        "The element chart",
+        "The atomic list",
+        "The chemical map"
+      ],
+      "explanation": "Dmitri Mendeleev created an early version in 1869."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which gas makes balloons float?",
+      "correct": "Helium",
+      "incorrect": [
+        "Oxygen",
+        "Nitrogen",
+        "Carbon dioxide"
+      ],
+      "explanation": "Helium is lighter than air."
+    },
+    {
+      "difficulty": 1,
+      "question": "What do we call animals that eat only plants?",
+      "correct": "Herbivores",
+      "incorrect": [
+        "Carnivores",
+        "Omnivores",
+        "Insectivores"
+      ],
+      "explanation": "Cows and deer are herbivores."
+    },
+    {
+      "difficulty": 1,
+      "question": "What do we call animals that eat only meat?",
+      "correct": "Carnivores",
+      "incorrect": [
+        "Herbivores",
+        "Omnivores",
+        "Decomposers"
+      ],
+      "explanation": "Lions and wolves are carnivores."
+    },
+    {
+      "difficulty": 1,
+      "question": "What do we call animals that eat both plants and meat?",
+      "correct": "Omnivores",
+      "incorrect": [
+        "Herbivores",
+        "Carnivores",
+        "Scavengers"
+      ],
+      "explanation": "Humans and bears are omnivores."
+    },
+    {
+      "difficulty": 1,
+      "question": "What do caterpillars turn into?",
+      "correct": "Butterflies or moths",
+      "incorrect": [
+        "Beetles",
+        "Spiders",
+        "Bees"
+      ],
+      "explanation": "The change is called metamorphosis."
+    },
+    {
+      "difficulty": 1,
+      "question": "What do tadpoles grow up to become?",
+      "correct": "Frogs",
+      "incorrect": [
+        "Fish",
+        "Lizards",
+        "Snakes"
+      ],
+      "explanation": "Frogs are amphibians."
+    },
+    {
+      "difficulty": 1,
+      "question": "What is the closest star to Earth?",
+      "correct": "The Sun",
+      "incorrect": [
+        "Polaris",
+        "Sirius",
+        "Alpha Centauri"
+      ],
+      "explanation": "Light from the Sun takes about 8 minutes to reach us."
+    },
+    {
+      "difficulty": 1,
+      "question": "What is the basic unit of life?",
+      "correct": "The cell",
+      "incorrect": [
+        "The atom",
+        "The organ",
+        "The molecule"
+      ],
+      "explanation": "All living things are made of cells."
+    },
+    {
+      "difficulty": 1,
+      "question": "What does DNA carry?",
+      "correct": "Genetic instructions",
+      "incorrect": [
+        "Oxygen",
+        "Electricity",
+        "Food"
+      ],
+      "explanation": "DNA is shaped like a double helix."
+    },
+    {
+      "difficulty": 1,
+      "question": "What shape is a DNA molecule?",
+      "correct": "A double helix",
+      "incorrect": [
+        "A single circle",
+        "A cube",
+        "A straight line"
+      ],
+      "explanation": "Watson and Crick described it in 1953."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which scientist discovered penicillin?",
+      "correct": "Alexander Fleming",
+      "incorrect": [
+        "Louis Pasteur",
+        "Marie Curie",
+        "Edward Jenner"
+      ],
+      "explanation": "He noticed mold killing bacteria in 1928."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which scientist developed the first vaccine, against smallpox?",
+      "correct": "Edward Jenner",
+      "incorrect": [
+        "Louis Pasteur",
+        "Jonas Salk",
+        "Alexander Fleming"
+      ],
+      "explanation": "He used cowpox to protect people in 1796."
+    },
+    {
+      "difficulty": 1,
+      "question": "Who developed the polio vaccine in the 1950s?",
+      "correct": "Jonas Salk",
+      "incorrect": [
+        "Albert Sabin",
+        "Louis Pasteur",
+        "Edward Jenner"
+      ],
+      "explanation": "Salk's vaccine was announced as safe in 1955.",
+      "status": "retired"
+    },
+    {
+      "difficulty": 1,
+      "question": "What do we call the study of living things?",
+      "correct": "Biology",
+      "incorrect": [
+        "Geology",
+        "Chemistry",
+        "Physics"
+      ],
+      "explanation": "Bio means life."
+    },
+    {
+      "difficulty": 1,
+      "question": "What do we call the study of rocks and the Earth?",
+      "correct": "Geology",
+      "incorrect": [
+        "Biology",
+        "Astronomy",
+        "Ecology"
+      ],
+      "explanation": "Geologists study how Earth formed and changes."
+    },
+    {
+      "difficulty": 1,
+      "question": "What do we call scientists who study dinosaurs and fossils?",
+      "correct": "Paleontologists",
+      "incorrect": [
+        "Archaeologists",
+        "Geologists",
+        "Zoologists"
+      ],
+      "explanation": "Archaeologists study human history instead."
+    },
+    {
+      "difficulty": 1,
+      "question": "What do we call the remains of ancient life preserved in rock?",
+      "correct": "Fossils",
+      "incorrect": [
+        "Crystals",
+        "Minerals",
+        "Gems"
+      ],
+      "explanation": "Most fossils form in sedimentary rock."
+    },
+    {
+      "difficulty": 1,
+      "question": "What do we call melted rock that comes out of a volcano?",
+      "correct": "Lava",
+      "incorrect": [
+        "Magma",
+        "Ash",
+        "Obsidian"
+      ],
+      "explanation": "It's called magma while still underground."
+    },
+    {
+      "difficulty": 1,
+      "question": "What do we call a scale that measures earthquakes?",
+      "correct": "The Richter scale",
+      "incorrect": [
+        "The Beaufort scale",
+        "The Kelvin scale",
+        "The pH scale"
+      ],
+      "explanation": "Today scientists usually use the moment magnitude scale."
+    },
+    {
+      "difficulty": 1,
+      "question": "What do we call a scientist who studies weather?",
+      "correct": "A meteorologist",
+      "incorrect": [
+        "A geologist",
+        "An astronomer",
+        "A biologist"
+      ],
+      "explanation": "The name comes from Greek 'meteoron', things in the air."
+    },
+    {
+      "difficulty": 1,
+      "question": "What instrument measures temperature?",
+      "correct": "A thermometer",
+      "incorrect": [
+        "A barometer",
+        "A speedometer",
+        "A telescope"
+      ],
+      "explanation": "Thermo means heat."
+    },
+    {
+      "difficulty": 1,
+      "question": "What instrument makes tiny things look bigger?",
+      "correct": "A microscope",
+      "incorrect": [
+        "A telescope",
+        "A periscope",
+        "A stethoscope"
+      ],
+      "explanation": "Antonie van Leeuwenhoek first saw bacteria with one."
+    },
+    {
+      "difficulty": 1,
+      "question": "What does a doctor use to listen to your heart?",
+      "correct": "A stethoscope",
+      "incorrect": [
+        "A microscope",
+        "A thermometer",
+        "An X-ray"
+      ],
+      "explanation": "René Laennec invented it in 1816."
+    },
+    {
+      "difficulty": 1,
+      "question": "What color do you get by mixing blue and yellow paint?",
+      "correct": "Green",
+      "incorrect": [
+        "Purple",
+        "Orange",
+        "Brown"
+      ],
+      "explanation": "Blue and yellow are primary paint colors."
+    },
+    {
+      "difficulty": 1,
+      "question": "What do we call the colors of light split by a prism?",
+      "correct": "A spectrum",
+      "incorrect": [
+        "A rainbow only",
+        "A reflection",
+        "A shadow"
+      ],
+      "explanation": "Newton showed white light is a mix of colors."
+    },
+    {
+      "difficulty": 1,
+      "question": "What is the order of colors in a rainbow, starting with red?",
+      "correct": "Red, orange, yellow, green, blue, indigo, violet",
+      "incorrect": [
+        "Red, yellow, blue, green, orange, purple, pink",
+        "Violet, blue, red, green, yellow, orange, indigo",
+        "Red, green, blue, yellow, orange, violet, indigo"
+      ],
+      "explanation": "The mnemonic is ROY G. BIV."
+    },
+    {
+      "difficulty": 1,
+      "question": "In a thunderstorm, which reaches you first?",
+      "correct": "The flash of lightning",
+      "incorrect": [
+        "The sound of thunder",
+        "They arrive together",
+        "It depends on the weather"
+      ],
+      "explanation": "That's why you see lightning before you hear thunder."
+    },
+    {
+      "difficulty": 1,
+      "question": "What do we call the energy of moving electrons through a wire?",
+      "correct": "Electricity",
+      "incorrect": [
+        "Magnetism",
+        "Gravity",
+        "Heat"
+      ],
+      "explanation": "Moving electric charge is called current."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which famous inventor is linked to flying a kite in a thunderstorm?",
+      "correct": "Benjamin Franklin",
+      "incorrect": [
+        "Thomas Edison",
+        "Nikola Tesla",
+        "Alexander Graham Bell"
+      ],
+      "explanation": "He showed lightning is electricity in 1752."
+    },
+    {
+      "difficulty": 1,
+      "question": "What do we call materials that let electricity flow easily, like copper?",
+      "correct": "Conductors",
+      "incorrect": [
+        "Insulators",
+        "Magnets",
+        "Resistors"
+      ],
+      "explanation": "Rubber and plastic are insulators."
+    },
+    {
+      "difficulty": 1,
+      "question": "What gives most of Earth's energy?",
+      "correct": "The Sun",
+      "incorrect": [
+        "The Moon",
+        "Volcanoes",
+        "The ocean"
+      ],
+      "explanation": "Sunlight drives weather and plant growth."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which kind of energy comes from moving air?",
+      "correct": "Wind energy",
+      "incorrect": [
+        "Solar energy",
+        "Nuclear energy",
+        "Geothermal energy"
+      ],
+      "explanation": "Wind turbines turn it into electricity."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which fuel is formed from ancient plants and animals?",
+      "correct": "Fossil fuels",
+      "incorrect": [
+        "Solar fuel",
+        "Hydrogen fuel",
+        "Nuclear fuel"
+      ],
+      "explanation": "Coal, oil and natural gas are fossil fuels."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which layer of gas around Earth protects us from UV rays?",
+      "correct": "The ozone layer",
+      "incorrect": [
+        "The cloud layer",
+        "The crust",
+        "The magnetosphere only"
+      ],
+      "explanation": "It's in the stratosphere."
+    },
+    {
+      "difficulty": 1,
+      "question": "What do we call an animal with a backbone?",
+      "correct": "A vertebrate",
+      "incorrect": [
+        "An invertebrate",
+        "An insect",
+        "A mollusk"
+      ],
+      "explanation": "Fish, birds and mammals are vertebrates."
+    },
+    {
+      "difficulty": 1,
+      "question": "How many legs does an insect have?",
+      "correct": "Six",
+      "incorrect": [
+        "Eight",
+        "Four",
+        "Ten"
+      ],
+      "explanation": "Spiders have eight, so they're not insects."
+    },
+    {
+      "difficulty": 1,
+      "question": "How many legs does a spider have?",
+      "correct": "Eight",
+      "incorrect": [
+        "Six",
+        "Ten",
+        "Four"
+      ],
+      "explanation": "Spiders are arachnids."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which animal group do whales belong to?",
+      "correct": "Mammals",
+      "incorrect": [
+        "Fish",
+        "Reptiles",
+        "Amphibians"
+      ],
+      "explanation": "Whales breathe air and feed their young milk."
+    },
+    {
+      "difficulty": 1,
+      "question": "What do bees make?",
+      "correct": "Honey",
+      "incorrect": [
+        "Milk",
+        "Silk",
+        "Wax only"
+      ],
+      "explanation": "They also make beeswax."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which animals lay eggs and have feathers?",
+      "correct": "Birds",
+      "incorrect": [
+        "Reptiles",
+        "Mammals",
+        "Fish"
+      ],
+      "explanation": "All birds have feathers."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which part of the eye controls how much light gets in?",
+      "correct": "The iris",
+      "incorrect": [
+        "The retina",
+        "The lens",
+        "The cornea"
+      ],
+      "explanation": "The iris widens or narrows the pupil."
+    },
+    {
+      "difficulty": 1,
+      "question": "How many senses do humans traditionally have?",
+      "correct": "Five",
+      "incorrect": [
+        "Three",
+        "Seven",
+        "Ten"
+      ],
+      "explanation": "Sight, hearing, smell, taste and touch."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which sense do we use our tongue for?",
+      "correct": "Taste",
+      "incorrect": [
+        "Smell",
+        "Touch",
+        "Hearing"
+      ],
+      "explanation": "Taste buds are on the tongue."
+    },
+    {
+      "difficulty": 1,
+      "question": "Where does digestion of food mainly happen?",
+      "correct": "The stomach and intestines",
+      "incorrect": [
+        "The lungs",
+        "The heart",
+        "The brain"
+      ],
+      "explanation": "Most nutrients are absorbed in the small intestine."
+    },
+    {
+      "difficulty": 1,
+      "question": "What is the human body's longest bone?",
+      "correct": "The femur",
+      "incorrect": [
+        "The spine",
+        "The humerus",
+        "The tibia"
+      ],
+      "explanation": "The femur is the thigh bone."
+    },
+    {
+      "difficulty": 1,
+      "question": "About how many bones does an adult human have?",
+      "correct": "206",
+      "incorrect": [
+        "106",
+        "306",
+        "500"
+      ],
+      "explanation": "Babies are born with around 270 that fuse together."
+    },
+    {
+      "difficulty": 1,
+      "question": "What kind of animal is a Tyrannosaurus rex?",
+      "correct": "A dinosaur",
+      "incorrect": [
+        "A mammal",
+        "A crocodile",
+        "A bird of prey"
+      ],
+      "explanation": "T. rex lived about 68 to 66 million years ago."
+    },
+    {
+      "difficulty": 1,
+      "question": "What most likely wiped out the dinosaurs?",
+      "correct": "An asteroid impact",
+      "incorrect": [
+        "An ice age",
+        "Humans hunting them",
+        "A flood"
+      ],
+      "explanation": "The impact crater is at Chicxulub in Mexico."
+    },
+    {
+      "difficulty": 1,
+      "question": "What is the boiling point of water in Fahrenheit at sea level?",
+      "correct": "212°F",
+      "incorrect": [
+        "100°F",
+        "180°F",
+        "32°F"
+      ],
+      "explanation": "That's 100°C."
+    },
+    {
+      "difficulty": 1,
+      "question": "What is the chemical symbol for silver?",
+      "correct": "Ag",
+      "incorrect": [
+        "Si",
+        "Sv",
+        "Au"
+      ],
+      "explanation": "From the Latin 'argentum'."
+    },
+    {
+      "difficulty": 1,
+      "question": "What metal is liquid at room temperature?",
+      "correct": "Mercury",
+      "incorrect": [
+        "Lead",
+        "Aluminum",
+        "Iron"
+      ],
+      "explanation": "Mercury was once used in thermometers."
+    },
+    {
+      "difficulty": 1,
+      "question": "What do we call a substance with a pH below 7?",
+      "correct": "An acid",
+      "incorrect": [
+        "A base",
+        "A salt",
+        "A metal"
+      ],
+      "explanation": "Lemon juice and vinegar are acids."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which vitamin do our bodies make from sunlight?",
+      "correct": "Vitamin D",
+      "incorrect": [
+        "Vitamin C",
+        "Vitamin A",
+        "Vitamin B12"
+      ],
+      "explanation": "Vitamin D helps keep bones strong."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which vitamin is found in oranges and prevents scurvy?",
+      "correct": "Vitamin C",
+      "incorrect": [
+        "Vitamin D",
+        "Vitamin K",
+        "Vitamin A"
+      ],
+      "explanation": "Sailors once got scurvy on long voyages without fresh fruit."
+    },
+    {
+      "difficulty": 1,
+      "question": "What do we call the tiny building blocks of all matter?",
+      "correct": "Atoms",
+      "incorrect": [
+        "Cells",
+        "Germs",
+        "Crystals"
+      ],
+      "explanation": "Atoms combine to make molecules."
+    },
+    {
+      "difficulty": 1,
+      "question": "What is the name for a baby frog?",
+      "correct": "A tadpole",
+      "incorrect": [
+        "A cub",
+        "A fry",
+        "A larva only"
+      ],
+      "explanation": "Tadpoles breathe with gills."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which scientist won Nobel Prizes in both physics and chemistry?",
+      "correct": "Marie Curie",
+      "incorrect": [
+        "Albert Einstein",
+        "Linus Pauling",
+        "Niels Bohr"
+      ],
+      "explanation": "She won in 1903 and 1911."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which elements did Marie Curie discover?",
+      "correct": "Polonium and radium",
+      "incorrect": [
+        "Uranium and plutonium",
+        "Helium and neon",
+        "Radon and thorium"
+      ],
+      "explanation": "Polonium is named after her native Poland."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which monk's pea plant experiments founded genetics?",
+      "correct": "Gregor Mendel",
+      "incorrect": [
+        "Charles Darwin",
+        "Louis Pasteur",
+        "Francis Crick"
+      ],
+      "explanation": "He published his results in 1866."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which French scientist developed a way to kill germs in milk with heat?",
+      "correct": "Louis Pasteur",
+      "incorrect": [
+        "Marie Curie",
+        "Antoine Lavoisier",
+        "Edward Jenner"
+      ],
+      "explanation": "The process is called pasteurization."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which two scientists are credited with discovering DNA's double helix in 1953?",
+      "correct": "Watson and Crick",
+      "incorrect": [
+        "Darwin and Wallace",
+        "Curie and Curie",
+        "Lewis and Clark"
+      ],
+      "explanation": "Rosalind Franklin's X-ray images were key."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which scientist's X-ray photo of DNA helped reveal its structure?",
+      "correct": "Rosalind Franklin",
+      "incorrect": [
+        "Marie Curie",
+        "Barbara McClintock",
+        "Dorothy Hodgkin"
+      ],
+      "explanation": "Her 'Photo 51' showed the helix shape."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which ship did Charles Darwin sail on?",
+      "correct": "HMS Beagle",
+      "incorrect": [
+        "HMS Bounty",
+        "HMS Victory",
+        "The Endeavour"
+      ],
+      "explanation": "The voyage lasted five years."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which islands' finches and tortoises inspired Darwin?",
+      "correct": "The Galápagos Islands",
+      "incorrect": [
+        "Hawaii",
+        "Madagascar",
+        "The Canary Islands"
+      ],
+      "explanation": "They belong to Ecuador."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is the most abundant gas in Earth's atmosphere?",
+      "correct": "Nitrogen",
+      "incorrect": [
+        "Oxygen",
+        "Carbon dioxide",
+        "Argon"
+      ],
+      "explanation": "Nitrogen is about 78% of the air."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is the most abundant element in the universe?",
+      "correct": "Hydrogen",
+      "incorrect": [
+        "Helium",
+        "Oxygen",
+        "Carbon"
+      ],
+      "explanation": "About three-quarters of normal matter is hydrogen."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is the powerhouse of the cell?",
+      "correct": "The mitochondria",
+      "incorrect": [
+        "The nucleus",
+        "The ribosome",
+        "The cell wall"
+      ],
+      "explanation": "Mitochondria make most of a cell's energy."
+    },
+    {
+      "difficulty": 2,
+      "question": "What part of the cell holds the DNA?",
+      "correct": "The nucleus",
+      "incorrect": [
+        "The mitochondria",
+        "The membrane",
+        "The cytoplasm"
+      ],
+      "explanation": "Bacteria don't have one; their DNA floats freely."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which organ cleans the blood and makes urine?",
+      "correct": "The kidneys",
+      "incorrect": [
+        "The liver",
+        "The lungs",
+        "The pancreas"
+      ],
+      "explanation": "Most people have two kidneys."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which organ makes insulin?",
+      "correct": "The pancreas",
+      "incorrect": [
+        "The liver",
+        "The kidneys",
+        "The stomach"
+      ],
+      "explanation": "Insulin controls blood sugar."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which organ makes bile and filters toxins?",
+      "correct": "The liver",
+      "incorrect": [
+        "The pancreas",
+        "The kidneys",
+        "The spleen"
+      ],
+      "explanation": "The liver can regrow after damage."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is the smallest bone in the human body?",
+      "correct": "The stapes (in the ear)",
+      "incorrect": [
+        "The pinky toe bone",
+        "The tailbone",
+        "The kneecap"
+      ],
+      "explanation": "The stapes is about 3 mm long."
+    },
+    {
+      "difficulty": 2,
+      "question": "What are the four blood types in the ABO system?",
+      "correct": "A, B, AB and O",
+      "incorrect": [
+        "A, B, C and D",
+        "1, 2, 3 and 4",
+        "Positive, negative, AB and O"
+      ],
+      "explanation": "O-negative is the universal donor."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which blood type is called the universal donor?",
+      "correct": "O negative",
+      "incorrect": [
+        "AB positive",
+        "A positive",
+        "B negative"
+      ],
+      "explanation": "AB positive is the universal recipient."
+    },
+    {
+      "difficulty": 2,
+      "question": "What does the 'pH' scale measure?",
+      "correct": "How acidic or basic something is",
+      "incorrect": [
+        "How hot something is",
+        "How heavy something is",
+        "How bright something is"
+      ],
+      "explanation": "7 is neutral."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is the pH of pure water?",
+      "correct": "7",
+      "incorrect": [
+        "0",
+        "14",
+        "1"
+      ],
+      "explanation": "It's neutral: neither acid nor base."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which gas do humans breathe out more of than they breathe in?",
+      "correct": "Carbon dioxide",
+      "incorrect": [
+        "Oxygen",
+        "Nitrogen",
+        "Helium"
+      ],
+      "explanation": "Cells make it as waste."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is the speed of light, approximately?",
+      "correct": "186,000 miles per second",
+      "incorrect": [
+        "186,000 miles per hour",
+        "1,000 miles per second",
+        "760 miles per hour"
+      ],
+      "explanation": "That's about 300,000 km per second."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is it called when a plane flies faster than sound?",
+      "correct": "Breaking the sound barrier",
+      "incorrect": [
+        "Light speed",
+        "Escape velocity",
+        "Terminal velocity"
+      ],
+      "explanation": "Chuck Yeager did it first in 1947."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is the unit of electrical power?",
+      "correct": "The watt",
+      "incorrect": [
+        "The volt",
+        "The amp",
+        "The ohm"
+      ],
+      "explanation": "Named after James Watt."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is the unit of electrical resistance?",
+      "correct": "The ohm",
+      "incorrect": [
+        "The watt",
+        "The volt",
+        "The joule"
+      ],
+      "explanation": "Named after Georg Ohm."
+    },
+    {
+      "difficulty": 2,
+      "question": "What are Newton's three laws about?",
+      "correct": "Motion",
+      "incorrect": [
+        "Light",
+        "Heat",
+        "Electricity"
+      ],
+      "explanation": "The third: every action has an equal and opposite reaction."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which of Newton's laws says every action has an equal and opposite reaction?",
+      "correct": "The third law",
+      "incorrect": [
+        "The first law",
+        "The second law",
+        "The law of gravity"
+      ],
+      "explanation": "It's why rockets push forward by throwing gas back."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is the tendency of an object to keep doing what it's doing called?",
+      "correct": "Inertia",
+      "incorrect": [
+        "Friction",
+        "Momentum",
+        "Gravity"
+      ],
+      "explanation": "That's Newton's first law."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is the temperature at which all motion of particles is lowest, 0 Kelvin, called?",
+      "correct": "Absolute zero",
+      "incorrect": [
+        "Freezing point",
+        "Triple point",
+        "Dew point"
+      ],
+      "explanation": "It's −273.15°C."
+    },
+    {
+      "difficulty": 2,
+      "question": "What scale starts at absolute zero?",
+      "correct": "Kelvin",
+      "incorrect": [
+        "Celsius",
+        "Fahrenheit",
+        "Rankine only"
+      ],
+      "explanation": "Named after Lord Kelvin.",
+      "status": "retired"
+    },
+    {
+      "difficulty": 2,
+      "question": "What type of rock forms from cooled lava or magma?",
+      "correct": "Igneous rock",
+      "incorrect": [
+        "Sedimentary rock",
+        "Metamorphic rock",
+        "Limestone"
+      ],
+      "explanation": "Granite and basalt are igneous."
+    },
+    {
+      "difficulty": 2,
+      "question": "What type of rock forms in layers, often with fossils?",
+      "correct": "Sedimentary rock",
+      "incorrect": [
+        "Igneous rock",
+        "Metamorphic rock",
+        "Volcanic glass"
+      ],
+      "explanation": "Sandstone and limestone are sedimentary."
+    },
+    {
+      "difficulty": 2,
+      "question": "What type of rock is changed by heat and pressure, like marble?",
+      "correct": "Metamorphic rock",
+      "incorrect": [
+        "Igneous rock",
+        "Sedimentary rock",
+        "Pumice"
+      ],
+      "explanation": "Marble forms from limestone."
+    },
+    {
+      "difficulty": 2,
+      "question": "What are the giant moving pieces of Earth's crust called?",
+      "correct": "Tectonic plates",
+      "incorrect": [
+        "Fault lines",
+        "Continents only",
+        "Magma chambers"
+      ],
+      "explanation": "Their movement causes earthquakes."
+    },
+    {
+      "difficulty": 2,
+      "question": "What was the supercontinent called when all land was joined?",
+      "correct": "Pangaea",
+      "incorrect": [
+        "Gondwana",
+        "Atlantis",
+        "Laurasia"
+      ],
+      "explanation": "It broke apart about 200 million years ago."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is the layer of Earth under the crust called?",
+      "correct": "The mantle",
+      "incorrect": [
+        "The core",
+        "The lithosphere only",
+        "The magma layer"
+      ],
+      "explanation": "The mantle is mostly solid rock that flows very slowly."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which element has the atomic number 1?",
+      "correct": "Hydrogen",
+      "incorrect": [
+        "Helium",
+        "Oxygen",
+        "Carbon"
+      ],
+      "explanation": "It has one proton."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is the chemical symbol for iron?",
+      "correct": "Fe",
+      "incorrect": [
+        "Ir",
+        "In",
+        "I"
+      ],
+      "explanation": "From the Latin 'ferrum'."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is the chemical symbol for sodium?",
+      "correct": "Na",
+      "incorrect": [
+        "So",
+        "Sd",
+        "S"
+      ],
+      "explanation": "From the Latin 'natrium'."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is the chemical symbol for potassium?",
+      "correct": "K",
+      "incorrect": [
+        "P",
+        "Po",
+        "Pt"
+      ],
+      "explanation": "From the Latin 'kalium'."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is the chemical symbol for lead?",
+      "correct": "Pb",
+      "incorrect": [
+        "Le",
+        "Ld",
+        "L"
+      ],
+      "explanation": "From the Latin 'plumbum', which also gives us 'plumber'."
+    },
+    {
+      "difficulty": 2,
+      "question": "What are the noble gases known for?",
+      "correct": "Hardly reacting with anything",
+      "incorrect": [
+        "Being very explosive",
+        "Being metals",
+        "Being radioactive"
+      ],
+      "explanation": "Helium, neon and argon are noble gases."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which gas glows red-orange in classic signs?",
+      "correct": "Neon",
+      "incorrect": [
+        "Helium",
+        "Argon",
+        "Hydrogen"
+      ],
+      "explanation": "Other colors use other gases or coatings."
+    },
+    {
+      "difficulty": 2,
+      "question": "What do we call a chemical that speeds up a reaction without being used up?",
+      "correct": "A catalyst",
+      "incorrect": [
+        "A solvent",
+        "An acid",
+        "A reactant"
+      ],
+      "explanation": "Enzymes are biological catalysts."
+    },
+    {
+      "difficulty": 2,
+      "question": "What are proteins that speed up reactions in the body called?",
+      "correct": "Enzymes",
+      "incorrect": [
+        "Hormones",
+        "Antibodies",
+        "Vitamins"
+      ],
+      "explanation": "Saliva has an enzyme that starts breaking down starch."
+    },
+    {
+      "difficulty": 2,
+      "question": "What do antibiotics kill?",
+      "correct": "Bacteria",
+      "incorrect": [
+        "Viruses",
+        "Fungi only",
+        "Allergies"
+      ],
+      "explanation": "Antibiotics don't work on viruses like the flu."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is the name for a disease spreading worldwide?",
+      "correct": "A pandemic",
+      "incorrect": [
+        "An epidemic",
+        "An outbreak",
+        "An endemic"
+      ],
+      "explanation": "An epidemic is more local."
+    },
+    {
+      "difficulty": 2,
+      "question": "What does 'H' stand for in H2O?",
+      "correct": "Hydrogen",
+      "incorrect": [
+        "Helium",
+        "Heat",
+        "Hydroxide"
+      ],
+      "explanation": "O stands for oxygen."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is dry ice made of?",
+      "correct": "Frozen carbon dioxide",
+      "incorrect": [
+        "Frozen water",
+        "Frozen nitrogen",
+        "Frozen oxygen"
+      ],
+      "explanation": "It turns straight from solid to gas."
+    },
+    {
+      "difficulty": 2,
+      "question": "What do we call a solid turning directly into a gas?",
+      "correct": "Sublimation",
+      "incorrect": [
+        "Evaporation",
+        "Condensation",
+        "Melting"
+      ],
+      "explanation": "Dry ice sublimates."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which part of the brain is the largest?",
+      "correct": "The cerebrum",
+      "incorrect": [
+        "The cerebellum",
+        "The brainstem",
+        "The hypothalamus"
+      ],
+      "explanation": "It handles thinking, memory and senses."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is the colored part of the eye called?",
+      "correct": "The iris",
+      "incorrect": [
+        "The pupil",
+        "The retina",
+        "The cornea"
+      ],
+      "explanation": "Iris is Greek for rainbow."
+    },
+    {
+      "difficulty": 2,
+      "question": "What carries signals from the eye to the brain?",
+      "correct": "The optic nerve",
+      "incorrect": [
+        "The spinal cord",
+        "The retina",
+        "The cochlea"
+      ],
+      "explanation": "Where it leaves the eye, there's a blind spot."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is the snail-shaped part of the inner ear?",
+      "correct": "The cochlea",
+      "incorrect": [
+        "The stapes",
+        "The eardrum",
+        "The retina"
+      ],
+      "explanation": "It turns sound vibrations into nerve signals."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is the study of heredity and genes called?",
+      "correct": "Genetics",
+      "incorrect": [
+        "Ecology",
+        "Botany",
+        "Anatomy"
+      ],
+      "explanation": "Gregor Mendel founded it."
+    },
+    {
+      "difficulty": 2,
+      "question": "What do we call the study of plants?",
+      "correct": "Botany",
+      "incorrect": [
+        "Zoology",
+        "Ecology",
+        "Geology"
+      ],
+      "explanation": "Botanists classify and study plants."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which animal group are frogs and salamanders in?",
+      "correct": "Amphibians",
+      "incorrect": [
+        "Reptiles",
+        "Fish",
+        "Mammals"
+      ],
+      "explanation": "They usually start life in water."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which mammal can truly fly?",
+      "correct": "The bat",
+      "incorrect": [
+        "The flying squirrel",
+        "The sugar glider",
+        "The colugo"
+      ],
+      "explanation": "Others only glide."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which mammals lay eggs?",
+      "correct": "The platypus and echidnas",
+      "incorrect": [
+        "Bats and whales",
+        "Kangaroos and koalas",
+        "Dolphins and seals"
+      ],
+      "explanation": "They're called monotremes."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which scientist proposed the three laws of planetary motion?",
+      "correct": "Johannes Kepler",
+      "incorrect": [
+        "Isaac Newton",
+        "Galileo Galilei",
+        "Copernicus"
+      ],
+      "explanation": "Planets move in ellipses."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which inventor is famous for alternating current (AC) electricity?",
+      "correct": "Nikola Tesla",
+      "incorrect": [
+        "Thomas Edison",
+        "Benjamin Franklin",
+        "Michael Faraday"
+      ],
+      "explanation": "Edison backed direct current (DC)."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which scientist discovered electromagnetic induction, the basis of generators?",
+      "correct": "Michael Faraday",
+      "incorrect": [
+        "James Clerk Maxwell",
+        "Thomas Edison",
+        "Alessandro Volta"
+      ],
+      "explanation": "He showed a moving magnet makes electric current in 1831."
+    },
+    {
+      "difficulty": 2,
+      "question": "Who is the 'volt' named after?",
+      "correct": "Alessandro Volta",
+      "incorrect": [
+        "James Watt",
+        "André-Marie Ampère",
+        "Georg Ohm"
+      ],
+      "explanation": "Volta built the first battery around 1800."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which physicist is known for the uncertainty principle?",
+      "correct": "Werner Heisenberg",
+      "incorrect": [
+        "Niels Bohr",
+        "Erwin Schrödinger",
+        "Max Planck"
+      ],
+      "explanation": "You can't know a particle's position and momentum exactly at once."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which physicist's thought experiment involves a cat that's both alive and dead?",
+      "correct": "Erwin Schrödinger",
+      "incorrect": [
+        "Werner Heisenberg",
+        "Albert Einstein",
+        "Niels Bohr"
+      ],
+      "explanation": "He meant it to show how strange quantum theory is."
+    },
+    {
+      "difficulty": 2,
+      "question": "Who led the Manhattan Project's lab at Los Alamos?",
+      "correct": "J. Robert Oppenheimer",
+      "incorrect": [
+        "Albert Einstein",
+        "Enrico Fermi",
+        "Edward Teller"
+      ],
+      "explanation": "He was called the father of the atomic bomb."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is the closest relative of humans among living animals?",
+      "correct": "The chimpanzee (and bonobo)",
+      "incorrect": [
+        "The gorilla",
+        "The orangutan",
+        "The gibbon"
+      ],
+      "explanation": "We share about 98% of our DNA with them."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is the largest animal ever known to have lived?",
+      "correct": "The blue whale",
+      "incorrect": [
+        "The T. rex",
+        "The African elephant",
+        "The megalodon"
+      ],
+      "explanation": "It can be about 100 feet long."
+    },
+    {
+      "difficulty": 2,
+      "question": "What do we call the gradual warming of Earth from greenhouse gases?",
+      "correct": "Global warming",
+      "incorrect": [
+        "Ozone depletion",
+        "Acid rain",
+        "El Niño"
+      ],
+      "explanation": "Carbon dioxide is the main greenhouse gas from human activity."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which weather pattern of warm Pacific water affects climate worldwide?",
+      "correct": "El Niño",
+      "incorrect": [
+        "La Mancha",
+        "The Gulf Stream",
+        "The jet stream"
+      ],
+      "explanation": "La Niña is its cooler counterpart."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which ocean current carries warm water up the U.S. East Coast to Europe?",
+      "correct": "The Gulf Stream",
+      "incorrect": [
+        "The Humboldt Current",
+        "The California Current",
+        "El Niño"
+      ],
+      "explanation": "It keeps Western Europe milder."
+    }
+  ]
 }

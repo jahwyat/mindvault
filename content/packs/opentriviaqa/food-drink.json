@@ -486,7 +486,8 @@
     "Roasted lamb",
     "Roasted turkey",
     "Roasted rabbit"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "food-drink",
@@ -541,7 +542,8 @@
     "Wool",
     "Milk",
     "Sugar"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "food-drink",

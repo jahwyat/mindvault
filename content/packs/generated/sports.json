@@ -3718,7 +3718,8 @@
     "American football",
     "Mixed martial arts"
    ],
-   "explanation": "Michael Crichton is known for Basketball."
+   "explanation": "Michael Crichton is known for Basketball.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-athletes-sports-sport-chuck-daly-basketball",
@@ -4524,7 +4525,8 @@
     "Golf",
     "Tennis"
    ],
-   "explanation": "Bill O'Reilly is known for Baseball."
+   "explanation": "Bill O'Reilly is known for Baseball.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-athletes-sports-sport-barry-bonds-baseball",
@@ -7787,7 +7789,8 @@
     "Swimming",
     "Boxing"
    ],
-   "explanation": "Jean Shiley is known for Track and field."
+   "explanation": "Jean Shiley is known for Track and field.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-athletes-sports-sport-natasha-hastings-track-and-field",
@@ -10270,7 +10273,8 @@
     "Basketball",
     "Tennis"
    ],
-   "explanation": "Naomi is known for Professional wrestling."
+   "explanation": "Naomi is known for Professional wrestling.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-athletes-sports-sport-ricochet-professional-wrestling",
@@ -11271,7 +11275,8 @@
     "Portland Trail Blazers",
     "Indiana Pacers"
    ],
-   "explanation": "Ish Smith played for the Philadelphia 76ers. Ish Smith is known for Basketball."
+   "explanation": "Ish Smith played for the Philadelphia 76ers. Ish Smith is known for Basketball.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-athletes-sports-team-thaddeus-young-philadelphia-76ers",
@@ -11895,7 +11900,8 @@
     "San Antonio Spurs",
     "Charlotte Hornets"
    ],
-   "explanation": "Nick Young played for the Los Angeles Lakers. Nick Young is known for Basketball."
+   "explanation": "Nick Young played for the Los Angeles Lakers. Nick Young is known for Basketball.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-athletes-sports-team-enes-kanter-freedom-new-york-knicks",
@@ -12246,7 +12252,8 @@
     "Houston Rockets",
     "Los Angeles Lakers"
    ],
-   "explanation": "Rudy Gay played for the Toronto Raptors. Rudy Gay is known for Basketball."
+   "explanation": "Rudy Gay played for the Toronto Raptors. Rudy Gay is known for Basketball.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-athletes-sports-team-mario-chalmers-memphis-grizzlies",
@@ -12571,7 +12578,8 @@
     "Washington Wizards",
     "Utah Jazz"
    ],
-   "explanation": "Kyle Anderson played for the San Antonio Spurs. Kyle Anderson is known for Basketball."
+   "explanation": "Kyle Anderson played for the San Antonio Spurs. Kyle Anderson is known for Basketball.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-athletes-sports-team-marcus-smart-boston-celtics",
@@ -12597,7 +12605,8 @@
     "Vancouver Grizzlies",
     "Sacramento Kings"
    ],
-   "explanation": "Otto Porter played for the Chicago Bulls. Otto Porter is known for Basketball."
+   "explanation": "Otto Porter played for the Chicago Bulls. Otto Porter is known for Basketball.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-athletes-sports-team-seth-curry-dallas-mavericks",
@@ -12662,7 +12671,8 @@
     "Detroit Pistons",
     "Brooklyn Nets"
    ],
-   "explanation": "Julius Randle played for the Los Angeles Lakers. Julius Randle is known for Basketball."
+   "explanation": "Julius Randle played for the Los Angeles Lakers. Julius Randle is known for Basketball.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-athletes-sports-team-zach-lavine-chicago-bulls",
@@ -14001,7 +14011,8 @@
     "Sacramento Kings",
     "Vancouver Grizzlies"
    ],
-   "explanation": "Wes Unseld played for the Washington Wizards. Wes Unseld is known for Basketball."
+   "explanation": "Wes Unseld played for the Washington Wizards. Wes Unseld is known for Basketball.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-athletes-sports-team-brian-scalabrine-chicago-bulls",
@@ -14248,7 +14259,8 @@
     "Chicago Bulls",
     "Detroit Pistons"
    ],
-   "explanation": "LaMarcus Aldridge played for the Los Angeles Lakers. LaMarcus Aldridge is known for Basketball."
+   "explanation": "LaMarcus Aldridge played for the Los Angeles Lakers. LaMarcus Aldridge is known for Basketball.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-athletes-sports-team-phil-jackson-los-angeles-lakers",
@@ -14950,7 +14962,8 @@
     "Dallas Mavericks",
     "Houston Rockets"
    ],
-   "explanation": "The 1978 NBA World Championship Series was won by the Washington Wizards. 1978 NBA World Championship Series: 1978 basketball championship series."
+   "explanation": "The 1978 NBA World Championship Series was won by the Washington Wizards. 1978 NBA World Championship Series: 1978 basketball championship series.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-championships-sports-winner-the-1979-nba-world-championship-series-seattle-supersonics",
@@ -15431,7 +15444,8 @@
     "Los Angeles Rams",
     "Green Bay Packers"
    ],
-   "explanation": "Super Bowl VII was won by the Washington Commanders. Super Bowl VII: 1973 edition of the Super Bowl."
+   "explanation": "Super Bowl VII was won by the Washington Commanders. Super Bowl VII: 1973 edition of the Super Bowl.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-championships-sports-winner-super-bowl-xi-las-vegas-raiders",
@@ -15444,7 +15458,8 @@
     "Green Bay Packers",
     "Los Angeles Rams"
    ],
-   "explanation": "Super Bowl XI was won by the Las Vegas Raiders. Super Bowl XI: 1977 edition of the Super Bowl."
+   "explanation": "Super Bowl XI was won by the Las Vegas Raiders. Super Bowl XI: 1977 edition of the Super Bowl.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-championships-sports-winner-super-bowl-xxii-washington-commanders",
@@ -16029,7 +16044,8 @@
     "New York Jets",
     "Chicago Bears"
    ],
-   "explanation": "Super Bowl XXVI was won by the Washington Commanders. Super Bowl XXVI: 1992 edition of the Super Bowl."
+   "explanation": "Super Bowl XXVI was won by the Washington Commanders. Super Bowl XXVI: 1992 edition of the Super Bowl.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-championships-sports-winner-super-bowl-xlix-new-england-patriots",
@@ -16055,7 +16071,8 @@
     "Tampa Bay Buccaneers",
     "Denver Broncos"
    ],
-   "explanation": "Super Bowl XVII was won by the Washington Commanders. Super Bowl XVII: 1983 edition of the Super Bowl."
+   "explanation": "Super Bowl XVII was won by the Washington Commanders. Super Bowl XVII: 1983 edition of the Super Bowl.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-championships-sports-winner-super-bowl-xxi-new-york-giants",
@@ -20995,7 +21012,8 @@
     "February 18, 1974",
     "December 22, 1979"
    ],
-   "explanation": "Roy Makaay was born on February 24, 1975. Roy Makaay was born in Wijchen, Netherlands."
+   "explanation": "Roy Makaay was born on February 24, 1975. Roy Makaay was born in Wijchen, Netherlands.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-born-kevin-keegan-february-14-1951",
@@ -24466,7 +24484,8 @@
     "January 13, 1978",
     "September 23, 1973"
    ],
-   "explanation": "Jerzy Dudek was born on March 23, 1973. Jerzy Dudek was born in Rybnik, Poland."
+   "explanation": "Jerzy Dudek was born on March 23, 1973. Jerzy Dudek was born in Rybnik, Poland.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-born-gustavo-kuerten-september-10-1976",
@@ -24999,7 +25018,8 @@
     "December 1, 1979",
     "May 18, 1978"
    ],
-   "explanation": "Nozomi Hiroyama was born on May 6, 1977. Nozomi Hiroyama was born in Sodegaura, Japan."
+   "explanation": "Nozomi Hiroyama was born on May 6, 1977. Nozomi Hiroyama was born in Sodegaura, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-born-akira-matsunaga-august-8-1948",
@@ -26312,7 +26332,8 @@
     "June 17, 1973",
     "June 7, 1974"
    ],
-   "explanation": "Roger Machado was born on April 25, 1975. Roger Machado was born in Porto Alegre, Brazil."
+   "explanation": "Roger Machado was born on April 25, 1975. Roger Machado was born in Porto Alegre, Brazil.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-born-oseas-reis-dos-santos-may-14-1971",
@@ -31590,7 +31611,8 @@
     "October 11, 1937",
     "April 2, 1930"
    ],
-   "explanation": "Ryozo Suzuki was born on July 16, 1939. Ryozo Suzuki was born in Urawa, Japan."
+   "explanation": "Ryozo Suzuki was born on July 16, 1939. Ryozo Suzuki was born in Urawa, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-born-mitsuo-kamata-december-16-1937",
@@ -33553,7 +33575,8 @@
     "September 23, 1913",
     "August 31, 1912"
    ],
-   "explanation": "Shōichi Nishimura was born on April 18, 1912. Shōichi Nishimura died in 1998. Shōichi Nishimura was born in Hyōgo Prefecture, Japan."
+   "explanation": "Shōichi Nishimura was born on April 18, 1912. Shōichi Nishimura died in 1998. Shōichi Nishimura was born in Hyōgo Prefecture, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-born-toshio-iwatani-october-24-1925",
@@ -35009,7 +35032,8 @@
     "April 19, 1978",
     "March 17, 1976"
    ],
-   "explanation": "Erik ten Hag was born on February 3, 1970. Erik ten Hag was born in Haaksbergen, Netherlands."
+   "explanation": "Erik ten Hag was born on February 3, 1970. Erik ten Hag was born in Haaksbergen, Netherlands.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-born-benjamin-mendy-july-17-1994",
@@ -36478,7 +36502,8 @@
     "June 10, 1909",
     "June 9, 1909"
    ],
-   "explanation": "José Nasazzi was born on May 24, 1901. José Nasazzi died in 1968. José Nasazzi was born in Montevideo, Uruguay."
+   "explanation": "José Nasazzi was born on May 24, 1901. José Nasazzi died in 1968. José Nasazzi was born in Montevideo, Uruguay.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-born-mamadou-sakho-february-13-1990",
@@ -36712,7 +36737,8 @@
     "March 13, 1939",
     "July 7, 1930"
    ],
-   "explanation": "César Luis Menotti was born on November 5, 1938. César Luis Menotti died in 2024. César Luis Menotti was born in Rosario, Argentina."
+   "explanation": "César Luis Menotti was born on November 5, 1938. César Luis Menotti died in 2024. César Luis Menotti was born in Rosario, Argentina.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-born-jean-beausejour-june-1-1984",
@@ -39923,7 +39949,8 @@
     "April 27, 1955",
     "December 1, 1958"
    ],
-   "explanation": "Baltazar was born on July 17, 1959. Baltazar was born in Goiânia, Brazil."
+   "explanation": "Baltazar was born on July 17, 1959. Baltazar was born in Goiânia, Brazil.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-born-davide-astori-january-7-1987",
@@ -40794,7 +40821,8 @@
     "October 21, 1981",
     "September 8, 1989"
    ],
-   "explanation": "Pepe was born on February 26, 1984. Pepe was born in Maceió, Brazil."
+   "explanation": "Pepe was born on February 26, 1984. Pepe was born in Maceió, Brazil.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-born-hugo-sanchez-july-11-1958",
@@ -41665,7 +41693,8 @@
     "April 9, 1987",
     "April 12, 1981"
    ],
-   "explanation": "Park Ji-Sung was born on February 25, 1981. Park Ji-Sung was born in Seoul, South Korea."
+   "explanation": "Park Ji-Sung was born on February 25, 1981. Park Ji-Sung was born in Seoul, South Korea.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-born-carlos-tevez-february-5-1984",
@@ -42601,7 +42630,8 @@
     "July 28, 2000",
     "November 2, 2001"
    ],
-   "explanation": "Eric García was born on January 9, 2001. Eric García was born in Martorell, Spain."
+   "explanation": "Eric García was born on January 9, 2001. Eric García was born in Martorell, Spain.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-born-ichiro-suzuki-october-22-1973",
@@ -77688,7 +77718,8 @@
     "Fuchū",
     "Hanamaki"
    ],
-   "explanation": "Nobuyo Fujishiro was born in Chiba Prefecture, Japan."
+   "explanation": "Nobuyo Fujishiro was born in Chiba Prefecture, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-hiroki-fujiharu-higashiosaka-shi",
@@ -77792,7 +77823,8 @@
     "Matsue",
     "Zama"
    ],
-   "explanation": "Sei Muroya was born in Osaka Prefecture, Japan."
+   "explanation": "Sei Muroya was born in Osaka Prefecture, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-takuma-ano-komono",
@@ -78299,7 +78331,8 @@
     "Japan",
     "Akita"
    ],
-   "explanation": "Tsuyoshi Kitazawa was born in Machida, Japan."
+   "explanation": "Tsuyoshi Kitazawa was born in Machida, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-hiroshi-nanami-fujieda",
@@ -78598,7 +78631,8 @@
     "Sint-Pieters-Leeuw",
     "Antwerp"
    ],
-   "explanation": "Toby Alderweireld was born in Wilrijk, Belgium."
+   "explanation": "Toby Alderweireld was born in Wilrijk, Belgium.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-daley-blind-amsterdam",
@@ -79469,7 +79503,8 @@
     "Saratov",
     "Moscow"
    ],
-   "explanation": "Aleksandr Golovin was born in Kaltan, Russia."
+   "explanation": "Aleksandr Golovin was born in Kaltan, Russia.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-thomas-lemar-baie-mahault",
@@ -80184,7 +80219,8 @@
     "Enugu",
     "Nigeria"
    ],
-   "explanation": "Kelechi Iheanacho was born in Owerri, Nigeria."
+   "explanation": "Kelechi Iheanacho was born in Owerri, Nigeria.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-bernardo-silva-lisbon",
@@ -80626,7 +80662,8 @@
     "Aliança",
     "Pelotas"
    ],
-   "explanation": "Jorginho was born in Rio de Janeiro, Brazil."
+   "explanation": "Jorginho was born in Rio de Janeiro, Brazil.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-rafael-van-der-vaart-heemskerk",
@@ -80652,7 +80689,8 @@
     "Jerez de la Frontera",
     "Barcelona"
    ],
-   "explanation": "Pep Guardiola was born in Santpedor, Spain."
+   "explanation": "Pep Guardiola was born in Santpedor, Spain.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-daniele-de-rossi-rome",
@@ -81133,7 +81171,8 @@
     "Jerez de la Frontera",
     "Sant Pere de Ribes"
    ],
-   "explanation": "Carles Puyol was born in La Pobla de Segur, Spain."
+   "explanation": "Carles Puyol was born in La Pobla de Segur, Spain.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-johan-cruyff-amsterdam",
@@ -81861,7 +81900,8 @@
     "Horsens",
     "Copenhagen"
    ],
-   "explanation": "Peter Schmeichel was born in Gladsaxe Municipality, Denmark."
+   "explanation": "Peter Schmeichel was born in Gladsaxe Municipality, Denmark.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-alberto-gilardino-biella",
@@ -82082,7 +82122,8 @@
     "Atsugi",
     "Shizuoka"
    ],
-   "explanation": "Shigemi Ishii was born in Japan."
+   "explanation": "Shigemi Ishii was born in Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-hiroyuki-usui-fujieda",
@@ -82121,7 +82162,8 @@
     "Fukushima",
     "Yokosuka"
    ],
-   "explanation": "Ichiro Hosotani was born in Hyōgo Prefecture, Japan."
+   "explanation": "Ichiro Hosotani was born in Hyōgo Prefecture, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-franck-kessie-ouragahio",
@@ -82147,7 +82189,8 @@
     "Miyazaki",
     "Morioka"
    ],
-   "explanation": "Yui Hasegawa was born in Miyagi Prefecture, Japan."
+   "explanation": "Yui Hasegawa was born in Miyagi Prefecture, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-dominik-livakovic-zadar",
@@ -82160,7 +82203,8 @@
     "Solin",
     "Zagreb"
    ],
-   "explanation": "Dominik Livaković was born in Zadar, Croatia."
+   "explanation": "Dominik Livaković was born in Zadar, Croatia.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-alisson-becker-novo-hamburgo",
@@ -82251,7 +82295,8 @@
     "Milan",
     "Lecco"
    ],
-   "explanation": "Marco Materazzi was born in Lecce, Italy."
+   "explanation": "Marco Materazzi was born in Lecce, Italy.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-jesus-navas-los-palacios-y-villafranca",
@@ -82433,7 +82478,8 @@
     "Zagreb",
     "Davor"
    ],
-   "explanation": "Mario Mandžukić was born in Slavonski Brod, Croatia."
+   "explanation": "Mario Mandžukić was born in Slavonski Brod, Croatia.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-joe-hart-shrewsbury",
@@ -82745,7 +82791,8 @@
     "Urawa",
     "Sapporo"
    ],
-   "explanation": "Masahiro Hamazaki was born in Osaka Prefecture, Japan. Masahiro Hamazaki died in 2011."
+   "explanation": "Masahiro Hamazaki was born in Osaka Prefecture, Japan. Masahiro Hamazaki died in 2011.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-teruyoshi-ito-shizuoka",
@@ -82810,7 +82857,8 @@
     "Takaishi",
     "Kagoshima"
    ],
-   "explanation": "Ichiji Otani was born in Hyōgo Prefecture, Japan. Ichiji Otani died in 2007."
+   "explanation": "Ichiji Otani was born in Hyōgo Prefecture, Japan. Ichiji Otani died in 2007.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-fiodor-smolov-saratov",
@@ -82836,7 +82884,8 @@
     "Kashiwa",
     "Iwaki"
    ],
-   "explanation": "Shinichiro Tani was born in Aichi Prefecture, Japan."
+   "explanation": "Shinichiro Tani was born in Aichi Prefecture, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-masakuni-yamamoto-numazu",
@@ -83265,7 +83314,8 @@
     "Hunedoara",
     "Constanța"
    ],
-   "explanation": "Gheorghe Hagi was born in Săcele, Romania."
+   "explanation": "Gheorghe Hagi was born in Săcele, Romania.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-franco-baresi-travagliato",
@@ -83447,7 +83497,8 @@
     "Shinagawa",
     "Musashino"
    ],
-   "explanation": "Yuji Sugano was born in Aichi Prefecture, Japan."
+   "explanation": "Yuji Sugano was born in Aichi Prefecture, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-ko-takamoro-saitama-prefecture",
@@ -83460,7 +83511,8 @@
     "Morioka",
     "Miyazaki"
    ],
-   "explanation": "Ko Takamoro was born in Saitama Prefecture, Japan. Ko Takamoro died in 1995."
+   "explanation": "Ko Takamoro was born in Saitama Prefecture, Japan. Ko Takamoro died in 1995.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-nozomi-hiroyama-sodegaura",
@@ -83499,7 +83551,8 @@
     "Shiga Prefecture",
     "Mishima"
    ],
-   "explanation": "Koji Noguchi was born in Chiba Prefecture, Japan."
+   "explanation": "Koji Noguchi was born in Chiba Prefecture, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-shigeru-takahashi-japan",
@@ -83512,7 +83565,8 @@
     "Sodegaura",
     "Saga Prefecture"
    ],
-   "explanation": "Shigeru Takahashi was born in Japan."
+   "explanation": "Shigeru Takahashi was born in Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-gyoji-matsumoto-saitama",
@@ -83551,7 +83605,8 @@
     "Arras",
     "Muroran"
    ],
-   "explanation": "Andrcu Onana was born in Centre, Cameroon."
+   "explanation": "Andrcu Onana was born in Centre, Cameroon.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-hugo-lloris-nice",
@@ -83694,7 +83749,8 @@
     "As Neves",
     "Arroyomolinos"
    ],
-   "explanation": "Patrice Evra was born in Dakar, Senegal."
+   "explanation": "Patrice Evra was born in Dakar, Senegal.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-philippe-mexes-toulouse",
@@ -83733,7 +83789,8 @@
     "Jœuf",
     "Rillieux-la-Pape"
    ],
-   "explanation": "Blaise Matuidi was born in Toulouse, France."
+   "explanation": "Blaise Matuidi was born in Toulouse, France.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-adrien-rabiot-saint-maurice",
@@ -83954,7 +84011,8 @@
     "Brest",
     "Chambray-lès-Tours"
    ],
-   "explanation": "Jo-Wilfried Tsonga was born in Le Mans, France."
+   "explanation": "Jo-Wilfried Tsonga was born in Le Mans, France.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-robin-soderling-tibro",
@@ -84279,7 +84337,8 @@
     "Hiroshima",
     "Muroran"
    ],
-   "explanation": "Yoshinori Ishigami was born in Shizuoka Prefecture, Japan."
+   "explanation": "Yoshinori Ishigami was born in Shizuoka Prefecture, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-masaharu-suzuki-yaizu",
@@ -84331,7 +84390,8 @@
     "Kita",
     "Anan"
    ],
-   "explanation": "Setsu Sawagata was born in Japan."
+   "explanation": "Setsu Sawagata was born in Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-toshihide-saito-shizuoka",
@@ -84357,7 +84417,8 @@
     "Usuki",
     "Gifu"
    ],
-   "explanation": "Hiroshi Soejima was born in Saga Prefecture, Japan."
+   "explanation": "Hiroshi Soejima was born in Saga Prefecture, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-takayuki-chano-ichikawa",
@@ -84474,7 +84535,8 @@
     "Le Chesnay",
     "Beauvais"
    ],
-   "explanation": "Hatem Ben Arfa was born in Clamart, France."
+   "explanation": "Hatem Ben Arfa was born in Clamart, France.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-gael-clichy-toulouse",
@@ -84903,7 +84965,8 @@
     "Žiar nad Hronom",
     "Handlová"
    ],
-   "explanation": "Marek Hamšík was born in Banská Bystrica, Slovakia."
+   "explanation": "Marek Hamšík was born in Banská Bystrica, Slovakia.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-matthew-upson-eye",
@@ -85059,7 +85122,8 @@
     "Lagos",
     "Nigeria"
    ],
-   "explanation": "Yakubu was born in Benin City, Nigeria."
+   "explanation": "Yakubu was born in Benin City, Nigeria.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-juan-rio-de-janeiro",
@@ -85072,7 +85136,8 @@
     "Aliança",
     "Santos"
    ],
-   "explanation": "Juan was born in Rio de Janeiro, Brazil."
+   "explanation": "Juan was born in Rio de Janeiro, Brazil.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-emre-belozoglu-istanbul",
@@ -85215,7 +85280,8 @@
     "Etajima",
     "Chiba"
    ],
-   "explanation": "Shumpei Inoue was born in Japan."
+   "explanation": "Shumpei Inoue was born in Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-yoshiro-moriyama-kumamoto",
@@ -85449,7 +85515,8 @@
     "Kumagaya",
     "Satsumasendai"
    ],
-   "explanation": "Takashi Mizuno was born in Japan."
+   "explanation": "Takashi Mizuno was born in Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-david-raya-barcelona",
@@ -85800,7 +85867,8 @@
     "Mount Isa",
     "Liverpool"
    ],
-   "explanation": "Harry Kewell was born in Sydney, Australia."
+   "explanation": "Harry Kewell was born in Sydney, Australia.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-zinho-nova-iguacu",
@@ -86060,7 +86128,8 @@
     "Jos",
     "Nigeria"
    ],
-   "explanation": "Obafemi Martins was born in Lagos, Nigeria."
+   "explanation": "Obafemi Martins was born in Lagos, Nigeria.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-antonio-puerta-seville",
@@ -86125,7 +86194,8 @@
     "Bouaké",
     "Abidjan"
    ],
-   "explanation": "Gervinho was born in Anyama, Ivory Coast."
+   "explanation": "Gervinho was born in Anyama, Ivory Coast.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-leonardo-bonucci-viterbo",
@@ -86177,7 +86247,8 @@
     "Sapporo",
     "Nishinomiya"
    ],
-   "explanation": "Yoshio Kato was born in Saitama Prefecture, Japan."
+   "explanation": "Yoshio Kato was born in Saitama Prefecture, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-thomas-meunier-sainte-ode",
@@ -86216,7 +86287,8 @@
     "Yasu",
     "Atsugi"
    ],
-   "explanation": "Tadao Kobayashi was born in Kanagawa Prefecture, Japan."
+   "explanation": "Tadao Kobayashi was born in Kanagawa Prefecture, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-toru-yoshikawa-mie-prefecture",
@@ -86229,7 +86301,8 @@
     "Chiba Prefecture",
     "Miyamae-ku"
    ],
-   "explanation": "Toru Yoshikawa was born in Mie Prefecture, Japan."
+   "explanation": "Toru Yoshikawa was born in Mie Prefecture, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-jan-oblak-kranj",
@@ -86294,7 +86367,8 @@
     "Yamato",
     "Tōno-shi"
    ],
-   "explanation": "Masao Takada was born in Japan."
+   "explanation": "Masao Takada was born in Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-brian-steen-nielsen-vejle",
@@ -86320,7 +86394,8 @@
     "Takarazuka",
     "Saga Prefecture"
    ],
-   "explanation": "Toshio Hirabayashi was born in Japan."
+   "explanation": "Toshio Hirabayashi was born in Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-kazu-naoki-japan",
@@ -86333,7 +86408,8 @@
     "Etajima",
     "Takatsuki"
    ],
-   "explanation": "Kazu Naoki was born in Japan. Kazu Naoki died in 1945."
+   "explanation": "Kazu Naoki was born in Japan. Kazu Naoki died in 1945.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-ritsu-doan-amagasaki",
@@ -86697,7 +86773,8 @@
     "Loznica",
     "Bačka Topola"
    ],
-   "explanation": "Aleksandar Kolarov was born in Zemun, Serbia."
+   "explanation": "Aleksandar Kolarov was born in Zemun, Serbia.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-zoran-tosic-zrenjanin",
@@ -86827,7 +86904,8 @@
     "Mito",
     "Matsumoto"
    ],
-   "explanation": "Takahiro Ogihara was born in Osaka Prefecture, Japan."
+   "explanation": "Takahiro Ogihara was born in Osaka Prefecture, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-kenyu-sugimoto-osaka",
@@ -86879,7 +86957,8 @@
     "Ōita-shi",
     "Asakita-ku"
    ],
-   "explanation": "Masafumi Hara was born in Japan."
+   "explanation": "Masafumi Hara was born in Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-hisashi-kato-rifu",
@@ -86970,7 +87049,8 @@
     "Enugu",
     "Jos"
    ],
-   "explanation": "Taye Taiwo was born in Lagos, Nigeria."
+   "explanation": "Taye Taiwo was born in Lagos, Nigeria.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-michael-bradley-princeton",
@@ -87061,7 +87141,8 @@
     "Bootle",
     "Sunderland"
    ],
-   "explanation": "Aiden McGeady was born in Rutherglen, United Kingdom."
+   "explanation": "Aiden McGeady was born in Rutherglen, United Kingdom.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-stipe-pletikosa-split",
@@ -87152,7 +87233,8 @@
     "Kawasaki",
     "Nagaokakyō-shi"
    ],
-   "explanation": "Masaaki Higashiguchi was born in Osaka Prefecture, Japan."
+   "explanation": "Masaaki Higashiguchi was born in Osaka Prefecture, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-alex-iwobi-lagos",
@@ -87711,7 +87793,8 @@
     "Barcelona",
     "Redondela"
    ],
-   "explanation": "Andoni Zubizarreta was born in Vitoria-Gasteiz, Spain."
+   "explanation": "Andoni Zubizarreta was born in Vitoria-Gasteiz, Spain.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-alex-rodrigo-dias-da-costa-niteroi",
@@ -87789,7 +87872,8 @@
     "Saga Prefecture",
     "Fukushima"
    ],
-   "explanation": "Takeo Wakabayashi was born in Hyōgo Prefecture, Japan. Takeo Wakabayashi died in 1937."
+   "explanation": "Takeo Wakabayashi was born in Hyōgo Prefecture, Japan. Takeo Wakabayashi died in 1937.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-tetsuo-sugamata-utsunomiya",
@@ -87815,7 +87899,8 @@
     "Takarazuka",
     "Kurashiki"
    ],
-   "explanation": "Hiroshi Hirakawa was born in Kanagawa Prefecture, Japan."
+   "explanation": "Hiroshi Hirakawa was born in Kanagawa Prefecture, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-yoshinori-shigematsu-hiroshima",
@@ -87841,7 +87926,8 @@
     "Sagamihara",
     "Shizuoka Prefecture"
    ],
-   "explanation": "Sakae Takahashi was born in Japan."
+   "explanation": "Sakae Takahashi was born in Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-tatsuhiko-seta-morioka",
@@ -87906,7 +87992,8 @@
     "Hachiōji-shi",
     "Niigata"
    ],
-   "explanation": "Tokizo Ichihashi was born in Hyōgo Prefecture, Japan."
+   "explanation": "Tokizo Ichihashi was born in Hyōgo Prefecture, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-alberto-acosta-arocena",
@@ -88426,7 +88513,8 @@
     "Maia",
     "Póvoa de Varzim"
    ],
-   "explanation": "João Moutinh0 was born in Portimão, Portugal."
+   "explanation": "João Moutinh0 was born in Portimão, Portugal.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-daniel-sturridge-birmingham",
@@ -88543,7 +88631,8 @@
     "Etajima",
     "Yokosuka"
    ],
-   "explanation": "Hiroyuki Sakashita was born in Kanagawa Prefecture, Japan."
+   "explanation": "Hiroyuki Sakashita was born in Kanagawa Prefecture, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-ikuo-takahara-japan",
@@ -88556,7 +88645,8 @@
     "Kyoto",
     "Nagareyama"
    ],
-   "explanation": "Ikuo Takahara was born in Japan."
+   "explanation": "Ikuo Takahara was born in Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-mitsuhisa-taguchi-akita",
@@ -88673,7 +88763,8 @@
     "Kumamoto Prefecture",
     "Bunkyō-ku"
    ],
-   "explanation": "Masuzo Madono was born in Japan."
+   "explanation": "Masuzo Madono was born in Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-koji-kondo-kariya",
@@ -88725,7 +88816,8 @@
     "Ibaraki Prefecture",
     "Hirado"
    ],
-   "explanation": "Kinjiro Shimizu was born in Japan."
+   "explanation": "Kinjiro Shimizu was born in Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-hifuyo-uchida-japan",
@@ -88738,7 +88830,8 @@
     "Akita Prefecture",
     "Saitama"
    ],
-   "explanation": "Hifuyo Uchida was born in Japan."
+   "explanation": "Hifuyo Uchida was born in Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-naoji-ito-mie-prefecture",
@@ -88751,7 +88844,8 @@
     "Kashiwa",
     "Fukuoka"
    ],
-   "explanation": "Naoji Ito was born in Mie Prefecture, Japan."
+   "explanation": "Naoji Ito was born in Mie Prefecture, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-nobuhisa-yamada-fujieda",
@@ -88777,7 +88871,8 @@
     "Hanamaki",
     "Komatsu"
    ],
-   "explanation": "Yasuo Takamori was born in Okayama Prefecture, Japan. Yasuo Takamori died in 2016."
+   "explanation": "Yasuo Takamori was born in Okayama Prefecture, Japan. Yasuo Takamori died in 2016.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-koji-funamoto-hiroshima",
@@ -88894,7 +88989,8 @@
     "Pescia",
     "Robbio"
    ],
-   "explanation": "Alessandro Nesta was born in Rome, Italy."
+   "explanation": "Alessandro Nesta was born in Rome, Italy.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-evonne-goolagong-cawley-griffith",
@@ -88972,7 +89068,8 @@
     "Săcele",
     "Călinești"
    ],
-   "explanation": "Simona Halep was born in Constanța, Romania."
+   "explanation": "Simona Halep was born in Constanța, Romania.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-akihiro-nishimura-osaka-prefecture",
@@ -88985,7 +89082,8 @@
     "Yokohama",
     "Satsumasendai"
    ],
-   "explanation": "Akihiro Nishimura was born in Osaka Prefecture, Japan."
+   "explanation": "Akihiro Nishimura was born in Osaka Prefecture, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-mitsuo-kato-japan",
@@ -88998,7 +89096,8 @@
     "Ibaraki Prefecture",
     "Matsumoto"
    ],
-   "explanation": "Mitsuo Kato was born in Japan."
+   "explanation": "Mitsuo Kato was born in Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-tomohiko-ikoma-hyogo-prefecture",
@@ -89011,7 +89110,8 @@
     "Yamagata Prefecture",
     "Sakyō-ku"
    ],
-   "explanation": "Tomohiko Ikoma was born in Hyōgo Prefecture, Japan. Tomohiko Ikoma died in 2009."
+   "explanation": "Tomohiko Ikoma was born in Hyōgo Prefecture, Japan. Tomohiko Ikoma died in 2009.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-aritatsu-ogi-hiroshima",
@@ -89037,7 +89137,8 @@
     "Kashima",
     "Fukuoka Prefecture"
    ],
-   "explanation": "Masafumi Yokoyama was born in Nagasaki Prefecture, Japan."
+   "explanation": "Masafumi Yokoyama was born in Nagasaki Prefecture, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-michio-ashikaga-akita-prefecture",
@@ -89050,7 +89151,8 @@
     "Okazaki",
     "Hyōgo Prefecture"
    ],
-   "explanation": "Michio Ashikaga was born in Akita Prefecture, Japan."
+   "explanation": "Michio Ashikaga was born in Akita Prefecture, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-hideo-shinojima-tochigi-prefecture",
@@ -89063,7 +89165,8 @@
     "Fukuoka Prefecture",
     "Sagamihara"
    ],
-   "explanation": "Hideo Shinojima was born in Tochigi Prefecture, Japan. Hideo Shinojima died in 1975."
+   "explanation": "Hideo Shinojima was born in Tochigi Prefecture, Japan. Hideo Shinojima died in 1975.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-masanao-sasaki-chiba-prefecture",
@@ -89076,7 +89179,8 @@
     "Kazuno",
     "Aichi Prefecture"
    ],
-   "explanation": "Masanao Sasaki was born in Chiba Prefecture, Japan."
+   "explanation": "Masanao Sasaki was born in Chiba Prefecture, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-eduardo-vargas-santiago",
@@ -89115,7 +89219,8 @@
     "Mie Prefecture",
     "Kasukabe"
    ],
-   "explanation": "Satoshi Tezuka was born in Tochigi Prefecture, Japan."
+   "explanation": "Satoshi Tezuka was born in Tochigi Prefecture, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-daijiro-takakuwa-tokyo",
@@ -89167,7 +89272,8 @@
     "Kariya",
     "Shimizu"
    ],
-   "explanation": "Yoshiaki Sato was born in Osaka Prefecture, Japan."
+   "explanation": "Yoshiaki Sato was born in Osaka Prefecture, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-hayden-foxe-sydney",
@@ -89193,7 +89299,8 @@
     "Kōka-shi",
     "Saitama Prefecture"
    ],
-   "explanation": "Toshihiro Yamaguchi was born in Kumamoto Prefecture, Japan."
+   "explanation": "Toshihiro Yamaguchi was born in Kumamoto Prefecture, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-hiroshi-kanazawa-japan",
@@ -89206,7 +89313,8 @@
     "Yamagata",
     "Amagasaki"
    ],
-   "explanation": "Hiroshi Kanazawa was born in Japan."
+   "explanation": "Hiroshi Kanazawa was born in Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-nobuyuki-oishi-hiroshima",
@@ -89453,7 +89561,8 @@
     "Yoshikawa",
     "Kumagaya"
    ],
-   "explanation": "Shunichi Kumai was born in Japan."
+   "explanation": "Shunichi Kumai was born in Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-satoshi-tsunami-setagaya",
@@ -89479,7 +89588,8 @@
     "Kashiwa",
     "Nagasaki Prefecture"
    ],
-   "explanation": "Takashi Kawanishi was born in Japan."
+   "explanation": "Takashi Kawanishi was born in Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-yoshimatsu-oyama-empire-of-japan",
@@ -89518,7 +89628,8 @@
     "Utsunomiya",
     "Uji"
    ],
-   "explanation": "Takeshi Natori was born in Japan."
+   "explanation": "Takeshi Natori was born in Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-takashi-kasahara-japan",
@@ -89531,7 +89642,8 @@
     "Matsumoto",
     "Oamishirasato"
    ],
-   "explanation": "Takashi Kasahara was born in Japan."
+   "explanation": "Takashi Kasahara was born in Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-jiro-miyake-japan",
@@ -89544,7 +89656,8 @@
     "Niihama",
     "Naha"
    ],
-   "explanation": "Jiro Miyake was born in Japan. Jiro Miyake died in 1984."
+   "explanation": "Jiro Miyake was born in Japan. Jiro Miyake died in 1984.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-shiro-misaki-japan",
@@ -89557,7 +89670,8 @@
     "Asakita-ku",
     "Shimizu-ku"
    ],
-   "explanation": "Shiro Misaki was born in Japan."
+   "explanation": "Shiro Misaki was born in Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-teruo-abe-japan",
@@ -89570,7 +89684,8 @@
     "Chiba Prefecture",
     "Izumisano"
    ],
-   "explanation": "Teruo Abe was born in Japan."
+   "explanation": "Teruo Abe was born in Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-junji-nishikawa-japan",
@@ -89583,7 +89698,8 @@
     "Miyamae-ku",
     "Musashino"
    ],
-   "explanation": "Junji Nishikawa was born in Japan."
+   "explanation": "Junji Nishikawa was born in Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-saburo-shinosaki-japan",
@@ -89596,7 +89712,8 @@
     "Oamishirasato",
     "Kagoshima Prefecture"
    ],
-   "explanation": "Saburo Shinosaki was born in Japan."
+   "explanation": "Saburo Shinosaki was born in Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-fukusaburo-harada-japan",
@@ -89609,7 +89726,8 @@
     "Muroran",
     "Nasu"
    ],
-   "explanation": "Fukusaburo Harada was born in Japan."
+   "explanation": "Fukusaburo Harada was born in Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-hideo-sakai-osaka-prefecture",
@@ -89622,7 +89740,8 @@
     "Settsu",
     "Tondabayashi"
    ],
-   "explanation": "Hideo Sakai was born in Osaka Prefecture, Japan. Hideo Sakai died in 1996."
+   "explanation": "Hideo Sakai was born in Osaka Prefecture, Japan. Hideo Sakai died in 1996.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-toshio-miyaji-japan",
@@ -89635,7 +89754,8 @@
     "Nagaokakyō-shi",
     "Fujinomiya"
    ],
-   "explanation": "Toshio Miyaji was born in Japan."
+   "explanation": "Toshio Miyaji was born in Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-yasuhiro-hato-minami-awaji",
@@ -89687,7 +89807,8 @@
     "Akita",
     "Setagaya"
    ],
-   "explanation": "Usaburo Hidaka was born in Japan."
+   "explanation": "Usaburo Hidaka was born in Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-daigoro-kondo-tokyo",
@@ -89713,7 +89834,8 @@
     "Komatsushima",
     "Hachiōji-shi"
    ],
-   "explanation": "Tamotsu Asakura was born in Japan."
+   "explanation": "Tamotsu Asakura was born in Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-takumi-horiike-shizuoka",
@@ -89739,7 +89861,8 @@
     "Tochigi Prefecture",
     "Ichikawa"
    ],
-   "explanation": "Yozo Aoki was born in Japan. Yozo Aoki died in 2014."
+   "explanation": "Yozo Aoki was born in Japan. Yozo Aoki died in 2014.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-kazuaki-tasaka-asakita-ku",
@@ -89869,7 +89992,8 @@
     "Viterbo",
     "Legnano"
    ],
-   "explanation": "Francesco Toldo was born in Padua, Italy."
+   "explanation": "Francesco Toldo was born in Padua, Italy.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-teddy-sheringham-highams-park",
@@ -89973,7 +90097,8 @@
     "Yasu",
     "Tama"
    ],
-   "explanation": "Tomoyuki Kajino was born in Aichi Prefecture, Japan."
+   "explanation": "Tomoyuki Kajino was born in Aichi Prefecture, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-hisashi-kaneko-saitama",
@@ -90116,7 +90241,8 @@
     "Chūō",
     "Ota"
    ],
-   "explanation": "Kenji Tochio was born in Japan."
+   "explanation": "Kenji Tochio was born in Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-takayoshi-yamano-osaka-prefecture",
@@ -90129,7 +90255,8 @@
     "Niigata",
     "Isahaya"
    ],
-   "explanation": "Takayoshi Yamano was born in Osaka Prefecture, Japan."
+   "explanation": "Takayoshi Yamano was born in Osaka Prefecture, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-masakatsu-miyamoto-hitachi",
@@ -90155,7 +90282,8 @@
     "Okazaki",
     "Ichikawa"
    ],
-   "explanation": "Toshio Takabayashi was born in Japan."
+   "explanation": "Toshio Takabayashi was born in Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-yanosuke-watanabe-japan",
@@ -90168,7 +90296,8 @@
     "Ōita-shi",
     "Yoshikawa"
    ],
-   "explanation": "Yanosuke Watanabe was born in Japan."
+   "explanation": "Yanosuke Watanabe was born in Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-theo-hernandez-marseille",
@@ -90324,7 +90453,8 @@
     "Empire of Japan",
     "Shizuoka"
    ],
-   "explanation": "Michio Yasuda was born in Japan."
+   "explanation": "Michio Yasuda was born in Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-kenzo-ohashi-hiroshima",
@@ -90389,7 +90519,8 @@
     "Sakawa",
     "Ube"
    ],
-   "explanation": "Takao Nishiyama was born in Japan."
+   "explanation": "Takao Nishiyama was born in Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-teruo-iwamoto-yokohama",
@@ -90493,7 +90624,8 @@
     "Kobe",
     "Ota"
    ],
-   "explanation": "Mitsuru Komaeda was born in Iwate Prefecture, Japan."
+   "explanation": "Mitsuru Komaeda was born in Iwate Prefecture, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-yukitaka-omi-tokyo",
@@ -90519,7 +90651,8 @@
     "Kannami",
     "Hirado"
    ],
-   "explanation": "Yasuhito Suzuki was born in Osaka Prefecture, Japan."
+   "explanation": "Yasuhito Suzuki was born in Osaka Prefecture, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-atsushi-yoneyama-utsunomiya",
@@ -90584,7 +90717,8 @@
     "Minamishimabara",
     "Naha"
    ],
-   "explanation": "Hiroji Imamura was born in Shiga Prefecture, Japan."
+   "explanation": "Hiroji Imamura was born in Shiga Prefecture, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-kazuo-imanishi-hiroshima",
@@ -90610,7 +90744,8 @@
     "Takatsuki",
     "Anan"
    ],
-   "explanation": "Hisataka Okamoto was born in Japan."
+   "explanation": "Hisataka Okamoto was born in Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-atsushi-natori-saitama",
@@ -90636,7 +90771,8 @@
     "Numazu",
     "Isesaki"
    ],
-   "explanation": "Shiro Kikuhara was born in Kanagawa Prefecture, Japan."
+   "explanation": "Shiro Kikuhara was born in Kanagawa Prefecture, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-koichi-hashiratani-kyoto",
@@ -90675,7 +90811,8 @@
     "Kushiro",
     "Kobe"
    ],
-   "explanation": "Satoshi Yamaguchi was born in Ōita Prefecture, Japan."
+   "explanation": "Satoshi Yamaguchi was born in Ōita Prefecture, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-shinji-tanaka-saitama",
@@ -90753,7 +90890,8 @@
     "Kashiba",
     "Hokota"
    ],
-   "explanation": "Takeshi Ono was born in Japan."
+   "explanation": "Takeshi Ono was born in Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-choei-sato-yamagata-prefecture",
@@ -90766,7 +90904,8 @@
     "Kashima",
     "Akita"
    ],
-   "explanation": "Choei Sato was born in Yamagata Prefecture, Japan."
+   "explanation": "Choei Sato was born in Yamagata Prefecture, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-masaru-uchiyama-shizuoka-prefecture",
@@ -90779,7 +90918,8 @@
     "Hokkaidō",
     "Hirakata"
    ],
-   "explanation": "Masaru Uchiyama was born in Shizuoka Prefecture, Japan."
+   "explanation": "Masaru Uchiyama was born in Shizuoka Prefecture, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-yasutaro-matsuki-chuo",
@@ -90818,7 +90958,8 @@
     "Shimizu",
     "Kitakyūshū"
    ],
-   "explanation": "Hiroaki Sato was born in Hyōgo Prefecture, Japan. Hiroaki Sato died in 1988."
+   "explanation": "Hiroaki Sato was born in Hyōgo Prefecture, Japan. Hiroaki Sato died in 1988.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-kazuo-echigo-mie-prefecture",
@@ -90831,7 +90972,8 @@
     "Kiryū",
     "Suzuka"
    ],
-   "explanation": "Kazuo Echigo was born in Mie Prefecture, Japan."
+   "explanation": "Kazuo Echigo was born in Mie Prefecture, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-seki-matsunaga-shizuoka-prefecture",
@@ -90844,7 +90986,8 @@
     "Bunkyō-ku",
     "Okinawa Prefecture"
    ],
-   "explanation": "Seki Matsunaga was born in Shizuoka Prefecture, Japan. Seki Matsunaga died in 2013."
+   "explanation": "Seki Matsunaga was born in Shizuoka Prefecture, Japan. Seki Matsunaga died in 2013.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-katsuyoshi-kuwahara-fujieda",
@@ -90909,7 +91052,8 @@
     "Utsunomiya",
     "Rifu"
    ],
-   "explanation": "Norio Yoshimizu was born in Japan."
+   "explanation": "Norio Yoshimizu was born in Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-ferland-mendy-meulan-en-yvelines",
@@ -91312,7 +91456,8 @@
     "Fujiidera",
     "Niihama"
    ],
-   "explanation": "Ryuji Michiki was born in Nagasaki Prefecture, Japan."
+   "explanation": "Ryuji Michiki was born in Nagasaki Prefecture, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-koji-tanaka-urawa",
@@ -91585,7 +91730,8 @@
     "Mito",
     "Nagareyama"
    ],
-   "explanation": "Koji Sasaki was born in Japan."
+   "explanation": "Koji Sasaki was born in Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-koichi-oita-bunkyo-ku",
@@ -91676,7 +91822,8 @@
     "Saitama",
     "Asakita-ku"
    ],
-   "explanation": "Yoshiichi Watanabe was born in Japan."
+   "explanation": "Yoshiichi Watanabe was born in Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-masaki-tsuchihashi-yokohama",
@@ -91702,7 +91849,8 @@
     "Hamamatsu",
     "Otsu"
    ],
-   "explanation": "Haruo Arima was born in Japan."
+   "explanation": "Haruo Arima was born in Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-hisao-kami-hiroshima",
@@ -91741,7 +91889,8 @@
     "Japan",
     "Kashiwa"
    ],
-   "explanation": "Yahiro Kazama was born in Shizuoka, Japan."
+   "explanation": "Yahiro Kazama was born in Shizuoka, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-saburo-kawabuchi-takaishi",
@@ -91793,7 +91942,8 @@
     "Musashino",
     "Sodegaura"
    ],
-   "explanation": "Hiroshi Ninomiya was born in Japan."
+   "explanation": "Hiroshi Ninomiya was born in Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-nobuyuki-kato-japan",
@@ -91806,7 +91956,8 @@
     "Nagaokakyō-shi",
     "Yasu"
    ],
-   "explanation": "Nobuyuki Kato was born in Japan."
+   "explanation": "Nobuyuki Kato was born in Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-yasuo-haruyama-tokyo",
@@ -91910,7 +92061,8 @@
     "Chikuzen",
     "Hiroshima"
    ],
-   "explanation": "Shusaku Hirasawa was born in Akita Prefecture, Japan."
+   "explanation": "Shusaku Hirasawa was born in Akita Prefecture, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-takeo-takahashi-shinagawa",
@@ -91962,7 +92114,8 @@
     "Misato",
     "Minamishimabara"
    ],
-   "explanation": "Shinobu Ikeda was born in Shizuoka Prefecture, Japan."
+   "explanation": "Shinobu Ikeda was born in Shizuoka Prefecture, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-shogo-kamo-hamamatsu",
@@ -92040,7 +92193,8 @@
     "Hyōgo Prefecture",
     "Minami-Awaji"
    ],
-   "explanation": "Nagayasu Honda was born in Japan."
+   "explanation": "Nagayasu Honda was born in Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-yuji-kishioku-muroran",
@@ -92066,7 +92220,8 @@
     "Kobe",
     "Sapporo"
    ],
-   "explanation": "Tsutomu Sonobe was born in Ibaraki Prefecture, Japan."
+   "explanation": "Tsutomu Sonobe was born in Ibaraki Prefecture, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-shoichi-nishimura-hyogo-prefecture",
@@ -92079,7 +92234,8 @@
     "Unzen",
     "Akita"
    ],
-   "explanation": "Shōichi Nishimura was born in Hyōgo Prefecture, Japan. Shōichi Nishimura died in 1998."
+   "explanation": "Shōichi Nishimura was born in Hyōgo Prefecture, Japan. Shōichi Nishimura died in 1998.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-toshio-iwatani-kobe",
@@ -92118,7 +92274,8 @@
     "Akita",
     "Mie Prefecture"
    ],
-   "explanation": "Naoto Otake was born in Shizuoka Prefecture, Japan."
+   "explanation": "Naoto Otake was born in Shizuoka Prefecture, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-mitsunori-yoshida-kariya",
@@ -92222,7 +92379,8 @@
     "Kagoshima Prefecture",
     "Kanagawa Prefecture"
    ],
-   "explanation": "Toshinobu Katsuya was born in Nagasaki Prefecture, Japan."
+   "explanation": "Toshinobu Katsuya was born in Nagasaki Prefecture, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-cristhian-stuani-tala",
@@ -92248,7 +92406,8 @@
     "Enugu",
     "Nigeria"
    ],
-   "explanation": "Victor Osimhen was born in Lagos, Nigeria."
+   "explanation": "Victor Osimhen was born in Lagos, Nigeria.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-diogo-dalot-braga",
@@ -92586,7 +92745,8 @@
     "Terrassa",
     "Olaberria"
    ],
-   "explanation": "Oriol Romeu was born in Ulldecona, Spain."
+   "explanation": "Oriol Romeu was born in Ulldecona, Spain.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-emerson-leao-ribeirao-preto",
@@ -92833,7 +92993,8 @@
     "Évreux",
     "Marseille"
    ],
-   "explanation": "Mattéo Guendouzi was born in Poissy, France."
+   "explanation": "Mattéo Guendouzi was born in Poissy, France.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-edouard-mendy-montivilliers",
@@ -92846,7 +93007,8 @@
     "Orléans",
     "Reims"
    ],
-   "explanation": "Édouard Mendy was born in Montivilliers, France."
+   "explanation": "Édouard Mendy was born in Montivilliers, France.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-moise-kean-vercelli",
@@ -93093,7 +93255,8 @@
     "Fujinomiya",
     "Iwaki"
    ],
-   "explanation": "Masao Uchino was born in Kanagawa Prefecture, Japan. Masao Uchino died in 2013."
+   "explanation": "Masao Uchino was born in Kanagawa Prefecture, Japan. Masao Uchino died in 2013.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-christian-karembeu-lifou",
@@ -93288,7 +93451,8 @@
     "Bjelovar",
     "Zadar"
    ],
-   "explanation": "Ivica Vastić was born in Split, Croatia."
+   "explanation": "Ivica Vastić was born in Split, Croatia.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-carlos-alberto-torres-rio-de-janeiro",
@@ -94107,7 +94271,8 @@
     "Catanduva",
     "Mogi das Cruzes"
    ],
-   "explanation": "Éder Militão was born in Sertãozinho, Brazil."
+   "explanation": "Éder Militão was born in Sertãozinho, Brazil.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-declan-rice-kingston-upon-thames",
@@ -94549,7 +94714,8 @@
     "Morioka",
     "Kainan"
    ],
-   "explanation": "Junichi Inamoto was born in Kagoshima Prefecture, Japan."
+   "explanation": "Junichi Inamoto was born in Kagoshima Prefecture, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-yoshito-okubo-kanda",
@@ -94991,7 +95157,8 @@
     "Frascati",
     "Cusano Milanino"
    ],
-   "explanation": "Marco Tardelli was born in Careggine, Italy."
+   "explanation": "Marco Tardelli was born in Careggine, Italy.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-nils-liedholm-valdemarsvik",
@@ -95069,7 +95236,8 @@
     "St. Louis",
     "Las Vegas"
    ],
-   "explanation": "Tom Brady was born in San Mateo, United States."
+   "explanation": "Tom Brady was born in San Mateo, United States.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-jack-butland-bristol",
@@ -95875,7 +96043,8 @@
     "Yatsushiro",
     "Kawasaki"
    ],
-   "explanation": "Kengo Nakamura was born in Kodaira, Japan."
+   "explanation": "Kengo Nakamura was born in Kodaira, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-kazuyoshi-miura-shizuoka",
@@ -96447,7 +96616,8 @@
     "Istanbul",
     "Adana"
    ],
-   "explanation": "Mehmet Topal was born in Malatya, Turkey."
+   "explanation": "Mehmet Topal was born in Malatya, Turkey.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-domenico-berardi-cariati",
@@ -96798,7 +96968,8 @@
     "Santos",
     "Araxá"
    ],
-   "explanation": "Alessandro Santos was born in Maringá, Brazil."
+   "explanation": "Alessandro Santos was born in Maringá, Brazil.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-mitsuo-ogasawara-morioka",
@@ -97136,7 +97307,8 @@
     "Chikuzen",
     "Mie Prefecture"
    ],
-   "explanation": "Yasukazu Tanaka was born in Japan."
+   "explanation": "Yasukazu Tanaka was born in Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-mattia-de-sciglio-milan",
@@ -97305,7 +97477,8 @@
     "Akita",
     "Amagasaki"
    ],
-   "explanation": "Masao Ono was born in Kanagawa Prefecture, Japan. Masao Ono died in 2001."
+   "explanation": "Masao Ono was born in Kanagawa Prefecture, Japan. Masao Ono died in 2001.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-emmanuel-adebayor-lome",
@@ -97370,7 +97543,8 @@
     "Asakita-ku",
     "Funabashi"
    ],
-   "explanation": "Akihiro Ienaga was born in Hyōgo Prefecture, Japan."
+   "explanation": "Akihiro Ienaga was born in Hyōgo Prefecture, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-akira-kitaguchi-osaka-prefecture",
@@ -97383,7 +97557,8 @@
     "Hamamatsu",
     "Fukuoka"
    ],
-   "explanation": "Akira Kitaguchi was born in Osaka Prefecture, Japan."
+   "explanation": "Akira Kitaguchi was born in Osaka Prefecture, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-alex-brosque-sydney",
@@ -97656,7 +97831,8 @@
     "Moscow",
     "Kingisepp"
    ],
-   "explanation": "Aleksandr Kokorin was born in Valuyki, Russia."
+   "explanation": "Aleksandr Kokorin was born in Valuyki, Russia.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-ukasz-fabianski-kostrzyn-nad-odra",
@@ -97981,7 +98157,8 @@
     "Yatsushiro",
     "Hachiōji-shi"
    ],
-   "explanation": "Naoyuki Fujita was born in Fukuoka Prefecture, Japan."
+   "explanation": "Naoyuki Fujita was born in Fukuoka Prefecture, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-pedro-porro-don-benito",
@@ -99346,7 +99523,8 @@
     "Milan",
     "Donegal"
    ],
-   "explanation": "Lee Yoo-hyung was born in Sinchon County, North Korea. Lee Yoo-hyung died in 2003."
+   "explanation": "Lee Yoo-hyung was born in Sinchon County, North Korea. Lee Yoo-hyung died in 2003.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-yutaka-akita-nagoya",
@@ -99372,7 +99550,8 @@
     "Greenwich",
     "West Berlin"
    ],
-   "explanation": "Kim Yong-sik was born in Sinchon County, North Korea. Kim Yong-sik died in 1985."
+   "explanation": "Kim Yong-sik was born in Sinchon County, North Korea. Kim Yong-sik died in 1985.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-tomokazu-myojin-kobe",
@@ -99567,7 +99746,8 @@
     "Guadalajara",
     "Culiacán"
    ],
-   "explanation": "Carlos Vela was born in Cancun, Mexico."
+   "explanation": "Carlos Vela was born in Cancun, Mexico.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-roberto-mancini-jesi",
@@ -99736,7 +99916,8 @@
     "Rionegro",
     "Medellín"
    ],
-   "explanation": "Juan Cuadrado was born in Necoclí, Colombia."
+   "explanation": "Juan Cuadrado was born in Necoclí, Colombia.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-belinda-bencic-flawil",
@@ -99788,7 +99969,8 @@
     "Tama",
     "Oamishirasato"
    ],
-   "explanation": "Shigeo Yaegashi was born in Hanamaki, Japan. Shigeo Yaegashi died in 2011."
+   "explanation": "Shigeo Yaegashi was born in Hanamaki, Japan. Shigeo Yaegashi died in 2011.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-granit-xhaka-basel",
@@ -100776,7 +100958,8 @@
     "Fukuoka",
     "Anan"
    ],
-   "explanation": "Takahiro Futagawa was born in Kagoshima Prefecture, Japan."
+   "explanation": "Takahiro Futagawa was born in Kagoshima Prefecture, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-hansi-flick-heidelberg",
@@ -100802,7 +100985,8 @@
     "Hachiōji-shi",
     "Oamishirasato"
    ],
-   "explanation": "Michiyo Taki was born in Japan."
+   "explanation": "Michiyo Taki was born in Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-minoru-kobata-urawa",
@@ -100880,7 +101064,8 @@
     "Jos",
     "Enugu"
    ],
-   "explanation": "Nwankwo Kanu was born in Owerri, Nigeria."
+   "explanation": "Nwankwo Kanu was born in Owerri, Nigeria.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-geronimo-rulli-la-plata",
@@ -101244,7 +101429,8 @@
     "Chūō",
     "Fukushima"
    ],
-   "explanation": "Koji Miyata was born in Japan."
+   "explanation": "Koji Miyata was born in Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-hiroki-mizumoto-ise",
@@ -101283,7 +101469,8 @@
     "Kashiba",
     "Chūō-ku"
    ],
-   "explanation": "Yutaka Ikeuchi was born in Aichi Prefecture, Japan."
+   "explanation": "Yutaka Ikeuchi was born in Aichi Prefecture, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-katsuyoshi-shinto-hiroshima",
@@ -101322,7 +101509,8 @@
     "Chiba Prefecture",
     "Kariya"
    ],
-   "explanation": "Ryuzo Shimizu was born in Japan."
+   "explanation": "Ryuzo Shimizu was born in Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-jay-jay-okocha-enugu",
@@ -101387,7 +101575,8 @@
     "Osaka Prefecture",
     "Nagoya"
    ],
-   "explanation": "Yasuo Suzuki was born in Kanagawa Prefecture, Japan. Yasuo Suzuki died in 2000."
+   "explanation": "Yasuo Suzuki was born in Kanagawa Prefecture, Japan. Yasuo Suzuki died in 2000.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-eisuke-nakanishi-suzuka",
@@ -101517,7 +101706,8 @@
     "Saitama",
     "Imizu"
    ],
-   "explanation": "Tatsuya Shiji was born in Japan."
+   "explanation": "Tatsuya Shiji was born in Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-nobuhiro-takeda-hamamatsu",
@@ -101543,7 +101733,8 @@
     "Mie Prefecture",
     "Midori-ku"
    ],
-   "explanation": "Shozo Tsugitani was born in Hyōgo Prefecture, Japan. Shozo Tsugitani died in 1978."
+   "explanation": "Shozo Tsugitani was born in Hyōgo Prefecture, Japan. Shozo Tsugitani died in 1978.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-vicente-del-bosque-salamanca",
@@ -101582,7 +101773,8 @@
     "Akita",
     "Saitama"
    ],
-   "explanation": "Kikuzo Kisaka was born in Japan."
+   "explanation": "Kikuzo Kisaka was born in Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-ko-arima-japan",
@@ -101595,7 +101787,8 @@
     "Sendai",
     "Yamaguchi"
    ],
-   "explanation": "Ko Arima was born in Japan."
+   "explanation": "Ko Arima was born in Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-ricardo-rodriguez-zurich",
@@ -101621,7 +101814,8 @@
     "Zurich",
     "Rheinfelden"
    ],
-   "explanation": "Yann Sommer was born in Morges, Switzerland."
+   "explanation": "Yann Sommer was born in Morges, Switzerland.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-ned-zelic-sydney",
@@ -101751,7 +101945,8 @@
     "Kitakyūshū",
     "Kita"
    ],
-   "explanation": "Taishi Taguchi was born in Okinawa Prefecture, Japan."
+   "explanation": "Taishi Taguchi was born in Okinawa Prefecture, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-jamie-vardy-sheffield",
@@ -102401,7 +102596,8 @@
     "Ludwigshafen",
     "Bremen"
    ],
-   "explanation": "Nuri Şahin was born in Lüdenscheid, Germany."
+   "explanation": "Nuri Şahin was born in Lüdenscheid, Germany.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-diego-milito-bernal",
@@ -102505,7 +102701,8 @@
     "Rockhampton",
     "Melbourne"
    ],
-   "explanation": "Matthew Spiranovic was born in Geelong, Australia."
+   "explanation": "Matthew Spiranovic was born in Geelong, Australia.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-artem-dzyuba-moscow",
@@ -102596,7 +102793,8 @@
     "Matsumoto",
     "Mishima"
    ],
-   "explanation": "Osamu Yamaji was born in Hyōgo Prefecture, Japan. Osamu Yamaji died in 2021."
+   "explanation": "Osamu Yamaji was born in Hyōgo Prefecture, Japan. Osamu Yamaji died in 2021.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-tatsuhiko-kubo-chikuzen",
@@ -102817,7 +103015,8 @@
     "Aichi Prefecture",
     "Kakegawa"
    ],
-   "explanation": "Megumu Tamura was born in Japan. Megumu Tamura died in 1986."
+   "explanation": "Megumu Tamura was born in Japan. Megumu Tamura died in 1986.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-yussuf-poulsen-copenhagen",
@@ -103090,7 +103289,8 @@
     "Morioka",
     "Komatsu"
    ],
-   "explanation": "Tatsuya Sakai was born in Fukuoka Prefecture, Japan."
+   "explanation": "Tatsuya Sakai was born in Fukuoka Prefecture, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-tin-jedvaj-zagreb",
@@ -103155,7 +103355,8 @@
     "Shizuoka Prefecture",
     "Himeji"
    ],
-   "explanation": "Shiro Azumi was born in Japan."
+   "explanation": "Shiro Azumi was born in Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-takeshi-watanabe-fujieda",
@@ -103493,7 +103694,8 @@
     "Wythenshawe",
     "Bury"
    ],
-   "explanation": "Danny Rose was born in Doncaster, United Kingdom."
+   "explanation": "Danny Rose was born in Doncaster, United Kingdom.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-sebastian-larsson-eskilstuna",
@@ -103636,7 +103838,8 @@
     "Iwate Prefecture",
     "Okinawa Prefecture"
    ],
-   "explanation": "Yoshio Furukawa was born in Osaka Prefecture, Japan."
+   "explanation": "Yoshio Furukawa was born in Osaka Prefecture, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-kawhi-leonard-riverside",
@@ -103727,7 +103930,8 @@
     "Hachiōji-shi",
     "Shimizu"
    ],
-   "explanation": "Kazumi Tsubota was born in Nagasaki Prefecture, Japan."
+   "explanation": "Kazumi Tsubota was born in Nagasaki Prefecture, Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-valdo-sideropolis",
@@ -103805,7 +104009,8 @@
     "Komatsushima",
     "Hachiōji-shi"
    ],
-   "explanation": "Yoshio Fujiwara was born in Japan."
+   "explanation": "Yoshio Fujiwara was born in Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-takeshi-inoue-nishinomiya",
@@ -103844,7 +104049,8 @@
     "Sendai",
     "Kiryū"
    ],
-   "explanation": "Isao Iwabuchi was born in Tochigi Prefecture, Japan. Isao Iwabuchi died in 2003."
+   "explanation": "Isao Iwabuchi was born in Tochigi Prefecture, Japan. Isao Iwabuchi died in 2003.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-shinji-murai-chiba",
@@ -103961,7 +104167,8 @@
     "Chiba Prefecture",
     "Ota"
    ],
-   "explanation": "Kiyonosuke Marutani was born in Japan."
+   "explanation": "Kiyonosuke Marutani was born in Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-takeshi-koshida-kanazawa",
@@ -104117,7 +104324,8 @@
     "Shimizu",
     "Hokota"
    ],
-   "explanation": "Ken Noritake was born in Japan. Ken Noritake died in 1994."
+   "explanation": "Ken Noritake was born in Japan. Ken Noritake died in 1994.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-naohiro-ishikawa-yokosuka",
@@ -104182,7 +104390,8 @@
     "Morioka",
     "Tachikawa"
    ],
-   "explanation": "Taro Kagawa was born in Hyōgo Prefecture, Japan. Taro Kagawa died in 1990."
+   "explanation": "Taro Kagawa was born in Hyōgo Prefecture, Japan. Taro Kagawa died in 1990.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-koji-yamase-sapporo",
@@ -104260,7 +104469,8 @@
     "Hirakata",
     "Chiba Prefecture"
    ],
-   "explanation": "Misao Tamai was born in Hyōgo Prefecture, Japan. Misao Tamai died in 1978."
+   "explanation": "Misao Tamai was born in Hyōgo Prefecture, Japan. Misao Tamai died in 1978.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-hirokazu-ninomiya-hyogo-prefecture",
@@ -104273,7 +104483,8 @@
     "Hirado",
     "Kumamoto"
    ],
-   "explanation": "Hirokazu Ninomiya was born in Hyōgo Prefecture, Japan. Hirokazu Ninomiya died in 2000."
+   "explanation": "Hirokazu Ninomiya was born in Hyōgo Prefecture, Japan. Hirokazu Ninomiya died in 2000.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-people-sports-place-naoya-kondo-utsunomiya",

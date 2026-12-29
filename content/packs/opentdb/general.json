@@ -1223,7 +1223,8 @@
     "Five",
     "Ten",
     "Eight"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -2532,7 +2533,8 @@
     "1964",
     "1951",
     "1947"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -3335,7 +3337,8 @@
     "Starbucks",
     "McDonalds",
     "KFC"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -3423,7 +3426,8 @@
     "Glycolysis",
     "Pyruvate Oxidation",
     "Calvin Cycle"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",

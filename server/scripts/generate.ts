@@ -10,7 +10,7 @@ import { CONTENT_DIR, givesAwayAnswer, hasWords, sharedNameWords } from "../cont
 
 // ---------------------------------------------------------------- helpers
 
-type Q = { id: string; category: string; difficulty: number; question: string; correct: string; incorrect: string[]; explanation: string };
+type Q = { id: string; category: string; difficulty: number; question: string; correct: string; incorrect: string[]; explanation: string; status?: string };
 
 function hash(s: string) {
   let h = 2166136261;
@@ -829,7 +829,8 @@ function fuller(t: Table, tpl: Template, row: Record<string, string | number>, n
   let text = (fill(tpl.explain, row) + note).trim();
   for (const other of t.templates) {
     const has = [other.answer, ...fieldsIn(other.explain)].every((f) => row[f] !== undefined && row[f] !== "");
-    if (other === tpl || !has) continue;
+    // Developer and publisher in the source data are too often wrong to volunteer as extra facts.
+    if (other === tpl || !has || other.answer === "developer" || other.answer === "publisher") continue;
     const fact = fill(other.explain, row).trim();
     if (!text.includes(fact) && text.length + fact.length + 1 <= 400) text += ` ${fact}`;
   }
@@ -936,11 +937,27 @@ function recentDeaths(): Q[] {
 
 // ---------------------------------------------------------------- write
 
+/** Found by fact-checking: the source data's answer is wrong or a second option is also right. */
+const WRONG_KEY = new Set([
+  "gen-wd-games-gaming-pub-surgeon-simulator-valve-corporation",
+  "gen-wd-moons-astronomy-planet-salyut-5-earth",
+  "gen-wd-people-history-born-philip-iii-of-spain-april-24-1578",
+  "gen-wd-games-gaming-year-lords-of-the-fallen-2023",
+  "gen-wd-people-general-place-amenhotep-iii-egypt",
+  "gen-wd-people-literature-place-rahul-bose-kolkata",
+  "gen-wd-writers-literature-country-leon-battista-alberti-republic-of-genoa",
+  "gen-wd-languages-technology-year-blitz-basic-2000",
+  "gen-wd-myth-figures-mythology-father-sigyn-ivaldi",
+  "gen-wd-athletes-sports-sport-bill-o-reilly-baseball",
+]);
+/** Questions whose marked answer the subject's Wikipedia article disagrees with. */
+const DISPUTED = new Set<string>(JSON.parse(readFileSync(join(CONTENT_DIR, "data", "wrong-keys.json"), "utf8")));
 const outDir = join(CONTENT_DIR, "packs", "generated");
 mkdirSync(outDir, { recursive: true });
 const all: Record<string, Q[]> = { geography: geography(), history: history(), mythology: mythology(), "current-events": recentDeaths() };
 for (const [cat, qs] of Object.entries(tables())) all[cat] = [...(all[cat] ?? []), ...qs];
 for (const [name, questions] of Object.entries(all)) {
+  for (const q of questions) if (WRONG_KEY.has(q.id!) || DISPUTED.has(q.id!)) q.status = "retired";
   writeFileSync(join(outDir, `${name}.json`), JSON.stringify({ pack: "generated", status: "approved", questions }, null, 1) + "\n");
   const byDiff = [1, 2, 3, 4, 5].map((d) => questions.filter((q) => q.difficulty === d).length);
   console.log(`${name.padEnd(10)} ${String(questions.length).padStart(5)} questions   by difficulty ★1-★5: ${byDiff.join(" / ")}`);

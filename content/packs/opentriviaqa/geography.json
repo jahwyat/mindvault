@@ -189,7 +189,8 @@
     "Tel Aviv",
     "Kabul",
     "Islamabad"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -420,7 +421,8 @@
     "Lena",
     "Amur",
     "Ob-Irtysh"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -1575,7 +1577,8 @@
     "Call Me Ishmal",
     "Our American War",
     "Hiawatha"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -1806,7 +1809,8 @@
     "Italy",
     "UK",
     "Denmark"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -1817,7 +1821,8 @@
     "France",
     "UK",
     "Malta"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -1960,7 +1965,8 @@
     "Luxembourg",
     "UK",
     "Austria"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -2004,7 +2010,8 @@
     "Lithuania",
     "Poland",
     "Denmark"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -2169,7 +2176,8 @@
     "Austria",
     "the UK",
     "Utah"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -3126,7 +3134,8 @@
     "1999",
     "1994",
     "2004"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -3280,7 +3289,8 @@
     "California",
     "Mexico",
     "Oregon"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -3467,7 +3477,8 @@
     "Romania",
     "Russia",
     "Ukraine"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -3786,7 +3797,8 @@
     "Cook",
     "Scott",
     "Peary"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -3962,7 +3974,8 @@
     "Vizcaya Bridge",
     "Guadiana International Bridge",
     "Merida Bridge"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -5370,7 +5383,8 @@
     "Malagasy and English",
     "Malagasy and French",
     "English and French"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -6327,7 +6341,8 @@
     "Midagahara Falls",
     "Shomyo Falls",
     "Toyama Falls"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -6646,7 +6661,8 @@
     "Tanami Desert",
     "Great Victoria Desert",
     "Great Sandy Desert"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -8934,7 +8950,8 @@
     "Bangladesh",
     "Iran",
     "Iraq"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -8978,7 +8995,8 @@
     "Israel",
     "Pakistan",
     "China"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -8989,7 +9007,8 @@
     "Japan",
     "India",
     "South Korea"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -9935,7 +9954,8 @@
     "Morocco",
     "Egypt",
     "Algeria"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -12949,7 +12969,8 @@
     "Abraham Lincoln",
     "John F. Kennedy",
     "Millard Fillmore"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -14038,7 +14059,8 @@
     "Titicaca",
     "Lake Huron",
     "Lake Balaton"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -14115,7 +14137,8 @@
     "Palau",
     "Pakistan",
     "Portugal"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -15039,7 +15062,8 @@
     "Sioux",
     "English",
     "Spanish"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -15050,7 +15074,8 @@
     "Maine",
     "Connecticut",
     "New York"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -15941,7 +15966,8 @@
     "Denmark",
     "Lithuania",
     "Ukraine"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -16117,7 +16143,8 @@
     "Jones",
     "Johnson",
     "Earp"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -17360,7 +17387,8 @@
     "Lake Michigan",
     "Lake Burton",
     "Lake Okeechobee"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -18834,7 +18862,8 @@
     "Silver",
     "Platinum",
     "Gold"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -19142,7 +19171,8 @@
     "Gigantic",
     "Britannic",
     "Oceanic"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -20858,7 +20888,8 @@
     "the French",
     "the Spanish",
     "the English"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -21573,7 +21604,8 @@
     "Libya",
     "Ethiopia",
     "Egypt"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -21837,7 +21869,8 @@
     "Cuba",
     "Paraguay",
     "El Salvador"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -22255,7 +22288,8 @@
     "Dodge Challenger",
     "Pontiac Firebird",
     "Plymouth Barracuda"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -22475,7 +22509,8 @@
     "St. Petersburg",
     "Miami",
     "Lakeland"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -22552,7 +22587,8 @@
     "James Madison",
     "John Adams",
     "John Hanchock"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -22563,7 +22599,8 @@
     "New York",
     "Georgia",
     "New Jersey"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -22607,7 +22644,8 @@
     "CNN",
     "MSNBC",
     "FOX"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -22739,7 +22777,8 @@
     "North Dakota",
     "Maryland",
     "California"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -23069,7 +23108,8 @@
     "Saxton",
     "Wellsboro",
     "Three Mile Island"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -23465,7 +23505,8 @@
     "State Senate",
     "Mayor",
     "State Congress"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -23553,7 +23594,8 @@
     "Midland",
     "Texas City",
     "Plano"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -23564,7 +23606,8 @@
     "3",
     "1",
     "0"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -23652,7 +23695,8 @@
     "Seven",
     "Nine",
     "Twelve"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -23784,7 +23828,8 @@
     "English, Hebrew, Arabic",
     "English, Hebrew, Yiddish",
     "Hebrew and English"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -25203,7 +25248,8 @@
     "Cumberland",
     "Allegheny",
     "Great Smokey"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -25764,7 +25810,8 @@
     "The Ryongchon",
     "The Ra Kyung",
     "The Han"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -26303,7 +26350,8 @@
     "Niger",
     "Algeria",
     "Somalia"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -26336,7 +26384,8 @@
     "Urdu and Hindi",
     "Hindi",
     "Nepali, Hindi and English"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -26831,7 +26880,8 @@
     "It has no official language",
     "Latin",
     "French"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -27469,7 +27519,8 @@
     "Cartier",
     "Hudson",
     "Joliet"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -27722,7 +27773,8 @@
     "Fargo",
     "Carrington",
     "Jamestown"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -28778,7 +28830,8 @@
     "Miami Herald",
     "New York Times",
     "Los Angeles Times"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -29350,7 +29403,8 @@
     "The Endangered Earth",
     "The Middle Americans",
     "Lech Walesa"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -29372,7 +29426,8 @@
     "1972",
     "1968",
     "1970"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -29438,7 +29493,8 @@
     "1912",
     "1892",
     "1902"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -29757,7 +29813,8 @@
     "Urdu",
     "English",
     "Sanskrit"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -30054,7 +30111,8 @@
     "Joseph Estrada",
     "Diosdado Macapagal",
     "Fidel Ramos"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -30494,7 +30552,8 @@
     "the Chinese",
     "the Spanish",
     "the Indonesians"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -31781,7 +31840,8 @@
     "Benin",
     "Angola",
     "Zimbabwe"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -32793,7 +32853,8 @@
     "Costa Mesa",
     "Redding",
     "Avalon"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -33904,7 +33965,8 @@
     "Lake Torrens",
     "Lake Eyre",
     "Lake Gordon"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -34509,7 +34571,8 @@
     "17",
     "5",
     "3"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -35169,7 +35232,8 @@
     "Diamond Mining",
     "Coal Mining",
     "Gold Mining"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -35642,7 +35706,8 @@
     "Catholicism",
     "Orthodoxy",
     "Protestantism"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -35895,7 +35960,8 @@
     "French",
     "Irish",
     "Scottish"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -36137,7 +36203,8 @@
     "Buddhism",
     "Shintoism",
     "Taoism"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -36434,7 +36501,8 @@
     "Tobacco",
     "Coffee",
     "Banana"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -36841,7 +36909,8 @@
     "Clogging",
     "Charleston",
     "Square Dance"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -36973,7 +37042,8 @@
     "Muslims",
     "Roman Catholics",
     "Eastern Orthodox Christians"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -37149,7 +37219,8 @@
     "A river",
     "A herb",
     "An explorer"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -39239,7 +39310,8 @@
     "Christians",
     "Taoists",
     "Confucians"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -40141,7 +40213,8 @@
     "Hawks",
     "Tigers",
     "Swallows"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -40515,7 +40588,8 @@
     "Southeastern",
     "Heartland",
     "Southwest"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -40790,7 +40864,8 @@
     "Maranon",
     "Yavari",
     "Putumayo"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -41560,7 +41635,8 @@
     "Rust",
     "Right",
     "River"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -42858,7 +42934,8 @@
     "New Jersey",
     "New York",
     "Alabama"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",
@@ -43628,7 +43705,8 @@
     "Morocco",
     "Egypt",
     "Niger"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "geography",

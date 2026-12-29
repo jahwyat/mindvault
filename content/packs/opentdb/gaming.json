@@ -277,7 +277,8 @@
     "DDR Solo 2000",
     "DDRMAX",
     "DDR EXTREME"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "gaming",
@@ -2752,7 +2753,8 @@
     "Just Dance 2017",
     "Snipperclips",
     "Fast RMX"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "gaming",
@@ -3148,7 +3150,8 @@
     "Grand Theft Auto V",
     "Counter Strike: Global Offensive",
     "Dark Souls III"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "gaming",
@@ -3170,7 +3173,8 @@
     "Dota 2",
     "Destinations",
     "Half-Life 2"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "gaming",
@@ -3467,7 +3471,8 @@
     "San Fierro",
     "Las Venturas",
     "Vice City"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "gaming",
@@ -4501,7 +4506,8 @@
     "Spacewar!",
     "Pong",
     "Space Travel"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "gaming",
@@ -4677,7 +4683,8 @@
     "Jumpman",
     "Mr. Video",
     "Mario"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "gaming",
@@ -4710,7 +4717,8 @@
     "Lara Croft",
     "Alis Landale",
     "Chell"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "gaming",
@@ -5568,7 +5576,8 @@
     "Laura Matsuda",
     "Sakura Kasugano",
     "Ibuki"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "gaming",
@@ -7108,7 +7117,8 @@
     "Cologne",
     "Atlanta",
     "London"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "gaming",
@@ -8153,7 +8163,8 @@
     "DOOM",
     "Duke Nukem 3D",
     "William Shatner's Tekwar"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "gaming",
@@ -10001,7 +10012,8 @@
     "Duke Nukem",
     "Resident Evil",
     "Doom"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "gaming",
@@ -10364,7 +10376,8 @@
     "Super Mario 64",
     "Mario Tennis",
     "Dr. Mario 64"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "gaming",

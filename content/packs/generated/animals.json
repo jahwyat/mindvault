@@ -988,7 +988,8 @@
     "Serbia",
     "Japan"
    ],
-   "explanation": "The Mallorcan ratter comes from Mallorca. Mallorcan ratter: Spanish breed of dog."
+   "explanation": "The Mallorcan ratter comes from Mallorca. Mallorcan ratter: Spanish breed of dog.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-breeds-animals-country-ariege-pointer-dog-france",
@@ -3107,7 +3108,8 @@
     "Greece",
     "Turkey"
    ],
-   "explanation": "The Majorca Shepherd Dog comes from Mallorca. Majorca Shepherd Dog: dog breed."
+   "explanation": "The Majorca Shepherd Dog comes from Mallorca. Majorca Shepherd Dog: dog breed.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-breeds-animals-country-dunker-dog-norway",
@@ -5291,7 +5293,8 @@
     "California",
     "Georgia"
    ],
-   "explanation": "The American Curl comes from United States. American Curl: cat breed."
+   "explanation": "The American Curl comes from United States. American Curl: cat breed.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-breeds-animals-country-american-shorthair-cat-north-america",
@@ -5798,7 +5801,8 @@
     "German Empire",
     "Armenia"
    ],
-   "explanation": "The Thoroughbred comes from United Kingdom. Thoroughbred: a breed of horse developed primarily in England during the 17th and 18th centuries for speed and endurance in horse racing."
+   "explanation": "The Thoroughbred comes from United Kingdom. Thoroughbred: a breed of horse developed primarily in England during the 17th and 18th centuries for speed and endurance in horse racing.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-breeds-animals-country-shetland-pony-horse-scotland",
@@ -8294,7 +8298,8 @@
     "Japan",
     "India"
    ],
-   "explanation": "The Chantilly comes from North America. Chantilly: extinct cat breed from North America."
+   "explanation": "The Chantilly comes from North America. Chantilly: extinct cat breed from North America.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-breeds-animals-country-munchkin-cat-cat-united-states",
@@ -9737,7 +9742,8 @@
     "Amphibian",
     "Fish"
    ],
-   "explanation": "The California sea lion is a Mammal. California sea lion: species of mammal. The California sea lion is listed as Least Concern."
+   "explanation": "The California sea lion is a Mammal. California sea lion: species of mammal. The California sea lion is listed as Least Concern.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-kind-four-toed-hedgehog-mammal",
@@ -10205,7 +10211,8 @@
     "Reptile",
     "Fish"
    ],
-   "explanation": "The South American Fur Seal is a Mammal. South American Fur Seal: species of mammal. The South American Fur Seal is listed as Least Concern."
+   "explanation": "The South American Fur Seal is a Mammal. South American Fur Seal: species of mammal. The South American Fur Seal is listed as Least Concern.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-kind-subantarctic-fur-seal-mammal",
@@ -10569,7 +10576,8 @@
     "Reptile",
     "Amphibian"
    ],
-   "explanation": "The leopard seal is a Mammal. leopard seal: species of mammal. The leopard seal is listed as Least Concern."
+   "explanation": "The leopard seal is a Mammal. leopard seal: species of mammal. The leopard seal is listed as Least Concern.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-kind-short-beaked-echidna-mammal",
@@ -10595,7 +10603,8 @@
     "Reptile",
     "Amphibian"
    ],
-   "explanation": "The Grey Seal is a Mammal. Grey Seal: species of seal. The Grey Seal is listed as Least Concern."
+   "explanation": "The Grey Seal is a Mammal. Grey Seal: species of seal. The Grey Seal is listed as Least Concern.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-kind-black-shouldered-opossum-mammal",
@@ -10712,7 +10721,8 @@
     "Amphibian",
     "Reptile"
    ],
-   "explanation": "The South American sea lion is a Mammal. South American sea lion: species of mammal."
+   "explanation": "The South American sea lion is a Mammal. South American sea lion: species of mammal.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-kind-new-zealand-sea-lion-mammal",
@@ -10790,7 +10800,8 @@
     "Reptile",
     "Fish"
    ],
-   "explanation": "The yellow-throated marten is a Mammal. yellow-throated marten: species of mammal. The yellow-throated marten is listed as Least Concern."
+   "explanation": "The yellow-throated marten is a Mammal. yellow-throated marten: species of mammal. The yellow-throated marten is listed as Least Concern.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-kind-fisher-mammal",
@@ -10829,7 +10840,8 @@
     "Reptile",
     "Fish"
    ],
-   "explanation": "The black-footed ferret is a Mammal. black-footed ferret: species of mustelid."
+   "explanation": "The black-footed ferret is a Mammal. black-footed ferret: species of mustelid.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-kind-mountain-weasel-mammal",
@@ -11830,7 +11842,8 @@
     "Fish",
     "Reptile"
    ],
-   "explanation": "The meerkat is a Mammal. meerkat: species of mongoose. The meerkat is listed as Least Concern."
+   "explanation": "The meerkat is a Mammal. meerkat: species of mongoose. The meerkat is listed as Least Concern.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-kind-narrow-striped-mongoose-mammal",
@@ -12025,7 +12038,8 @@
     "Amphibian",
     "Reptile"
    ],
-   "explanation": "The red fox is a Mammal. red fox: species of mammal. The red fox is listed as Least Concern."
+   "explanation": "The red fox is a Mammal. red fox: species of mammal. The red fox is listed as Least Concern.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-kind-corsac-fox-mammal",
@@ -12402,7 +12416,8 @@
     "Fish",
     "Amphibian"
    ],
-   "explanation": "The fishing cat is a Mammal. fishing cat: species of wild cat. The fishing cat is listed as Vulnerable."
+   "explanation": "The fishing cat is a Mammal. fishing cat: species of wild cat. The fishing cat is listed as Vulnerable.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-kind-flat-headed-cat-mammal",
@@ -12415,7 +12430,8 @@
     "Reptile",
     "Amphibian"
    ],
-   "explanation": "The Flat-headed cat is a Mammal. Flat-headed cat: species of mammal."
+   "explanation": "The Flat-headed cat is a Mammal. Flat-headed cat: species of mammal.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-kind-rusty-spotted-cat-mammal",
@@ -12675,7 +12691,8 @@
     "Amphibian",
     "Reptile"
    ],
-   "explanation": "The serval is a Mammal. serval: species of mammal. The serval is listed as Least Concern."
+   "explanation": "The serval is a Mammal. serval: species of mammal. The serval is listed as Least Concern.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-kind-pallas-s-cat-mammal",
@@ -12779,7 +12796,8 @@
     "Reptile",
     "Amphibian"
    ],
-   "explanation": "The coyote is a Mammal. coyote: species of canine. The coyote is listed as Least Concern."
+   "explanation": "The coyote is a Mammal. coyote: species of canine. The coyote is listed as Least Concern.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-kind-golden-jackal-mammal",
@@ -14443,7 +14461,8 @@
     "Reptile",
     "Fish"
    ],
-   "explanation": "The Rakali is a Mammal. Rakali: species of mammal. The Rakali is listed as Least Concern."
+   "explanation": "The Rakali is a Mammal. Rakali: species of mammal. The Rakali is listed as Least Concern.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-kind-black-and-white-ruffed-lemur-mammal",
@@ -17680,7 +17699,8 @@
     "Amphibian",
     "Fish"
    ],
-   "explanation": "The fin whale is a Mammal. fin whale: baleen whale, and second-largest mammal species. The fin whale is listed as Vulnerable."
+   "explanation": "The fin whale is a Mammal. fin whale: baleen whale, and second-largest mammal species. The fin whale is listed as Vulnerable.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-kind-minke-whale-mammal",
@@ -18226,7 +18246,8 @@
     "Amphibian",
     "Fish"
    ],
-   "explanation": "The humpback whale is a Mammal. humpback whale: species of mammal. The humpback whale is listed as Least Concern."
+   "explanation": "The humpback whale is a Mammal. humpback whale: species of mammal. The humpback whale is listed as Least Concern.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-kind-gray-whale-mammal",
@@ -18239,7 +18260,8 @@
     "Reptile",
     "Amphibian"
    ],
-   "explanation": "The gray whale is a Mammal. gray whale: baleen whale that is the sole living member of Eschrichtius. The gray whale is listed as Least Concern."
+   "explanation": "The gray whale is a Mammal. gray whale: baleen whale that is the sole living member of Eschrichtius. The gray whale is listed as Least Concern.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-kind-pygmy-right-whale-mammal",
@@ -18278,7 +18300,8 @@
     "Amphibian",
     "Fish"
    ],
-   "explanation": "The false killer whale is a Mammal. false killer whale: species of mammal. The false killer whale is listed as Near Threatened."
+   "explanation": "The false killer whale is a Mammal. false killer whale: species of mammal. The false killer whale is listed as Near Threatened.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-kind-pygmy-killer-whale-mammal",
@@ -18460,7 +18483,8 @@
     "Fish",
     "Reptile"
    ],
-   "explanation": "The Amazon river dolphin is a Mammal. Amazon river dolphin: species of mammal."
+   "explanation": "The Amazon river dolphin is a Mammal. Amazon river dolphin: species of mammal.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-kind-southern-right-whale-mammal",
@@ -18889,7 +18913,8 @@
     "Amphibian",
     "Mammal"
    ],
-   "explanation": "The Asian water monitor is a Reptile. Asian water monitor: species of reptile. The Asian water monitor is listed as Least Concern."
+   "explanation": "The Asian water monitor is a Reptile. Asian water monitor: species of reptile. The Asian water monitor is listed as Least Concern.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-kind-emerald-tree-monitor-reptile",
@@ -19357,7 +19382,8 @@
     "Mammal",
     "Fish"
    ],
-   "explanation": "The adder is a Reptile. adder: species of snake belonging to the viper family (Viperidae). The adder is listed as Least Concern."
+   "explanation": "The adder is a Reptile. adder: species of snake belonging to the viper family (Viperidae). The adder is listed as Least Concern.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-kind-aspic-viper-reptile",
@@ -19396,7 +19422,8 @@
     "Fish",
     "Amphibian"
    ],
-   "explanation": "The Western green mamba is a Reptile. Western green mamba: species of reptile. The Western green mamba is listed as Least Concern."
+   "explanation": "The Western green mamba is a Reptile. Western green mamba: species of reptile. The Western green mamba is listed as Least Concern.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-kind-jameson-s-mamba-reptile",
@@ -19409,7 +19436,8 @@
     "Mammal",
     "Amphibian"
    ],
-   "explanation": "The Jameson's mamba is a Reptile. Jameson's mamba: species of reptile. The Jameson's mamba is listed as Least Concern."
+   "explanation": "The Jameson's mamba is a Reptile. Jameson's mamba: species of reptile. The Jameson's mamba is listed as Least Concern.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-kind-aesculapian-snake-reptile",
@@ -19448,7 +19476,8 @@
     "Fish",
     "Mammal"
    ],
-   "explanation": "The Banded sea krait is a Reptile. Banded sea krait: species of reptile. The Banded sea krait is listed as Least Concern."
+   "explanation": "The Banded sea krait is a Reptile. Banded sea krait: species of reptile. The Banded sea krait is listed as Least Concern.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-kind-common-death-adder-reptile",
@@ -19552,7 +19581,8 @@
     "Mammal",
     "Amphibian"
    ],
-   "explanation": "The Brown tree snake is a Reptile. Brown tree snake: species of reptile. The Brown tree snake is listed as Least Concern."
+   "explanation": "The Brown tree snake is a Reptile. Brown tree snake: species of reptile. The Brown tree snake is listed as Least Concern.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-kind-buff-striped-keelback-reptile",
@@ -19656,7 +19686,8 @@
     "Fish",
     "Amphibian"
    ],
-   "explanation": "The Cuvier's dwarf caiman is a Reptile. Cuvier's dwarf caiman: species of reptile. The Cuvier's dwarf caiman is listed as Least Concern."
+   "explanation": "The Cuvier's dwarf caiman is a Reptile. Cuvier's dwarf caiman: species of reptile. The Cuvier's dwarf caiman is listed as Least Concern.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-kind-gharial-reptile",
@@ -19669,7 +19700,8 @@
     "Mammal",
     "Fish"
    ],
-   "explanation": "The Gharial is a Reptile. Gharial: species of crocodilian belonging to the gharial family (Gavialidae). The Gharial is listed as Critically Endangered."
+   "explanation": "The Gharial is a Reptile. Gharial: species of crocodilian belonging to the gharial family (Gavialidae). The Gharial is listed as Critically Endangered.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-kind-black-caiman-reptile",
@@ -19825,7 +19857,8 @@
     "Mammal",
     "Fish"
    ],
-   "explanation": "The Palmate Newt is a Amphibian. Palmate Newt: species of amphibian. The Palmate Newt is listed as Least Concern."
+   "explanation": "The Palmate Newt is a Amphibian. Palmate Newt: species of amphibian. The Palmate Newt is listed as Least Concern.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-kind-axolotl-amphibian",
@@ -20085,7 +20118,8 @@
     "Reptile",
     "Mammal"
    ],
-   "explanation": "The marsh frog is a Amphibian. marsh frog: species of amphibian. The marsh frog is listed as Least Concern."
+   "explanation": "The marsh frog is a Amphibian. marsh frog: species of amphibian. The marsh frog is listed as Least Concern.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-kind-asian-common-toad-amphibian",
@@ -21047,7 +21081,8 @@
     "Reptile",
     "Amphibian"
    ],
-   "explanation": "The asp is a Fish. asp: species of fish."
+   "explanation": "The asp is a Fish. asp: species of fish.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-kind-common-minnow-fish",
@@ -22425,7 +22460,8 @@
     "Critically Endangered",
     "Extinct"
    ],
-   "explanation": "The West Indian manatee is listed as Vulnerable. West Indian manatee: species of mammal. The West Indian manatee is a Mammal."
+   "explanation": "The West Indian manatee is listed as Vulnerable. West Indian manatee: species of mammal. The West Indian manatee is a Mammal.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-thylacine-extinct",
@@ -22503,7 +22539,8 @@
     "Extinct in the Wild",
     "Vulnerable"
    ],
-   "explanation": "The Mexican Free-tailed Bat is listed as Least Concern. Mexican Free-tailed Bat: species of mammal. The Mexican Free-tailed Bat is a Mammal."
+   "explanation": "The Mexican Free-tailed Bat is listed as Least Concern. Mexican Free-tailed Bat: species of mammal. The Mexican Free-tailed Bat is a Mammal.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-chequered-sengi-least-concern",
@@ -22698,7 +22735,8 @@
     "Vulnerable",
     "Near Threatened"
    ],
-   "explanation": "The brown-throated three-toed sloth is listed as Least Concern. brown-throated three-toed sloth: species of mammal. The brown-throated three-toed sloth is a Mammal."
+   "explanation": "The brown-throated three-toed sloth is listed as Least Concern. brown-throated three-toed sloth: species of mammal. The brown-throated three-toed sloth is a Mammal.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-pygmy-three-toed-sloth-critically-endangered",
@@ -23036,7 +23074,8 @@
     "Extinct",
     "Extinct in the Wild"
    ],
-   "explanation": "The Ringed Seal is listed as Least Concern. Ringed Seal: species of mammal. The Ringed Seal is a Mammal."
+   "explanation": "The Ringed Seal is listed as Least Concern. Ringed Seal: species of mammal. The Ringed Seal is a Mammal.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-indian-grey-mongoose-least-concern",
@@ -23530,7 +23569,8 @@
     "Extinct",
     "Vulnerable"
    ],
-   "explanation": "The short-beaked echidna is listed as Least Concern. short-beaked echidna: species of mammal. The short-beaked echidna is a Mammal."
+   "explanation": "The short-beaked echidna is listed as Least Concern. short-beaked echidna: species of mammal. The short-beaked echidna is a Mammal.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-grey-seal-least-concern",
@@ -23582,7 +23622,8 @@
     "Extinct",
     "Critically Endangered"
    ],
-   "explanation": "The water opossum is listed as Least Concern. water opossum: species of mammal. The water opossum is a Mammal."
+   "explanation": "The water opossum is listed as Least Concern. water opossum: species of mammal. The water opossum is a Mammal.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-bushy-tailed-opossum-least-concern",
@@ -23790,7 +23831,8 @@
     "Least Concern",
     "Vulnerable"
    ],
-   "explanation": "The Rufous hare-wallaby is listed as Near Threatened. Rufous hare-wallaby: species of mammal. The Rufous hare-wallaby is a Mammal. The Rufous hare-wallaby is native to Australia."
+   "explanation": "The Rufous hare-wallaby is listed as Near Threatened. Rufous hare-wallaby: species of mammal. The Rufous hare-wallaby is a Mammal. The Rufous hare-wallaby is native to Australia.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-fossa-vulnerable",
@@ -24063,7 +24105,8 @@
     "Near Threatened",
     "Critically Endangered"
    ],
-   "explanation": "The Red-legged pademelon is listed as Least Concern. Red-legged pademelon: species of mammal. The Red-legged pademelon is a Mammal."
+   "explanation": "The Red-legged pademelon is listed as Least Concern. Red-legged pademelon: species of mammal. The Red-legged pademelon is a Mammal.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-saharan-striped-polecat-least-concern",
@@ -24362,7 +24405,8 @@
     "Extinct in the Wild",
     "Critically Endangered"
    ],
-   "explanation": "The quokka is listed as Vulnerable. quokka: species of mammal. The quokka is a Mammal. The quokka is native to Australia."
+   "explanation": "The quokka is listed as Vulnerable. quokka: species of mammal. The quokka is a Mammal. The quokka is native to Australia.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-honey-possum-least-concern",
@@ -25168,7 +25212,8 @@
     "Vulnerable",
     "Extinct"
    ],
-   "explanation": "The kodkod is listed as Least Concern. kodkod: species of mammal. The kodkod is a Mammal."
+   "explanation": "The kodkod is listed as Least Concern. kodkod: species of mammal. The kodkod is a Mammal.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-bobcat-least-concern",
@@ -26273,7 +26318,8 @@
     "Extinct in the Wild",
     "Extinct"
    ],
-   "explanation": "The Laotian rock rat is listed as Least Concern. Laotian rock rat: species of mammal. The Laotian rock rat is a Mammal."
+   "explanation": "The Laotian rock rat is listed as Least Concern. Laotian rock rat: species of mammal. The Laotian rock rat is a Mammal.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-pygmy-mouse-lemur-vulnerable",
@@ -26624,7 +26670,8 @@
     "Critically Endangered",
     "Extinct"
    ],
-   "explanation": "The Western gray squirrel is listed as Least Concern. Western gray squirrel: species of mammal. The Western gray squirrel is a Mammal."
+   "explanation": "The Western gray squirrel is listed as Least Concern. Western gray squirrel: species of mammal. The Western gray squirrel is a Mammal.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-bramble-cay-melomys-extinct",
@@ -27755,7 +27802,8 @@
     "Extinct",
     "Vulnerable"
    ],
-   "explanation": "The hartebeest is listed as Least Concern. hartebeest: species of African grassland antelope. The hartebeest is a Mammal."
+   "explanation": "The hartebeest is listed as Least Concern. hartebeest: species of African grassland antelope. The hartebeest is a Mammal.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-waterbuck-least-concern",
@@ -28249,7 +28297,8 @@
     "Extinct in the Wild",
     "Near Threatened"
    ],
-   "explanation": "The Pacarana is listed as Least Concern. Pacarana: species of mammal. The Pacarana is a Mammal."
+   "explanation": "The Pacarana is listed as Least Concern. Pacarana: species of mammal. The Pacarana is a Mammal.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-bighorn-sheep-least-concern",
@@ -28457,7 +28506,8 @@
     "Extinct in the Wild",
     "Near Threatened"
    ],
-   "explanation": "The red deer is listed as Least Concern. red deer: species of mammal. The red deer is a Mammal."
+   "explanation": "The red deer is listed as Least Concern. red deer: species of mammal. The red deer is a Mammal.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-sika-deer-least-concern",
@@ -28470,7 +28520,8 @@
     "Extinct in the Wild",
     "Extinct"
    ],
-   "explanation": "The sika deer is listed as Least Concern. sika deer: species of deer native to much of East Asia. The sika deer is a Mammal."
+   "explanation": "The sika deer is listed as Least Concern. sika deer: species of deer native to much of East Asia. The sika deer is a Mammal.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-thorold-s-deer-vulnerable",
@@ -28652,7 +28703,8 @@
     "Vulnerable",
     "Critically Endangered"
    ],
-   "explanation": "The Saiga is listed as Near Threatened. Saiga: species of mammal. The Saiga is a Mammal."
+   "explanation": "The Saiga is listed as Near Threatened. Saiga: species of mammal. The Saiga is a Mammal.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-african-pygmy-mouse-least-concern",
@@ -28938,7 +28990,8 @@
     "Extinct",
     "Extinct in the Wild"
    ],
-   "explanation": "The Desert Warthog is listed as Least Concern. Desert Warthog: species of mammal. The Desert Warthog is a Mammal."
+   "explanation": "The Desert Warthog is listed as Least Concern. Desert Warthog: species of mammal. The Desert Warthog is a Mammal.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-onager-near-threatened",
@@ -28990,7 +29043,8 @@
     "Extinct",
     "Near Threatened"
    ],
-   "explanation": "The pronghorn is listed as Least Concern. pronghorn: species of mammal. The pronghorn is a Mammal."
+   "explanation": "The pronghorn is listed as Least Concern. pronghorn: species of mammal. The pronghorn is a Mammal.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-atlantic-white-sided-dolphin-least-concern",
@@ -29458,7 +29512,8 @@
     "Extinct in the Wild",
     "Extinct"
    ],
-   "explanation": "The humpback whale is listed as Least Concern. humpback whale: species of mammal. The humpback whale is a Mammal."
+   "explanation": "The humpback whale is listed as Least Concern. humpback whale: species of mammal. The humpback whale is a Mammal.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-gray-whale-least-concern",
@@ -29484,7 +29539,8 @@
     "Extinct",
     "Extinct in the Wild"
    ],
-   "explanation": "The pygmy right whale is listed as Least Concern. pygmy right whale: species of mammal. The pygmy right whale is a Mammal."
+   "explanation": "The pygmy right whale is listed as Least Concern. pygmy right whale: species of mammal. The pygmy right whale is a Mammal.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-risso-s-dolphin-least-concern",
@@ -29614,7 +29670,8 @@
     "Near Threatened",
     "Critically Endangered"
    ],
-   "explanation": "The beluga whale is listed as Least Concern. beluga whale: species of whale. The beluga whale is a Mammal."
+   "explanation": "The beluga whale is listed as Least Concern. beluga whale: species of whale. The beluga whale is a Mammal.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-narwhal-least-concern",
@@ -30459,7 +30516,8 @@
     "Critically Endangered",
     "Extinct"
    ],
-   "explanation": "The Sage Grouse is listed as Vulnerable. Sage Grouse: species of bird."
+   "explanation": "The Sage Grouse is listed as Vulnerable. Sage Grouse: species of bird.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-white-bellied-nothura-least-concern",
@@ -31499,7 +31557,8 @@
     "Extinct",
     "Critically Endangered"
    ],
-   "explanation": "The Hume's Pheasant is listed as Vulnerable. Hume's Pheasant: species of bird."
+   "explanation": "The Hume's Pheasant is listed as Vulnerable. Hume's Pheasant: species of bird.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-common-quail-least-concern",
@@ -31642,7 +31701,8 @@
     "Extinct",
     "Vulnerable"
    ],
-   "explanation": "The Brown-cheeked rail is listed as Least Concern. Brown-cheeked rail: species of wetland bird. The Brown-cheeked rail is native to Maguri Motapung Beel."
+   "explanation": "The Brown-cheeked rail is listed as Least Concern. Brown-cheeked rail: species of wetland bird. The Brown-cheeked rail is native to Maguri Motapung Beel.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-bogota-rail-vulnerable",
@@ -31850,7 +31910,8 @@
     "Extinct",
     "Near Threatened"
    ],
-   "explanation": "The Common Crane is listed as Least Concern. Common Crane: species of bird."
+   "explanation": "The Common Crane is listed as Least Concern. Common Crane: species of bird.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-red-crowned-crane-vulnerable",
@@ -33423,7 +33484,8 @@
     "Vulnerable",
     "Near Threatened"
    ],
-   "explanation": "The Eurasian Woodcock is listed as Least Concern. Eurasian Woodcock: species of bird."
+   "explanation": "The Eurasian Woodcock is listed as Least Concern. Eurasian Woodcock: species of bird.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-common-ringed-plover-least-concern",
@@ -34177,7 +34239,8 @@
     "Least Concern",
     "Extinct"
    ],
-   "explanation": "The Silvery Pigeon is listed as Critically Endangered. Silvery Pigeon: species of bird."
+   "explanation": "The Silvery Pigeon is listed as Critically Endangered. Silvery Pigeon: species of bird.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-speckled-wood-pigeon-least-concern",
@@ -37609,7 +37672,8 @@
     "Extinct",
     "Least Concern"
    ],
-   "explanation": "The Guanay Cormorant is listed as Near Threatened. Guanay Cormorant: species of bird."
+   "explanation": "The Guanay Cormorant is listed as Near Threatened. Guanay Cormorant: species of bird.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-shoebill-vulnerable",
@@ -38272,7 +38336,8 @@
     "Critically Endangered",
     "Near Threatened"
    ],
-   "explanation": "The Cloven-feathered Dove is listed as Least Concern. Cloven-feathered Dove: species of bird. The Cloven-feathered Dove is native to New Caledonia."
+   "explanation": "The Cloven-feathered Dove is listed as Least Concern. Cloven-feathered Dove: species of bird. The Cloven-feathered Dove is native to New Caledonia.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-choiseul-pigeon-extinct",
@@ -38441,7 +38506,8 @@
     "Extinct in the Wild",
     "Least Concern"
    ],
-   "explanation": "The Dalmatian Pelican is listed as Near Threatened. Dalmatian Pelican: species of bird."
+   "explanation": "The Dalmatian Pelican is listed as Near Threatened. Dalmatian Pelican: species of bird.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-great-white-pelican-least-concern",
@@ -39442,7 +39508,8 @@
     "Vulnerable",
     "Critically Endangered"
    ],
-   "explanation": "The Malay Eagle-owl is listed as Near Threatened. Malay Eagle-owl: species of bird."
+   "explanation": "The Malay Eagle-owl is listed as Near Threatened. Malay Eagle-owl: species of bird.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-indian-eagle-owl-least-concern",
@@ -39559,7 +39626,8 @@
     "Least Concern",
     "Extinct"
    ],
-   "explanation": "The Blakiston`s Eagle Owl is listed as Vulnerable. Blakiston`s Eagle Owl: species of bird."
+   "explanation": "The Blakiston`s Eagle Owl is listed as Vulnerable. Blakiston`s Eagle Owl: species of bird.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-omani-owl-least-concern",
@@ -39975,7 +40043,8 @@
     "Least Concern",
     "Extinct in the Wild"
    ],
-   "explanation": "The Short-tailed Albatross is listed as Vulnerable. Short-tailed Albatross: species of bird."
+   "explanation": "The Short-tailed Albatross is listed as Vulnerable. Short-tailed Albatross: species of bird.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-horned-puffin-least-concern",
@@ -41704,7 +41773,8 @@
     "Extinct in the Wild",
     "Critically Endangered"
    ],
-   "explanation": "The Little Auk is listed as Least Concern. Little Auk: species of bird."
+   "explanation": "The Little Auk is listed as Least Concern. Little Auk: species of bird.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-razorbill-least-concern",
@@ -41717,7 +41787,8 @@
     "Extinct",
     "Vulnerable"
    ],
-   "explanation": "The Razorbill is listed as Least Concern. Razorbill: species of seabird."
+   "explanation": "The Razorbill is listed as Least Concern. Razorbill: species of seabird.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-namaqua-dove-least-concern",
@@ -41847,7 +41918,8 @@
     "Vulnerable",
     "Critically Endangered"
    ],
-   "explanation": "The Red-legged Seriema is listed as Least Concern. Red-legged Seriema: species of bird."
+   "explanation": "The Red-legged Seriema is listed as Least Concern. Red-legged Seriema: species of bird.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-lesser-roadrunner-least-concern",
@@ -42419,7 +42491,8 @@
     "Vulnerable",
     "Near Threatened"
    ],
-   "explanation": "The White-tailed Eagle is listed as Least Concern. White-tailed Eagle: species of bird."
+   "explanation": "The White-tailed Eagle is listed as Least Concern. White-tailed Eagle: species of bird.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-white-bellied-sea-eagle-least-concern",
@@ -42770,7 +42843,8 @@
     "Extinct in the Wild",
     "Near Threatened"
    ],
-   "explanation": "The Swamp Harrier is listed as Least Concern. Swamp Harrier: species of bird."
+   "explanation": "The Swamp Harrier is listed as Least Concern. Swamp Harrier: species of bird.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-swainson-s-hawk-least-concern",
@@ -43524,7 +43598,8 @@
     "Least Concern",
     "Critically Endangered"
    ],
-   "explanation": "The Mountain Hawk-Eagle is listed as Near Threatened. Mountain Hawk-Eagle: species of bird."
+   "explanation": "The Mountain Hawk-Eagle is listed as Near Threatened. Mountain Hawk-Eagle: species of bird.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-blyth-s-hawk-eagle-least-concern",
@@ -45266,7 +45341,8 @@
     "Vulnerable",
     "Extinct"
    ],
-   "explanation": "The Frances's Sparrowhawk is listed as Least Concern. Frances's Sparrowhawk: species of bird."
+   "explanation": "The Frances's Sparrowhawk is listed as Least Concern. Frances's Sparrowhawk: species of bird.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-collared-sparrowhawk-least-concern",
@@ -45513,7 +45589,8 @@
     "Vulnerable",
     "Extinct"
    ],
-   "explanation": "The Crested Shelduck is listed as Critically Endangered. Crested Shelduck: species of bird."
+   "explanation": "The Crested Shelduck is listed as Critically Endangered. Crested Shelduck: species of bird.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-grey-goshawk-least-concern",
@@ -46215,7 +46292,8 @@
     "Least Concern",
     "Vulnerable"
    ],
-   "explanation": "The Madagascar Pochard is listed as Critically Endangered. Madagascar Pochard: species of bird. The Madagascar Pochard is native to Madagascar."
+   "explanation": "The Madagascar Pochard is listed as Critically Endangered. Madagascar Pochard: species of bird. The Madagascar Pochard is native to Madagascar.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-ruddy-headed-goose-least-concern",
@@ -46657,7 +46735,8 @@
     "Extinct",
     "Near Threatened"
    ],
-   "explanation": "The Emperor Goose is listed as Least Concern. Emperor Goose: species of bird."
+   "explanation": "The Emperor Goose is listed as Least Concern. Emperor Goose: species of bird.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-snow-goose-least-concern",
@@ -47528,7 +47607,8 @@
     "Near Threatened",
     "Extinct in the Wild"
    ],
-   "explanation": "The Ward's Trogon is listed as Least Concern. Ward's Trogon: species of bird."
+   "explanation": "The Ward's Trogon is listed as Least Concern. Ward's Trogon: species of bird.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-orange-breasted-trogon-least-concern",
@@ -47723,7 +47803,8 @@
     "Extinct in the Wild",
     "Least Concern"
    ],
-   "explanation": "The Indian Roller is listed as Near Threatened. Indian Roller: species of bird."
+   "explanation": "The Indian Roller is listed as Near Threatened. Indian Roller: species of bird.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-purple-roller-least-concern",
@@ -47931,7 +48012,8 @@
     "Vulnerable",
     "Least Concern"
    ],
-   "explanation": "The Sulu Hornbill is listed as Critically Endangered. Sulu Hornbill: species of bird."
+   "explanation": "The Sulu Hornbill is listed as Critically Endangered. Sulu Hornbill: species of bird.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-oriental-pied-hornbill-least-concern",
@@ -47970,7 +48052,8 @@
     "Vulnerable",
     "Extinct"
    ],
-   "explanation": "The Indian Pied Hornbill is listed as Near Threatened. Indian Pied Hornbill: species of bird."
+   "explanation": "The Indian Pied Hornbill is listed as Near Threatened. Indian Pied Hornbill: species of bird.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-black-hornbill-vulnerable",
@@ -47996,7 +48079,8 @@
     "Extinct",
     "Critically Endangered"
    ],
-   "explanation": "The Rufous-necked Hornbill is listed as Vulnerable. Rufous-necked Hornbill: species of bird."
+   "explanation": "The Rufous-necked Hornbill is listed as Vulnerable. Rufous-necked Hornbill: species of bird.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-bank-myna-least-concern",
@@ -48750,7 +48834,8 @@
     "Extinct",
     "Extinct in the Wild"
    ],
-   "explanation": "The Kākā is listed as Vulnerable. Kākā: species of bird. The Kākā is native to New Zealand."
+   "explanation": "The Kākā is listed as Vulnerable. Kākā: species of bird. The Kākā is native to New Zealand.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-rufous-hornero-least-concern",
@@ -49309,7 +49394,8 @@
     "Extinct in the Wild",
     "Near Threatened"
    ],
-   "explanation": "The Black Currawong is listed as Least Concern. Black Currawong: species of bird. The Black Currawong is native to Australia."
+   "explanation": "The Black Currawong is listed as Least Concern. Black Currawong: species of bird. The Black Currawong is native to Australia.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-black-headed-oriole-least-concern",
@@ -49348,7 +49434,8 @@
     "Extinct in the Wild",
     "Vulnerable"
    ],
-   "explanation": "The Eurasian Treecreeper is listed as Least Concern. Eurasian Treecreeper: species of bird."
+   "explanation": "The Eurasian Treecreeper is listed as Least Concern. Eurasian Treecreeper: species of bird.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-venezuelan-troupial-least-concern",
@@ -49426,7 +49513,8 @@
     "Extinct in the Wild",
     "Extinct"
    ],
-   "explanation": "The hooded pitohui is listed as Least Concern. hooded pitohui: species of bird."
+   "explanation": "The hooded pitohui is listed as Least Concern. hooded pitohui: species of bird.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-abyssinian-ground-hornbill-vulnerable",
@@ -49699,7 +49787,8 @@
     "Extinct",
     "Near Threatened"
    ],
-   "explanation": "The Great-tailed Grackle is listed as Least Concern. Great-tailed Grackle: species of bird."
+   "explanation": "The Great-tailed Grackle is listed as Least Concern. Great-tailed Grackle: species of bird.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-common-grackle-near-threatened",
@@ -51181,7 +51270,8 @@
     "Extinct in the Wild",
     "Extinct"
    ],
-   "explanation": "The Great Slaty Woodpecker is listed as Vulnerable. Great Slaty Woodpecker: species of bird."
+   "explanation": "The Great Slaty Woodpecker is listed as Vulnerable. Great Slaty Woodpecker: species of bird.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-heart-spotted-woodpecker-least-concern",
@@ -51935,7 +52025,8 @@
     "Least Concern",
     "Vulnerable"
    ],
-   "explanation": "The Orange-fronted parakeet is listed as Critically Endangered. Orange-fronted parakeet: species of New Zealand bird. The Orange-fronted parakeet is native to New Zealand."
+   "explanation": "The Orange-fronted parakeet is listed as Critically Endangered. Orange-fronted parakeet: species of New Zealand bird. The Orange-fronted parakeet is native to New Zealand.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-brown-lory-least-concern",
@@ -53131,7 +53222,8 @@
     "Extinct in the Wild",
     "Extinct"
    ],
-   "explanation": "The Common Chiffchaff is listed as Least Concern. Common Chiffchaff: species of bird."
+   "explanation": "The Common Chiffchaff is listed as Least Concern. Common Chiffchaff: species of bird.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-yellow-browed-warbler-least-concern",
@@ -53846,7 +53938,8 @@
     "Critically Endangered",
     "Extinct"
    ],
-   "explanation": "The White-bellied Woodpecker is listed as Least Concern. White-bellied Woodpecker: species of bird."
+   "explanation": "The White-bellied Woodpecker is listed as Least Concern. White-bellied Woodpecker: species of bird.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-golden-fronted-woodpecker-least-concern",
@@ -56498,7 +56591,8 @@
     "Extinct",
     "Vulnerable"
    ],
-   "explanation": "The Rail-babbler is listed as Near Threatened. Rail-babbler: species of bird."
+   "explanation": "The Rail-babbler is listed as Near Threatened. Rail-babbler: species of bird.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-magpie-shrike-least-concern",
@@ -56732,7 +56826,8 @@
     "Extinct",
     "Vulnerable"
    ],
-   "explanation": "The New Zealand Bellbird is listed as Least Concern. New Zealand Bellbird: species of bird. The New Zealand Bellbird is native to New Zealand."
+   "explanation": "The New Zealand Bellbird is listed as Least Concern. New Zealand Bellbird: species of bird. The New Zealand Bellbird is native to New Zealand.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-screaming-piha-least-concern",
@@ -59267,7 +59362,8 @@
     "Extinct",
     "Least Concern"
    ],
-   "explanation": "The Black softshell turtle is listed as Critically Endangered. Black softshell turtle: species of reptile. The Black softshell turtle is a Reptile."
+   "explanation": "The Black softshell turtle is listed as Critically Endangered. Black softshell turtle: species of reptile. The Black softshell turtle is a Reptile.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-loggerhead-sea-turtle-vulnerable",
@@ -59865,7 +59961,8 @@
     "Near Threatened",
     "Extinct"
    ],
-   "explanation": "The aspic viper is listed as Vulnerable. aspic viper: species of reptile. The aspic viper is a Reptile."
+   "explanation": "The aspic viper is listed as Vulnerable. aspic viper: species of reptile. The aspic viper is a Reptile.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-eastern-green-mamba-least-concern",
@@ -60164,7 +60261,8 @@
     "Extinct",
     "Critically Endangered"
    ],
-   "explanation": "The black caiman is listed as Least Concern. black caiman: species of reptile. The black caiman is a Reptile."
+   "explanation": "The black caiman is listed as Least Concern. black caiman: species of reptile. The black caiman is a Reptile.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-morelet-s-crocodile-least-concern",
@@ -61048,7 +61146,8 @@
     "Extinct in the Wild",
     "Near Threatened"
    ],
-   "explanation": "The largemouth bass is listed as Least Concern. largemouth bass: species of black bass. The largemouth bass is a Fish."
+   "explanation": "The largemouth bass is listed as Least Concern. largemouth bass: species of black bass. The largemouth bass is a Fish.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-atlantic-bluefin-tuna-least-concern",
@@ -61763,7 +61862,8 @@
     "Extinct",
     "Near Threatened"
    ],
-   "explanation": "The Walleye is listed as Least Concern. Walleye: species of fish. The Walleye is a Fish."
+   "explanation": "The Walleye is listed as Least Concern. Walleye: species of fish. The Walleye is a Fish.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-status-atlantic-horse-mackerel-vulnerable",
@@ -63180,7 +63280,8 @@
     "Tanzania",
     "Mauritius"
    ],
-   "explanation": "The Müller's Bornean gibbon is native to Kalimantan. Müller's Bornean gibbon: species of mammal. The Müller's Bornean gibbon is a Mammal."
+   "explanation": "The Müller's Bornean gibbon is native to Kalimantan. Müller's Bornean gibbon: species of mammal. The Müller's Bornean gibbon is a Mammal.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-endemic-zanzibar-red-colobus-tanzania",
@@ -63388,7 +63489,8 @@
     "Brazil",
     "Ethiopia"
    ],
-   "explanation": "The Moluccan Scrubfowl is native to Maluku Islands. Moluccan Scrubfowl: species of bird. The Moluccan Scrubfowl is listed as Vulnerable."
+   "explanation": "The Moluccan Scrubfowl is native to Maluku Islands. Moluccan Scrubfowl: species of bird. The Moluccan Scrubfowl is listed as Vulnerable.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-endemic-malleefowl-australia",
@@ -63557,7 +63659,8 @@
     "Solomon Islands",
     "Madagascar"
    ],
-   "explanation": "The Temminck’s Tragopan is native to Eaglenest Wildlife Sanctuary. Temminck’s Tragopan: species of bird. The Temminck’s Tragopan is listed as Least Concern."
+   "explanation": "The Temminck’s Tragopan is native to Eaglenest Wildlife Sanctuary. Temminck’s Tragopan: species of bird. The Temminck’s Tragopan is listed as Least Concern.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-endemic-cabot-s-tragopan-people-s-republic-of-china",
@@ -63635,7 +63738,8 @@
     "Tasmania",
     "United States"
    ],
-   "explanation": "The Brown-cheeked rail is native to Maguri Motapung Beel. Brown-cheeked rail: species of wetland bird. The Brown-cheeked rail is listed as Least Concern."
+   "explanation": "The Brown-cheeked rail is native to Maguri Motapung Beel. Brown-cheeked rail: species of wetland bird. The Brown-cheeked rail is listed as Least Concern.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-endemic-bogota-rail-colombia",
@@ -63713,7 +63817,8 @@
     "Namdapha National Park",
     "fynbos"
    ],
-   "explanation": "The Invisible Rail is native to Halmahera Island. Invisible Rail: large flightless bird in Indonesia. The Invisible Rail is listed as Vulnerable."
+   "explanation": "The Invisible Rail is native to Halmahera Island. Invisible Rail: large flightless bird in Indonesia. The Invisible Rail is listed as Vulnerable.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-endemic-white-breasted-waterhen-indonesia",
@@ -63726,7 +63831,8 @@
     "Southeast Asia",
     "Kalimantan"
    ],
-   "explanation": "The White-breasted Waterhen is native to Indonesia. White-breasted Waterhen: species of bird. The White-breasted Waterhen is listed as Least Concern."
+   "explanation": "The White-breasted Waterhen is native to Indonesia. White-breasted Waterhen: species of bird. The White-breasted Waterhen is listed as Least Concern.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-endemic-spotted-crake-nal-sarovar-bird-sanctuary",
@@ -63739,7 +63845,8 @@
     "Cuba",
     "Kaziranga National Park"
    ],
-   "explanation": "The Spotted Crake is native to Nal Sarovar Bird Sanctuary. Spotted Crake: species of bird. The Spotted Crake is listed as Least Concern."
+   "explanation": "The Spotted Crake is native to Nal Sarovar Bird Sanctuary. Spotted Crake: species of bird. The Spotted Crake is listed as Least Concern.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-endemic-white-browed-crake-maguri-motapung-beel",
@@ -63882,7 +63989,8 @@
     "New Caledonia",
     "Indonesia"
    ],
-   "explanation": "The Red Phalarope is native to Satpura National Park. Red Phalarope: species of bird. The Red Phalarope is listed as Least Concern."
+   "explanation": "The Red Phalarope is native to Satpura National Park. Red Phalarope: species of bird. The Red Phalarope is listed as Least Concern.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-endemic-bush-stone-curlew-australia",
@@ -63908,7 +64016,8 @@
     "Cuba",
     "Australian continent"
    ],
-   "explanation": "The Cream-coloured Courser is native to Desert National Park. Cream-coloured Courser: species of bird. The Cream-coloured Courser is listed as Least Concern."
+   "explanation": "The Cream-coloured Courser is native to Desert National Park. Cream-coloured Courser: species of bird. The Cream-coloured Courser is listed as Least Concern.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-endemic-black-stilt-new-zealand",
@@ -63934,7 +64043,8 @@
     "Australian continent",
     "Colombia"
    ],
-   "explanation": "The Common Ringed Plover is native to Nal Sarovar Bird Sanctuary. Common Ringed Plover: species of bird. The Common Ringed Plover is listed as Least Concern."
+   "explanation": "The Common Ringed Plover is native to Nal Sarovar Bird Sanctuary. Common Ringed Plover: species of bird. The Common Ringed Plover is listed as Least Concern.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-endemic-jerdon-s-courser-eastern-ghats",
@@ -63986,7 +64096,8 @@
     "Indonesia",
     "Africa"
    ],
-   "explanation": "The Yellow-eyed Pigeon is native to Tal Chhapar Sanctuary. Yellow-eyed Pigeon: species of bird. The Yellow-eyed Pigeon is listed as Vulnerable."
+   "explanation": "The Yellow-eyed Pigeon is native to Tal Chhapar Sanctuary. Yellow-eyed Pigeon: species of bird. The Yellow-eyed Pigeon is listed as Vulnerable.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-endemic-white-headed-pigeon-australia",
@@ -64155,7 +64266,8 @@
     "Australian continent",
     "Brazil"
    ],
-   "explanation": "The Red-necked Grebe is native to Asan Conservation Reserve. Red-necked Grebe: species of bird. The Red-necked Grebe is listed as Least Concern."
+   "explanation": "The Red-necked Grebe is native to Asan Conservation Reserve. Red-necked Grebe: species of bird. The Red-necked Grebe is listed as Least Concern.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-endemic-magpie-goose-australia",
@@ -64220,7 +64332,8 @@
     "Moxos savanna",
     "Amazon River"
    ],
-   "explanation": "The Macqueen's Bustard is native to Little Rann of Kutch. Macqueen's Bustard: bird species. The Macqueen's Bustard is listed as Vulnerable."
+   "explanation": "The Macqueen's Bustard is native to Little Rann of Kutch. Macqueen's Bustard: bird species. The Macqueen's Bustard is listed as Vulnerable.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-endemic-javan-pond-heron-southeast-asia",
@@ -64337,7 +64450,8 @@
     "Mindanao",
     "Galapagos Islands"
    ],
-   "explanation": "The Long-tailed Cuckoo is native to New Zealand. Long-tailed Cuckoo: species of bird. The Long-tailed Cuckoo is listed as Least Concern."
+   "explanation": "The Long-tailed Cuckoo is native to New Zealand. Long-tailed Cuckoo: species of bird. The Long-tailed Cuckoo is listed as Least Concern.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-endemic-northern-lapwing-gajoldoba",
@@ -64363,7 +64477,8 @@
     "Mauritius",
     "Puerto Rico"
    ],
-   "explanation": "The Dodo is native to Mauritius Island. Dodo: species of extinct bird. The Dodo is listed as Extinct."
+   "explanation": "The Dodo is native to Mauritius Island. Dodo: species of extinct bird. The Dodo is listed as Extinct.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-endemic-wonga-pigeon-australia",
@@ -64389,7 +64504,8 @@
     "Mauritius Island",
     "Bermuda"
    ],
-   "explanation": "The Sociable Lapwing is native to Nal Sarovar Bird Sanctuary. Sociable Lapwing: species of bird. The Sociable Lapwing is listed as Critically Endangered."
+   "explanation": "The Sociable Lapwing is native to Nal Sarovar Bird Sanctuary. Sociable Lapwing: species of bird. The Sociable Lapwing is listed as Critically Endangered.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-endemic-kagu-new-caledonia",
@@ -64415,7 +64531,8 @@
     "Africa",
     "Peru"
    ],
-   "explanation": "The River Lapwing is native to Buxa Tiger Reserve. River Lapwing: species of bird. The River Lapwing is listed as Near Threatened."
+   "explanation": "The River Lapwing is native to Buxa Tiger Reserve. River Lapwing: species of bird. The River Lapwing is listed as Near Threatened.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-endemic-yellow-wattled-lapwing-indian-subcontinent",
@@ -64493,7 +64610,8 @@
     "Colombia",
     "Moxos savanna"
    ],
-   "explanation": "The European turtle dove is native to Baisipali Wildlife Sanctuary. European turtle dove: species of bird. The European turtle dove is listed as Vulnerable."
+   "explanation": "The European turtle dove is native to Baisipali Wildlife Sanctuary. European turtle dove: species of bird. The European turtle dove is listed as Vulnerable.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-endemic-eurasian-eagle-owl-namdapha-national-park",
@@ -64506,7 +64624,8 @@
     "Nal Sarovar Bird Sanctuary",
     "North Maluku"
    ],
-   "explanation": "The Eurasian Eagle-owl is native to Namdapha National Park. Eurasian Eagle-owl: species of bird. The Eurasian Eagle-owl is listed as Least Concern."
+   "explanation": "The Eurasian Eagle-owl is native to Namdapha National Park. Eurasian Eagle-owl: species of bird. The Eurasian Eagle-owl is listed as Least Concern.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-endemic-yellow-billed-spoonbill-australia",
@@ -64584,7 +64703,8 @@
     "Asia",
     "Mindanao"
    ],
-   "explanation": "The Sri Lanka Green Pigeon is native to Namdapha National Park. Sri Lanka Green Pigeon: species of bird. The Sri Lanka Green Pigeon is listed as Least Concern."
+   "explanation": "The Sri Lanka Green Pigeon is native to Namdapha National Park. Sri Lanka Green Pigeon: species of bird. The Sri Lanka Green Pigeon is listed as Least Concern.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-endemic-tawny-owl-namdapha-national-park",
@@ -64597,7 +64717,8 @@
     "Baisipali Wildlife Sanctuary",
     "Africa"
    ],
-   "explanation": "The tawny owl is native to Namdapha National Park. tawny owl: species of bird. The tawny owl is listed as Least Concern."
+   "explanation": "The tawny owl is native to Namdapha National Park. tawny owl: species of bird. The tawny owl is listed as Least Concern.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-endemic-philippine-eagle-owl-philippines",
@@ -64740,7 +64861,8 @@
     "Mexico",
     "Gulf of California"
    ],
-   "explanation": "The Eurasian Bittern is native to Asan Conservation Reserve. Eurasian Bittern: species of bird. The Eurasian Bittern is listed as Least Concern."
+   "explanation": "The Eurasian Bittern is native to Asan Conservation Reserve. Eurasian Bittern: species of bird. The Eurasian Bittern is listed as Least Concern.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-endemic-lesser-coucal-asia",
@@ -64766,7 +64888,8 @@
     "Borneo",
     "Philippines"
    ],
-   "explanation": "The Jouanin's Petrel is native to Sunderbans Wildlife National Park. Jouanin's Petrel: species of bird. The Jouanin's Petrel is listed as Near Threatened."
+   "explanation": "The Jouanin's Petrel is native to Sunderbans Wildlife National Park. Jouanin's Petrel: species of bird. The Jouanin's Petrel is listed as Near Threatened.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-endemic-powerful-owl-australia",
@@ -64844,7 +64967,8 @@
     "Bolivia",
     "Sumba Island"
    ],
-   "explanation": "The Namaqua Dove is native to Nal Sarovar Bird Sanctuary. Namaqua Dove: species of bird. The Namaqua Dove is listed as Least Concern."
+   "explanation": "The Namaqua Dove is native to Nal Sarovar Bird Sanctuary. Namaqua Dove: species of bird. The Namaqua Dove is listed as Least Concern.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-endemic-crested-pigeon-australia",
@@ -64974,7 +65098,8 @@
     "Amazon River",
     "Australian continent"
    ],
-   "explanation": "The Marbled Teal is native to Asan Conservation Reserve. Marbled Teal: species of bird. The Marbled Teal is listed as Near Threatened."
+   "explanation": "The Marbled Teal is native to Asan Conservation Reserve. Marbled Teal: species of bird. The Marbled Teal is listed as Near Threatened.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-endemic-cape-barren-goose-australia",
@@ -65039,7 +65164,8 @@
     "Bali Island",
     "Loktak Lake"
    ],
-   "explanation": "The Falcated Duck is native to Kaziranga National Park. Falcated Duck: species of bird. The Falcated Duck is listed as Least Concern."
+   "explanation": "The Falcated Duck is native to Kaziranga National Park. Falcated Duck: species of bird. The Falcated Duck is listed as Least Concern.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-endemic-laysan-duck-hawaiian-islands",
@@ -65195,7 +65321,8 @@
     "Puerto Rico",
     "Desert National Park"
    ],
-   "explanation": "The Japanese Sparrowhawk is native to Namdapha National Park. Japanese Sparrowhawk: species of bird. The Japanese Sparrowhawk is listed as Least Concern."
+   "explanation": "The Japanese Sparrowhawk is native to Namdapha National Park. Japanese Sparrowhawk: species of bird. The Japanese Sparrowhawk is listed as Least Concern.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-endemic-paradise-shelduck-new-zealand",
@@ -65299,7 +65426,8 @@
     "Central Park",
     "Algeria"
    ],
-   "explanation": "The Long-tailed Duck is native to Asan Conservation Reserve. Long-tailed Duck: species of bird. The Long-tailed Duck is listed as Vulnerable."
+   "explanation": "The Long-tailed Duck is native to Asan Conservation Reserve. Long-tailed Duck: species of bird. The Long-tailed Duck is listed as Vulnerable.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-endemic-blue-duck-new-zealand",
@@ -65351,7 +65479,8 @@
     "South America",
     "Norfolk Island"
    ],
-   "explanation": "The Whooper Swan is native to Namdapha National Park. Whooper Swan: species of bird. The Whooper Swan is listed as Least Concern."
+   "explanation": "The Whooper Swan is native to Namdapha National Park. Whooper Swan: species of bird. The Whooper Swan is listed as Least Concern.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-endemic-black-swan-australia",
@@ -65494,7 +65623,8 @@
     "Colombia",
     "Indonesia"
    ],
-   "explanation": "The Rock Bunting is native to Chail Sanctuary. Rock Bunting: species of bird. The Rock Bunting is listed as Least Concern."
+   "explanation": "The Rock Bunting is native to Chail Sanctuary. Rock Bunting: species of bird. The Rock Bunting is listed as Least Concern.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-endemic-magpie-lark-australia",
@@ -65585,7 +65715,8 @@
     "Sumba Island",
     "Lake Baikal"
    ],
-   "explanation": "The Brown-throated Martin is native to Asan Conservation Reserve. Brown-throated Martin: species of bird. The Brown-throated Martin is listed as Least Concern."
+   "explanation": "The Brown-throated Martin is native to Asan Conservation Reserve. Brown-throated Martin: species of bird. The Brown-throated Martin is listed as Least Concern.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-endemic-bushwren-new-zealand",
@@ -65611,7 +65742,8 @@
     "Galapagos Islands",
     "India"
    ],
-   "explanation": "The Moustached Warbler is native to Thol Lake. Moustached Warbler: species of bird. The Moustached Warbler is listed as Least Concern."
+   "explanation": "The Moustached Warbler is native to Thol Lake. Moustached Warbler: species of bird. The Moustached Warbler is listed as Least Concern.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-endemic-stephens-island-wren-new-zealand",
@@ -65637,7 +65769,8 @@
     "fynbos",
     "New Caledonia"
    ],
-   "explanation": "The Austen's Brwon Hornbill is native to Namdapha National Park. Austen's Brwon Hornbill: species of bird. The Austen's Brwon Hornbill is listed as Near Threatened."
+   "explanation": "The Austen's Brwon Hornbill is native to Namdapha National Park. Austen's Brwon Hornbill: species of bird. The Austen's Brwon Hornbill is listed as Near Threatened.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-endemic-kea-new-zealand",
@@ -65689,7 +65822,8 @@
     "Tso Lhamo Cold Desert Conservation Area",
     "Eaglenest Wildlife Sanctuary"
    ],
-   "explanation": "The Eurasian Golden Oriole is native to Chail Sanctuary. Eurasian Golden Oriole: species of bird. The Eurasian Golden Oriole is listed as Least Concern."
+   "explanation": "The Eurasian Golden Oriole is native to Chail Sanctuary. Eurasian Golden Oriole: species of bird. The Eurasian Golden Oriole is listed as Least Concern.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-endemic-black-naped-oriole-indonesia",
@@ -65871,7 +66005,8 @@
     "Macquarie Island",
     "Kauaʻi"
    ],
-   "explanation": "The Grey Hypocolius is native to Desert National Park. Grey Hypocolius: species of bird. The Grey Hypocolius is listed as Least Concern."
+   "explanation": "The Grey Hypocolius is native to Desert National Park. Grey Hypocolius: species of bird. The Grey Hypocolius is listed as Least Concern.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-endemic-gang-gang-cockatoo-australia",
@@ -65975,7 +66110,8 @@
     "French Southern and Antarctic Lands",
     "Macquarie Island"
    ],
-   "explanation": "The Common Flamebacked Woodpecker is native to Namdapha National Park. Common Flamebacked Woodpecker: species of bird in the Picidae family. The Common Flamebacked Woodpecker is listed as Least Concern."
+   "explanation": "The Common Flamebacked Woodpecker is native to Namdapha National Park. Common Flamebacked Woodpecker: species of bird in the Picidae family. The Common Flamebacked Woodpecker is listed as Least Concern.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-endemic-kakapo-new-zealand",
@@ -66040,7 +66176,8 @@
     "Western Ghats",
     "Chile"
    ],
-   "explanation": "The Scaly-bellied Woodpecker is native to Chail Sanctuary. Scaly-bellied Woodpecker: species of bird. The Scaly-bellied Woodpecker is listed as Least Concern."
+   "explanation": "The Scaly-bellied Woodpecker is native to Chail Sanctuary. Scaly-bellied Woodpecker: species of bird. The Scaly-bellied Woodpecker is listed as Least Concern.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-endemic-chattering-lory-north-maluku",
@@ -66092,7 +66229,8 @@
     "Bramble Cay",
     "Puerto Rico"
    ],
-   "explanation": "The Blue-banded Kingfisher is native to Java. Blue-banded Kingfisher: species of bird. The Blue-banded Kingfisher is listed as Critically Endangered."
+   "explanation": "The Blue-banded Kingfisher is native to Java. Blue-banded Kingfisher: species of bird. The Blue-banded Kingfisher is listed as Critically Endangered.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-endemic-laughing-kookaburra-australia",
@@ -66326,7 +66464,8 @@
     "Rodrigues",
     "Solomon Islands"
    ],
-   "explanation": "The Iiwi is native to Hawaii. Iiwi: species of bird. The Iiwi is listed as Vulnerable."
+   "explanation": "The Iiwi is native to Hawaii. Iiwi: species of bird. The Iiwi is listed as Vulnerable.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-endemic-musk-lorikeet-australia",
@@ -66417,7 +66556,8 @@
     "Kenya",
     "India"
    ],
-   "explanation": "The Iberian Grey Shrike is native to Asan Conservation Reserve. Iberian Grey Shrike: species of bird. The Iberian Grey Shrike is listed as Vulnerable."
+   "explanation": "The Iberian Grey Shrike is native to Asan Conservation Reserve. Iberian Grey Shrike: species of bird. The Iberian Grey Shrike is listed as Vulnerable.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-endemic-wilson-s-bird-of-paradise-raja-ampat-islands",
@@ -66443,7 +66583,8 @@
     "New Zealand",
     "Baisipali Wildlife Sanctuary"
    ],
-   "explanation": "The Trumpeter Finch is native to Desert National Park. Trumpeter Finch: species of bird. The Trumpeter Finch is listed as Least Concern."
+   "explanation": "The Trumpeter Finch is native to Desert National Park. Trumpeter Finch: species of bird. The Trumpeter Finch is listed as Least Concern.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-endemic-australian-ringneck-australia",
@@ -66560,7 +66701,8 @@
     "South Africa",
     "Philippines"
    ],
-   "explanation": "The Black-headed Jay is native to Chail Sanctuary. Black-headed Jay: species of bird. The Black-headed Jay is listed as Least Concern."
+   "explanation": "The Black-headed Jay is native to Chail Sanctuary. Black-headed Jay: species of bird. The Black-headed Jay is listed as Least Concern.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-endemic-whitehead-s-broadbill-borneo",
@@ -66638,7 +66780,8 @@
     "Chail Sanctuary",
     "Colombia"
    ],
-   "explanation": "The Mangrove Pitta is native to Sunderbans Wildlife National Park. Mangrove Pitta: species of bird. The Mangrove Pitta is listed as Near Threatened."
+   "explanation": "The Mangrove Pitta is native to Sunderbans Wildlife National Park. Mangrove Pitta: species of bird. The Mangrove Pitta is listed as Near Threatened.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-endemic-corsican-nuthatch-corsica",
@@ -66651,7 +66794,8 @@
     "Tal Chhapar Sanctuary",
     "Madagascar"
    ],
-   "explanation": "The Corsican Nuthatch is native to Corsica. Corsican Nuthatch: species of bird. The Corsican Nuthatch is listed as Vulnerable."
+   "explanation": "The Corsican Nuthatch is native to Corsica. Corsican Nuthatch: species of bird. The Corsican Nuthatch is listed as Vulnerable.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-endemic-algerian-nuthatch-algeria",
@@ -66677,7 +66821,8 @@
     "Mauritius Island",
     "Indian subcontinent"
    ],
-   "explanation": "The Himalayan Woodpecker is native to Chail Sanctuary. Himalayan Woodpecker: species of bird. The Himalayan Woodpecker is listed as Least Concern."
+   "explanation": "The Himalayan Woodpecker is native to Chail Sanctuary. Himalayan Woodpecker: species of bird. The Himalayan Woodpecker is listed as Least Concern.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-endemic-stripe-breasted-woodpecker-buxa-tiger-reserve",
@@ -66690,7 +66835,8 @@
     "French Southern and Antarctic Lands",
     "Mexico"
    ],
-   "explanation": "The Stripe-breasted Woodpecker is native to Buxa Tiger Reserve. Stripe-breasted Woodpecker: species of bird. The Stripe-breasted Woodpecker is listed as Least Concern."
+   "explanation": "The Stripe-breasted Woodpecker is native to Buxa Tiger Reserve. Stripe-breasted Woodpecker: species of bird. The Stripe-breasted Woodpecker is listed as Least Concern.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-endemic-superb-bird-of-paradise-western-new-guinea",
@@ -66703,7 +66849,8 @@
     "Palawan",
     "Puerto Rico"
    ],
-   "explanation": "The Superb Bird-of-paradise is native to Western New Guinea. Superb Bird-of-paradise: species of bird. The Superb Bird-of-paradise is listed as Least Concern."
+   "explanation": "The Superb Bird-of-paradise is native to Western New Guinea. Superb Bird-of-paradise: species of bird. The Superb Bird-of-paradise is listed as Least Concern.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-endemic-king-of-saxony-bird-of-paradise-new-guinea",
@@ -66755,7 +66902,8 @@
     "Cape Verde",
     "Asia"
    ],
-   "explanation": "The Brown-eared Bulbul is native to Taiwan Island. Brown-eared Bulbul: species of bird. The Brown-eared Bulbul is listed as Least Concern."
+   "explanation": "The Brown-eared Bulbul is native to Taiwan Island. Brown-eared Bulbul: species of bird. The Brown-eared Bulbul is listed as Least Concern.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-endemic-philippine-pitta-philippines",
@@ -66885,7 +67033,8 @@
     "Chail Sanctuary",
     "Baisipali Wildlife Sanctuary"
    ],
-   "explanation": "The European Stonechat is native to Buxa Tiger Reserve. European Stonechat: species of bird."
+   "explanation": "The European Stonechat is native to Buxa Tiger Reserve. European Stonechat: species of bird.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-endemic-red-flanked-bluetail-chail-sanctuary",
@@ -66898,7 +67047,8 @@
     "Indonesia",
     "Moxos savanna"
    ],
-   "explanation": "The Red-flanked Bluetail is native to Chail Sanctuary. Red-flanked Bluetail: species of bird. The Red-flanked Bluetail is listed as Least Concern."
+   "explanation": "The Red-flanked Bluetail is native to Chail Sanctuary. Red-flanked Bluetail: species of bird. The Red-flanked Bluetail is listed as Least Concern.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-endemic-pink-robin-australia",
@@ -67210,7 +67360,8 @@
     "India",
     "South America"
    ],
-   "explanation": "The candiru is native to Amazon River. candiru: species of fish. The candiru is a Fish."
+   "explanation": "The candiru is native to Amazon River. candiru: species of fish. The candiru is a Fish.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-species-animals-endemic-red-tailed-black-shark-thailand",

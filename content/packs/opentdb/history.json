@@ -57,7 +57,8 @@
     "Vladimir Lenin",
     "Joseph Stalin",
     "Vladimir Putin"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "history",
@@ -772,7 +773,8 @@
     "Vladimir Komarov",
     "Charles Conrad",
     "Yuri Gagarin"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "history",
@@ -1641,7 +1643,8 @@
     "Simón Bolívar",
     "Benito Juárez",
     "José de San Martín"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "history",
@@ -2378,7 +2381,8 @@
     "American Manhole Cover",
     "Sputnik I",
     "Sputnik II"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "history",
@@ -3633,7 +3637,8 @@
     "India",
     "Mozambique",
     "Madagascar"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "history",
@@ -3820,7 +3825,8 @@
     "Italia",
     "Gallia",
     "Asia"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "history",

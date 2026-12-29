@@ -1,1062 +1,1063 @@
 {
- "pack": "core-easy",
- "category": "history",
- "questions": [
-  {
-   "difficulty": 1,
-   "question": "Who were the twin brothers said to have founded Rome?",
-   "correct": "Romulus and Remus",
-   "incorrect": [
-    "Castor and Pollux",
-    "Cain and Abel",
-    "Jacob and Esau"
-   ],
-   "explanation": "Legend says Romulus killed Remus and named the city after himself in 753 BC."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which animal raised Romulus and Remus, according to legend?",
-   "correct": "A she-wolf",
-   "incorrect": [
-    "A bear",
-    "A lioness",
-    "An eagle"
-   ],
-   "explanation": "A bronze statue of the wolf feeding the twins is a symbol of Rome."
-  },
-  {
-   "difficulty": 1,
-   "question": "On how many hills was ancient Rome built?",
-   "correct": "Seven",
-   "incorrect": [
-    "Three",
-    "Five",
-    "Twelve"
-   ],
-   "explanation": "Rome's seven hills include the Palatine and the Capitoline."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which calendar, introduced by Julius Caesar, gave us the 365-day year with leap years?",
-   "correct": "The Julian calendar",
-   "incorrect": [
-    "The Gregorian calendar",
-    "The Roman lunar calendar",
-    "The Augustan calendar"
-   ],
-   "explanation": "It began in 45 BC and was used in Europe for over 1,500 years."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Roman leader had a famous love affair with Cleopatra before Mark Antony?",
-   "correct": "Julius Caesar",
-   "incorrect": [
-    "Augustus",
-    "Pompey",
-    "Nero"
-   ],
-   "explanation": "They had a son together, nicknamed Caesarion."
-  },
-  {
-   "difficulty": 1,
-   "question": "How did Cleopatra die, according to legend?",
-   "correct": "From the bite of a snake",
-   "incorrect": [
-    "In battle",
-    "By poisoned wine",
-    "In a shipwreck"
-   ],
-   "explanation": "She's said to have let an asp, an Egyptian cobra, bite her in 30 BC."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Roman leader did Cleopatra fall in love with after Caesar died?",
-   "correct": "Mark Antony",
-   "incorrect": [
-    "Augustus",
-    "Brutus",
-    "Cicero"
-   ],
-   "explanation": "They took their own lives after losing to Octavian."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Roman numeral stands for 10?",
-   "correct": "X",
-   "incorrect": [
-    "V",
-    "L",
-    "C"
-   ],
-   "explanation": "V is 5, L is 50 and C is 100."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Roman numeral stands for 100?",
-   "correct": "C",
-   "incorrect": [
-    "M",
-    "D",
-    "L"
-   ],
-   "explanation": "It comes from the Latin 'centum,' as in 'century.'"
-  },
-  {
-   "difficulty": 1,
-   "question": "What were the Roman officers who commanded about 80 soldiers called?",
-   "correct": "Centurions",
-   "incorrect": [
-    "Consuls",
-    "Senators",
-    "Tribunes"
-   ],
-   "explanation": "They carried a vine stick as a sign of rank."
-  },
-  {
-   "difficulty": 1,
-   "question": "What did Roman soldiers use to form the 'tortoise' formation?",
-   "correct": "Their shields",
-   "incorrect": [
-    "Their spears",
-    "Their horses",
-    "Their wagons"
-   ],
-   "explanation": "They locked shields above and around them to block arrows."
-  },
-  {
-   "difficulty": 1,
-   "question": "What were the elite bodyguards of the Roman emperors called?",
-   "correct": "The Praetorian Guard",
-   "incorrect": [
-    "The Legion",
-    "The Senate Guard",
-    "The Immortals"
-   ],
-   "explanation": "They sometimes killed emperors and picked new ones."
-  },
-  {
-   "difficulty": 1,
-   "question": "What was the main public square and marketplace in ancient Rome called?",
-   "correct": "The Forum",
-   "incorrect": [
-    "The Colosseum",
-    "The Agora",
-    "The Pantheon"
-   ],
-   "explanation": "Its ruins lie between the Palatine and Capitoline hills."
-  },
-  {
-   "difficulty": 1,
-   "question": "What was the Greek word for a public square and marketplace?",
-   "correct": "Agora",
-   "incorrect": [
-    "Forum",
-    "Acropolis",
-    "Stoa"
-   ],
-   "explanation": "Athenians met in the Agora to shop, talk and vote."
-  },
-  {
-   "difficulty": 1,
-   "question": "What was the rocky hilltop citadel of Athens called?",
-   "correct": "The Acropolis",
-   "incorrect": [
-    "The Agora",
-    "Mount Olympus",
-    "The Pnyx"
-   ],
-   "explanation": "The Parthenon stands on top of it."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which goddess was Athens named after?",
-   "correct": "Athena",
-   "incorrect": [
-    "Aphrodite",
-    "Hera",
-    "Artemis"
-   ],
-   "explanation": "Legend says she won the city by giving it the olive tree."
-  },
-  {
-   "difficulty": 1,
-   "question": "What prize did winners at the ancient Olympic Games receive?",
-   "correct": "An olive wreath",
-   "incorrect": [
-    "A gold medal",
-    "A bag of silver",
-    "A bronze shield"
-   ],
-   "explanation": "Winners also became heroes at home and sometimes got free meals for life."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which empire did the Greeks fight at Marathon, Thermopylae and Salamis?",
-   "correct": "The Persian Empire",
-   "incorrect": [
-    "The Roman Empire",
-    "The Egyptian Empire",
-    "The Ottoman Empire"
-   ],
-   "explanation": "The Greco-Persian Wars lasted from 499 to 449 BC."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Greek hero of the Trojan War could only be hurt in his heel?",
-   "correct": "Achilles",
-   "incorrect": [
-    "Hector",
-    "Odysseus",
-    "Ajax"
-   ],
-   "explanation": "That's where the phrase 'Achilles' heel' comes from."
-  },
-  {
-   "difficulty": 1,
-   "question": "Whose face 'launched a thousand ships,' starting the Trojan War?",
-   "correct": "Helen of Troy",
-   "incorrect": [
-    "Penelope",
-    "Aphrodite",
-    "Cassandra"
-   ],
-   "explanation": "The Trojan prince Paris took her from her husband, King Menelaus of Sparta."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Greek hero took ten years to get home after the Trojan War?",
-   "correct": "Odysseus",
-   "incorrect": [
-    "Achilles",
-    "Jason",
-    "Hercules"
-   ],
-   "explanation": "Homer's \"Odyssey\" tells the story."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Athenian leader oversaw the building of the Parthenon in Athens' golden age?",
-   "correct": "Pericles",
-   "incorrect": [
-    "Solon",
-    "Themistocles",
-    "Alcibiades"
-   ],
-   "explanation": "The mid-400s BC is often called the Age of Pericles."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Persian king did Alexander the Great defeat to take over his empire?",
-   "correct": "Darius III",
-   "incorrect": [
-    "Xerxes",
-    "Cyrus the Great",
-    "Cambyses"
-   ],
-   "explanation": "Darius fled twice from Alexander and was killed by his own nobles in 330 BC."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Macedonian general's family ruled Egypt after Alexander, ending with Cleopatra?",
-   "correct": "Ptolemy",
-   "incorrect": [
-    "Seleucus",
-    "Antigonus",
-    "Cassander"
-   ],
-   "explanation": "Cleopatra was Greek by descent, not Egyptian."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which language did Cleopatra's royal family speak at home?",
-   "correct": "Greek",
-   "incorrect": [
-    "Latin",
-    "Arabic",
-    "Hebrew"
-   ],
-   "explanation": "She was reportedly the first of her family to learn Egyptian."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Roman emperor persecuted Christians and blamed them for the Great Fire of Rome?",
-   "correct": "Nero",
-   "incorrect": [
-    "Constantine",
-    "Augustus",
-    "Trajan"
-   ],
-   "explanation": "Tradition says the apostles Peter and Paul were killed under him."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Roman governor of Judea ordered the crucifixion of Jesus?",
-   "correct": "Pontius Pilate",
-   "incorrect": [
-    "Herod",
-    "Caiaphas",
-    "Augustus"
-   ],
-   "explanation": "He governed from about AD 26 to 36."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Roman emperor, played by Joaquin Phoenix in \"Gladiator,\" fought as a gladiator himself?",
-   "correct": "Commodus",
-   "incorrect": [
-    "Caligula",
-    "Nero",
-    "Marcus Aurelius"
-   ],
-   "explanation": "The real Commodus did fight in the arena; he was strangled in AD 192."
-  },
-  {
-   "difficulty": 1,
-   "question": "What did wealthy Romans lie on while eating at dinner parties?",
-   "correct": "Couches",
-   "incorrect": [
-    "Carpets",
-    "Hammocks",
-    "Cushions on the floor"
-   ],
-   "explanation": "They reclined on their left side and ate with their right hand."
-  },
-  {
-   "difficulty": 1,
-   "question": "What were public baths in ancient Rome used for besides bathing?",
-   "correct": "Socializing and exercise",
-   "incorrect": [
-    "Religious sacrifices",
-    "Court trials",
-    "Army training only"
-   ],
-   "explanation": "The Baths of Caracalla could hold about 1,600 bathers."
-  },
-  {
-   "difficulty": 1,
-   "question": "In which modern country was the Roman province of Gaul?",
-   "correct": "France",
-   "incorrect": [
-    "Spain",
-    "Germany",
-    "Greece"
-   ],
-   "explanation": "Julius Caesar conquered Gaul between 58 and 50 BC."
-  },
-  {
-   "difficulty": 1,
-   "question": "What was the Roman name for Spain and Portugal?",
-   "correct": "Hispania",
-   "incorrect": [
-    "Gaul",
-    "Iberia Magna",
-    "Lusitania Major"
-   ],
-   "explanation": "Several emperors, including Trajan and Hadrian, came from there."
-  },
-  {
-   "difficulty": 1,
-   "question": "Before Rome had emperors, what kind of government did it have?",
-   "correct": "A republic",
-   "incorrect": [
-    "A monarchy only",
-    "A democracy like Athens",
-    "A theocracy"
-   ],
-   "explanation": "The Roman Republic lasted from 509 BC to 27 BC."
-  },
-  {
-   "difficulty": 1,
-   "question": "What were the two top elected officials of the Roman Republic called?",
-   "correct": "Consuls",
-   "incorrect": [
-    "Kings",
-    "Emperors",
-    "Governors"
-   ],
-   "explanation": "Two were elected each year so no one man held all the power."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which emperor led the Roman Empire at its largest size, around AD 117?",
-   "correct": "Trajan",
-   "incorrect": [
-    "Augustus",
-    "Constantine",
-    "Nero"
-   ],
-   "explanation": "Trajan's Column in Rome shows his wars in Dacia."
-  },
-  {
-   "difficulty": 1,
-   "question": "What did Romans call people outside their empire who didn't speak Latin or Greek?",
-   "correct": "Barbarians",
-   "incorrect": [
-    "Pagans",
-    "Plebeians",
-    "Provincials"
-   ],
-   "explanation": "The Greek word imitated foreign speech as 'bar-bar.'"
-  },
-  {
-   "difficulty": 1,
-   "question": "What were ordinary Roman citizens, as opposed to nobles, called?",
-   "correct": "Plebeians",
-   "incorrect": [
-    "Patricians",
-    "Senators",
-    "Equestrians"
-   ],
-   "explanation": "The noble families were the patricians."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which great Roman orator is quoted saying \"O tempora, o mores!\"?",
-   "correct": "Cicero",
-   "incorrect": [
-    "Julius Caesar",
-    "Seneca",
-    "Virgil"
-   ],
-   "explanation": "It means 'Oh the times, oh the customs!'"
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Roman emperor was the adopted son and heir of Julius Caesar?",
-   "correct": "Augustus",
-   "incorrect": [
-    "Tiberius",
-    "Nero",
-    "Caligula"
-   ],
-   "explanation": "He was born Gaius Octavius, often called Octavian."
-  },
-  {
-   "difficulty": 1,
-   "question": "What did the Romans build to travel quickly across their empire?",
-   "correct": "Straight paved roads",
-   "incorrect": [
-    "Canals",
-    "Railways",
-    "Rope bridges"
-   ],
-   "explanation": "The Appian Way, begun in 312 BC, is still partly in use."
-  },
-  {
-   "difficulty": 1,
-   "question": "What was the most famous Roman road, leading south from Rome?",
-   "correct": "The Appian Way",
-   "incorrect": [
-    "The Silk Road",
-    "The Royal Road",
-    "The Amber Road"
-   ],
-   "explanation": "After Spartacus' revolt, 6,000 rebels were crucified along it."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Greek philosopher said, \"The unexamined life is not worth living\"?",
-   "correct": "Socrates",
-   "incorrect": [
-    "Plato",
-    "Aristotle",
-    "Epicurus"
-   ],
-   "explanation": "He said it at his trial in 399 BC."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Greek philosopher founded a school in Athens called the Academy?",
-   "correct": "Plato",
-   "incorrect": [
-    "Aristotle",
-    "Socrates",
-    "Zeno"
-   ],
-   "explanation": "Our word 'academic' comes from it."
-  },
-  {
-   "difficulty": 1,
-   "question": "Who wrote down most of what we know about Socrates' teachings?",
-   "correct": "Plato",
-   "incorrect": [
-    "Aristotle",
-    "Homer",
-    "Herodotus"
-   ],
-   "explanation": "Socrates never wrote anything himself."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Greek mathematician said, \"Give me a place to stand, and I will move the Earth\"?",
-   "correct": "Archimedes",
-   "incorrect": [
-    "Euclid",
-    "Pythagoras",
-    "Aristotle"
-   ],
-   "explanation": "He was talking about the power of levers."
-  },
-  {
-   "difficulty": 1,
-   "question": "How did Archimedes die when the Romans captured Syracuse?",
-   "correct": "A Roman soldier killed him",
-   "incorrect": [
-    "He drowned in his bath",
-    "He was poisoned",
-    "He died of old age in prison"
-   ],
-   "explanation": "Legend says his last words were \"Don't disturb my circles!\""
-  },
-  {
-   "difficulty": 1,
-   "question": "What was a Greek city-state called?",
-   "correct": "A polis",
-   "incorrect": [
-    "A forum",
-    "A province",
-    "A colony"
-   ],
-   "explanation": "It's where words like 'politics' and 'police' come from."
-  },
-  {
-   "difficulty": 1,
-   "question": "What were heavily armed Greek foot soldiers called?",
-   "correct": "Hoplites",
-   "incorrect": [
-    "Legionaries",
-    "Centurions",
-    "Spartiates"
-   ],
-   "explanation": "They fought in a tight block called a phalanx."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which ancient Greek hero performed twelve labors?",
-   "correct": "Heracles",
-   "incorrect": [
-    "Perseus",
-    "Theseus",
-    "Achilles"
-   ],
-   "explanation": "The Romans called him Hercules."
-  },
-  {
-   "difficulty": 1,
-   "question": "In which Greek city were the ancient Olympic Games held?",
-   "correct": "Olympia",
-   "incorrect": [
-    "Athens",
-    "Sparta",
-    "Delphi"
-   ],
-   "explanation": "They were held every four years from 776 BC until about AD 393."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Roman emperor banned the ancient Olympic Games?",
-   "correct": "Theodosius I",
-   "incorrect": [
-    "Nero",
-    "Constantine",
-    "Augustus"
-   ],
-   "explanation": "He banned pagan festivals around AD 393."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Roman emperor competed in the Olympics and 'won' every event he entered?",
-   "correct": "Nero",
-   "incorrect": [
-    "Caligula",
-    "Hadrian",
-    "Commodus"
-   ],
-   "explanation": "He was declared winner of a chariot race even though he fell out."
-  },
-  {
-   "difficulty": 1,
-   "question": "What did the Romans build in AD 80 that could hold about 50,000 spectators?",
-   "correct": "The Colosseum",
-   "incorrect": [
-    "The Pantheon",
-    "The Circus Maximus",
-    "The Forum"
-   ],
-   "explanation": "Its real name was the Flavian Amphitheatre."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Roman emperors' family name was Flavian, the builders of the Colosseum?",
-   "correct": "Vespasian and his sons",
-   "incorrect": [
-    "Augustus and his heirs",
-    "Nero and his mother",
-    "Hadrian and Trajan"
-   ],
-   "explanation": "Vespasian started it and his son Titus finished it."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Roman general was Julius Caesar's great rival in the civil war of 49 BC?",
-   "correct": "Pompey",
-   "incorrect": [
-    "Crassus",
-    "Mark Antony",
-    "Sulla"
-   ],
-   "explanation": "Pompey fled to Egypt, where he was murdered in 48 BC."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which three men formed Rome's First Triumvirate?",
-   "correct": "Caesar, Pompey and Crassus",
-   "incorrect": [
-    "Caesar, Antony and Brutus",
-    "Octavian, Antony and Lepidus",
-    "Cicero, Cato and Caesar"
-   ],
-   "explanation": "They formed their alliance around 60 BC."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which very rich Roman crushed Spartacus' revolt?",
-   "correct": "Crassus",
-   "incorrect": [
-    "Pompey",
-    "Caesar",
-    "Sulla"
-   ],
-   "explanation": "He may have been the richest man in Rome."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Roman general finally beat Hannibal at Zama in 202 BC?",
-   "correct": "Scipio Africanus",
-   "incorrect": [
-    "Julius Caesar",
-    "Fabius Maximus",
-    "Cato the Elder"
-   ],
-   "explanation": "He earned the name 'Africanus' for his victory in North Africa."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Roman senator ended every speech by saying \"Carthage must be destroyed\"?",
-   "correct": "Cato the Elder",
-   "incorrect": [
-    "Cicero",
-    "Scipio",
-    "Seneca"
-   ],
-   "explanation": "Rome destroyed Carthage in 146 BC, three years after he died."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Roman philosopher was the tutor of Nero, who later ordered him to kill himself?",
-   "correct": "Seneca",
-   "incorrect": [
-    "Cicero",
-    "Marcus Aurelius",
-    "Epictetus"
-   ],
-   "explanation": "He was a leading Stoic philosopher."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which school of philosophy, taught by Marcus Aurelius, said to accept what you can't control?",
-   "correct": "Stoicism",
-   "incorrect": [
-    "Epicureanism",
-    "Cynicism",
-    "Skepticism"
-   ],
-   "explanation": "It was named after the Stoa, a porch in Athens where Zeno taught."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Roman emperor ruled from AD 14 to 37, after Augustus?",
-   "correct": "Tiberius",
-   "incorrect": [
-    "Caligula",
-    "Claudius",
-    "Nero"
-   ],
-   "explanation": "He spent his last years on the island of Capri."
-  },
-  {
-   "difficulty": 2,
-   "question": "Under which Roman emperor did Rome begin its conquest of Britain in AD 43?",
-   "correct": "Claudius",
-   "incorrect": [
-    "Julius Caesar",
-    "Hadrian",
-    "Nero"
-   ],
-   "explanation": "Caesar had raided Britain twice in 55 and 54 BC but didn't stay."
-  },
-  {
-   "difficulty": 2,
-   "question": "What was 'the Year of the Four Emperors'?",
-   "correct": "AD 69",
-   "incorrect": [
-    "AD 14",
-    "AD 117",
-    "AD 476"
-   ],
-   "explanation": "After Nero's death, Galba, Otho, Vitellius and Vespasian all held power within a year."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Roman emperor destroyed the Temple in Jerusalem in AD 70?",
-   "correct": "Titus",
-   "incorrect": [
-    "Nero",
-    "Hadrian",
-    "Vespasian"
-   ],
-   "explanation": "He did it as a general under his father; the Arch of Titus shows the temple treasures."
-  },
-  {
-   "difficulty": 2,
-   "question": "What were the 'Five Good Emperors' of Rome known for?",
-   "correct": "A long era of peace and good rule",
-   "incorrect": [
-    "Converting Rome to Christianity",
-    "Founding the Republic",
-    "Losing the empire"
-   ],
-   "explanation": "Nerva, Trajan, Hadrian, Antoninus Pius and Marcus Aurelius ruled from 96 to 180."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which emperor split the Roman Empire into eastern and western halves to make it easier to rule?",
-   "correct": "Diocletian",
-   "incorrect": [
-    "Constantine",
-    "Theodosius",
-    "Justinian"
-   ],
-   "explanation": "He set up rule by four emperors around AD 293."
-  },
-  {
-   "difficulty": 2,
-   "question": "What was the time of relative peace in the Roman Empire from Augustus to about AD 180 called?",
-   "correct": "The Pax Romana",
-   "incorrect": [
-    "The Golden Republic",
-    "The Roman Spring",
-    "The Age of Caesar"
-   ],
-   "explanation": "It means 'Roman Peace.'"
-  },
-  {
-   "difficulty": 2,
-   "question": "What was the Roman Republic's emergency ruler with total power for six months called?",
-   "correct": "A dictator",
-   "incorrect": [
-    "A consul",
-    "A tribune",
-    "A censor"
-   ],
-   "explanation": "Caesar was made 'dictator for life' weeks before he was killed."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Roman farmer left his plow to save Rome and then returned to his farm?",
-   "correct": "Cincinnatus",
-   "incorrect": [
-    "Cato",
-    "Camillus",
-    "Horatius"
-   ],
-   "explanation": "The city of Cincinnati is named after a society honoring him."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which last king of Rome was overthrown in 509 BC, creating the Republic?",
-   "correct": "Tarquin the Proud",
-   "incorrect": [
-    "Romulus",
-    "Numa Pompilius",
-    "Servius Tullius"
-   ],
-   "explanation": "Romans hated the word 'king' for centuries afterward."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Greek city-state's laws were written by Lycurgus?",
-   "correct": "Sparta",
-   "incorrect": [
-    "Athens",
-    "Corinth",
-    "Thebes"
-   ],
-   "explanation": "He may be a legend rather than a real person."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Athenian lawmaker is famous for harsh laws, giving us the word 'draconian'?",
-   "correct": "Draco",
-   "incorrect": [
-    "Solon",
-    "Cleisthenes",
-    "Pericles"
-   ],
-   "explanation": "Around 621 BC his laws made even small crimes punishable by death."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Athenian is called the 'father of democracy' for his reforms in 508 BC?",
-   "correct": "Cleisthenes",
-   "incorrect": [
-    "Pericles",
-    "Solon",
-    "Draco"
-   ],
-   "explanation": "He organized citizens into ten tribes to share power."
-  },
-  {
-   "difficulty": 2,
-   "question": "What did Athenians write on pottery shards to vote someone out of the city for ten years?",
-   "correct": "The person's name",
-   "incorrect": [
-    "A curse",
-    "A tax amount",
-    "A riddle"
-   ],
-   "explanation": "It's where the word 'ostracism' comes from."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Athenian general built up the navy that won at Salamis?",
-   "correct": "Themistocles",
-   "incorrect": [
-    "Pericles",
-    "Miltiades",
-    "Leonidas"
-   ],
-   "explanation": "Athens later ostracized him, and he ended up serving Persia."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Greek historian wrote about the Peloponnesian War, in which he fought?",
-   "correct": "Thucydides",
-   "incorrect": [
-    "Herodotus",
-    "Xenophon",
-    "Plutarch"
-   ],
-   "explanation": "He was exiled after failing to save a city as a general."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which disease struck Athens in 430 BC during the war with Sparta, killing Pericles?",
-   "correct": "A plague",
-   "incorrect": [
-    "Malaria",
-    "Leprosy",
-    "Smallpox"
-   ],
-   "explanation": "Nobody knows for sure which disease it was; it may have been typhus or typhoid."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Greek philosopher started a school in Athens called the Lyceum?",
-   "correct": "Aristotle",
-   "incorrect": [
-    "Plato",
-    "Socrates",
-    "Epicurus"
-   ],
-   "explanation": "He taught while walking around, so his followers were called Peripatetics."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Greek playwright wrote comedies like \"The Clouds,\" which mocked Socrates?",
-   "correct": "Aristophanes",
-   "incorrect": [
-    "Sophocles",
-    "Euripides",
-    "Aeschylus"
-   ],
-   "explanation": "He wrote around 40 plays; 11 survive."
-  },
-  {
-   "difficulty": 2,
-   "question": "At which 338 BC battle did Philip II of Macedon conquer Greece?",
-   "correct": "Chaeronea",
-   "incorrect": [
-    "Marathon",
-    "Thermopylae",
-    "Gaugamela"
-   ],
-   "explanation": "The young Alexander led the cavalry charge."
-  },
-  {
-   "difficulty": 2,
-   "question": "At which 331 BC battle did Alexander the Great decisively beat Darius III?",
-   "correct": "Gaugamela",
-   "incorrect": [
-    "Issus",
-    "Granicus",
-    "Hydaspes"
-   ],
-   "explanation": "It was fought in what's now northern Iraq."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Greek city did Alexander the Great destroy for rebelling in 335 BC?",
-   "correct": "Thebes",
-   "incorrect": [
-    "Athens",
-    "Sparta",
-    "Corinth"
-   ],
-   "explanation": "He spared only the temples and the poet Pindar's house."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which island city did Alexander besiege for seven months by building a causeway to it?",
-   "correct": "Tyre",
-   "incorrect": [
-    "Rhodes",
-    "Crete",
-    "Cyprus"
-   ],
-   "explanation": "The causeway, built in 332 BC, still connects it to the mainland."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Greek mathematician discovered how buoyancy works and designed war machines for Syracuse?",
-   "correct": "Archimedes",
-   "incorrect": [
-    "Euclid",
-    "Hero of Alexandria",
-    "Thales"
-   ],
-   "explanation": "Legend says he used mirrors to set Roman ships on fire."
-  },
-  {
-   "difficulty": 2,
-   "question": "What was the name of the warship with three rows of oars used by the Greeks?",
-   "correct": "The trireme",
-   "incorrect": [
-    "The galleon",
-    "The longship",
-    "The quinquereme"
-   ],
-   "explanation": "It had about 170 rowers and a bronze ram at the front."
-  },
-  {
-   "difficulty": 2,
-   "question": "What did the Spartans call their state-owned slaves?",
-   "correct": "Helots",
-   "incorrect": [
-    "Serfs",
-    "Plebeians",
-    "Perioikoi"
-   ],
-   "explanation": "They greatly outnumbered the Spartans, who feared a revolt."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which city did Constantine name after himself in AD 330?",
-   "correct": "Constantinople",
-   "incorrect": [
-    "Constantine, Algeria",
-    "Constanța",
-    "Constance"
-   ],
-   "explanation": "It's now Istanbul."
-  },
-  {
-   "difficulty": 2,
-   "question": "At which battle did Constantine see a cross in the sky before winning in AD 312?",
-   "correct": "The Milvian Bridge",
-   "incorrect": [
-    "Adrianople",
-    "Actium",
-    "Châlons"
-   ],
-   "explanation": "He was told 'in this sign you will conquer.'"
-  },
-  {
-   "difficulty": 2,
-   "question": "At which AD 378 battle did the Goths kill the Roman emperor Valens?",
-   "correct": "Adrianople",
-   "incorrect": [
-    "The Milvian Bridge",
-    "Teutoburg",
-    "Cannae"
-   ],
-   "explanation": "It was one of Rome's worst defeats."
-  },
-  {
-   "difficulty": 2,
-   "question": "At which 216 BC battle did Hannibal wipe out a huge Roman army?",
-   "correct": "Cannae",
-   "incorrect": [
-    "Zama",
-    "Trebia",
-    "Lake Trasimene"
-   ],
-   "explanation": "Around 50,000 Romans may have died in a single day."
-  },
-  {
-   "difficulty": 2,
-   "question": "Who was the last emperor of the Western Roman Empire?",
-   "correct": "Romulus Augustulus",
-   "incorrect": [
-    "Constantine XI",
-    "Theodosius I",
-    "Justinian"
-   ],
-   "explanation": "He was a teenager when Odoacer removed him in 476."
-  },
-  {
-   "difficulty": 2,
-   "question": "In what year did Constantinople fall to the Ottoman Turks, ending the Byzantine Empire?",
-   "correct": "1453",
-   "incorrect": [
-    "1066",
-    "1204",
-    "1492"
-   ],
-   "explanation": "The last emperor, Constantine XI, died defending the walls."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Byzantine empress, once an actress, was co-ruler with Justinian?",
-   "correct": "Theodora",
-   "incorrect": [
-    "Irene",
-    "Zoe",
-    "Helena"
-   ],
-   "explanation": "She convinced Justinian not to flee during the Nika riots in 532."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Roman emperor's mother, Helena, was said to have found the True Cross in Jerusalem?",
-   "correct": "Constantine",
-   "incorrect": [
-    "Nero",
-    "Augustus",
-    "Hadrian"
-   ],
-   "explanation": "She was later made a saint."
-  },
-  {
-   "difficulty": 2,
-   "question": "What did Roman emperors celebrate a big victory with, parading through Rome?",
-   "correct": "A triumph",
-   "incorrect": [
-    "A carnival",
-    "A jubilee",
-    "An ovation feast"
-   ],
-   "explanation": "A slave reportedly rode behind the general whispering, 'Remember you are mortal.'"
-  }
- ]
+  "pack": "core-easy",
+  "category": "history",
+  "questions": [
+    {
+      "difficulty": 1,
+      "question": "Who were the twin brothers said to have founded Rome?",
+      "correct": "Romulus and Remus",
+      "incorrect": [
+        "Castor and Pollux",
+        "Cain and Abel",
+        "Jacob and Esau"
+      ],
+      "explanation": "Legend says Romulus killed Remus and named the city after himself in 753 BC."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which animal raised Romulus and Remus, according to legend?",
+      "correct": "A she-wolf",
+      "incorrect": [
+        "A bear",
+        "A lioness",
+        "An eagle"
+      ],
+      "explanation": "A bronze statue of the wolf feeding the twins is a symbol of Rome."
+    },
+    {
+      "difficulty": 1,
+      "question": "On how many hills was ancient Rome built?",
+      "correct": "Seven",
+      "incorrect": [
+        "Three",
+        "Five",
+        "Twelve"
+      ],
+      "explanation": "Rome's seven hills include the Palatine and the Capitoline."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which calendar, introduced by Julius Caesar, gave us the 365-day year with leap years?",
+      "correct": "The Julian calendar",
+      "incorrect": [
+        "The Gregorian calendar",
+        "The Roman lunar calendar",
+        "The Augustan calendar"
+      ],
+      "explanation": "It began in 45 BC and was used in Europe for over 1,500 years."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Roman leader had a famous love affair with Cleopatra before Mark Antony?",
+      "correct": "Julius Caesar",
+      "incorrect": [
+        "Augustus",
+        "Pompey",
+        "Nero"
+      ],
+      "explanation": "They had a son together, nicknamed Caesarion."
+    },
+    {
+      "difficulty": 1,
+      "question": "How did Cleopatra die, according to legend?",
+      "correct": "From the bite of a snake",
+      "incorrect": [
+        "In battle",
+        "By poisoned wine",
+        "In a shipwreck"
+      ],
+      "explanation": "She's said to have let an asp, an Egyptian cobra, bite her in 30 BC."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Roman leader did Cleopatra fall in love with after Caesar died?",
+      "correct": "Mark Antony",
+      "incorrect": [
+        "Augustus",
+        "Brutus",
+        "Cicero"
+      ],
+      "explanation": "They took their own lives after losing to Octavian."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Roman numeral stands for 10?",
+      "correct": "X",
+      "incorrect": [
+        "V",
+        "L",
+        "C"
+      ],
+      "explanation": "V is 5, L is 50 and C is 100."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Roman numeral stands for 100?",
+      "correct": "C",
+      "incorrect": [
+        "M",
+        "D",
+        "L"
+      ],
+      "explanation": "It comes from the Latin 'centum,' as in 'century.'"
+    },
+    {
+      "difficulty": 1,
+      "question": "What were the Roman officers who commanded about 80 soldiers called?",
+      "correct": "Centurions",
+      "incorrect": [
+        "Consuls",
+        "Senators",
+        "Tribunes"
+      ],
+      "explanation": "They carried a vine stick as a sign of rank."
+    },
+    {
+      "difficulty": 1,
+      "question": "What did Roman soldiers use to form the 'tortoise' formation?",
+      "correct": "Their shields",
+      "incorrect": [
+        "Their spears",
+        "Their horses",
+        "Their wagons"
+      ],
+      "explanation": "They locked shields above and around them to block arrows."
+    },
+    {
+      "difficulty": 1,
+      "question": "What were the elite bodyguards of the Roman emperors called?",
+      "correct": "The Praetorian Guard",
+      "incorrect": [
+        "The Legion",
+        "The Senate Guard",
+        "The Immortals"
+      ],
+      "explanation": "They sometimes killed emperors and picked new ones."
+    },
+    {
+      "difficulty": 1,
+      "question": "What was the main public square and marketplace in ancient Rome called?",
+      "correct": "The Forum",
+      "incorrect": [
+        "The Colosseum",
+        "The Agora",
+        "The Pantheon"
+      ],
+      "explanation": "Its ruins lie between the Palatine and Capitoline hills."
+    },
+    {
+      "difficulty": 1,
+      "question": "What was the Greek word for a public square and marketplace?",
+      "correct": "Agora",
+      "incorrect": [
+        "Forum",
+        "Acropolis",
+        "Stoa"
+      ],
+      "explanation": "Athenians met in the Agora to shop, talk and vote."
+    },
+    {
+      "difficulty": 1,
+      "question": "What was the rocky hilltop citadel of Athens called?",
+      "correct": "The Acropolis",
+      "incorrect": [
+        "The Agora",
+        "Mount Olympus",
+        "The Pnyx"
+      ],
+      "explanation": "The Parthenon stands on top of it."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which goddess was Athens named after?",
+      "correct": "Athena",
+      "incorrect": [
+        "Aphrodite",
+        "Hera",
+        "Artemis"
+      ],
+      "explanation": "Legend says she won the city by giving it the olive tree."
+    },
+    {
+      "difficulty": 1,
+      "question": "What prize did winners at the ancient Olympic Games receive?",
+      "correct": "An olive wreath",
+      "incorrect": [
+        "A gold medal",
+        "A bag of silver",
+        "A bronze shield"
+      ],
+      "explanation": "Winners also became heroes at home and sometimes got free meals for life."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which empire did the Greeks fight at Marathon, Thermopylae and Salamis?",
+      "correct": "The Persian Empire",
+      "incorrect": [
+        "The Roman Empire",
+        "The Egyptian Empire",
+        "The Ottoman Empire"
+      ],
+      "explanation": "The Greco-Persian Wars lasted from 499 to 449 BC."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Greek hero of the Trojan War could only be hurt in his heel?",
+      "correct": "Achilles",
+      "incorrect": [
+        "Hector",
+        "Odysseus",
+        "Ajax"
+      ],
+      "explanation": "That's where the phrase 'Achilles' heel' comes from."
+    },
+    {
+      "difficulty": 1,
+      "question": "Whose face 'launched a thousand ships,' starting the Trojan War?",
+      "correct": "Helen of Troy",
+      "incorrect": [
+        "Penelope",
+        "Aphrodite",
+        "Cassandra"
+      ],
+      "explanation": "The Trojan prince Paris took her from her husband, King Menelaus of Sparta."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Greek hero took ten years to get home after the Trojan War?",
+      "correct": "Odysseus",
+      "incorrect": [
+        "Achilles",
+        "Jason",
+        "Hercules"
+      ],
+      "explanation": "Homer's \"Odyssey\" tells the story."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Athenian leader oversaw the building of the Parthenon in Athens' golden age?",
+      "correct": "Pericles",
+      "incorrect": [
+        "Solon",
+        "Themistocles",
+        "Alcibiades"
+      ],
+      "explanation": "The mid-400s BC is often called the Age of Pericles."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Persian king did Alexander the Great defeat to take over his empire?",
+      "correct": "Darius III",
+      "incorrect": [
+        "Xerxes",
+        "Cyrus the Great",
+        "Cambyses"
+      ],
+      "explanation": "Darius fled twice from Alexander and was killed by his own nobles in 330 BC."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Macedonian general's family ruled Egypt after Alexander, ending with Cleopatra?",
+      "correct": "Ptolemy",
+      "incorrect": [
+        "Seleucus",
+        "Antigonus",
+        "Cassander"
+      ]
+    },
+    {
+      "difficulty": 1,
+      "question": "Which language did Cleopatra's royal family speak at home?",
+      "correct": "Greek",
+      "incorrect": [
+        "Latin",
+        "Arabic",
+        "Hebrew"
+      ],
+      "explanation": "She was reportedly the first of her family to learn Egyptian."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Roman emperor persecuted Christians and blamed them for the Great Fire of Rome?",
+      "correct": "Nero",
+      "incorrect": [
+        "Constantine",
+        "Augustus",
+        "Trajan"
+      ],
+      "explanation": "Tradition says the apostles Peter and Paul were killed under him."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Roman governor of Judea ordered the crucifixion of Jesus?",
+      "correct": "Pontius Pilate",
+      "incorrect": [
+        "Herod",
+        "Caiaphas",
+        "Augustus"
+      ],
+      "explanation": "He governed from about AD 26 to 36."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Roman emperor, played by Joaquin Phoenix in \"Gladiator,\" fought as a gladiator himself?",
+      "correct": "Commodus",
+      "incorrect": [
+        "Caligula",
+        "Nero",
+        "Marcus Aurelius"
+      ],
+      "explanation": "The real Commodus did fight in the arena; he was strangled in AD 192."
+    },
+    {
+      "difficulty": 1,
+      "question": "What did wealthy Romans lie on while eating at dinner parties?",
+      "correct": "Couches",
+      "incorrect": [
+        "Carpets",
+        "Hammocks",
+        "Cushions on the floor"
+      ],
+      "explanation": "They reclined on their left side and ate with their right hand."
+    },
+    {
+      "difficulty": 1,
+      "question": "What were public baths in ancient Rome used for besides bathing?",
+      "correct": "Socializing and exercise",
+      "incorrect": [
+        "Religious sacrifices",
+        "Court trials",
+        "Army training only"
+      ],
+      "explanation": "The Baths of Caracalla could hold about 1,600 bathers."
+    },
+    {
+      "difficulty": 1,
+      "question": "In which modern country was the Roman province of Gaul?",
+      "correct": "France",
+      "incorrect": [
+        "Spain",
+        "Germany",
+        "Greece"
+      ],
+      "explanation": "Julius Caesar conquered Gaul between 58 and 50 BC."
+    },
+    {
+      "difficulty": 1,
+      "question": "What was the Roman name for Spain and Portugal?",
+      "correct": "Hispania",
+      "incorrect": [
+        "Gaul",
+        "Iberia Magna",
+        "Lusitania Major"
+      ],
+      "explanation": "Several emperors, including Trajan and Hadrian, came from there."
+    },
+    {
+      "difficulty": 1,
+      "question": "Before Rome had emperors, what kind of government did it have?",
+      "correct": "A republic",
+      "incorrect": [
+        "A monarchy only",
+        "A democracy like Athens",
+        "A theocracy"
+      ],
+      "explanation": "The Roman Republic lasted from 509 BC to 27 BC."
+    },
+    {
+      "difficulty": 1,
+      "question": "What were the two top elected officials of the Roman Republic called?",
+      "correct": "Consuls",
+      "incorrect": [
+        "Kings",
+        "Emperors",
+        "Governors"
+      ],
+      "explanation": "Two were elected each year so no one man held all the power."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which emperor led the Roman Empire at its largest size, around AD 117?",
+      "correct": "Trajan",
+      "incorrect": [
+        "Augustus",
+        "Constantine",
+        "Nero"
+      ],
+      "explanation": "Trajan's Column in Rome shows his wars in Dacia."
+    },
+    {
+      "difficulty": 1,
+      "question": "What did Romans call people outside their empire who didn't speak Latin or Greek?",
+      "correct": "Barbarians",
+      "incorrect": [
+        "Pagans",
+        "Plebeians",
+        "Provincials"
+      ],
+      "explanation": "The Greek word imitated foreign speech as 'bar-bar.'"
+    },
+    {
+      "difficulty": 1,
+      "question": "What were ordinary Roman citizens, as opposed to nobles, called?",
+      "correct": "Plebeians",
+      "incorrect": [
+        "Patricians",
+        "Senators",
+        "Equestrians"
+      ],
+      "explanation": "The noble families were the patricians."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which great Roman orator is quoted saying \"O tempora, o mores!\"?",
+      "correct": "Cicero",
+      "incorrect": [
+        "Julius Caesar",
+        "Seneca",
+        "Virgil"
+      ],
+      "explanation": "It means 'Oh the times, oh the customs!'"
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Roman emperor was the adopted son and heir of Julius Caesar?",
+      "correct": "Augustus",
+      "incorrect": [
+        "Tiberius",
+        "Nero",
+        "Caligula"
+      ],
+      "explanation": "He was born Gaius Octavius, often called Octavian."
+    },
+    {
+      "difficulty": 1,
+      "question": "What did the Romans build to travel quickly across their empire?",
+      "correct": "Straight paved roads",
+      "incorrect": [
+        "Canals",
+        "Railways",
+        "Rope bridges"
+      ],
+      "explanation": "The Appian Way, begun in 312 BC, is still partly in use."
+    },
+    {
+      "difficulty": 1,
+      "question": "What was the most famous Roman road, leading south from Rome?",
+      "correct": "The Appian Way",
+      "incorrect": [
+        "The Silk Road",
+        "The Royal Road",
+        "The Amber Road"
+      ],
+      "explanation": "After Spartacus' revolt, 6,000 rebels were crucified along it."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Greek philosopher said, \"The unexamined life is not worth living\"?",
+      "correct": "Socrates",
+      "incorrect": [
+        "Plato",
+        "Aristotle",
+        "Epicurus"
+      ],
+      "explanation": "He said it at his trial in 399 BC."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Greek philosopher founded a school in Athens called the Academy?",
+      "correct": "Plato",
+      "incorrect": [
+        "Aristotle",
+        "Socrates",
+        "Zeno"
+      ],
+      "explanation": "Our word 'academic' comes from it."
+    },
+    {
+      "difficulty": 1,
+      "question": "Who wrote down most of what we know about Socrates' teachings?",
+      "correct": "Plato",
+      "incorrect": [
+        "Aristotle",
+        "Homer",
+        "Herodotus"
+      ],
+      "explanation": "Socrates never wrote anything himself."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Greek mathematician said, \"Give me a place to stand, and I will move the Earth\"?",
+      "correct": "Archimedes",
+      "incorrect": [
+        "Euclid",
+        "Pythagoras",
+        "Aristotle"
+      ],
+      "explanation": "He was talking about the power of levers."
+    },
+    {
+      "difficulty": 1,
+      "question": "How did Archimedes die when the Romans captured Syracuse?",
+      "correct": "A Roman soldier killed him",
+      "incorrect": [
+        "He drowned in his bath",
+        "He was poisoned",
+        "He died of old age in prison"
+      ],
+      "explanation": "Legend says his last words were \"Don't disturb my circles!\""
+    },
+    {
+      "difficulty": 1,
+      "question": "What was a Greek city-state called?",
+      "correct": "A polis",
+      "incorrect": [
+        "A forum",
+        "A province",
+        "A colony"
+      ],
+      "explanation": "It's where words like 'politics' and 'police' come from."
+    },
+    {
+      "difficulty": 1,
+      "question": "What were heavily armed Greek foot soldiers called?",
+      "correct": "Hoplites",
+      "incorrect": [
+        "Legionaries",
+        "Centurions",
+        "Spartiates"
+      ],
+      "explanation": "They fought in a tight block called a phalanx."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which ancient Greek hero performed twelve labors?",
+      "correct": "Heracles",
+      "incorrect": [
+        "Perseus",
+        "Theseus",
+        "Achilles"
+      ],
+      "explanation": "The Romans called him Hercules."
+    },
+    {
+      "difficulty": 1,
+      "question": "In which Greek city were the ancient Olympic Games held?",
+      "correct": "Olympia",
+      "incorrect": [
+        "Athens",
+        "Sparta",
+        "Delphi"
+      ],
+      "explanation": "They were held every four years from 776 BC until about AD 393."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Roman emperor banned the ancient Olympic Games?",
+      "correct": "Theodosius I",
+      "incorrect": [
+        "Nero",
+        "Constantine",
+        "Augustus"
+      ],
+      "explanation": "He banned pagan festivals around AD 393.",
+      "status": "retired"
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Roman emperor competed in the Olympics and 'won' every event he entered?",
+      "correct": "Nero",
+      "incorrect": [
+        "Caligula",
+        "Hadrian",
+        "Commodus"
+      ],
+      "explanation": "He was declared winner of a chariot race even though he fell out."
+    },
+    {
+      "difficulty": 1,
+      "question": "What did the Romans build in AD 80 that could hold about 50,000 spectators?",
+      "correct": "The Colosseum",
+      "incorrect": [
+        "The Pantheon",
+        "The Circus Maximus",
+        "The Forum"
+      ],
+      "explanation": "Its real name was the Flavian Amphitheatre."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Roman emperors' family name was Flavian, the builders of the Colosseum?",
+      "correct": "Vespasian and his sons",
+      "incorrect": [
+        "Augustus and his heirs",
+        "Nero and his mother",
+        "Hadrian and Trajan"
+      ],
+      "explanation": "Vespasian started it and his son Titus finished it."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Roman general was Julius Caesar's great rival in the civil war of 49 BC?",
+      "correct": "Pompey",
+      "incorrect": [
+        "Crassus",
+        "Mark Antony",
+        "Sulla"
+      ],
+      "explanation": "Pompey fled to Egypt, where he was murdered in 48 BC."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which three men formed Rome's First Triumvirate?",
+      "correct": "Caesar, Pompey and Crassus",
+      "incorrect": [
+        "Caesar, Antony and Brutus",
+        "Octavian, Antony and Lepidus",
+        "Cicero, Cato and Caesar"
+      ],
+      "explanation": "They formed their alliance around 60 BC."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which very rich Roman crushed Spartacus' revolt?",
+      "correct": "Crassus",
+      "incorrect": [
+        "Pompey",
+        "Caesar",
+        "Sulla"
+      ],
+      "explanation": "He may have been the richest man in Rome."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Roman general finally beat Hannibal at Zama in 202 BC?",
+      "correct": "Scipio Africanus",
+      "incorrect": [
+        "Julius Caesar",
+        "Fabius Maximus",
+        "Cato the Elder"
+      ],
+      "explanation": "He earned the name 'Africanus' for his victory in North Africa."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Roman senator ended every speech by saying \"Carthage must be destroyed\"?",
+      "correct": "Cato the Elder",
+      "incorrect": [
+        "Cicero",
+        "Scipio",
+        "Seneca"
+      ],
+      "explanation": "Rome destroyed Carthage in 146 BC, three years after he died."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Roman philosopher was the tutor of Nero, who later ordered him to kill himself?",
+      "correct": "Seneca",
+      "incorrect": [
+        "Cicero",
+        "Marcus Aurelius",
+        "Epictetus"
+      ],
+      "explanation": "He was a leading Stoic philosopher."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which school of philosophy, taught by Marcus Aurelius, said to accept what you can't control?",
+      "correct": "Stoicism",
+      "incorrect": [
+        "Epicureanism",
+        "Cynicism",
+        "Skepticism"
+      ],
+      "explanation": "It was named after the Stoa, a porch in Athens where Zeno taught."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Roman emperor ruled from AD 14 to 37, after Augustus?",
+      "correct": "Tiberius",
+      "incorrect": [
+        "Caligula",
+        "Claudius",
+        "Nero"
+      ],
+      "explanation": "He spent his last years on the island of Capri."
+    },
+    {
+      "difficulty": 2,
+      "question": "Under which Roman emperor did Rome begin its conquest of Britain in AD 43?",
+      "correct": "Claudius",
+      "incorrect": [
+        "Julius Caesar",
+        "Hadrian",
+        "Nero"
+      ],
+      "explanation": "Caesar had raided Britain twice in 55 and 54 BC but didn't stay."
+    },
+    {
+      "difficulty": 2,
+      "question": "What was 'the Year of the Four Emperors'?",
+      "correct": "AD 69",
+      "incorrect": [
+        "AD 14",
+        "AD 117",
+        "AD 476"
+      ],
+      "explanation": "After Nero's death, Galba, Otho, Vitellius and Vespasian all held power within a year."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Roman emperor destroyed the Temple in Jerusalem in AD 70?",
+      "correct": "Titus",
+      "incorrect": [
+        "Nero",
+        "Hadrian",
+        "Vespasian"
+      ],
+      "explanation": "He did it as a general under his father; the Arch of Titus shows the temple treasures.",
+      "status": "retired"
+    },
+    {
+      "difficulty": 2,
+      "question": "What were the 'Five Good Emperors' of Rome known for?",
+      "correct": "A long era of peace and good rule",
+      "incorrect": [
+        "Converting Rome to Christianity",
+        "Founding the Republic",
+        "Losing the empire"
+      ],
+      "explanation": "Nerva, Trajan, Hadrian, Antoninus Pius and Marcus Aurelius ruled from 96 to 180."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which emperor split the Roman Empire into eastern and western halves to make it easier to rule?",
+      "correct": "Diocletian",
+      "incorrect": [
+        "Constantine",
+        "Theodosius",
+        "Justinian"
+      ],
+      "explanation": "He set up rule by four emperors around AD 293."
+    },
+    {
+      "difficulty": 2,
+      "question": "What was the time of relative peace in the Roman Empire from Augustus to about AD 180 called?",
+      "correct": "The Pax Romana",
+      "incorrect": [
+        "The Golden Republic",
+        "The Roman Spring",
+        "The Age of Caesar"
+      ],
+      "explanation": "It means 'Roman Peace.'"
+    },
+    {
+      "difficulty": 2,
+      "question": "What was the Roman Republic's emergency ruler with total power for six months called?",
+      "correct": "A dictator",
+      "incorrect": [
+        "A consul",
+        "A tribune",
+        "A censor"
+      ],
+      "explanation": "Caesar was made 'dictator for life' weeks before he was killed."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Roman farmer left his plow to save Rome and then returned to his farm?",
+      "correct": "Cincinnatus",
+      "incorrect": [
+        "Cato",
+        "Camillus",
+        "Horatius"
+      ],
+      "explanation": "The city of Cincinnati is named after a society honoring him."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which last king of Rome was overthrown in 509 BC, creating the Republic?",
+      "correct": "Tarquin the Proud",
+      "incorrect": [
+        "Romulus",
+        "Numa Pompilius",
+        "Servius Tullius"
+      ],
+      "explanation": "Romans hated the word 'king' for centuries afterward."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Greek city-state's laws were written by Lycurgus?",
+      "correct": "Sparta",
+      "incorrect": [
+        "Athens",
+        "Corinth",
+        "Thebes"
+      ],
+      "explanation": "He may be a legend rather than a real person."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Athenian lawmaker is famous for harsh laws, giving us the word 'draconian'?",
+      "correct": "Draco",
+      "incorrect": [
+        "Solon",
+        "Cleisthenes",
+        "Pericles"
+      ],
+      "explanation": "Around 621 BC his laws made even small crimes punishable by death."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Athenian is called the 'father of democracy' for his reforms in 508 BC?",
+      "correct": "Cleisthenes",
+      "incorrect": [
+        "Pericles",
+        "Solon",
+        "Draco"
+      ],
+      "explanation": "He organized citizens into ten tribes to share power."
+    },
+    {
+      "difficulty": 2,
+      "question": "What did Athenians write on pottery shards to vote someone out of the city for ten years?",
+      "correct": "The person's name",
+      "incorrect": [
+        "A curse",
+        "A tax amount",
+        "A riddle"
+      ],
+      "explanation": "It's where the word 'ostracism' comes from."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Athenian general built up the navy that won at Salamis?",
+      "correct": "Themistocles",
+      "incorrect": [
+        "Pericles",
+        "Miltiades",
+        "Leonidas"
+      ],
+      "explanation": "Athens later ostracized him, and he ended up serving Persia."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Greek historian wrote about the Peloponnesian War, in which he fought?",
+      "correct": "Thucydides",
+      "incorrect": [
+        "Herodotus",
+        "Xenophon",
+        "Plutarch"
+      ],
+      "explanation": "He was exiled after failing to save a city as a general."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which disease struck Athens in 430 BC during the war with Sparta, killing Pericles?",
+      "correct": "A plague",
+      "incorrect": [
+        "Malaria",
+        "Leprosy",
+        "Smallpox"
+      ],
+      "explanation": "Nobody knows for sure which disease it was; it may have been typhus or typhoid."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Greek philosopher started a school in Athens called the Lyceum?",
+      "correct": "Aristotle",
+      "incorrect": [
+        "Plato",
+        "Socrates",
+        "Epicurus"
+      ],
+      "explanation": "He taught while walking around, so his followers were called Peripatetics."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Greek playwright wrote comedies like \"The Clouds,\" which mocked Socrates?",
+      "correct": "Aristophanes",
+      "incorrect": [
+        "Sophocles",
+        "Euripides",
+        "Aeschylus"
+      ],
+      "explanation": "He wrote around 40 plays; 11 survive."
+    },
+    {
+      "difficulty": 2,
+      "question": "At which 338 BC battle did Philip II of Macedon conquer Greece?",
+      "correct": "Chaeronea",
+      "incorrect": [
+        "Marathon",
+        "Thermopylae",
+        "Gaugamela"
+      ],
+      "explanation": "The young Alexander led the cavalry charge."
+    },
+    {
+      "difficulty": 2,
+      "question": "At which 331 BC battle did Alexander the Great decisively beat Darius III?",
+      "correct": "Gaugamela",
+      "incorrect": [
+        "Issus",
+        "Granicus",
+        "Hydaspes"
+      ],
+      "explanation": "It was fought in what's now northern Iraq."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Greek city did Alexander the Great destroy for rebelling in 335 BC?",
+      "correct": "Thebes",
+      "incorrect": [
+        "Athens",
+        "Sparta",
+        "Corinth"
+      ],
+      "explanation": "He spared only the temples and the poet Pindar's house."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which island city did Alexander besiege for seven months by building a causeway to it?",
+      "correct": "Tyre",
+      "incorrect": [
+        "Rhodes",
+        "Crete",
+        "Cyprus"
+      ],
+      "explanation": "The causeway, built in 332 BC, still connects it to the mainland."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Greek mathematician discovered how buoyancy works and designed war machines for Syracuse?",
+      "correct": "Archimedes",
+      "incorrect": [
+        "Euclid",
+        "Hero of Alexandria",
+        "Thales"
+      ],
+      "explanation": "Legend says he used mirrors to set Roman ships on fire."
+    },
+    {
+      "difficulty": 2,
+      "question": "What was the name of the warship with three rows of oars used by the Greeks?",
+      "correct": "The trireme",
+      "incorrect": [
+        "The galleon",
+        "The longship",
+        "The quinquereme"
+      ],
+      "explanation": "It had about 170 rowers and a bronze ram at the front."
+    },
+    {
+      "difficulty": 2,
+      "question": "What did the Spartans call their state-owned slaves?",
+      "correct": "Helots",
+      "incorrect": [
+        "Serfs",
+        "Plebeians",
+        "Perioikoi"
+      ],
+      "explanation": "They greatly outnumbered the Spartans, who feared a revolt."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which city did Constantine name after himself in AD 330?",
+      "correct": "Constantinople",
+      "incorrect": [
+        "Constantine, Algeria",
+        "Constanța",
+        "Constance"
+      ],
+      "explanation": "It's now Istanbul."
+    },
+    {
+      "difficulty": 2,
+      "question": "At which battle did Constantine see a cross in the sky before winning in AD 312?",
+      "correct": "The Milvian Bridge",
+      "incorrect": [
+        "Adrianople",
+        "Actium",
+        "Châlons"
+      ],
+      "explanation": "He was told 'in this sign you will conquer.'"
+    },
+    {
+      "difficulty": 2,
+      "question": "At which AD 378 battle did the Goths kill the Roman emperor Valens?",
+      "correct": "Adrianople",
+      "incorrect": [
+        "The Milvian Bridge",
+        "Teutoburg",
+        "Cannae"
+      ],
+      "explanation": "It was one of Rome's worst defeats."
+    },
+    {
+      "difficulty": 2,
+      "question": "At which 216 BC battle did Hannibal wipe out a huge Roman army?",
+      "correct": "Cannae",
+      "incorrect": [
+        "Zama",
+        "Trebia",
+        "Lake Trasimene"
+      ],
+      "explanation": "Around 50,000 Romans may have died in a single day."
+    },
+    {
+      "difficulty": 2,
+      "question": "Who was the last emperor of the Western Roman Empire?",
+      "correct": "Romulus Augustulus",
+      "incorrect": [
+        "Constantine XI",
+        "Theodosius I",
+        "Justinian"
+      ],
+      "explanation": "He was a teenager when Odoacer removed him in 476."
+    },
+    {
+      "difficulty": 2,
+      "question": "In what year did Constantinople fall to the Ottoman Turks, ending the Byzantine Empire?",
+      "correct": "1453",
+      "incorrect": [
+        "1066",
+        "1204",
+        "1492"
+      ],
+      "explanation": "The last emperor, Constantine XI, died defending the walls."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Byzantine empress, once an actress, was co-ruler with Justinian?",
+      "correct": "Theodora",
+      "incorrect": [
+        "Irene",
+        "Zoe",
+        "Helena"
+      ],
+      "explanation": "She convinced Justinian not to flee during the Nika riots in 532."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Roman emperor's mother, Helena, was said to have found the True Cross in Jerusalem?",
+      "correct": "Constantine",
+      "incorrect": [
+        "Nero",
+        "Augustus",
+        "Hadrian"
+      ],
+      "explanation": "She was later made a saint."
+    },
+    {
+      "difficulty": 2,
+      "question": "What did Roman emperors celebrate a big victory with, parading through Rome?",
+      "correct": "A triumph",
+      "incorrect": [
+        "A carnival",
+        "A jubilee",
+        "An ovation feast"
+      ],
+      "explanation": "A slave reportedly rode behind the general whispering, 'Remember you are mortal.'"
+    }
+  ]
 }

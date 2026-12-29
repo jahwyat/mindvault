@@ -299,7 +299,8 @@
     "French Horn",
     "Flute",
     "Bass"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -1707,7 +1708,8 @@
     "Boston, Mass",
     "Chicago, Illinois",
     "New York, New york"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -3412,7 +3414,8 @@
     "The Fabulous Flames",
     "The Avons",
     "The Fames"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -5051,7 +5054,8 @@
     "Sarah",
     "Stephanie",
     "Audrey"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -5216,7 +5220,8 @@
     "Dutch",
     "Spanish",
     "Hungarian"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -5227,7 +5232,8 @@
     "Bosnia and Herzegovina",
     "Czech Republic",
     "Slovakia"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -6426,7 +6432,8 @@
     "Elle",
     "Cosmopolitan",
     "Harpers Bazaar"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -9077,7 +9084,8 @@
     "Kim Stanley",
     "Anne Bancroft",
     "Geraldine Page"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -10749,7 +10757,8 @@
     "Uta Hagen",
     "Sir Richard Partons",
     "Stella Adler"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -11475,7 +11484,8 @@
     "Mariah Carey",
     "Lauryn Hill",
     "Beyonce Knowles"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -11673,7 +11683,8 @@
     "Inspiration",
     "The Temptress",
     "Romance"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -12025,7 +12036,8 @@
     "Nicolas Cage",
     "Michael Douglas",
     "Tom Hanks"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -12828,7 +12840,8 @@
     "Frank Bignale Sr.",
     "Jack Barnes",
     "Roger Strong"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -14170,7 +14183,8 @@
     "Paul Newman",
     "Robert Redford",
     "Clint Eastwood"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -15050,7 +15064,8 @@
     "1957",
     "1950",
     "1951"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -15600,7 +15615,8 @@
     "architecture",
     "drama",
     "pre-med"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -16436,7 +16452,8 @@
     "The Peace Creeps",
     "The Line",
     "The Winner"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -18504,7 +18521,8 @@
     "1952",
     "1972",
     "1960"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -22178,7 +22196,8 @@
     "The Dick Van Dycke Show",
     "The Real McCoys",
     "The Bill Dana Show"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -22497,7 +22516,8 @@
     "The Tonight Show with Jack Paar",
     "The Ed Sullivan Show",
     "Playhouse 90"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -22816,7 +22836,8 @@
     "Nick Jonas",
     "Kenneth Jonas",
     "Kevin Jonas"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -24851,7 +24872,8 @@
     "Drake and Josh",
     "Neutron, Boy Genius",
     "The fairly odd parents"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -25621,7 +25643,8 @@
     "the with",
     "their stepfather",
     "their mother"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -26116,7 +26139,8 @@
     "Tonks",
     "Severus Snape",
     "Professor Lupin"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -28052,7 +28076,8 @@
     "2",
     "4",
     "1"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -29603,7 +29628,8 @@
     "Middle Ages",
     "Romanticism",
     "Baroque"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -30626,7 +30652,8 @@
     "Newark",
     "New Haven",
     "Boca Raton"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -30901,7 +30928,8 @@
     "Turkey",
     "Italy",
     "Russia"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -31605,7 +31633,8 @@
     "Tigris",
     "Ganges",
     "Mekong"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -32155,7 +32184,8 @@
     "Detroit",
     "Taos",
     "Dearborn"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -32947,7 +32977,8 @@
     "Vatican",
     "Monaco",
     "Malta"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -32958,7 +32989,8 @@
     "Dinar",
     "Krona",
     "Florin"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -33684,7 +33716,8 @@
     "55",
     "0",
     "1"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -33937,7 +33970,8 @@
     "The Milky Way",
     "The Boom",
     "Y-Chromosome"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -34157,7 +34191,8 @@
     "The Commonwealth of Rhode Island and Narragansett Bay",
     "The Commonwealth of Rhode Island",
     "The State of Rhode Island and Narragansett Bay"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -34223,7 +34258,8 @@
     "At 12 noon and 12 midnight",
     "Only at midnight",
     "Only at noon"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -34465,7 +34501,8 @@
     "The opening of La Scala in Milan",
     "The opening of the Panama Canal",
     "The opening of the National Opera House in Rome"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -34927,7 +34964,8 @@
     "Saratoga, NY",
     "Augusta, GA",
     "Mobile, Alabama"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -35180,7 +35218,8 @@
     "Continuum Theorem",
     "Fermats Last Theorem",
     "Goldbachs Theorem"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -35763,7 +35802,8 @@
     "Uruguay",
     "Uganda",
     "Uzbekistan"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -35917,7 +35957,8 @@
     "South Africa",
     "Algeria",
     "Egypt"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -36027,7 +36068,8 @@
     "A kind of pie",
     "A type of computer",
     "A type of car"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -36599,7 +36641,8 @@
     "Bremen",
     "Wright",
     "Turnbull"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -37457,7 +37500,8 @@
     "Mass",
     "Speed",
     "Weight"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -37864,7 +37908,8 @@
     "A Lovers Complaint",
     "Romeo and Juliet",
     "The Winters Tale"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -37941,7 +37986,8 @@
     "Illinois",
     "Alabama",
     "Colorado"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -38370,7 +38416,8 @@
     "Bette Midler",
     "Bob Hope",
     "Steve Allen"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -39327,7 +39374,8 @@
     "Tetris",
     "Myst",
     "Pong"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -39613,7 +39661,8 @@
     "Forget Him",
     "Mandy",
     "Love Me Tender"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -39624,7 +39673,8 @@
     "Theme from Exodus",
     "Telstar",
     "Old Cape Cod"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -40174,7 +40224,8 @@
     "Zero Mostel",
     "Jimmy Broderick",
     "Luther Adler"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -40350,7 +40401,8 @@
     "Medium Earth Orbit",
     "Elliptic Orbit",
     "High Earth Orbit"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -40724,7 +40776,8 @@
     "The Future",
     "Prophecies Gleaned from the Bible",
     "The Next Coming"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -41692,7 +41745,8 @@
     "GoldenEye007",
     "Grand Theft Auto",
     "StarCraft"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -41802,7 +41856,8 @@
     "James Braddock",
     "Marcel Cerdan",
     "Nino Benvenuti"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -42891,7 +42946,8 @@
     "Clear",
     "Pink",
     "Blue"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -43078,7 +43134,8 @@
     "1794",
     "1795",
     "1793"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -43463,7 +43520,8 @@
     "F/A18 Super Hornet",
     "F-5 Tiger",
     "P-47 Thunderbolt"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -43518,7 +43576,8 @@
     "Cobra",
     "Thunderbolt",
     "Tiger"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -43650,7 +43709,8 @@
     "Phoenix, Arizona",
     "Oak Brook, Illinois",
     "Arcadia, California"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -43815,7 +43875,8 @@
     "Baltimore",
     "Washington",
     "Charlotte"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -43859,7 +43920,8 @@
     "Johnny Carson",
     "Steve Allen",
     "Jay Leno"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -44222,7 +44284,8 @@
     "Norway",
     "Sweden",
     "The US"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -44244,7 +44307,8 @@
     "Versace",
     "Chanel",
     "Dior"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -44332,7 +44396,8 @@
     "Brazil",
     "USA",
     "Australia"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -44387,7 +44452,8 @@
     "Pearl",
     "Red",
     "Tumen"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -46708,7 +46774,8 @@
     "Northeast Airlines",
     "Southwest Airlines",
     "Southeast Airlines"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -46851,7 +46918,8 @@
     "The asthenosphere",
     "The inner core",
     "The mantle"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -49271,7 +49339,8 @@
     "Los Angeles Kings",
     "St Louis Blues",
     "New York Rangers"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -49986,7 +50055,8 @@
     "Arkansas",
     "Colorado",
     "Hudson"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -51031,7 +51101,8 @@
     "Ohio",
     "Iowa",
     "Indiana"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -52549,7 +52620,8 @@
     "Spice",
     "Sympathy",
     "Justice"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -52571,7 +52643,8 @@
     "Greek",
     "Hebrew",
     "Old Germanic"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -53253,7 +53326,8 @@
     "South Africa",
     "United Arab Emirates",
     "China"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -53374,7 +53448,8 @@
     "Donald Trump",
     "City Council",
     "NYPD"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -53561,7 +53636,8 @@
     "The Congo",
     "Vietnam",
     "Sudan"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -54848,7 +54924,8 @@
     "Birmingham, Alabama",
     "Savannah, Georgia",
     "Kansas City, Missouri"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -55167,7 +55244,8 @@
     "Tender Is the Night",
     "The Beautiful and Damned",
     "This Side of Paradise"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -55376,7 +55454,8 @@
     "Utah",
     "Ohio",
     "Massachusetts"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -55915,7 +55994,8 @@
     "America",
     "The Who",
     "The Beatles"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -56619,7 +56699,8 @@
     "Ireland",
     "Canada",
     "Italy"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -56872,7 +56953,8 @@
     "New Jersey",
     "Hawaii",
     "Alaska"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -57554,7 +57636,8 @@
     "James Monroe",
     "Andrew Jackson",
     "George Washington"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -57840,7 +57923,8 @@
     "Storms",
     "War",
     "Death"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -58753,7 +58837,8 @@
     "Stadium seating theater",
     "Ticket register",
     "Concession stand"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -59963,7 +60048,8 @@
     "Ukraine",
     "Macedonia",
     "Romania"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -60315,7 +60401,8 @@
     "Bulgaria",
     "Greece",
     "Macedonia"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -62108,7 +62195,8 @@
     "Julio 204",
     "Filbo 234",
     "San 313"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -62350,7 +62438,8 @@
     "Yves Saint Laurent",
     "John Galiano",
     "Shiseido"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -62471,7 +62560,8 @@
     "Rosa eglanteria",
     "Rosa canina",
     "Rosa gigantea"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -62625,7 +62715,8 @@
     "Mao Tse-tung",
     "Lao Tse",
     "Ho Shi Min"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -62867,7 +62958,8 @@
     "Lilac",
     "Iris",
     "Rose"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -63230,7 +63322,8 @@
     "Intelligence",
     "Health",
     "Posterity"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -64165,7 +64258,8 @@
     "Charlie Brown",
     "Linus",
     "Sally"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -64561,7 +64655,8 @@
     "China",
     "Peru",
     "Colombia"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -64682,7 +64777,8 @@
     "Lyon, France",
     "Barcelona, Spain",
     "Moscow, Russia"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -65166,7 +65262,8 @@
     "corzetti",
     "fiori",
     "fiorentine"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -66387,7 +66484,8 @@
     "Westwooden",
     "Worlds End",
     "Vivere"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -66871,7 +66969,8 @@
     "Grass",
     "Grains",
     "Whey"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -67047,7 +67146,8 @@
     "Spain",
     "South Korea",
     "France"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -67113,7 +67213,8 @@
     "Bolivia",
     "Brazil",
     "Argentina"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -67751,7 +67852,8 @@
     "Pulp of the fruit",
     "Skin of the fruit",
     "Seeds"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -69016,7 +69118,8 @@
     "The Czech Republic",
     "Germany",
     "The Netherlands"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -69093,7 +69196,8 @@
     "sparging",
     "mashing",
     "boiling"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -69412,7 +69516,8 @@
     "Brasil",
     "Zimbabwe",
     "Indonesia"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -69819,7 +69924,8 @@
     "Montana",
     "New York",
     "California"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -69918,7 +70024,8 @@
     "Libya",
     "Iraq",
     "Morocco"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -69984,7 +70091,8 @@
     "Belladonna",
     "Hemlock",
     "Foxglove"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -70083,7 +70191,8 @@
     "No fat is used",
     "Vegetable oil",
     "Palm oil"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -74637,7 +74746,8 @@
     "All the Presidents Men",
     "The Bourne Identity",
     "Spy Game"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -74857,7 +74967,8 @@
     "Kyoko Iwasaki",
     "Franziska van Almsick",
     "Jennifer Thompson"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -76386,7 +76497,8 @@
     "paprika",
     "chive",
     "basil"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -76837,7 +76949,8 @@
     "Snow White",
     "Cinderella",
     "Belle"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -77244,7 +77357,8 @@
     "F. Scott Fitzgerald",
     "John Steinbeck",
     "Gertrude Stein"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -78509,7 +78623,8 @@
     "There were significant battles in all three of these territories.",
     "California",
     "New Mexico"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -78652,7 +78767,8 @@
     "2009",
     "2005",
     "1997"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -78828,7 +78944,8 @@
     "Sigmund Freud",
     "Johann Strauss I",
     "Maria Theresia"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -81094,7 +81211,8 @@
     "Homo neanderthalensis",
     "Homo heidelbergensis",
     "Homo rhodesiensis"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -81138,7 +81256,8 @@
     "Daspletosaurus",
     "Velociraptor",
     "Dynamosaurus"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -82744,7 +82863,8 @@
     "Theodore Roosevelt",
     "Ronald Reagan",
     "Franklin Delano Roosevelt"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -84702,7 +84822,8 @@
     "Julian",
     "Timmy",
     "George"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -87320,7 +87441,8 @@
     "Iran",
     "Afghanistan",
     "Iceland"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -88255,7 +88377,8 @@
     "An ax",
     "A train ticket to Washington, D.C.",
     "His first stove pipe hat"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -88684,7 +88807,8 @@
     "John McGehee",
     "Kim Ajustar",
     "Charles Freehy"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -89179,7 +89303,8 @@
     "Mount Elbrus",
     "Dengali",
     "Mount Washington"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -89223,7 +89348,8 @@
     "Branson",
     "Morley",
     "Hillary"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -89256,7 +89382,8 @@
     "Whittier",
     "McKinley",
     "Denali"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -89289,7 +89416,8 @@
     "Caligula",
     "Augustus Magnus",
     "Nero"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -90499,7 +90627,8 @@
     "Christianity",
     "Islam",
     "Buddhism"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -91181,7 +91310,8 @@
     "Garabogazkol Bay",
     "Dead Sea",
     "Caspian Sea"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -91753,7 +91883,8 @@
     "Guru Granth Sahib",
     "Guru Angad",
     "Guru Har Gobind"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -92028,7 +92159,8 @@
     "Diane Julie Abbott",
     "Queen Victoria",
     "Elizabeth Furse"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -92039,7 +92171,8 @@
     "John Paul I",
     "Benedict XVI",
     "Blessed John XXIII"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -92369,7 +92502,8 @@
     "Gaspar Corte Real",
     "Hernando Cortes",
     "Ferdinand Magellan"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -92952,7 +93086,8 @@
     "Detroit",
     "San Francisco",
     "Chicago"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -94448,7 +94583,8 @@
     "Sally Ride",
     "Belva Lockwood",
     "Antoinette Blackwell"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -95119,7 +95255,8 @@
     "Privateers",
     "Buccaneers",
     "Crusaders"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -95977,7 +96114,8 @@
     "9",
     "11",
     "12"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -96043,7 +96181,8 @@
     "Rita Mae Greener",
     "Alice B. Woodward",
     "Henrietta Rae"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -96076,7 +96215,8 @@
     "Mary Knowles",
     "Marie Knoust",
     "Marianne Krowles"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -96780,7 +96920,8 @@
     "Harry S. Truman",
     "Lyndon B. Johnson",
     "Richard M. Nixon"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -96978,7 +97119,8 @@
     "Mel Brooks",
     "Tom Kenny",
     "John Steinbeck"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -97132,7 +97274,8 @@
     "Fourth",
     "First",
     "Third"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -97220,7 +97363,8 @@
     "Osiris",
     "Tammuz 1",
     "Osirius"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -97682,7 +97826,8 @@
     "Tender Is the Night",
     "The Beautiful and Damned",
     "This Side of Paradise"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -101037,7 +101182,8 @@
     "Nouvelle-Écosse",
     "New Scotland",
     "Alba Nuadh"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -101609,7 +101755,8 @@
     "The Audacity of a Nation",
     "The Audacity of War",
     "The Audacity of Afro-Americans"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -102049,7 +102196,8 @@
     "Elizabeth Taylor",
     "Audrey Hepburn",
     "Audrey Manson"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -103193,7 +103341,8 @@
     "Edwin H. Armstrong",
     "Henri Coanda",
     "Alexander Graham Bell"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -103600,7 +103749,8 @@
     "Oscar Wilde",
     "Charles Dickens",
     "William Blake"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -104106,7 +104256,8 @@
     "France",
     "Spain",
     "England"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -104282,7 +104433,8 @@
     "Illinois State University",
     "Harvard",
     "UCLA"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -104458,7 +104610,8 @@
     "Texas",
     "Hawaii",
     "Maryland"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -105393,7 +105546,8 @@
     "Riemann",
     "Escher",
     "Bernoulli"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -107989,7 +108143,8 @@
     "Whig",
     "Labor",
     "Ha Eretz"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -108946,7 +109101,8 @@
     "Time Magazine",
     "Washington Post",
     "Atlanta Journal Constitution"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -109958,7 +110114,8 @@
     "Anne",
     "Katherine of Aragon",
     "Elizabeth I"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -111564,7 +111721,8 @@
     "Fish",
     "Cattle",
     "Game"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -111762,7 +111920,8 @@
     "Walter Burley",
     "John Locke",
     "Humphry Ditton"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -111839,7 +111998,8 @@
     "John Bunny",
     "Ronald A. Reader",
     "Albert E. Smith"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -112015,7 +112175,8 @@
     "Suicide",
     "Murder",
     "Puerperal fever"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -112180,7 +112341,8 @@
     "John Cabot",
     "Martin Waldseemuller",
     "Leonardo da Vinchi"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -112884,7 +113046,8 @@
     "Liverpool",
     "Manchester United",
     "Chelsea"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -113445,7 +113608,8 @@
     "Brandon Boyd",
     "Tom DeLonge",
     "Travis Barker"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -113940,7 +114104,8 @@
     "Mulford B. Foster",
     "Henry Hudson",
     "Jeremy Curl"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -114182,7 +114347,8 @@
     "Kingly Speech",
     "Diamond Speech",
     "Speech of Reason"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -116547,7 +116713,8 @@
     "Socrates",
     "Paul",
     "Aristotle"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -119099,7 +119266,8 @@
     "Footloose",
     "My Dog Skip",
     "Shes Having a Baby"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -122355,7 +122523,8 @@
     "Arwen",
     "Gandalf",
     "Elrond"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -123147,7 +123316,8 @@
     "Schem",
     "Baghdad",
     "Tehran"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -124830,7 +125000,8 @@
     "Woodrow Wilson",
     "Andrew Johnson",
     "James Garfield"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -125314,7 +125485,8 @@
     "Neon",
     "Duchess",
     "Garfield"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -127624,7 +127796,8 @@
     "Egypt",
     "Congo",
     "South Africa"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -129186,7 +129359,8 @@
     "Jaundice",
     "Heart attack",
     "Diabetes"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -129714,7 +129888,8 @@
     "Run",
     "Get",
     "Go"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -130990,7 +131165,8 @@
     "1984",
     "1985",
     "1986"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -131375,7 +131551,8 @@
     "Ireland",
     "Australia",
     "Germany"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -131793,7 +131970,8 @@
     "Chiang Kai-shek",
     "Nasakoto Yakata",
     "Mao Zedong"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -133861,7 +134039,8 @@
     "Oldsmobile",
     "Duesenberg",
     "Auburn"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -134070,7 +134249,8 @@
     "John",
     "Luke",
     "Mark"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -134125,7 +134305,8 @@
     "Psalms",
     "Acts",
     "Luke"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -135610,7 +135791,8 @@
     "bananas",
     "seedless watermelon",
     "oranges"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -135995,7 +136177,8 @@
     "Beraishees",
     "Devarim",
     "Shimote"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -136127,7 +136310,8 @@
     "Dalai Lama",
     "Thich Nhat Hanh",
     "Pema Chodren"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -136897,7 +137081,8 @@
     "Eve",
     "The fishes of the waters",
     "The birds of prey"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -137513,7 +137698,8 @@
     "Room 222",
     "All in the Family",
     "Good Times"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -137601,7 +137787,8 @@
     "Jeopardy",
     "The $64,000 Challenge",
     "The $64,000 Question"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -137755,7 +137942,8 @@
     "Polar molecules",
     "Free electrons",
     "Salts"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -139383,7 +139571,8 @@
     "KTVA",
     "KYES",
     "KTUU"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -140109,7 +140298,8 @@
     "Dr. Dre",
     "Ja Rule",
     "Timbaland"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",
@@ -140263,7 +140453,8 @@
     "Ohio",
     "Oregon",
     "California"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "general",

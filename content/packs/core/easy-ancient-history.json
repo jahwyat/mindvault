@@ -1,2195 +1,2194 @@
 {
- "pack": "core-easy",
- "category": "ancient-history",
- "questions": [
-  {
-   "difficulty": 1,
-   "question": "Which ancient civilization built the pyramids of Giza?",
-   "correct": "The ancient Egyptians",
-   "incorrect": [
-    "The Romans",
-    "The Greeks",
-    "The Aztecs"
-   ],
-   "explanation": "The Great Pyramid was built for the pharaoh Khufu."
-  },
-  {
-   "difficulty": 1,
-   "question": "What were the rulers of ancient Egypt called?",
-   "correct": "Pharaohs",
-   "incorrect": [
-    "Emperors",
-    "Caesars",
-    "Sultans"
-   ],
-   "explanation": "The word comes from an Egyptian term for 'great house'."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which river was the lifeline of ancient Egypt?",
-   "correct": "The Nile",
-   "incorrect": [
-    "The Tigris",
-    "The Euphrates",
-    "The Jordan"
-   ],
-   "explanation": "Its yearly floods made farming possible."
-  },
-  {
-   "difficulty": 1,
-   "question": "What did ancient Egyptians do to preserve bodies for the afterlife?",
-   "correct": "Mummify them",
-   "incorrect": [
-    "Burn them",
-    "Freeze them",
-    "Bury them at sea"
-   ],
-   "explanation": "Mummification could take about 70 days."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which ancient Egyptian boy king's tomb was found nearly intact in 1922?",
-   "correct": "Tutankhamun",
-   "incorrect": [
-    "Ramesses II",
-    "Cleopatra",
-    "Khufu"
-   ],
-   "explanation": "Howard Carter found it in the Valley of the Kings."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which famous queen of Egypt was linked with Julius Caesar and Mark Antony?",
-   "correct": "Cleopatra",
-   "incorrect": [
-    "Nefertiti",
-    "Hatshepsut",
-    "Isis"
-   ],
-   "explanation": "She was the last active ruler of Ptolemaic Egypt."
-  },
-  {
-   "difficulty": 1,
-   "question": "What is the giant statue with a lion's body and a human head near the pyramids?",
-   "correct": "The Great Sphinx",
-   "incorrect": [
-    "The Colossus",
-    "The Minotaur",
-    "The Griffin"
-   ],
-   "explanation": "It sits on the Giza plateau."
-  },
-  {
-   "difficulty": 1,
-   "question": "What was the picture writing of ancient Egypt called?",
-   "correct": "Hieroglyphics",
-   "incorrect": [
-    "Cuneiform",
-    "Runes",
-    "Sanskrit"
-   ],
-   "explanation": "Hieroglyphs mix pictures with sound signs."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which stone helped scholars decode Egyptian hieroglyphs?",
-   "correct": "The Rosetta Stone",
-   "incorrect": [
-    "The Blarney Stone",
-    "The Stone of Destiny",
-    "The Moonstone"
-   ],
-   "explanation": "It has the same text in three scripts."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which empire built the Colosseum?",
-   "correct": "The Roman Empire",
-   "incorrect": [
-    "The Greek Empire",
-    "The Persian Empire",
-    "The Ottoman Empire"
-   ],
-   "explanation": "It was finished in 80 AD under Emperor Titus."
-  },
-  {
-   "difficulty": 1,
-   "question": "What were fighters who battled in Roman arenas called?",
-   "correct": "Gladiators",
-   "incorrect": [
-    "Spartans",
-    "Legionnaires",
-    "Knights"
-   ],
-   "explanation": "Gladiators fought for crowds in places like the Colosseum."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Roman leader was stabbed on the Ides of March?",
-   "correct": "Julius Caesar",
-   "incorrect": [
-    "Augustus",
-    "Nero",
-    "Caligula"
-   ],
-   "explanation": "He was killed in 44 BC."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which city was the capital of the Roman Empire for most of its history?",
-   "correct": "Rome",
-   "incorrect": [
-    "Athens",
-    "Alexandria",
-    "Carthage"
-   ],
-   "explanation": "Constantinople later became the eastern capital."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which volcano buried the Roman city of Pompeii?",
-   "correct": "Mount Vesuvius",
-   "incorrect": [
-    "Mount Etna",
-    "Mount Olympus",
-    "Mount Fuji"
-   ],
-   "explanation": "It erupted in 79 AD."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Roman city was buried by Mount Vesuvius in 79 AD?",
-   "correct": "Pompeii",
-   "incorrect": [
-    "Rome",
-    "Venice",
-    "Florence"
-   ],
-   "explanation": "Its ash-covered ruins were rediscovered in the 1700s."
-  },
-  {
-   "difficulty": 1,
-   "question": "What language did the ancient Romans speak?",
-   "correct": "Latin",
-   "incorrect": [
-    "Greek",
-    "Italian",
-    "Hebrew"
-   ],
-   "explanation": "Latin is the root of Spanish, French, Italian and more."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Roman emperor is famous for supposedly fiddling while Rome burned?",
-   "correct": "Nero",
-   "incorrect": [
-    "Augustus",
-    "Julius Caesar",
-    "Marcus Aurelius"
-   ],
-   "explanation": "The story is a legend; the fiddle hadn't been invented yet."
-  },
-  {
-   "difficulty": 1,
-   "question": "Who was the first Roman emperor?",
-   "correct": "Augustus",
-   "incorrect": [
-    "Julius Caesar",
-    "Nero",
-    "Constantine"
-   ],
-   "explanation": "Julius Caesar was a dictator, never emperor."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Roman wall was built across northern England?",
-   "correct": "Hadrian's Wall",
-   "incorrect": [
-    "The Great Wall",
-    "The Berlin Wall",
-    "The Wall of Troy"
-   ],
-   "explanation": "Emperor Hadrian ordered it around 122 AD."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which ancient Greek city is famous for its fierce warriors?",
-   "correct": "Sparta",
-   "incorrect": [
-    "Athens",
-    "Corinth",
-    "Troy"
-   ],
-   "explanation": "Spartan boys trained for war from age seven."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Greek city is called the birthplace of democracy?",
-   "correct": "Athens",
-   "incorrect": [
-    "Sparta",
-    "Rome",
-    "Troy"
-   ],
-   "explanation": "Athenian citizens voted directly on laws."
-  },
-  {
-   "difficulty": 1,
-   "question": "Where were the ancient Olympic Games held?",
-   "correct": "Olympia, Greece",
-   "incorrect": [
-    "Rome, Italy",
-    "Athens, Greece",
-    "Sparta, Greece"
-   ],
-   "explanation": "The games honored Zeus."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which famous temple stands on the Acropolis in Athens?",
-   "correct": "The Parthenon",
-   "incorrect": [
-    "The Pantheon",
-    "The Colosseum",
-    "The Temple of Zeus"
-   ],
-   "explanation": "It was dedicated to the goddess Athena."
-  },
-  {
-   "difficulty": 1,
-   "question": "What was the wooden trick the Greeks used to get into Troy?",
-   "correct": "The Trojan Horse",
-   "incorrect": [
-    "The Trojan Bull",
-    "The Golden Ram",
-    "The Siege Tower"
-   ],
-   "explanation": "Greek soldiers hid inside it."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which blind poet is credited with the Iliad and the Odyssey?",
-   "correct": "Homer",
-   "incorrect": [
-    "Virgil",
-    "Sophocles",
-    "Plato"
-   ],
-   "explanation": "Very little is known about Homer's life."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Greek hero is the main character of the Odyssey?",
-   "correct": "Odysseus",
-   "incorrect": [
-    "Achilles",
-    "Hercules",
-    "Perseus"
-   ],
-   "explanation": "His trip home from Troy takes ten years."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Greek warrior was only vulnerable at his heel?",
-   "correct": "Achilles",
-   "incorrect": [
-    "Hercules",
-    "Odysseus",
-    "Hector"
-   ],
-   "explanation": "That's where the term 'Achilles' heel' comes from."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Macedonian king conquered an empire from Greece to India?",
-   "correct": "Alexander the Great",
-   "incorrect": [
-    "Julius Caesar",
-    "Genghis Khan",
-    "Darius the Great"
-   ],
-   "explanation": "He died at 32 without losing a battle."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Greek philosopher was sentenced to death by drinking hemlock?",
-   "correct": "Socrates",
-   "incorrect": [
-    "Plato",
-    "Aristotle",
-    "Pythagoras"
-   ],
-   "explanation": "He was executed in Athens in 399 BC."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Greek philosopher was Alexander the Great's tutor?",
-   "correct": "Aristotle",
-   "incorrect": [
-    "Plato",
-    "Socrates",
-    "Homer"
-   ],
-   "explanation": "Aristotle taught him as a teenager."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Greek mathematician has a famous theorem about right triangles?",
-   "correct": "Pythagoras",
-   "incorrect": [
-    "Euclid",
-    "Archimedes",
-    "Plato"
-   ],
-   "explanation": "a² + b² = c²."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Greek inventor supposedly shouted 'Eureka!' in his bath?",
-   "correct": "Archimedes",
-   "incorrect": [
-    "Pythagoras",
-    "Euclid",
-    "Aristotle"
-   ],
-   "explanation": "He'd figured out how to measure volume by displacement."
-  },
-  {
-   "difficulty": 1,
-   "question": "Who was the king of the Greek gods?",
-   "correct": "Zeus",
-   "incorrect": [
-    "Poseidon",
-    "Hades",
-    "Apollo"
-   ],
-   "explanation": "Zeus ruled from Mount Olympus."
-  },
-  {
-   "difficulty": 1,
-   "question": "On which mountain did the Greek gods live?",
-   "correct": "Mount Olympus",
-   "incorrect": [
-    "Mount Everest",
-    "Mount Vesuvius",
-    "Mount Sinai"
-   ],
-   "explanation": "It's the highest mountain in Greece."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which ancient wonder was a giant statue at a harbor on a Greek island?",
-   "correct": "The Colossus of Rhodes",
-   "incorrect": [
-    "The Statue of Zeus",
-    "The Lighthouse of Alexandria",
-    "The Mausoleum"
-   ],
-   "explanation": "It was toppled by an earthquake in 226 BC."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which is the only one of the Seven Wonders of the Ancient World still standing?",
-   "correct": "The Great Pyramid of Giza",
-   "incorrect": [
-    "The Colossus of Rhodes",
-    "The Hanging Gardens of Babylon",
-    "The Lighthouse of Alexandria"
-   ],
-   "explanation": "It's about 4,500 years old."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which ancient wonder was said to be in Babylon?",
-   "correct": "The Hanging Gardens",
-   "incorrect": [
-    "The Colossus",
-    "The Lighthouse",
-    "The Great Pyramid"
-   ],
-   "explanation": "Historians still debate whether they existed."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Egyptian city founded by Alexander had a famous library?",
-   "correct": "Alexandria",
-   "incorrect": [
-    "Cairo",
-    "Memphis",
-    "Thebes"
-   ],
-   "explanation": "The Library of Alexandria was the greatest of the ancient world."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which ancient people built Machu Picchu?",
-   "correct": "The Inca",
-   "incorrect": [
-    "The Maya",
-    "The Aztecs",
-    "The Olmecs"
-   ],
-   "explanation": "It was built in the 1400s in the Andes."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which civilization built Chichén Itzá?",
-   "correct": "The Maya",
-   "incorrect": [
-    "The Inca",
-    "The Aztecs",
-    "The Romans"
-   ],
-   "explanation": "Its pyramid is called El Castillo."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which civilization built Tenochtitlan, where Mexico City now stands?",
-   "correct": "The Aztecs",
-   "incorrect": [
-    "The Maya",
-    "The Inca",
-    "The Olmecs"
-   ],
-   "explanation": "It was built on an island in a lake."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Chinese emperor was buried with the Terracotta Army?",
-   "correct": "Qin Shi Huang",
-   "incorrect": [
-    "Kublai Khan",
-    "Confucius",
-    "Sun Tzu"
-   ],
-   "explanation": "He was China's first emperor."
-  },
-  {
-   "difficulty": 1,
-   "question": "What is the army of clay soldiers buried in China called?",
-   "correct": "The Terracotta Army",
-   "incorrect": [
-    "The Stone Legion",
-    "The Jade Army",
-    "The Clay Brigade"
-   ],
-   "explanation": "Farmers found it in 1974."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Chinese thinker's teachings shaped Chinese culture for 2,000 years?",
-   "correct": "Confucius",
-   "incorrect": [
-    "Sun Tzu",
-    "Buddha",
-    "Lao Tzu"
-   ],
-   "explanation": "His sayings are collected in the Analects."
-  },
-  {
-   "difficulty": 1,
-   "question": "Who wrote 'The Art of War'?",
-   "correct": "Sun Tzu",
-   "incorrect": [
-    "Confucius",
-    "Machiavelli",
-    "Genghis Khan"
-   ],
-   "explanation": "It's an ancient Chinese book of military strategy."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which ancient region between two rivers is called the 'cradle of civilization'?",
-   "correct": "Mesopotamia",
-   "incorrect": [
-    "Egypt",
-    "Greece",
-    "The Indus Valley"
-   ],
-   "explanation": "It lay between the Tigris and Euphrates."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which famous ancient code of laws included 'an eye for an eye'?",
-   "correct": "The Code of Hammurabi",
-   "incorrect": [
-    "The Ten Commandments",
-    "The Twelve Tables",
-    "Magna Carta"
-   ],
-   "explanation": "The Babylonian king carved it on a stone pillar."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Carthaginian general crossed the Alps with elephants?",
-   "correct": "Hannibal",
-   "incorrect": [
-    "Julius Caesar",
-    "Alexander the Great",
-    "Attila"
-   ],
-   "explanation": "He invaded Italy during the Second Punic War."
-  },
-  {
-   "difficulty": 1,
-   "question": "What animals did Hannibal famously bring across the Alps?",
-   "correct": "Elephants",
-   "incorrect": [
-    "Camels",
-    "Lions",
-    "Rhinos"
-   ],
-   "explanation": "Most of them died on the journey."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which ancient English monument is a ring of standing stones?",
-   "correct": "Stonehenge",
-   "incorrect": [
-    "Hadrian's Wall",
-    "The Tower of London",
-    "Newgrange"
-   ],
-   "explanation": "Its oldest parts are about 5,000 years old."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which 'Hun' leader terrorized the Roman Empire?",
-   "correct": "Attila",
-   "incorrect": [
-    "Genghis Khan",
-    "Hannibal",
-    "Spartacus"
-   ],
-   "explanation": "He was called the 'Scourge of God'."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which gladiator led a huge slave revolt against Rome?",
-   "correct": "Spartacus",
-   "incorrect": [
-    "Maximus",
-    "Hannibal",
-    "Brutus"
-   ],
-   "explanation": "His revolt was crushed in 71 BC."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which of Caesar's friends helped assassinate him?",
-   "correct": "Brutus",
-   "incorrect": [
-    "Mark Antony",
-    "Augustus",
-    "Pompey"
-   ],
-   "explanation": "'Et tu, Brute?' is Shakespeare's line."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Roman emperor made Christianity legal?",
-   "correct": "Constantine",
-   "incorrect": [
-    "Nero",
-    "Augustus",
-    "Caligula"
-   ],
-   "explanation": "He issued the Edict of Milan in 313."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which city did Constantine make the new capital of the Roman Empire?",
-   "correct": "Constantinople",
-   "incorrect": [
-    "Rome",
-    "Alexandria",
-    "Athens"
-   ],
-   "explanation": "Today it's Istanbul."
-  },
-  {
-   "difficulty": 1,
-   "question": "What does the ancient Greek word 'demokratia' mean?",
-   "correct": "Rule by the people",
-   "incorrect": [
-    "Rule by one",
-    "Rule by the rich",
-    "Rule by priests"
-   ],
-   "explanation": "Demos means people; kratos means power."
-  },
-  {
-   "difficulty": 1,
-   "question": "Who was the Greek god of the sea?",
-   "correct": "Poseidon",
-   "incorrect": [
-    "Zeus",
-    "Hades",
-    "Ares"
-   ],
-   "explanation": "His Roman name is Neptune."
-  },
-  {
-   "difficulty": 1,
-   "question": "Who was the Greek god of the underworld?",
-   "correct": "Hades",
-   "incorrect": [
-    "Poseidon",
-    "Ares",
-    "Apollo"
-   ],
-   "explanation": "His Roman counterpart is Pluto."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Greek goddess was the patron of Athens?",
-   "correct": "Athena",
-   "incorrect": [
-    "Aphrodite",
-    "Hera",
-    "Artemis"
-   ],
-   "explanation": "The city is named after her."
-  },
-  {
-   "difficulty": 1,
-   "question": "What were the Roman soldiers in a legion called?",
-   "correct": "Legionaries",
-   "incorrect": [
-    "Gladiators",
-    "Centaurs",
-    "Hoplites"
-   ],
-   "explanation": "A legion had about 5,000 men."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which famous road system linked the Roman Empire?",
-   "correct": "Roman roads",
-   "incorrect": [
-    "The Silk Road",
-    "The Appian Trail",
-    "The King's Highway"
-   ],
-   "explanation": "'All roads lead to Rome.'"
-  },
-  {
-   "difficulty": 1,
-   "question": "What were the Roman structures that carried water to cities?",
-   "correct": "Aqueducts",
-   "incorrect": [
-    "Viaducts",
-    "Canals",
-    "Moats"
-   ],
-   "explanation": "Some still stand, like the Pont du Gard in France."
-  },
-  {
-   "difficulty": 1,
-   "question": "What was the main public square of a Roman city called?",
-   "correct": "The forum",
-   "incorrect": [
-    "The agora",
-    "The plaza",
-    "The colosseum"
-   ],
-   "explanation": "The Roman Forum was the heart of Rome."
-  },
-  {
-   "difficulty": 1,
-   "question": "What was the open marketplace of a Greek city called?",
-   "correct": "The agora",
-   "incorrect": [
-    "The forum",
-    "The bazaar",
-    "The acropolis"
-   ],
-   "explanation": "Athenians met there to trade and talk."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which ancient people made the first known writing, cuneiform?",
-   "correct": "The Sumerians",
-   "incorrect": [
-    "The Egyptians",
-    "The Greeks",
-    "The Chinese"
-   ],
-   "explanation": "They pressed wedge shapes into clay tablets."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which ancient Egyptian queen is famous for her painted bust in Berlin?",
-   "correct": "Nefertiti",
-   "incorrect": [
-    "Cleopatra",
-    "Hatshepsut",
-    "Isis"
-   ],
-   "explanation": "The bust is in Berlin's Neues Museum."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Egyptian pharaoh is known as Ramesses 'the Great'?",
-   "correct": "Ramesses II",
-   "incorrect": [
-    "Tutankhamun",
-    "Khufu",
-    "Akhenaten"
-   ],
-   "explanation": "He ruled for 66 years."
-  },
-  {
-   "difficulty": 1,
-   "question": "Who was the Egyptian god of the dead often shown with a jackal head?",
-   "correct": "Anubis",
-   "incorrect": [
-    "Ra",
-    "Horus",
-    "Osiris"
-   ],
-   "explanation": "Anubis guarded tombs and mummification."
-  },
-  {
-   "difficulty": 1,
-   "question": "Who was the Egyptian sun god?",
-   "correct": "Ra",
-   "incorrect": [
-    "Anubis",
-    "Set",
-    "Thoth"
-   ],
-   "explanation": "Ra crossed the sky each day in a boat."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which ancient wonder was a lighthouse in an Egyptian city?",
-   "correct": "The Lighthouse of Alexandria",
-   "incorrect": [
-    "The Colossus of Rhodes",
-    "The Pharos of Athens",
-    "The Tower of Babel"
-   ],
-   "explanation": "It was one of the tallest structures of its time."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which famous Roman general and statesman crossed the Rubicon?",
-   "correct": "Julius Caesar",
-   "incorrect": [
-    "Pompey",
-    "Augustus",
-    "Mark Antony"
-   ],
-   "explanation": "'Crossing the Rubicon' now means a point of no return."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which language did Jesus most likely speak?",
-   "correct": "Aramaic",
-   "incorrect": [
-    "Latin",
-    "Greek",
-    "Arabic"
-   ],
-   "explanation": "Aramaic was common in Judea at the time."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which empire ruled Judea when Jesus lived?",
-   "correct": "The Roman Empire",
-   "incorrect": [
-    "The Persian Empire",
-    "The Greek Empire",
-    "The Egyptian Empire"
-   ],
-   "explanation": "Pontius Pilate was the Roman governor."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Persian king led a huge invasion of Greece and fought at Thermopylae?",
-   "correct": "Xerxes",
-   "incorrect": [
-    "Cyrus",
-    "Darius",
-    "Alexander"
-   ],
-   "explanation": "300 Spartans held the pass for days."
-  },
-  {
-   "difficulty": 1,
-   "question": "How many Spartans famously held Thermopylae with King Leonidas?",
-   "correct": "300",
-   "incorrect": [
-    "30",
-    "3,000",
-    "30,000"
-   ],
-   "explanation": "Thousands of other Greeks fought too, but the 300 are legend."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which ancient Greek running race is named after a battle?",
-   "correct": "The marathon",
-   "incorrect": [
-    "The decathlon",
-    "The sprint",
-    "The pentathlon"
-   ],
-   "explanation": "A runner supposedly ran from Marathon to Athens with news of victory."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which ancient wonder honored the king of the gods at Olympia?",
-   "correct": "The Statue of Zeus",
-   "incorrect": [
-    "The Colossus of Rhodes",
-    "The Temple of Artemis",
-    "The Mausoleum"
-   ],
-   "explanation": "It was a giant seated figure of gold and ivory."
-  },
-  {
-   "difficulty": 1,
-   "question": "What did ancient Romans use for numbers like I, V, X?",
-   "correct": "Roman numerals",
-   "incorrect": [
-    "Arabic numerals",
-    "Hieroglyphs",
-    "Runes"
-   ],
-   "explanation": "X means ten; V means five."
-  },
-  {
-   "difficulty": 1,
-   "question": "What does the Roman numeral X stand for?",
-   "correct": "Ten",
-   "incorrect": [
-    "Five",
-    "One",
-    "Fifty"
-   ],
-   "explanation": "V is five and L is fifty."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which month is named after Julius Caesar?",
-   "correct": "July",
-   "incorrect": [
-    "June",
-    "March",
-    "January"
-   ],
-   "explanation": "August is named after Augustus."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which month is named after the emperor Augustus?",
-   "correct": "August",
-   "incorrect": [
-    "July",
-    "April",
-    "September"
-   ],
-   "explanation": "It was renamed in his honor in 8 BC."
-  },
-  {
-   "difficulty": 1,
-   "question": "What is the ancient city whose ruins stand on the Acropolis?",
-   "correct": "Athens",
-   "incorrect": [
-    "Sparta",
-    "Rome",
-    "Delphi"
-   ],
-   "explanation": "The Parthenon sits on top."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which ancient city did Romulus and Remus legendarily found?",
-   "correct": "Rome",
-   "incorrect": [
-    "Athens",
-    "Carthage",
-    "Troy"
-   ],
-   "explanation": "The twins were said to be raised by a she-wolf."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which animal raised Romulus and Remus in the legend?",
-   "correct": "A wolf",
-   "incorrect": [
-    "A bear",
-    "A lion",
-    "An eagle"
-   ],
-   "explanation": "The she-wolf is a symbol of Rome."
-  },
-  {
-   "difficulty": 1,
-   "question": "What is the ancient Egyptian cat goddess?",
-   "correct": "Bastet",
-   "incorrect": [
-    "Isis",
-    "Hathor",
-    "Sekhmet"
-   ],
-   "explanation": "Cats were sacred in ancient Egypt."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which ancient Greek oath for doctors is named after a physician?",
-   "correct": "The Hippocratic Oath",
-   "incorrect": [
-    "The Socratic Oath",
-    "The Galenic Oath",
-    "The Aristotelian Oath"
-   ],
-   "explanation": "Hippocrates is called the father of medicine."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which ancient Greek is known as the 'father of medicine'?",
-   "correct": "Hippocrates",
-   "incorrect": [
-    "Galen",
-    "Aristotle",
-    "Archimedes"
-   ],
-   "explanation": "He taught that diseases had natural causes."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Greek philosopher wrote 'The Republic'?",
-   "correct": "Plato",
-   "incorrect": [
-    "Aristotle",
-    "Socrates",
-    "Homer"
-   ],
-   "explanation": "Plato was a student of Socrates."
-  },
-  {
-   "difficulty": 1,
-   "question": "Who was the Roman god of war?",
-   "correct": "Mars",
-   "incorrect": [
-    "Jupiter",
-    "Neptune",
-    "Mercury"
-   ],
-   "explanation": "The Greeks called him Ares."
-  },
-  {
-   "difficulty": 1,
-   "question": "Who was the king of the Roman gods?",
-   "correct": "Jupiter",
-   "incorrect": [
-    "Mars",
-    "Neptune",
-    "Apollo"
-   ],
-   "explanation": "He matches the Greek Zeus."
-  },
-  {
-   "difficulty": 2,
-   "question": "The Great Pyramid of Giza was built as the tomb of which pharaoh?",
-   "correct": "Khufu",
-   "incorrect": [
-    "Tutankhamun",
-    "Ramesses II",
-    "Cleopatra"
-   ],
-   "explanation": "Khufu is also called Cheops."
-  },
-  {
-   "difficulty": 2,
-   "question": "Who found Tutankhamun's tomb in 1922?",
-   "correct": "Howard Carter",
-   "incorrect": [
-    "Indiana Jones",
-    "Heinrich Schliemann",
-    "Arthur Evans"
-   ],
-   "explanation": "Lord Carnarvon funded the dig."
-  },
-  {
-   "difficulty": 2,
-   "question": "In which valley were many pharaohs buried?",
-   "correct": "The Valley of the Kings",
-   "incorrect": [
-    "The Valley of the Nile",
-    "Death Valley",
-    "The Valley of the Sun"
-   ],
-   "explanation": "It's across the Nile from Luxor."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Egyptian pharaoh tried to make Egyptians worship only the sun disk Aten?",
-   "correct": "Akhenaten",
-   "incorrect": [
-    "Ramesses II",
-    "Khufu",
-    "Tutankhamun"
-   ],
-   "explanation": "He may have been Tutankhamun's father."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which woman ruled Egypt as pharaoh and wore a false beard in statues?",
-   "correct": "Hatshepsut",
-   "incorrect": [
-    "Cleopatra",
-    "Nefertiti",
-    "Nefertari"
-   ],
-   "explanation": "She ruled for about two decades."
-  },
-  {
-   "difficulty": 2,
-   "question": "Who was the Egyptian god of the afterlife, killed by his brother Set?",
-   "correct": "Osiris",
-   "incorrect": [
-    "Ra",
-    "Anubis",
-    "Horus"
-   ],
-   "explanation": "His wife Isis brought him back to life."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which falcon-headed Egyptian god was the son of Osiris and Isis?",
-   "correct": "Horus",
-   "incorrect": [
-    "Anubis",
-    "Thoth",
-    "Set"
-   ],
-   "explanation": "The Eye of Horus was a protective symbol."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Roman general ended Rome's republic by defeating Mark Antony at Actium?",
-   "correct": "Octavian",
-   "incorrect": [
-    "Pompey",
-    "Brutus",
-    "Crassus"
-   ],
-   "explanation": "Octavian became Augustus, the first emperor."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which city was Rome's great rival in the Punic Wars?",
-   "correct": "Carthage",
-   "incorrect": [
-    "Athens",
-    "Sparta",
-    "Alexandria"
-   ],
-   "explanation": "Rome destroyed Carthage in 146 BC."
-  },
-  {
-   "difficulty": 2,
-   "question": "In which modern country are the ruins of Carthage?",
-   "correct": "Tunisia",
-   "incorrect": [
-    "Egypt",
-    "Libya",
-    "Morocco"
-   ],
-   "explanation": "They're near the city of Tunis."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Roman emperor was famous for his book 'Meditations'?",
-   "correct": "Marcus Aurelius",
-   "incorrect": [
-    "Augustus",
-    "Hadrian",
-    "Trajan"
-   ],
-   "explanation": "He was a Stoic philosopher."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Roman emperor supposedly wanted to make his horse a consul?",
-   "correct": "Caligula",
-   "incorrect": [
-    "Nero",
-    "Commodus",
-    "Claudius"
-   ],
-   "explanation": "Ancient writers told the story to show his madness."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Roman building has the world's largest unreinforced concrete dome?",
-   "correct": "The Pantheon",
-   "incorrect": [
-    "The Colosseum",
-    "The Parthenon",
-    "The Circus Maximus"
-   ],
-   "explanation": "It's nearly 2,000 years old."
-  },
-  {
-   "difficulty": 2,
-   "question": "What was Rome's giant chariot-racing stadium called?",
-   "correct": "The Circus Maximus",
-   "incorrect": [
-    "The Colosseum",
-    "The Pantheon",
-    "The Forum"
-   ],
-   "explanation": "It could seat around 150,000 people."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Roman poet wrote the Aeneid?",
-   "correct": "Virgil",
-   "incorrect": [
-    "Homer",
-    "Ovid",
-    "Cicero"
-   ],
-   "explanation": "It tells how the Trojan Aeneas founded the Roman people."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Trojan prince's abduction of Helen started the Trojan War?",
-   "correct": "Paris",
-   "incorrect": [
-    "Hector",
-    "Priam",
-    "Aeneas"
-   ],
-   "explanation": "Helen was the wife of Menelaus of Sparta."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Trojan hero did Achilles kill outside Troy's walls?",
-   "correct": "Hector",
-   "incorrect": [
-    "Paris",
-    "Priam",
-    "Aeneas"
-   ],
-   "explanation": "Achilles dragged his body behind a chariot."
-  },
-  {
-   "difficulty": 2,
-   "question": "Who was the face that 'launched a thousand ships'?",
-   "correct": "Helen of Troy",
-   "incorrect": [
-    "Cleopatra",
-    "Penelope",
-    "Medusa"
-   ],
-   "explanation": "The line is from Christopher Marlowe's play."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which German archaeologist dug up the site of Troy in the 1870s?",
-   "correct": "Heinrich Schliemann",
-   "incorrect": [
-    "Howard Carter",
-    "Arthur Evans",
-    "Leonard Woolley"
-   ],
-   "explanation": "Troy was in what is now Turkey."
-  },
-  {
-   "difficulty": 2,
-   "question": "In which modern country are the ruins of Troy?",
-   "correct": "Turkey",
-   "incorrect": [
-    "Greece",
-    "Italy",
-    "Egypt"
-   ],
-   "explanation": "They're near the Dardanelles."
-  },
-  {
-   "difficulty": 2,
-   "question": "In which modern country are the ruins of Babylon?",
-   "correct": "Iraq",
-   "incorrect": [
-    "Iran",
-    "Syria",
-    "Egypt"
-   ],
-   "explanation": "Babylon lies south of Baghdad."
-  },
-  {
-   "difficulty": 2,
-   "question": "In which modern country is Petra, the city carved into rose-red rock?",
-   "correct": "Jordan",
-   "incorrect": [
-    "Egypt",
-    "Israel",
-    "Saudi Arabia"
-   ],
-   "explanation": "Petra appears in 'Indiana Jones and the Last Crusade'."
-  },
-  {
-   "difficulty": 2,
-   "question": "In which modern country is Stonehenge?",
-   "correct": "England (UK)",
-   "incorrect": [
-    "Ireland",
-    "Scotland",
-    "France"
-   ],
-   "explanation": "It's on Salisbury Plain."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Greek city held the famous Oracle of Apollo?",
-   "correct": "Delphi",
-   "incorrect": [
-    "Sparta",
-    "Olympia",
-    "Corinth"
-   ],
-   "explanation": "People traveled there to ask the god's advice."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which island was home to the Minoan civilization and the palace of Knossos?",
-   "correct": "Crete",
-   "incorrect": [
-    "Rhodes",
-    "Cyprus",
-    "Sicily"
-   ],
-   "explanation": "The Minotaur legend is set there."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Persian king freed the Jews from Babylonian captivity?",
-   "correct": "Cyrus the Great",
-   "incorrect": [
-    "Xerxes",
-    "Darius",
-    "Nebuchadnezzar"
-   ],
-   "explanation": "He founded the Persian Empire."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Babylonian king built the Hanging Gardens, according to legend?",
-   "correct": "Nebuchadnezzar II",
-   "incorrect": [
-    "Hammurabi",
-    "Cyrus",
-    "Sargon"
-   ],
-   "explanation": "He's also known from the Bible."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which battle in 490 BC saw Athens defeat a Persian invasion?",
-   "correct": "Marathon",
-   "incorrect": [
-    "Thermopylae",
-    "Salamis",
-    "Actium"
-   ],
-   "explanation": "The marathon race is named after it."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Spartan king led the 300 at Thermopylae?",
-   "correct": "Leonidas",
-   "incorrect": [
-    "Xerxes",
-    "Lysander",
-    "Pericles"
-   ],
-   "explanation": "He died in the battle in 480 BC."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Athenian leader gave his name to Athens' 'Golden Age'?",
-   "correct": "Pericles",
-   "incorrect": [
-    "Solon",
-    "Socrates",
-    "Leonidas"
-   ],
-   "explanation": "He oversaw the building of the Parthenon."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which long war was fought between Athens and Sparta?",
-   "correct": "The Peloponnesian War",
-   "incorrect": [
-    "The Trojan War",
-    "The Punic Wars",
-    "The Persian Wars"
-   ],
-   "explanation": "Sparta won in 404 BC."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Greek historian is called the 'Father of History'?",
-   "correct": "Herodotus",
-   "incorrect": [
-    "Thucydides",
-    "Plato",
-    "Homer"
-   ],
-   "explanation": "He wrote about the Persian Wars."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Greek mathematician wrote 'Elements', the classic geometry book?",
-   "correct": "Euclid",
-   "incorrect": [
-    "Pythagoras",
-    "Archimedes",
-    "Thales"
-   ],
-   "explanation": "It was used as a textbook for over 2,000 years."
-  },
-  {
-   "difficulty": 2,
-   "question": "What was Alexander the Great's famous horse called?",
-   "correct": "Bucephalus",
-   "incorrect": [
-    "Pegasus",
-    "Incitatus",
-    "Arion"
-   ],
-   "explanation": "Alexander named a city after him."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which kingdom was Alexander the Great from?",
-   "correct": "Macedon",
-   "incorrect": [
-    "Sparta",
-    "Athens",
-    "Persia"
-   ],
-   "explanation": "His father was Philip II of Macedon."
-  },
-  {
-   "difficulty": 2,
-   "question": "Where did Alexander the Great die?",
-   "correct": "Babylon",
-   "incorrect": [
-    "Athens",
-    "Alexandria",
-    "Persepolis"
-   ],
-   "explanation": "He died in 323 BC at age 32."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which empire did Alexander the Great conquer, defeating Darius III?",
-   "correct": "The Persian Empire",
-   "incorrect": [
-    "The Roman Empire",
-    "The Egyptian Empire",
-    "The Indian Empire"
-   ],
-   "explanation": "He won at Gaugamela in 331 BC."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Indian ruler spread Buddhism after a bloody war?",
-   "correct": "Ashoka",
-   "incorrect": [
-    "Chandragupta",
-    "Akbar",
-    "Shah Jahan"
-   ],
-   "explanation": "He ruled the Maurya Empire."
-  },
-  {
-   "difficulty": 2,
-   "question": "Who founded Buddhism?",
-   "correct": "Siddhartha Gautama (the Buddha)",
-   "incorrect": [
-    "Confucius",
-    "Lao Tzu",
-    "Ashoka"
-   ],
-   "explanation": "He lived in ancient India and Nepal."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Chinese wall was first joined into one by Qin Shi Huang?",
-   "correct": "The Great Wall",
-   "incorrect": [
-    "Hadrian's Wall",
-    "The Walls of Babylon",
-    "The Wall of Xi'an"
-   ],
-   "explanation": "Most of today's wall dates from the later Ming dynasty."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which ancient Chinese dynasty gave its name to the Han Chinese?",
-   "correct": "The Han dynasty",
-   "incorrect": [
-    "The Qin dynasty",
-    "The Ming dynasty",
-    "The Tang dynasty"
-   ],
-   "explanation": "It ruled from 206 BC to 220 AD."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which ancient civilization grew along the Indus River?",
-   "correct": "The Indus Valley civilization",
-   "incorrect": [
-    "The Sumerians",
-    "The Maya",
-    "The Hittites"
-   ],
-   "explanation": "Its cities included Harappa and Mohenjo-daro."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Mesoamerican civilization is known for its calendar that 'ended' in 2012?",
-   "correct": "The Maya",
-   "incorrect": [
-    "The Aztecs",
-    "The Inca",
-    "The Olmecs"
-   ],
-   "explanation": "It marked the end of a cycle, not the world."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which ancient city in Mexico has the Pyramids of the Sun and Moon?",
-   "correct": "Teotihuacan",
-   "incorrect": [
-    "Chichén Itzá",
-    "Tenochtitlan",
-    "Tikal"
-   ],
-   "explanation": "It's near Mexico City."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Celtic queen led a revolt against Roman Britain?",
-   "correct": "Boudica",
-   "incorrect": [
-    "Cleopatra",
-    "Zenobia",
-    "Cartimandua"
-   ],
-   "explanation": "She burned London (Londinium) around 60 AD."
-  },
-  {
-   "difficulty": 2,
-   "question": "What was London called in Roman times?",
-   "correct": "Londinium",
-   "incorrect": [
-    "Londonia",
-    "Lundenwic",
-    "Londinum Magna"
-   ],
-   "explanation": "The Romans founded it around 47 AD."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Roman general was the first to invade Britain, in 55 BC?",
-   "correct": "Julius Caesar",
-   "incorrect": [
-    "Claudius",
-    "Hadrian",
-    "Agricola"
-   ],
-   "explanation": "The full conquest began under Claudius in 43 AD."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which ancient wonder was a huge tomb in Halicarnassus?",
-   "correct": "The Mausoleum",
-   "incorrect": [
-    "The Pyramid",
-    "The Colossus",
-    "The Lighthouse"
-   ],
-   "explanation": "The word 'mausoleum' comes from King Mausolus."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Roman leader formed the First Triumvirate with Caesar and Crassus?",
-   "correct": "Pompey",
-   "incorrect": [
-    "Augustus",
-    "Mark Antony",
-    "Cicero"
-   ],
-   "explanation": "Caesar later defeated Pompey in a civil war."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which famous Roman speaker and writer was killed on Mark Antony's orders?",
-   "correct": "Cicero",
-   "incorrect": [
-    "Seneca",
-    "Virgil",
-    "Cato"
-   ],
-   "explanation": "He had attacked Antony in speeches."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Roman emperor built a wall in Scotland, north of Hadrian's?",
-   "correct": "Antoninus Pius",
-   "incorrect": [
-    "Trajan",
-    "Nero",
-    "Constantine"
-   ],
-   "explanation": "The Antonine Wall was abandoned after about 20 years."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Roman emperor's column shows his wars in Dacia?",
-   "correct": "Trajan",
-   "incorrect": [
-    "Hadrian",
-    "Augustus",
-    "Nero"
-   ],
-   "explanation": "Trajan's Column still stands in Rome."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which language were the earliest Christian Gospels written in?",
-   "correct": "Greek",
-   "incorrect": [
-    "Latin",
-    "Hebrew",
-    "Aramaic"
-   ],
-   "explanation": "Koine Greek was common across the eastern Mediterranean."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which ancient sea people were famous traders who spread the alphabet?",
-   "correct": "The Phoenicians",
-   "incorrect": [
-    "The Egyptians",
-    "The Persians",
-    "The Hittites"
-   ],
-   "explanation": "Our alphabet descends from theirs."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Roman goddess of love matches the Greek Aphrodite?",
-   "correct": "Venus",
-   "incorrect": [
-    "Juno",
-    "Minerva",
-    "Diana"
-   ],
-   "explanation": "The planet Venus is named after her."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Greek hero performed twelve labors?",
-   "correct": "Heracles (Hercules)",
-   "incorrect": [
-    "Perseus",
-    "Theseus",
-    "Jason"
-   ],
-   "explanation": "His Roman name is Hercules."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Greek hero killed the Minotaur?",
-   "correct": "Theseus",
-   "incorrect": [
-    "Perseus",
-    "Jason",
-    "Heracles"
-   ],
-   "explanation": "Ariadne's thread helped him escape the labyrinth."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Greek hero beheaded Medusa?",
-   "correct": "Perseus",
-   "incorrect": [
-    "Theseus",
-    "Jason",
-    "Achilles"
-   ],
-   "explanation": "He used a mirrored shield to avoid her gaze."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Greek hero led the Argonauts to find the Golden Fleece?",
-   "correct": "Jason",
-   "incorrect": [
-    "Perseus",
-    "Odysseus",
-    "Theseus"
-   ],
-   "explanation": "His ship was the Argo."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Egyptian god had the head of an ibis and was the god of writing?",
-   "correct": "Thoth",
-   "incorrect": [
-    "Anubis",
-    "Horus",
-    "Ra"
-   ],
-   "explanation": "He was also a god of wisdom."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Roman emperor was the 'good' one in 'Gladiator', killed by his son Commodus in the film?",
-   "correct": "Marcus Aurelius",
-   "incorrect": [
-    "Hadrian",
-    "Trajan",
-    "Augustus"
-   ],
-   "explanation": "In real history he died of illness, not murder."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Roman emperor appears as the villain in the movie 'Gladiator'?",
-   "correct": "Commodus",
-   "incorrect": [
-    "Nero",
-    "Caligula",
-    "Domitian"
-   ],
-   "explanation": "The real Commodus did fight in the arena."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Roman emperor finished the Colosseum?",
-   "correct": "Titus",
-   "incorrect": [
-    "Nero",
-    "Augustus",
-    "Hadrian"
-   ],
-   "explanation": "His father Vespasian started it."
-  },
-  {
-   "difficulty": 2,
-   "question": "What was the Colosseum's original name?",
-   "correct": "The Flavian Amphitheatre",
-   "incorrect": [
-    "The Circus Maximus",
-    "The Great Arena",
-    "The Theatre of Pompey"
-   ],
-   "explanation": "It was named after the Flavian family of emperors."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is the Roman province that became modern France?",
-   "correct": "Gaul",
-   "incorrect": [
-    "Hispania",
-    "Britannia",
-    "Germania"
-   ],
-   "explanation": "Caesar conquered Gaul in the 50s BC."
-  },
-  {
-   "difficulty": 2,
-   "question": "What did the Romans call Britain?",
-   "correct": "Britannia",
-   "incorrect": [
-    "Gaul",
-    "Caledonia",
-    "Albion Major"
-   ],
-   "explanation": "Caledonia was their name for Scotland."
-  },
-  {
-   "difficulty": 2,
-   "question": "What did the Romans call Spain and Portugal?",
-   "correct": "Hispania",
-   "incorrect": [
-    "Gaul",
-    "Lusitania only",
-    "Iberia Magna"
-   ],
-   "explanation": "Hispania gives us the word Hispanic."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Gallic chieftain surrendered to Caesar at Alesia?",
-   "correct": "Vercingetorix",
-   "incorrect": [
-    "Asterix",
-    "Boudica",
-    "Arminius"
-   ],
-   "explanation": "His defeat in 52 BC ended Gaul's resistance."
-  },
-  {
-   "difficulty": 2,
-   "question": "What was the tight block formation of Greek and Macedonian soldiers called?",
-   "correct": "The phalanx",
-   "incorrect": [
-    "The legion",
-    "The testudo",
-    "The cohort"
-   ],
-   "explanation": "Alexander's phalanx used long pikes called sarissas."
-  },
-  {
-   "difficulty": 2,
-   "question": "What was the Roman 'tortoise' shield formation called?",
-   "correct": "The testudo",
-   "incorrect": [
-    "The phalanx",
-    "The wedge",
-    "The legion"
-   ],
-   "explanation": "Testudo is Latin for tortoise."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which ancient wonder was a temple to the goddess Artemis?",
-   "correct": "The Temple of Artemis at Ephesus",
-   "incorrect": [
-    "The Parthenon",
-    "The Pantheon",
-    "The Temple of Karnak"
-   ],
-   "explanation": "It was rebuilt after an arsonist burned it in 356 BC."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which huge Egyptian temple complex is near Luxor?",
-   "correct": "Karnak",
-   "incorrect": [
-    "Abu Simbel",
-    "Saqqara",
-    "Giza"
-   ],
-   "explanation": "It was built and expanded over about 2,000 years."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which temple with four giant statues of Ramesses II was moved to save it from a dam's lake?",
-   "correct": "Abu Simbel",
-   "incorrect": [
-    "Karnak",
-    "Luxor Temple",
-    "Philae"
-   ],
-   "explanation": "It was moved in the 1960s for the Aswan High Dam."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Egyptian site has the Step Pyramid of Djoser?",
-   "correct": "Saqqara",
-   "incorrect": [
-    "Giza",
-    "Luxor",
-    "Dahshur"
-   ],
-   "explanation": "It's considered the oldest large stone pyramid."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which writing material did ancient Egyptians make from reeds?",
-   "correct": "Papyrus",
-   "incorrect": [
-    "Parchment",
-    "Vellum",
-    "Bamboo"
-   ],
-   "explanation": "The word 'paper' comes from papyrus."
-  },
-  {
-   "difficulty": 2,
-   "question": "What was the 'Book of the Dead' in ancient Egypt?",
-   "correct": "A guide of spells for the afterlife",
-   "incorrect": [
-    "A list of dead pharaohs",
-    "A medical textbook",
-    "A history of wars"
-   ],
-   "explanation": "Copies were placed in tombs."
-  },
-  {
-   "difficulty": 2,
-   "question": "What did Egyptians put in canopic jars?",
-   "correct": "A mummy's organs",
-   "incorrect": [
-    "Grain for the afterlife",
-    "Gold coins",
-    "Perfume"
-   ],
-   "explanation": "The lungs, liver, stomach and intestines each had a jar."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which organ did Egyptians leave in the body during mummification, believing it held the mind?",
-   "correct": "The heart",
-   "incorrect": [
-    "The brain",
-    "The liver",
-    "The lungs"
-   ],
-   "explanation": "The brain was removed and thrown away."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which ancient people founded the city of Carthage?",
-   "correct": "The Phoenicians",
-   "incorrect": [
-    "The Romans",
-    "The Greeks",
-    "The Egyptians"
-   ],
-   "explanation": "Settlers from Tyre founded it."
-  },
-  {
-   "difficulty": 2,
-   "question": "What were the three wars between Rome and Carthage called?",
-   "correct": "The Punic Wars",
-   "incorrect": [
-    "The Gallic Wars",
-    "The Persian Wars",
-    "The Samnite Wars"
-   ],
-   "explanation": "Punic comes from the Latin for Phoenician."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Roman general defeated Hannibal at Zama?",
-   "correct": "Scipio Africanus",
-   "incorrect": [
-    "Julius Caesar",
-    "Pompey",
-    "Fabius Maximus"
-   ],
-   "explanation": "Zama ended the Second Punic War in 202 BC."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which ancient Mesopotamian hero's story is one of the oldest written epics?",
-   "correct": "Gilgamesh",
-   "incorrect": [
-    "Beowulf",
-    "Odysseus",
-    "Sargon"
-   ],
-   "explanation": "The Epic of Gilgamesh includes a great flood story."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which ancient people built ziggurats?",
-   "correct": "The Mesopotamians",
-   "incorrect": [
-    "The Egyptians",
-    "The Greeks",
-    "The Romans"
-   ],
-   "explanation": "Ziggurats were stepped temple towers."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which two rivers bordered ancient Mesopotamia?",
-   "correct": "The Tigris and Euphrates",
-   "incorrect": [
-    "The Nile and Jordan",
-    "The Indus and Ganges",
-    "The Danube and Rhine"
-   ],
-   "explanation": "Mesopotamia means 'between the rivers'."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Akkadian ruler founded what's often called the first empire?",
-   "correct": "Sargon of Akkad",
-   "incorrect": [
-    "Hammurabi",
-    "Cyrus",
-    "Nebuchadnezzar"
-   ],
-   "explanation": "He ruled around 2300 BC."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Persian king built the palace city of Persepolis?",
-   "correct": "Darius the Great",
-   "incorrect": [
-    "Cyrus the Great",
-    "Xerxes",
-    "Cambyses"
-   ],
-   "explanation": "Xerxes added to it later."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Greek naval battle in 480 BC crushed Xerxes' fleet?",
-   "correct": "Salamis",
-   "incorrect": [
-    "Marathon",
-    "Actium",
-    "Thermopylae"
-   ],
-   "explanation": "Athens' navy won in the straits near Athens."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which naval battle in 31 BC defeated Antony and Cleopatra?",
-   "correct": "Actium",
-   "incorrect": [
-    "Salamis",
-    "Zama",
-    "Pharsalus"
-   ],
-   "explanation": "Octavian's victory made him master of Rome."
-  },
-  {
-   "difficulty": 2,
-   "question": "How did Cleopatra die, according to legend?",
-   "correct": "From the bite of an asp (a snake)",
-   "incorrect": [
-    "Poisoned wine",
-    "Stabbed by Octavian",
-    "Drowned in the Nile"
-   ],
-   "explanation": "Ancient writers weren't sure; the snake story is the famous one."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which famous Greek physician's work dominated medicine in the Roman Empire?",
-   "correct": "Galen",
-   "incorrect": [
-    "Hippocrates",
-    "Aristotle",
-    "Pliny"
-   ],
-   "explanation": "Galen served as doctor to gladiators and emperors."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Roman writer died watching Vesuvius erupt in 79 AD?",
-   "correct": "Pliny the Elder",
-   "incorrect": [
-    "Seneca",
-    "Cicero",
-    "Tacitus"
-   ],
-   "explanation": "His nephew, Pliny the Younger, described the eruption."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Greek playwright wrote 'Oedipus Rex'?",
-   "correct": "Sophocles",
-   "incorrect": [
-    "Euripides",
-    "Aeschylus",
-    "Aristophanes"
-   ],
-   "explanation": "Oedipus unknowingly kills his father and marries his mother."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Greek writer is famous for fables like 'The Tortoise and the Hare'?",
-   "correct": "Aesop",
-   "incorrect": [
-    "Homer",
-    "Plato",
-    "Herodotus"
-   ],
-   "explanation": "Aesop may have been an enslaved storyteller."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which ancient city's ruins include the Library of Celsus?",
-   "correct": "Ephesus",
-   "incorrect": [
-    "Athens",
-    "Rome",
-    "Alexandria"
-   ],
-   "explanation": "Ephesus is in modern Turkey."
-  },
-  {
-   "difficulty": 2,
-   "question": "What were the ancient Olympics' winners crowned with?",
-   "correct": "An olive wreath",
-   "incorrect": [
-    "A gold medal",
-    "A laurel crown of gold",
-    "A silver cup"
-   ],
-   "explanation": "The olive branches came from a sacred tree at Olympia."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Greek god was honored by the ancient Olympic Games?",
-   "correct": "Zeus",
-   "incorrect": [
-    "Apollo",
-    "Ares",
-    "Hermes"
-   ],
-   "explanation": "A great temple to Zeus stood at Olympia."
-  },
-  {
-   "difficulty": 2,
-   "question": "What were the Roman emperor's elite bodyguards called?",
-   "correct": "The Praetorian Guard",
-   "incorrect": [
-    "The Legion",
-    "The Centurions",
-    "The Immortals"
-   ],
-   "explanation": "They sometimes killed emperors themselves."
-  },
-  {
-   "difficulty": 2,
-   "question": "What was the Persian king's elite force called?",
-   "correct": "The Immortals",
-   "incorrect": [
-    "The Praetorians",
-    "The Spartans",
-    "The Janissaries"
-   ],
-   "explanation": "They were said to always number 10,000."
-  },
-  {
-   "difficulty": 2,
-   "question": "What was a Roman officer who led about 80 men called?",
-   "correct": "A centurion",
-   "incorrect": [
-    "A legate",
-    "A consul",
-    "A senator"
-   ],
-   "explanation": "Despite the name, a century had about 80 soldiers."
-  },
-  {
-   "difficulty": 2,
-   "question": "What were Rome's two top elected officials called?",
-   "correct": "Consuls",
-   "incorrect": [
-    "Senators",
-    "Emperors",
-    "Tribunes"
-   ],
-   "explanation": "Two consuls were elected each year during the Republic."
-  },
-  {
-   "difficulty": 2,
-   "question": "What did Romans call their elected government before the emperors?",
-   "correct": "The Republic",
-   "incorrect": [
-    "The Empire",
-    "The Kingdom",
-    "The Federation"
-   ],
-   "explanation": "The Roman Republic lasted about 500 years."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Roman emperor split the empire into East and West rulers?",
-   "correct": "Diocletian",
-   "incorrect": [
-    "Constantine",
-    "Nero",
-    "Augustus"
-   ],
-   "explanation": "He set up a 'tetrarchy' of four rulers."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Germanic people sacked Rome in 410 AD?",
-   "correct": "The Visigoths",
-   "incorrect": [
-    "The Vikings",
-    "The Huns",
-    "The Franks"
-   ],
-   "explanation": "Their king was Alaric."
-  },
-  {
-   "difficulty": 2,
-   "question": "In what year is the Western Roman Empire traditionally said to have fallen?",
-   "correct": "476 AD",
-   "incorrect": [
-    "410 AD",
-    "1453 AD",
-    "27 BC"
-   ],
-   "explanation": "The last western emperor, Romulus Augustulus, was deposed."
-  },
-  {
-   "difficulty": 2,
-   "question": "What was the Eastern Roman Empire later called by historians?",
-   "correct": "The Byzantine Empire",
-   "incorrect": [
-    "The Holy Roman Empire",
-    "The Ottoman Empire",
-    "The Latin Empire"
-   ],
-   "explanation": "It lasted until 1453."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which ancient wonder is the oldest of the seven?",
-   "correct": "The Great Pyramid of Giza",
-   "incorrect": [
-    "The Hanging Gardens of Babylon",
-    "The Colossus of Rhodes",
-    "The Temple of Artemis"
-   ],
-   "explanation": "It was built around 2560 BC."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which famous Roman road ran from Rome to southern Italy?",
-   "correct": "The Appian Way",
-   "incorrect": [
-    "The Silk Road",
-    "The Via Egnatia",
-    "The King's Road"
-   ],
-   "explanation": "Crucified followers of Spartacus lined it."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Chinese philosopher founded Taoism, according to tradition?",
-   "correct": "Lao Tzu",
-   "incorrect": [
-    "Confucius",
-    "Sun Tzu",
-    "Mencius"
-   ],
-   "explanation": "He's credited with the Tao Te Ching."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which ancient Indian epic tells of Prince Rama?",
-   "correct": "The Ramayana",
-   "incorrect": [
-    "The Mahabharata",
-    "The Vedas",
-    "The Upanishads"
-   ],
-   "explanation": "Rama rescues his wife Sita from the demon king Ravana."
-  }
- ]
+  "pack": "core-easy",
+  "category": "ancient-history",
+  "questions": [
+    {
+      "difficulty": 1,
+      "question": "Which ancient civilization built the pyramids of Giza?",
+      "correct": "The ancient Egyptians",
+      "incorrect": [
+        "The Romans",
+        "The Greeks",
+        "The Aztecs"
+      ],
+      "explanation": "The Great Pyramid was built for the pharaoh Khufu."
+    },
+    {
+      "difficulty": 1,
+      "question": "What were the rulers of ancient Egypt called?",
+      "correct": "Pharaohs",
+      "incorrect": [
+        "Emperors",
+        "Caesars",
+        "Sultans"
+      ],
+      "explanation": "The word comes from an Egyptian term for 'great house'."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which river was the lifeline of ancient Egypt?",
+      "correct": "The Nile",
+      "incorrect": [
+        "The Tigris",
+        "The Euphrates",
+        "The Jordan"
+      ],
+      "explanation": "Its yearly floods made farming possible."
+    },
+    {
+      "difficulty": 1,
+      "question": "What did ancient Egyptians do to preserve bodies for the afterlife?",
+      "correct": "Mummify them",
+      "incorrect": [
+        "Burn them",
+        "Freeze them",
+        "Bury them at sea"
+      ],
+      "explanation": "Mummification could take about 70 days."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which ancient Egyptian boy king's tomb was found nearly intact in 1922?",
+      "correct": "Tutankhamun",
+      "incorrect": [
+        "Ramesses II",
+        "Cleopatra",
+        "Khufu"
+      ],
+      "explanation": "Howard Carter found it in the Valley of the Kings."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which famous queen of Egypt was linked with Julius Caesar and Mark Antony?",
+      "correct": "Cleopatra",
+      "incorrect": [
+        "Nefertiti",
+        "Hatshepsut",
+        "Isis"
+      ],
+      "explanation": "She was the last active ruler of Ptolemaic Egypt."
+    },
+    {
+      "difficulty": 1,
+      "question": "What is the giant statue with a lion's body and a human head near the pyramids?",
+      "correct": "The Great Sphinx",
+      "incorrect": [
+        "The Colossus",
+        "The Minotaur",
+        "The Griffin"
+      ],
+      "explanation": "It sits on the Giza plateau."
+    },
+    {
+      "difficulty": 1,
+      "question": "What was the picture writing of ancient Egypt called?",
+      "correct": "Hieroglyphics",
+      "incorrect": [
+        "Cuneiform",
+        "Runes",
+        "Sanskrit"
+      ],
+      "explanation": "Hieroglyphs mix pictures with sound signs."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which stone helped scholars decode Egyptian hieroglyphs?",
+      "correct": "The Rosetta Stone",
+      "incorrect": [
+        "The Blarney Stone",
+        "The Stone of Destiny",
+        "The Moonstone"
+      ],
+      "explanation": "It has the same text in three scripts."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which empire built the Colosseum?",
+      "correct": "The Roman Empire",
+      "incorrect": [
+        "The Greek Empire",
+        "The Persian Empire",
+        "The Ottoman Empire"
+      ],
+      "explanation": "It was finished in 80 AD under Emperor Titus."
+    },
+    {
+      "difficulty": 1,
+      "question": "What were fighters who battled in Roman arenas called?",
+      "correct": "Gladiators",
+      "incorrect": [
+        "Spartans",
+        "Legionnaires",
+        "Knights"
+      ],
+      "explanation": "Gladiators fought for crowds in places like the Colosseum."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Roman leader was stabbed on the Ides of March?",
+      "correct": "Julius Caesar",
+      "incorrect": [
+        "Augustus",
+        "Nero",
+        "Caligula"
+      ],
+      "explanation": "He was killed in 44 BC."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which city was the capital of the Roman Empire for most of its history?",
+      "correct": "Rome",
+      "incorrect": [
+        "Athens",
+        "Alexandria",
+        "Carthage"
+      ],
+      "explanation": "Constantinople later became the eastern capital."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which volcano buried the Roman city of Pompeii?",
+      "correct": "Mount Vesuvius",
+      "incorrect": [
+        "Mount Etna",
+        "Mount Olympus",
+        "Mount Fuji"
+      ],
+      "explanation": "It erupted in 79 AD."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Roman city was buried by Mount Vesuvius in 79 AD?",
+      "correct": "Pompeii",
+      "incorrect": [
+        "Rome",
+        "Venice",
+        "Florence"
+      ],
+      "explanation": "Its ash-covered ruins were rediscovered in the 1700s."
+    },
+    {
+      "difficulty": 1,
+      "question": "What language did the ancient Romans speak?",
+      "correct": "Latin",
+      "incorrect": [
+        "Greek",
+        "Italian",
+        "Hebrew"
+      ],
+      "explanation": "Latin is the root of Spanish, French, Italian and more."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Roman emperor is famous for supposedly fiddling while Rome burned?",
+      "correct": "Nero",
+      "incorrect": [
+        "Augustus",
+        "Julius Caesar",
+        "Marcus Aurelius"
+      ],
+      "explanation": "The story is a legend; the fiddle hadn't been invented yet."
+    },
+    {
+      "difficulty": 1,
+      "question": "Who was the first Roman emperor?",
+      "correct": "Augustus",
+      "incorrect": [
+        "Julius Caesar",
+        "Nero",
+        "Constantine"
+      ],
+      "explanation": "Julius Caesar was a dictator, never emperor."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Roman wall was built across northern England?",
+      "correct": "Hadrian's Wall",
+      "incorrect": [
+        "The Great Wall",
+        "The Berlin Wall",
+        "The Wall of Troy"
+      ],
+      "explanation": "Emperor Hadrian ordered it around 122 AD."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which ancient Greek city is famous for its fierce warriors?",
+      "correct": "Sparta",
+      "incorrect": [
+        "Athens",
+        "Corinth",
+        "Troy"
+      ],
+      "explanation": "Spartan boys trained for war from age seven."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Greek city is called the birthplace of democracy?",
+      "correct": "Athens",
+      "incorrect": [
+        "Sparta",
+        "Rome",
+        "Troy"
+      ],
+      "explanation": "Athenian citizens voted directly on laws."
+    },
+    {
+      "difficulty": 1,
+      "question": "Where were the ancient Olympic Games held?",
+      "correct": "Olympia, Greece",
+      "incorrect": [
+        "Rome, Italy",
+        "Athens, Greece",
+        "Sparta, Greece"
+      ],
+      "explanation": "The games honored Zeus."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which famous temple stands on the Acropolis in Athens?",
+      "correct": "The Parthenon",
+      "incorrect": [
+        "The Pantheon",
+        "The Colosseum",
+        "The Temple of Zeus"
+      ],
+      "explanation": "It was dedicated to the goddess Athena."
+    },
+    {
+      "difficulty": 1,
+      "question": "What was the wooden trick the Greeks used to get into Troy?",
+      "correct": "The Trojan Horse",
+      "incorrect": [
+        "The Trojan Bull",
+        "The Golden Ram",
+        "The Siege Tower"
+      ],
+      "explanation": "Greek soldiers hid inside it."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which blind poet is credited with the Iliad and the Odyssey?",
+      "correct": "Homer",
+      "incorrect": [
+        "Virgil",
+        "Sophocles",
+        "Plato"
+      ],
+      "explanation": "Very little is known about Homer's life."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Greek hero is the main character of the Odyssey?",
+      "correct": "Odysseus",
+      "incorrect": [
+        "Achilles",
+        "Hercules",
+        "Perseus"
+      ],
+      "explanation": "His trip home from Troy takes ten years."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Greek warrior was only vulnerable at his heel?",
+      "correct": "Achilles",
+      "incorrect": [
+        "Hercules",
+        "Odysseus",
+        "Hector"
+      ],
+      "explanation": "That's where the term 'Achilles' heel' comes from."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Macedonian king conquered an empire from Greece to India?",
+      "correct": "Alexander the Great",
+      "incorrect": [
+        "Julius Caesar",
+        "Genghis Khan",
+        "Darius the Great"
+      ],
+      "explanation": "He died at 32 without losing a battle."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Greek philosopher was sentenced to death by drinking hemlock?",
+      "correct": "Socrates",
+      "incorrect": [
+        "Plato",
+        "Aristotle",
+        "Pythagoras"
+      ],
+      "explanation": "He was executed in Athens in 399 BC."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Greek philosopher was Alexander the Great's tutor?",
+      "correct": "Aristotle",
+      "incorrect": [
+        "Plato",
+        "Socrates",
+        "Homer"
+      ],
+      "explanation": "Aristotle taught him as a teenager."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Greek mathematician has a famous theorem about right triangles?",
+      "correct": "Pythagoras",
+      "incorrect": [
+        "Euclid",
+        "Archimedes",
+        "Plato"
+      ],
+      "explanation": "a² + b² = c²."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Greek inventor supposedly shouted 'Eureka!' in his bath?",
+      "correct": "Archimedes",
+      "incorrect": [
+        "Pythagoras",
+        "Euclid",
+        "Aristotle"
+      ],
+      "explanation": "He'd figured out how to measure volume by displacement."
+    },
+    {
+      "difficulty": 1,
+      "question": "Who was the king of the Greek gods?",
+      "correct": "Zeus",
+      "incorrect": [
+        "Poseidon",
+        "Hades",
+        "Apollo"
+      ],
+      "explanation": "Zeus ruled from Mount Olympus."
+    },
+    {
+      "difficulty": 1,
+      "question": "On which mountain did the Greek gods live?",
+      "correct": "Mount Olympus",
+      "incorrect": [
+        "Mount Everest",
+        "Mount Vesuvius",
+        "Mount Sinai"
+      ],
+      "explanation": "It's the highest mountain in Greece."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which ancient wonder was a giant statue at a harbor on a Greek island?",
+      "correct": "The Colossus of Rhodes",
+      "incorrect": [
+        "The Statue of Zeus",
+        "The Lighthouse of Alexandria",
+        "The Mausoleum"
+      ],
+      "explanation": "It was toppled by an earthquake in 226 BC."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which is the only one of the Seven Wonders of the Ancient World still standing?",
+      "correct": "The Great Pyramid of Giza",
+      "incorrect": [
+        "The Colossus of Rhodes",
+        "The Hanging Gardens of Babylon",
+        "The Lighthouse of Alexandria"
+      ],
+      "explanation": "It's about 4,500 years old."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which ancient wonder was said to be in Babylon?",
+      "correct": "The Hanging Gardens",
+      "incorrect": [
+        "The Colossus",
+        "The Lighthouse",
+        "The Great Pyramid"
+      ],
+      "explanation": "Historians still debate whether they existed."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Egyptian city founded by Alexander had a famous library?",
+      "correct": "Alexandria",
+      "incorrect": [
+        "Cairo",
+        "Memphis",
+        "Thebes"
+      ],
+      "explanation": "The Library of Alexandria was the greatest of the ancient world."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which ancient people built Machu Picchu?",
+      "correct": "The Inca",
+      "incorrect": [
+        "The Maya",
+        "The Aztecs",
+        "The Olmecs"
+      ],
+      "explanation": "It was built in the 1400s in the Andes."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which civilization built Chichén Itzá?",
+      "correct": "The Maya",
+      "incorrect": [
+        "The Inca",
+        "The Aztecs",
+        "The Romans"
+      ],
+      "explanation": "Its pyramid is called El Castillo."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which civilization built Tenochtitlan, where Mexico City now stands?",
+      "correct": "The Aztecs",
+      "incorrect": [
+        "The Maya",
+        "The Inca",
+        "The Olmecs"
+      ],
+      "explanation": "It was built on an island in a lake."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Chinese emperor was buried with the Terracotta Army?",
+      "correct": "Qin Shi Huang",
+      "incorrect": [
+        "Kublai Khan",
+        "Confucius",
+        "Sun Tzu"
+      ],
+      "explanation": "He was China's first emperor."
+    },
+    {
+      "difficulty": 1,
+      "question": "What is the army of clay soldiers buried in China called?",
+      "correct": "The Terracotta Army",
+      "incorrect": [
+        "The Stone Legion",
+        "The Jade Army",
+        "The Clay Brigade"
+      ],
+      "explanation": "Farmers found it in 1974."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Chinese thinker's teachings shaped Chinese culture for 2,000 years?",
+      "correct": "Confucius",
+      "incorrect": [
+        "Sun Tzu",
+        "Buddha",
+        "Lao Tzu"
+      ],
+      "explanation": "His sayings are collected in the Analects."
+    },
+    {
+      "difficulty": 1,
+      "question": "Who wrote 'The Art of War'?",
+      "correct": "Sun Tzu",
+      "incorrect": [
+        "Confucius",
+        "Machiavelli",
+        "Genghis Khan"
+      ],
+      "explanation": "It's an ancient Chinese book of military strategy."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which ancient region between two rivers is called the 'cradle of civilization'?",
+      "correct": "Mesopotamia",
+      "incorrect": [
+        "Egypt",
+        "Greece",
+        "The Indus Valley"
+      ],
+      "explanation": "It lay between the Tigris and Euphrates."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which famous ancient code of laws included 'an eye for an eye'?",
+      "correct": "The Code of Hammurabi",
+      "incorrect": [
+        "The Ten Commandments",
+        "The Twelve Tables",
+        "Magna Carta"
+      ],
+      "explanation": "The Babylonian king carved it on a stone pillar."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Carthaginian general crossed the Alps with elephants?",
+      "correct": "Hannibal",
+      "incorrect": [
+        "Julius Caesar",
+        "Alexander the Great",
+        "Attila"
+      ],
+      "explanation": "He invaded Italy during the Second Punic War."
+    },
+    {
+      "difficulty": 1,
+      "question": "What animals did Hannibal famously bring across the Alps?",
+      "correct": "Elephants",
+      "incorrect": [
+        "Camels",
+        "Lions",
+        "Rhinos"
+      ]
+    },
+    {
+      "difficulty": 1,
+      "question": "Which ancient English monument is a ring of standing stones?",
+      "correct": "Stonehenge",
+      "incorrect": [
+        "Hadrian's Wall",
+        "The Tower of London",
+        "Newgrange"
+      ],
+      "explanation": "Its oldest parts are about 5,000 years old."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which 'Hun' leader terrorized the Roman Empire?",
+      "correct": "Attila",
+      "incorrect": [
+        "Genghis Khan",
+        "Hannibal",
+        "Spartacus"
+      ],
+      "explanation": "He was called the 'Scourge of God'."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which gladiator led a huge slave revolt against Rome?",
+      "correct": "Spartacus",
+      "incorrect": [
+        "Maximus",
+        "Hannibal",
+        "Brutus"
+      ],
+      "explanation": "His revolt was crushed in 71 BC."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which of Caesar's friends helped assassinate him?",
+      "correct": "Brutus",
+      "incorrect": [
+        "Mark Antony",
+        "Augustus",
+        "Pompey"
+      ],
+      "explanation": "'Et tu, Brute?' is Shakespeare's line."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Roman emperor made Christianity legal?",
+      "correct": "Constantine",
+      "incorrect": [
+        "Nero",
+        "Augustus",
+        "Caligula"
+      ],
+      "explanation": "He issued the Edict of Milan in 313."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which city did Constantine make the new capital of the Roman Empire?",
+      "correct": "Constantinople",
+      "incorrect": [
+        "Rome",
+        "Alexandria",
+        "Athens"
+      ],
+      "explanation": "Today it's Istanbul."
+    },
+    {
+      "difficulty": 1,
+      "question": "What does the ancient Greek word 'demokratia' mean?",
+      "correct": "Rule by the people",
+      "incorrect": [
+        "Rule by one",
+        "Rule by the rich",
+        "Rule by priests"
+      ],
+      "explanation": "Demos means people; kratos means power."
+    },
+    {
+      "difficulty": 1,
+      "question": "Who was the Greek god of the sea?",
+      "correct": "Poseidon",
+      "incorrect": [
+        "Zeus",
+        "Hades",
+        "Ares"
+      ],
+      "explanation": "His Roman name is Neptune."
+    },
+    {
+      "difficulty": 1,
+      "question": "Who was the Greek god of the underworld?",
+      "correct": "Hades",
+      "incorrect": [
+        "Poseidon",
+        "Ares",
+        "Apollo"
+      ],
+      "explanation": "His Roman counterpart is Pluto."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Greek goddess was the patron of Athens?",
+      "correct": "Athena",
+      "incorrect": [
+        "Aphrodite",
+        "Hera",
+        "Artemis"
+      ],
+      "explanation": "The city is named after her."
+    },
+    {
+      "difficulty": 1,
+      "question": "What were the Roman soldiers in a legion called?",
+      "correct": "Legionaries",
+      "incorrect": [
+        "Gladiators",
+        "Centaurs",
+        "Hoplites"
+      ],
+      "explanation": "A legion had about 5,000 men."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which famous road system linked the Roman Empire?",
+      "correct": "Roman roads",
+      "incorrect": [
+        "The Silk Road",
+        "The Appian Trail",
+        "The King's Highway"
+      ],
+      "explanation": "'All roads lead to Rome.'"
+    },
+    {
+      "difficulty": 1,
+      "question": "What were the Roman structures that carried water to cities?",
+      "correct": "Aqueducts",
+      "incorrect": [
+        "Viaducts",
+        "Canals",
+        "Moats"
+      ],
+      "explanation": "Some still stand, like the Pont du Gard in France."
+    },
+    {
+      "difficulty": 1,
+      "question": "What was the main public square of a Roman city called?",
+      "correct": "The forum",
+      "incorrect": [
+        "The agora",
+        "The plaza",
+        "The colosseum"
+      ],
+      "explanation": "The Roman Forum was the heart of Rome."
+    },
+    {
+      "difficulty": 1,
+      "question": "What was the open marketplace of a Greek city called?",
+      "correct": "The agora",
+      "incorrect": [
+        "The forum",
+        "The bazaar",
+        "The acropolis"
+      ],
+      "explanation": "Athenians met there to trade and talk."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which ancient people made the first known writing, cuneiform?",
+      "correct": "The Sumerians",
+      "incorrect": [
+        "The Egyptians",
+        "The Greeks",
+        "The Chinese"
+      ],
+      "explanation": "They pressed wedge shapes into clay tablets."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which ancient Egyptian queen is famous for her painted bust in Berlin?",
+      "correct": "Nefertiti",
+      "incorrect": [
+        "Cleopatra",
+        "Hatshepsut",
+        "Isis"
+      ],
+      "explanation": "The bust is in Berlin's Neues Museum."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Egyptian pharaoh is known as Ramesses 'the Great'?",
+      "correct": "Ramesses II",
+      "incorrect": [
+        "Tutankhamun",
+        "Khufu",
+        "Akhenaten"
+      ],
+      "explanation": "He ruled for 66 years."
+    },
+    {
+      "difficulty": 1,
+      "question": "Who was the Egyptian god of the dead often shown with a jackal head?",
+      "correct": "Anubis",
+      "incorrect": [
+        "Ra",
+        "Horus",
+        "Osiris"
+      ],
+      "explanation": "Anubis guarded tombs and mummification."
+    },
+    {
+      "difficulty": 1,
+      "question": "Who was the Egyptian sun god?",
+      "correct": "Ra",
+      "incorrect": [
+        "Anubis",
+        "Set",
+        "Thoth"
+      ],
+      "explanation": "Ra crossed the sky each day in a boat."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which ancient wonder was a lighthouse in an Egyptian city?",
+      "correct": "The Lighthouse of Alexandria",
+      "incorrect": [
+        "The Colossus of Rhodes",
+        "The Pharos of Athens",
+        "The Tower of Babel"
+      ],
+      "explanation": "It was one of the tallest structures of its time."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which famous Roman general and statesman crossed the Rubicon?",
+      "correct": "Julius Caesar",
+      "incorrect": [
+        "Pompey",
+        "Augustus",
+        "Mark Antony"
+      ],
+      "explanation": "'Crossing the Rubicon' now means a point of no return."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which language did Jesus most likely speak?",
+      "correct": "Aramaic",
+      "incorrect": [
+        "Latin",
+        "Greek",
+        "Arabic"
+      ],
+      "explanation": "Aramaic was common in Judea at the time."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which empire ruled Judea when Jesus lived?",
+      "correct": "The Roman Empire",
+      "incorrect": [
+        "The Persian Empire",
+        "The Greek Empire",
+        "The Egyptian Empire"
+      ],
+      "explanation": "Pontius Pilate was the Roman governor."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Persian king led a huge invasion of Greece and fought at Thermopylae?",
+      "correct": "Xerxes",
+      "incorrect": [
+        "Cyrus",
+        "Darius",
+        "Alexander"
+      ],
+      "explanation": "300 Spartans held the pass for days."
+    },
+    {
+      "difficulty": 1,
+      "question": "How many Spartans famously held Thermopylae with King Leonidas?",
+      "correct": "300",
+      "incorrect": [
+        "30",
+        "3,000",
+        "30,000"
+      ],
+      "explanation": "Thousands of other Greeks fought too, but the 300 are legend."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which ancient Greek running race is named after a battle?",
+      "correct": "The marathon",
+      "incorrect": [
+        "The decathlon",
+        "The sprint",
+        "The pentathlon"
+      ],
+      "explanation": "A runner supposedly ran from Marathon to Athens with news of victory."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which ancient wonder honored the king of the gods at Olympia?",
+      "correct": "The Statue of Zeus",
+      "incorrect": [
+        "The Colossus of Rhodes",
+        "The Temple of Artemis",
+        "The Mausoleum"
+      ],
+      "explanation": "It was a giant seated figure of gold and ivory."
+    },
+    {
+      "difficulty": 1,
+      "question": "What did ancient Romans use for numbers like I, V, X?",
+      "correct": "Roman numerals",
+      "incorrect": [
+        "Arabic numerals",
+        "Hieroglyphs",
+        "Runes"
+      ],
+      "explanation": "X means ten; V means five."
+    },
+    {
+      "difficulty": 1,
+      "question": "What does the Roman numeral X stand for?",
+      "correct": "Ten",
+      "incorrect": [
+        "Five",
+        "One",
+        "Fifty"
+      ],
+      "explanation": "V is five and L is fifty."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which month is named after Julius Caesar?",
+      "correct": "July",
+      "incorrect": [
+        "June",
+        "March",
+        "January"
+      ],
+      "explanation": "August is named after Augustus."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which month is named after the emperor Augustus?",
+      "correct": "August",
+      "incorrect": [
+        "July",
+        "April",
+        "September"
+      ],
+      "explanation": "It was renamed in his honor in 8 BC."
+    },
+    {
+      "difficulty": 1,
+      "question": "What is the ancient city whose ruins stand on the Acropolis?",
+      "correct": "Athens",
+      "incorrect": [
+        "Sparta",
+        "Rome",
+        "Delphi"
+      ],
+      "explanation": "The Parthenon sits on top."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which ancient city did Romulus and Remus legendarily found?",
+      "correct": "Rome",
+      "incorrect": [
+        "Athens",
+        "Carthage",
+        "Troy"
+      ],
+      "explanation": "The twins were said to be raised by a she-wolf."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which animal raised Romulus and Remus in the legend?",
+      "correct": "A wolf",
+      "incorrect": [
+        "A bear",
+        "A lion",
+        "An eagle"
+      ],
+      "explanation": "The she-wolf is a symbol of Rome."
+    },
+    {
+      "difficulty": 1,
+      "question": "What is the ancient Egyptian cat goddess?",
+      "correct": "Bastet",
+      "incorrect": [
+        "Isis",
+        "Hathor",
+        "Sekhmet"
+      ],
+      "explanation": "Cats were sacred in ancient Egypt."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which ancient Greek oath for doctors is named after a physician?",
+      "correct": "The Hippocratic Oath",
+      "incorrect": [
+        "The Socratic Oath",
+        "The Galenic Oath",
+        "The Aristotelian Oath"
+      ],
+      "explanation": "Hippocrates is called the father of medicine."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which ancient Greek is known as the 'father of medicine'?",
+      "correct": "Hippocrates",
+      "incorrect": [
+        "Galen",
+        "Aristotle",
+        "Archimedes"
+      ],
+      "explanation": "He taught that diseases had natural causes."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Greek philosopher wrote 'The Republic'?",
+      "correct": "Plato",
+      "incorrect": [
+        "Aristotle",
+        "Socrates",
+        "Homer"
+      ],
+      "explanation": "Plato was a student of Socrates."
+    },
+    {
+      "difficulty": 1,
+      "question": "Who was the Roman god of war?",
+      "correct": "Mars",
+      "incorrect": [
+        "Jupiter",
+        "Neptune",
+        "Mercury"
+      ],
+      "explanation": "The Greeks called him Ares."
+    },
+    {
+      "difficulty": 1,
+      "question": "Who was the king of the Roman gods?",
+      "correct": "Jupiter",
+      "incorrect": [
+        "Mars",
+        "Neptune",
+        "Apollo"
+      ],
+      "explanation": "He matches the Greek Zeus."
+    },
+    {
+      "difficulty": 2,
+      "question": "The Great Pyramid of Giza was built as the tomb of which pharaoh?",
+      "correct": "Khufu",
+      "incorrect": [
+        "Tutankhamun",
+        "Ramesses II",
+        "Cleopatra"
+      ],
+      "explanation": "Khufu is also called Cheops."
+    },
+    {
+      "difficulty": 2,
+      "question": "Who found Tutankhamun's tomb in 1922?",
+      "correct": "Howard Carter",
+      "incorrect": [
+        "Indiana Jones",
+        "Heinrich Schliemann",
+        "Arthur Evans"
+      ],
+      "explanation": "Lord Carnarvon funded the dig."
+    },
+    {
+      "difficulty": 2,
+      "question": "In which valley were many pharaohs buried?",
+      "correct": "The Valley of the Kings",
+      "incorrect": [
+        "The Valley of the Nile",
+        "Death Valley",
+        "The Valley of the Sun"
+      ],
+      "explanation": "It's across the Nile from Luxor."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Egyptian pharaoh tried to make Egyptians worship only the sun disk Aten?",
+      "correct": "Akhenaten",
+      "incorrect": [
+        "Ramesses II",
+        "Khufu",
+        "Tutankhamun"
+      ],
+      "explanation": "He may have been Tutankhamun's father."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which woman ruled Egypt as pharaoh and wore a false beard in statues?",
+      "correct": "Hatshepsut",
+      "incorrect": [
+        "Cleopatra",
+        "Nefertiti",
+        "Nefertari"
+      ],
+      "explanation": "She ruled for about two decades."
+    },
+    {
+      "difficulty": 2,
+      "question": "Who was the Egyptian god of the afterlife, killed by his brother Set?",
+      "correct": "Osiris",
+      "incorrect": [
+        "Ra",
+        "Anubis",
+        "Horus"
+      ],
+      "explanation": "His wife Isis brought him back to life."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which falcon-headed Egyptian god was the son of Osiris and Isis?",
+      "correct": "Horus",
+      "incorrect": [
+        "Anubis",
+        "Thoth",
+        "Set"
+      ],
+      "explanation": "The Eye of Horus was a protective symbol."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Roman general ended Rome's republic by defeating Mark Antony at Actium?",
+      "correct": "Octavian",
+      "incorrect": [
+        "Pompey",
+        "Brutus",
+        "Crassus"
+      ],
+      "explanation": "Octavian became Augustus, the first emperor."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which city was Rome's great rival in the Punic Wars?",
+      "correct": "Carthage",
+      "incorrect": [
+        "Athens",
+        "Sparta",
+        "Alexandria"
+      ],
+      "explanation": "Rome destroyed Carthage in 146 BC."
+    },
+    {
+      "difficulty": 2,
+      "question": "In which modern country are the ruins of Carthage?",
+      "correct": "Tunisia",
+      "incorrect": [
+        "Egypt",
+        "Libya",
+        "Morocco"
+      ],
+      "explanation": "They're near the city of Tunis."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Roman emperor was famous for his book 'Meditations'?",
+      "correct": "Marcus Aurelius",
+      "incorrect": [
+        "Augustus",
+        "Hadrian",
+        "Trajan"
+      ],
+      "explanation": "He was a Stoic philosopher."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Roman emperor supposedly wanted to make his horse a consul?",
+      "correct": "Caligula",
+      "incorrect": [
+        "Nero",
+        "Commodus",
+        "Claudius"
+      ],
+      "explanation": "Ancient writers told the story to show his madness."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Roman building has the world's largest unreinforced concrete dome?",
+      "correct": "The Pantheon",
+      "incorrect": [
+        "The Colosseum",
+        "The Parthenon",
+        "The Circus Maximus"
+      ],
+      "explanation": "It's nearly 2,000 years old."
+    },
+    {
+      "difficulty": 2,
+      "question": "What was Rome's giant chariot-racing stadium called?",
+      "correct": "The Circus Maximus",
+      "incorrect": [
+        "The Colosseum",
+        "The Pantheon",
+        "The Forum"
+      ],
+      "explanation": "It could seat around 150,000 people."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Roman poet wrote the Aeneid?",
+      "correct": "Virgil",
+      "incorrect": [
+        "Homer",
+        "Ovid",
+        "Cicero"
+      ],
+      "explanation": "It tells how the Trojan Aeneas founded the Roman people."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Trojan prince's abduction of Helen started the Trojan War?",
+      "correct": "Paris",
+      "incorrect": [
+        "Hector",
+        "Priam",
+        "Aeneas"
+      ],
+      "explanation": "Helen was the wife of Menelaus of Sparta."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Trojan hero did Achilles kill outside Troy's walls?",
+      "correct": "Hector",
+      "incorrect": [
+        "Paris",
+        "Priam",
+        "Aeneas"
+      ],
+      "explanation": "Achilles dragged his body behind a chariot."
+    },
+    {
+      "difficulty": 2,
+      "question": "Who was the face that 'launched a thousand ships'?",
+      "correct": "Helen of Troy",
+      "incorrect": [
+        "Cleopatra",
+        "Penelope",
+        "Medusa"
+      ],
+      "explanation": "The line is from Christopher Marlowe's play."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which German archaeologist dug up the site of Troy in the 1870s?",
+      "correct": "Heinrich Schliemann",
+      "incorrect": [
+        "Howard Carter",
+        "Arthur Evans",
+        "Leonard Woolley"
+      ],
+      "explanation": "Troy was in what is now Turkey."
+    },
+    {
+      "difficulty": 2,
+      "question": "In which modern country are the ruins of Troy?",
+      "correct": "Turkey",
+      "incorrect": [
+        "Greece",
+        "Italy",
+        "Egypt"
+      ],
+      "explanation": "They're near the Dardanelles."
+    },
+    {
+      "difficulty": 2,
+      "question": "In which modern country are the ruins of Babylon?",
+      "correct": "Iraq",
+      "incorrect": [
+        "Iran",
+        "Syria",
+        "Egypt"
+      ],
+      "explanation": "Babylon lies south of Baghdad."
+    },
+    {
+      "difficulty": 2,
+      "question": "In which modern country is Petra, the city carved into rose-red rock?",
+      "correct": "Jordan",
+      "incorrect": [
+        "Egypt",
+        "Israel",
+        "Saudi Arabia"
+      ],
+      "explanation": "Petra appears in 'Indiana Jones and the Last Crusade'."
+    },
+    {
+      "difficulty": 2,
+      "question": "In which modern country is Stonehenge?",
+      "correct": "England (UK)",
+      "incorrect": [
+        "Ireland",
+        "Scotland",
+        "France"
+      ],
+      "explanation": "It's on Salisbury Plain."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Greek city held the famous Oracle of Apollo?",
+      "correct": "Delphi",
+      "incorrect": [
+        "Sparta",
+        "Olympia",
+        "Corinth"
+      ],
+      "explanation": "People traveled there to ask the god's advice."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which island was home to the Minoan civilization and the palace of Knossos?",
+      "correct": "Crete",
+      "incorrect": [
+        "Rhodes",
+        "Cyprus",
+        "Sicily"
+      ],
+      "explanation": "The Minotaur legend is set there."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Persian king freed the Jews from Babylonian captivity?",
+      "correct": "Cyrus the Great",
+      "incorrect": [
+        "Xerxes",
+        "Darius",
+        "Nebuchadnezzar"
+      ],
+      "explanation": "He founded the Persian Empire."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Babylonian king built the Hanging Gardens, according to legend?",
+      "correct": "Nebuchadnezzar II",
+      "incorrect": [
+        "Hammurabi",
+        "Cyrus",
+        "Sargon"
+      ],
+      "explanation": "He's also known from the Bible."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which battle in 490 BC saw Athens defeat a Persian invasion?",
+      "correct": "Marathon",
+      "incorrect": [
+        "Thermopylae",
+        "Salamis",
+        "Actium"
+      ],
+      "explanation": "The marathon race is named after it."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Spartan king led the 300 at Thermopylae?",
+      "correct": "Leonidas",
+      "incorrect": [
+        "Xerxes",
+        "Lysander",
+        "Pericles"
+      ],
+      "explanation": "He died in the battle in 480 BC."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Athenian leader gave his name to Athens' 'Golden Age'?",
+      "correct": "Pericles",
+      "incorrect": [
+        "Solon",
+        "Socrates",
+        "Leonidas"
+      ],
+      "explanation": "He oversaw the building of the Parthenon."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which long war was fought between Athens and Sparta?",
+      "correct": "The Peloponnesian War",
+      "incorrect": [
+        "The Trojan War",
+        "The Punic Wars",
+        "The Persian Wars"
+      ],
+      "explanation": "Sparta won in 404 BC."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Greek historian is called the 'Father of History'?",
+      "correct": "Herodotus",
+      "incorrect": [
+        "Thucydides",
+        "Plato",
+        "Homer"
+      ],
+      "explanation": "He wrote about the Persian Wars."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Greek mathematician wrote 'Elements', the classic geometry book?",
+      "correct": "Euclid",
+      "incorrect": [
+        "Pythagoras",
+        "Archimedes",
+        "Thales"
+      ],
+      "explanation": "It was used as a textbook for over 2,000 years."
+    },
+    {
+      "difficulty": 2,
+      "question": "What was Alexander the Great's famous horse called?",
+      "correct": "Bucephalus",
+      "incorrect": [
+        "Pegasus",
+        "Incitatus",
+        "Arion"
+      ],
+      "explanation": "Alexander named a city after him."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which kingdom was Alexander the Great from?",
+      "correct": "Macedon",
+      "incorrect": [
+        "Sparta",
+        "Athens",
+        "Persia"
+      ],
+      "explanation": "His father was Philip II of Macedon."
+    },
+    {
+      "difficulty": 2,
+      "question": "Where did Alexander the Great die?",
+      "correct": "Babylon",
+      "incorrect": [
+        "Athens",
+        "Alexandria",
+        "Persepolis"
+      ],
+      "explanation": "He died in 323 BC at age 32."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which empire did Alexander the Great conquer, defeating Darius III?",
+      "correct": "The Persian Empire",
+      "incorrect": [
+        "The Roman Empire",
+        "The Egyptian Empire",
+        "The Indian Empire"
+      ],
+      "explanation": "He won at Gaugamela in 331 BC."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Indian ruler spread Buddhism after a bloody war?",
+      "correct": "Ashoka",
+      "incorrect": [
+        "Chandragupta",
+        "Akbar",
+        "Shah Jahan"
+      ],
+      "explanation": "He ruled the Maurya Empire."
+    },
+    {
+      "difficulty": 2,
+      "question": "Who founded Buddhism?",
+      "correct": "Siddhartha Gautama (the Buddha)",
+      "incorrect": [
+        "Confucius",
+        "Lao Tzu",
+        "Ashoka"
+      ],
+      "explanation": "He lived in ancient India and Nepal."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Chinese wall was first joined into one by Qin Shi Huang?",
+      "correct": "The Great Wall",
+      "incorrect": [
+        "Hadrian's Wall",
+        "The Walls of Babylon",
+        "The Wall of Xi'an"
+      ],
+      "explanation": "Most of today's wall dates from the later Ming dynasty."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which ancient Chinese dynasty gave its name to the Han Chinese?",
+      "correct": "The Han dynasty",
+      "incorrect": [
+        "The Qin dynasty",
+        "The Ming dynasty",
+        "The Tang dynasty"
+      ],
+      "explanation": "It ruled from 206 BC to 220 AD."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which ancient civilization grew along the Indus River?",
+      "correct": "The Indus Valley civilization",
+      "incorrect": [
+        "The Sumerians",
+        "The Maya",
+        "The Hittites"
+      ],
+      "explanation": "Its cities included Harappa and Mohenjo-daro."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Mesoamerican civilization is known for its calendar that 'ended' in 2012?",
+      "correct": "The Maya",
+      "incorrect": [
+        "The Aztecs",
+        "The Inca",
+        "The Olmecs"
+      ],
+      "explanation": "It marked the end of a cycle, not the world."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which ancient city in Mexico has the Pyramids of the Sun and Moon?",
+      "correct": "Teotihuacan",
+      "incorrect": [
+        "Chichén Itzá",
+        "Tenochtitlan",
+        "Tikal"
+      ],
+      "explanation": "It's near Mexico City."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Celtic queen led a revolt against Roman Britain?",
+      "correct": "Boudica",
+      "incorrect": [
+        "Cleopatra",
+        "Zenobia",
+        "Cartimandua"
+      ],
+      "explanation": "She burned London (Londinium) around 60 AD."
+    },
+    {
+      "difficulty": 2,
+      "question": "What was London called in Roman times?",
+      "correct": "Londinium",
+      "incorrect": [
+        "Londonia",
+        "Lundenwic",
+        "Londinum Magna"
+      ],
+      "explanation": "The Romans founded it around 47 AD."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Roman general was the first to invade Britain, in 55 BC?",
+      "correct": "Julius Caesar",
+      "incorrect": [
+        "Claudius",
+        "Hadrian",
+        "Agricola"
+      ],
+      "explanation": "The full conquest began under Claudius in 43 AD."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which ancient wonder was a huge tomb in Halicarnassus?",
+      "correct": "The Mausoleum",
+      "incorrect": [
+        "The Pyramid",
+        "The Colossus",
+        "The Lighthouse"
+      ],
+      "explanation": "The word 'mausoleum' comes from King Mausolus."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Roman leader formed the First Triumvirate with Caesar and Crassus?",
+      "correct": "Pompey",
+      "incorrect": [
+        "Augustus",
+        "Mark Antony",
+        "Cicero"
+      ],
+      "explanation": "Caesar later defeated Pompey in a civil war."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which famous Roman speaker and writer was killed on Mark Antony's orders?",
+      "correct": "Cicero",
+      "incorrect": [
+        "Seneca",
+        "Virgil",
+        "Cato"
+      ],
+      "explanation": "He had attacked Antony in speeches."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Roman emperor built a wall in Scotland, north of Hadrian's?",
+      "correct": "Antoninus Pius",
+      "incorrect": [
+        "Trajan",
+        "Nero",
+        "Constantine"
+      ],
+      "explanation": "The Antonine Wall was abandoned after about 20 years."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Roman emperor's column shows his wars in Dacia?",
+      "correct": "Trajan",
+      "incorrect": [
+        "Hadrian",
+        "Augustus",
+        "Nero"
+      ],
+      "explanation": "Trajan's Column still stands in Rome."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which language were the earliest Christian Gospels written in?",
+      "correct": "Greek",
+      "incorrect": [
+        "Latin",
+        "Hebrew",
+        "Aramaic"
+      ],
+      "explanation": "Koine Greek was common across the eastern Mediterranean."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which ancient sea people were famous traders who spread the alphabet?",
+      "correct": "The Phoenicians",
+      "incorrect": [
+        "The Egyptians",
+        "The Persians",
+        "The Hittites"
+      ],
+      "explanation": "Our alphabet descends from theirs."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Roman goddess of love matches the Greek Aphrodite?",
+      "correct": "Venus",
+      "incorrect": [
+        "Juno",
+        "Minerva",
+        "Diana"
+      ],
+      "explanation": "The planet Venus is named after her."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Greek hero performed twelve labors?",
+      "correct": "Heracles (Hercules)",
+      "incorrect": [
+        "Perseus",
+        "Theseus",
+        "Jason"
+      ],
+      "explanation": "His Roman name is Hercules."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Greek hero killed the Minotaur?",
+      "correct": "Theseus",
+      "incorrect": [
+        "Perseus",
+        "Jason",
+        "Heracles"
+      ],
+      "explanation": "Ariadne's thread helped him escape the labyrinth."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Greek hero beheaded Medusa?",
+      "correct": "Perseus",
+      "incorrect": [
+        "Theseus",
+        "Jason",
+        "Achilles"
+      ],
+      "explanation": "He used a mirrored shield to avoid her gaze."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Greek hero led the Argonauts to find the Golden Fleece?",
+      "correct": "Jason",
+      "incorrect": [
+        "Perseus",
+        "Odysseus",
+        "Theseus"
+      ],
+      "explanation": "His ship was the Argo."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Egyptian god had the head of an ibis and was the god of writing?",
+      "correct": "Thoth",
+      "incorrect": [
+        "Anubis",
+        "Horus",
+        "Ra"
+      ],
+      "explanation": "He was also a god of wisdom."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Roman emperor was the 'good' one in 'Gladiator', killed by his son Commodus in the film?",
+      "correct": "Marcus Aurelius",
+      "incorrect": [
+        "Hadrian",
+        "Trajan",
+        "Augustus"
+      ],
+      "explanation": "In real history he died of illness, not murder."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Roman emperor appears as the villain in the movie 'Gladiator'?",
+      "correct": "Commodus",
+      "incorrect": [
+        "Nero",
+        "Caligula",
+        "Domitian"
+      ],
+      "explanation": "The real Commodus did fight in the arena."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Roman emperor finished the Colosseum?",
+      "correct": "Titus",
+      "incorrect": [
+        "Nero",
+        "Augustus",
+        "Hadrian"
+      ],
+      "explanation": "His father Vespasian started it."
+    },
+    {
+      "difficulty": 2,
+      "question": "What was the Colosseum's original name?",
+      "correct": "The Flavian Amphitheatre",
+      "incorrect": [
+        "The Circus Maximus",
+        "The Great Arena",
+        "The Theatre of Pompey"
+      ],
+      "explanation": "It was named after the Flavian family of emperors."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is the Roman province that became modern France?",
+      "correct": "Gaul",
+      "incorrect": [
+        "Hispania",
+        "Britannia",
+        "Germania"
+      ],
+      "explanation": "Caesar conquered Gaul in the 50s BC."
+    },
+    {
+      "difficulty": 2,
+      "question": "What did the Romans call Britain?",
+      "correct": "Britannia",
+      "incorrect": [
+        "Gaul",
+        "Caledonia",
+        "Albion Major"
+      ],
+      "explanation": "Caledonia was their name for Scotland."
+    },
+    {
+      "difficulty": 2,
+      "question": "What did the Romans call Spain and Portugal?",
+      "correct": "Hispania",
+      "incorrect": [
+        "Gaul",
+        "Lusitania only",
+        "Iberia Magna"
+      ],
+      "explanation": "Hispania gives us the word Hispanic."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Gallic chieftain surrendered to Caesar at Alesia?",
+      "correct": "Vercingetorix",
+      "incorrect": [
+        "Asterix",
+        "Boudica",
+        "Arminius"
+      ],
+      "explanation": "His defeat in 52 BC ended Gaul's resistance."
+    },
+    {
+      "difficulty": 2,
+      "question": "What was the tight block formation of Greek and Macedonian soldiers called?",
+      "correct": "The phalanx",
+      "incorrect": [
+        "The legion",
+        "The testudo",
+        "The cohort"
+      ],
+      "explanation": "Alexander's phalanx used long pikes called sarissas."
+    },
+    {
+      "difficulty": 2,
+      "question": "What was the Roman 'tortoise' shield formation called?",
+      "correct": "The testudo",
+      "incorrect": [
+        "The phalanx",
+        "The wedge",
+        "The legion"
+      ],
+      "explanation": "Testudo is Latin for tortoise."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which ancient wonder was a temple to the goddess Artemis?",
+      "correct": "The Temple of Artemis at Ephesus",
+      "incorrect": [
+        "The Parthenon",
+        "The Pantheon",
+        "The Temple of Karnak"
+      ],
+      "explanation": "It was rebuilt after an arsonist burned it in 356 BC."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which huge Egyptian temple complex is near Luxor?",
+      "correct": "Karnak",
+      "incorrect": [
+        "Abu Simbel",
+        "Saqqara",
+        "Giza"
+      ],
+      "explanation": "It was built and expanded over about 2,000 years."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which temple with four giant statues of Ramesses II was moved to save it from a dam's lake?",
+      "correct": "Abu Simbel",
+      "incorrect": [
+        "Karnak",
+        "Luxor Temple",
+        "Philae"
+      ],
+      "explanation": "It was moved in the 1960s for the Aswan High Dam."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Egyptian site has the Step Pyramid of Djoser?",
+      "correct": "Saqqara",
+      "incorrect": [
+        "Giza",
+        "Luxor",
+        "Dahshur"
+      ],
+      "explanation": "It's considered the oldest large stone pyramid."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which writing material did ancient Egyptians make from reeds?",
+      "correct": "Papyrus",
+      "incorrect": [
+        "Parchment",
+        "Vellum",
+        "Bamboo"
+      ],
+      "explanation": "The word 'paper' comes from papyrus."
+    },
+    {
+      "difficulty": 2,
+      "question": "What was the 'Book of the Dead' in ancient Egypt?",
+      "correct": "A guide of spells for the afterlife",
+      "incorrect": [
+        "A list of dead pharaohs",
+        "A medical textbook",
+        "A history of wars"
+      ],
+      "explanation": "Copies were placed in tombs."
+    },
+    {
+      "difficulty": 2,
+      "question": "What did Egyptians put in canopic jars?",
+      "correct": "A mummy's organs",
+      "incorrect": [
+        "Grain for the afterlife",
+        "Gold coins",
+        "Perfume"
+      ],
+      "explanation": "The lungs, liver, stomach and intestines each had a jar."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which organ did Egyptians leave in the body during mummification, believing it held the mind?",
+      "correct": "The heart",
+      "incorrect": [
+        "The brain",
+        "The liver",
+        "The lungs"
+      ],
+      "explanation": "The brain was removed and thrown away."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which ancient people founded the city of Carthage?",
+      "correct": "The Phoenicians",
+      "incorrect": [
+        "The Romans",
+        "The Greeks",
+        "The Egyptians"
+      ],
+      "explanation": "Settlers from Tyre founded it."
+    },
+    {
+      "difficulty": 2,
+      "question": "What were the three wars between Rome and Carthage called?",
+      "correct": "The Punic Wars",
+      "incorrect": [
+        "The Gallic Wars",
+        "The Persian Wars",
+        "The Samnite Wars"
+      ],
+      "explanation": "Punic comes from the Latin for Phoenician."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Roman general defeated Hannibal at Zama?",
+      "correct": "Scipio Africanus",
+      "incorrect": [
+        "Julius Caesar",
+        "Pompey",
+        "Fabius Maximus"
+      ],
+      "explanation": "Zama ended the Second Punic War in 202 BC."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which ancient Mesopotamian hero's story is one of the oldest written epics?",
+      "correct": "Gilgamesh",
+      "incorrect": [
+        "Beowulf",
+        "Odysseus",
+        "Sargon"
+      ],
+      "explanation": "The Epic of Gilgamesh includes a great flood story."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which ancient people built ziggurats?",
+      "correct": "The Mesopotamians",
+      "incorrect": [
+        "The Egyptians",
+        "The Greeks",
+        "The Romans"
+      ],
+      "explanation": "Ziggurats were stepped temple towers."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which two rivers bordered ancient Mesopotamia?",
+      "correct": "The Tigris and Euphrates",
+      "incorrect": [
+        "The Nile and Jordan",
+        "The Indus and Ganges",
+        "The Danube and Rhine"
+      ],
+      "explanation": "Mesopotamia means 'between the rivers'."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Akkadian ruler founded what's often called the first empire?",
+      "correct": "Sargon of Akkad",
+      "incorrect": [
+        "Hammurabi",
+        "Cyrus",
+        "Nebuchadnezzar"
+      ],
+      "explanation": "He ruled around 2300 BC."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Persian king built the palace city of Persepolis?",
+      "correct": "Darius the Great",
+      "incorrect": [
+        "Cyrus the Great",
+        "Xerxes",
+        "Cambyses"
+      ],
+      "explanation": "Xerxes added to it later."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Greek naval battle in 480 BC crushed Xerxes' fleet?",
+      "correct": "Salamis",
+      "incorrect": [
+        "Marathon",
+        "Actium",
+        "Thermopylae"
+      ],
+      "explanation": "Athens' navy won in the straits near Athens."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which naval battle in 31 BC defeated Antony and Cleopatra?",
+      "correct": "Actium",
+      "incorrect": [
+        "Salamis",
+        "Zama",
+        "Pharsalus"
+      ],
+      "explanation": "Octavian's victory made him master of Rome."
+    },
+    {
+      "difficulty": 2,
+      "question": "How did Cleopatra die, according to legend?",
+      "correct": "From the bite of an asp (a snake)",
+      "incorrect": [
+        "Poisoned wine",
+        "Stabbed by Octavian",
+        "Drowned in the Nile"
+      ],
+      "explanation": "Ancient writers weren't sure; the snake story is the famous one."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which famous Greek physician's work dominated medicine in the Roman Empire?",
+      "correct": "Galen",
+      "incorrect": [
+        "Hippocrates",
+        "Aristotle",
+        "Pliny"
+      ],
+      "explanation": "Galen served as doctor to gladiators and emperors."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Roman writer died watching Vesuvius erupt in 79 AD?",
+      "correct": "Pliny the Elder",
+      "incorrect": [
+        "Seneca",
+        "Cicero",
+        "Tacitus"
+      ],
+      "explanation": "His nephew, Pliny the Younger, described the eruption."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Greek playwright wrote 'Oedipus Rex'?",
+      "correct": "Sophocles",
+      "incorrect": [
+        "Euripides",
+        "Aeschylus",
+        "Aristophanes"
+      ],
+      "explanation": "Oedipus unknowingly kills his father and marries his mother."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Greek writer is famous for fables like 'The Tortoise and the Hare'?",
+      "correct": "Aesop",
+      "incorrect": [
+        "Homer",
+        "Plato",
+        "Herodotus"
+      ],
+      "explanation": "Aesop may have been an enslaved storyteller."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which ancient city's ruins include the Library of Celsus?",
+      "correct": "Ephesus",
+      "incorrect": [
+        "Athens",
+        "Rome",
+        "Alexandria"
+      ],
+      "explanation": "Ephesus is in modern Turkey."
+    },
+    {
+      "difficulty": 2,
+      "question": "What were the ancient Olympics' winners crowned with?",
+      "correct": "An olive wreath",
+      "incorrect": [
+        "A gold medal",
+        "A laurel crown of gold",
+        "A silver cup"
+      ],
+      "explanation": "The olive branches came from a sacred tree at Olympia."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Greek god was honored by the ancient Olympic Games?",
+      "correct": "Zeus",
+      "incorrect": [
+        "Apollo",
+        "Ares",
+        "Hermes"
+      ],
+      "explanation": "A great temple to Zeus stood at Olympia."
+    },
+    {
+      "difficulty": 2,
+      "question": "What were the Roman emperor's elite bodyguards called?",
+      "correct": "The Praetorian Guard",
+      "incorrect": [
+        "The Legion",
+        "The Centurions",
+        "The Immortals"
+      ],
+      "explanation": "They sometimes killed emperors themselves."
+    },
+    {
+      "difficulty": 2,
+      "question": "What was the Persian king's elite force called?",
+      "correct": "The Immortals",
+      "incorrect": [
+        "The Praetorians",
+        "The Spartans",
+        "The Janissaries"
+      ],
+      "explanation": "They were said to always number 10,000."
+    },
+    {
+      "difficulty": 2,
+      "question": "What was a Roman officer who led about 80 men called?",
+      "correct": "A centurion",
+      "incorrect": [
+        "A legate",
+        "A consul",
+        "A senator"
+      ],
+      "explanation": "Despite the name, a century had about 80 soldiers."
+    },
+    {
+      "difficulty": 2,
+      "question": "What were Rome's two top elected officials called?",
+      "correct": "Consuls",
+      "incorrect": [
+        "Senators",
+        "Emperors",
+        "Tribunes"
+      ],
+      "explanation": "Two consuls were elected each year during the Republic."
+    },
+    {
+      "difficulty": 2,
+      "question": "What did Romans call their elected government before the emperors?",
+      "correct": "The Republic",
+      "incorrect": [
+        "The Empire",
+        "The Kingdom",
+        "The Federation"
+      ],
+      "explanation": "The Roman Republic lasted about 500 years."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Roman emperor split the empire into East and West rulers?",
+      "correct": "Diocletian",
+      "incorrect": [
+        "Constantine",
+        "Nero",
+        "Augustus"
+      ],
+      "explanation": "He set up a 'tetrarchy' of four rulers."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Germanic people sacked Rome in 410 AD?",
+      "correct": "The Visigoths",
+      "incorrect": [
+        "The Vikings",
+        "The Huns",
+        "The Franks"
+      ],
+      "explanation": "Their king was Alaric."
+    },
+    {
+      "difficulty": 2,
+      "question": "In what year is the Western Roman Empire traditionally said to have fallen?",
+      "correct": "476 AD",
+      "incorrect": [
+        "410 AD",
+        "1453 AD",
+        "27 BC"
+      ],
+      "explanation": "The last western emperor, Romulus Augustulus, was deposed."
+    },
+    {
+      "difficulty": 2,
+      "question": "What was the Eastern Roman Empire later called by historians?",
+      "correct": "The Byzantine Empire",
+      "incorrect": [
+        "The Holy Roman Empire",
+        "The Ottoman Empire",
+        "The Latin Empire"
+      ],
+      "explanation": "It lasted until 1453."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which ancient wonder is the oldest of the seven?",
+      "correct": "The Great Pyramid of Giza",
+      "incorrect": [
+        "The Hanging Gardens of Babylon",
+        "The Colossus of Rhodes",
+        "The Temple of Artemis"
+      ],
+      "explanation": "It was built around 2560 BC."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which famous Roman road ran from Rome to southern Italy?",
+      "correct": "The Appian Way",
+      "incorrect": [
+        "The Silk Road",
+        "The Via Egnatia",
+        "The King's Road"
+      ],
+      "explanation": "Crucified followers of Spartacus lined it."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Chinese philosopher founded Taoism, according to tradition?",
+      "correct": "Lao Tzu",
+      "incorrect": [
+        "Confucius",
+        "Sun Tzu",
+        "Mencius"
+      ],
+      "explanation": "He's credited with the Tao Te Ching."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which ancient Indian epic tells of Prince Rama?",
+      "correct": "The Ramayana",
+      "incorrect": [
+        "The Mahabharata",
+        "The Vedas",
+        "The Upanishads"
+      ],
+      "explanation": "Rama rescues his wife Sita from the demon king Ravana."
+    }
+  ]
 }

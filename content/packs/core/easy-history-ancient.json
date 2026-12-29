@@ -1,1084 +1,1085 @@
 {
- "pack": "core-easy",
- "category": "history",
- "questions": [
-  {
-   "difficulty": 1,
-   "question": "Which ancient people built the pyramids at Giza?",
-   "correct": "The Egyptians",
-   "incorrect": [
-    "The Romans",
-    "The Greeks",
-    "The Persians"
-   ],
-   "explanation": "The Great Pyramid was built for the pharaoh Khufu around 2560 BC."
-  },
-  {
-   "difficulty": 1,
-   "question": "What did ancient Egyptians do to preserve bodies after death?",
-   "correct": "Mummified them",
-   "incorrect": [
-    "Froze them",
-    "Burned them",
-    "Buried them at sea"
-   ],
-   "explanation": "They removed the organs, dried the body with salt and wrapped it in linen."
-  },
-  {
-   "difficulty": 1,
-   "question": "What is the name of the giant lion-bodied statue near the Giza pyramids?",
-   "correct": "The Great Sphinx",
-   "incorrect": [
-    "The Colossus",
-    "The Griffin",
-    "The Minotaur"
-   ],
-   "explanation": "It has a lion's body and a human head, probably the pharaoh Khafre's."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which boy pharaoh's nearly untouched tomb was found in 1922?",
-   "correct": "Tutankhamun",
-   "incorrect": [
-    "Ramses II",
-    "Cleopatra",
-    "Akhenaten"
-   ],
-   "explanation": "Howard Carter found it packed with treasure, including a solid gold coffin."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which famous queen of Egypt was the lover of Mark Antony?",
-   "correct": "Cleopatra",
-   "incorrect": [
-    "Nefertiti",
-    "Hatshepsut",
-    "Boudica"
-   ],
-   "explanation": "She was the last active ruler of Ptolemaic Egypt and died in 30 BC."
-  },
-  {
-   "difficulty": 1,
-   "question": "What is the giant arena in Rome where gladiators fought?",
-   "correct": "The Colosseum",
-   "incorrect": [
-    "The Parthenon",
-    "The Pantheon",
-    "The Forum"
-   ],
-   "explanation": "It opened in AD 80 and held around 50,000 spectators."
-  },
-  {
-   "difficulty": 1,
-   "question": "In which ancient city was democracy born?",
-   "correct": "Athens",
-   "incorrect": [
-    "Sparta",
-    "Rome",
-    "Babylon"
-   ],
-   "explanation": "Athenian citizens began voting on laws around 508 BC."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Greek city-state was famous for its tough warriors?",
-   "correct": "Sparta",
-   "incorrect": [
-    "Athens",
-    "Corinth",
-    "Thebes"
-   ],
-   "explanation": "Spartan boys began military training at age 7."
-  },
-  {
-   "difficulty": 1,
-   "question": "In which country were the first Olympic Games held?",
-   "correct": "Greece",
-   "incorrect": [
-    "Italy",
-    "Egypt",
-    "Turkey"
-   ],
-   "explanation": "They were held at Olympia in honor of Zeus."
-  },
-  {
-   "difficulty": 1,
-   "question": "According to legend, how did the Greeks sneak into the city of Troy?",
-   "correct": "Inside a giant wooden horse",
-   "incorrect": [
-    "Through a secret tunnel",
-    "Dressed as merchants",
-    "By climbing the walls at night"
-   ],
-   "explanation": "Soldiers hid inside the horse, which the Trojans dragged into the city."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which young king from Macedonia conquered an empire stretching to India?",
-   "correct": "Alexander the Great",
-   "incorrect": [
-    "Julius Caesar",
-    "Genghis Khan",
-    "Hannibal"
-   ],
-   "explanation": "He never lost a battle and died at 32 in Babylon."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which very long wall was built to protect China from northern invaders?",
-   "correct": "The Great Wall",
-   "incorrect": [
-    "Hadrian's Wall",
-    "The Berlin Wall",
-    "The Wailing Wall"
-   ],
-   "explanation": "Its many sections were built and rebuilt over about 2,000 years."
-  },
-  {
-   "difficulty": 1,
-   "question": "What did the first emperor of China have buried with him to guard his tomb?",
-   "correct": "An army of clay soldiers",
-   "incorrect": [
-    "Live tigers",
-    "Golden dragons",
-    "Stone elephants"
-   ],
-   "explanation": "The Terracotta Army has about 8,000 life-size figures, each with a different face."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Chinese thinker taught respect for elders, family and good government?",
-   "correct": "Confucius",
-   "incorrect": [
-    "Buddha",
-    "Sun Tzu",
-    "Lao Tzu"
-   ],
-   "explanation": "He lived about 551 to 479 BC; his sayings were collected in the Analects."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which trade route carried Chinese silk to the West?",
-   "correct": "The Silk Road",
-   "incorrect": [
-    "The Spice Trail",
-    "The Amber Road",
-    "The Royal Road"
-   ],
-   "explanation": "It was really a network of routes across Asia."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which ancient Mexican people founded Tenochtitlan, today's Mexico City?",
-   "correct": "The Aztecs",
-   "incorrect": [
-    "The Inca",
-    "The Maya",
-    "The Toltecs"
-   ],
-   "explanation": "They built it on an island in Lake Texcoco in 1325."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Central American civilization built El Castillo at Chichén Itzá?",
-   "correct": "The Maya",
-   "incorrect": [
-    "The Aztecs",
-    "The Inca",
-    "The Olmecs"
-   ],
-   "explanation": "At the equinoxes, shadows make a serpent appear to slither down its steps."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Greek poet is said to have written the Iliad and the Odyssey?",
-   "correct": "Homer",
-   "incorrect": [
-    "Plato",
-    "Sophocles",
-    "Aesop"
-   ],
-   "explanation": "Nobody knows for sure if Homer was a real person."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which ancient storyteller is known for fables like \"The Tortoise and the Hare\"?",
-   "correct": "Aesop",
-   "incorrect": [
-    "Homer",
-    "Ovid",
-    "Virgil"
-   ],
-   "explanation": "He's said to have been a Greek slave who lived around 600 BC."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which mountain did the ancient Greeks believe was home to their gods?",
-   "correct": "Mount Olympus",
-   "incorrect": [
-    "Mount Vesuvius",
-    "Mount Sinai",
-    "Mount Ararat"
-   ],
-   "explanation": "It's Greece's highest mountain, at about 9,570 feet."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Carthaginian general crossed the Alps with elephants to attack Rome?",
-   "correct": "Hannibal",
-   "incorrect": [
-    "Spartacus",
-    "Attila",
-    "Xerxes"
-   ],
-   "explanation": "He did it in 218 BC during the Second Punic War."
-  },
-  {
-   "difficulty": 1,
-   "question": "What were the long raised channels the Romans built to carry water?",
-   "correct": "Aqueducts",
-   "incorrect": [
-    "Viaducts",
-    "Canals",
-    "Moats"
-   ],
-   "explanation": "Some, like the Pont du Gard in France, still stand."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which famous saying claims every road leads to the Roman capital?",
-   "correct": "\"All roads lead to Rome\"",
-   "incorrect": [
-    "\"Rome wasn't built in a day\"",
-    "\"When in Rome\"",
-    "\"Veni, vidi, vici\""
-   ],
-   "explanation": "Rome built about 50,000 miles of paved roads."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which British warrior queen led a revolt against the Romans around AD 60?",
-   "correct": "Boudica",
-   "incorrect": [
-    "Cleopatra",
-    "Zenobia",
-    "Guinevere"
-   ],
-   "explanation": "Her Iceni tribe burned London before being defeated."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which is the only Wonder of the Ancient World still standing?",
-   "correct": "The Great Pyramid of Giza",
-   "incorrect": [
-    "The Hanging Gardens of Babylon",
-    "The Colossus of Rhodes",
-    "The Lighthouse of Alexandria"
-   ],
-   "explanation": "It was the tallest human-made structure for nearly 4,000 years."
-  },
-  {
-   "difficulty": 1,
-   "question": "What was the name of the famous ancient lighthouse in Egypt?",
-   "correct": "The Pharos of Alexandria",
-   "incorrect": [
-    "The Colossus of Rhodes",
-    "The Pharos of Cairo",
-    "The Beacon of Luxor"
-   ],
-   "explanation": "It stood about 330 feet tall; earthquakes destroyed it by 1480."
-  },
-  {
-   "difficulty": 1,
-   "question": "In which modern country did the ancient city of Babylon stand?",
-   "correct": "Iraq",
-   "incorrect": [
-    "Egypt",
-    "Iran",
-    "Turkey"
-   ],
-   "explanation": "Its ruins lie about 50 miles south of Baghdad."
-  },
-  {
-   "difficulty": 1,
-   "question": "What does 'BC' stand for in dates like 500 BC?",
-   "correct": "Before Christ",
-   "incorrect": [
-    "Before Calendar",
-    "Before Civilization",
-    "Before Caesar"
-   ],
-   "explanation": "AD stands for Anno Domini, Latin for 'in the year of the Lord.'"
-  },
-  {
-   "difficulty": 1,
-   "question": "What was the famous library of ancient Egypt that was eventually destroyed?",
-   "correct": "The Library of Alexandria",
-   "incorrect": [
-    "The Library of Thebes",
-    "The Library of Memphis",
-    "The Library of Giza"
-   ],
-   "explanation": "It may have held hundreds of thousands of scrolls."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which stone helped scholars finally read Egyptian hieroglyphics?",
-   "correct": "The Rosetta Stone",
-   "incorrect": [
-    "The Blarney Stone",
-    "The Moonstone",
-    "The Stone of Scone"
-   ],
-   "explanation": "It has the same text in hieroglyphics, Demotic and Greek; it's in the British Museum."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which prehistoric stone circle stands on Salisbury Plain in England?",
-   "correct": "Stonehenge",
-   "incorrect": [
-    "Avebury",
-    "Newgrange",
-    "Carnac"
-   ],
-   "explanation": "Its oldest parts are about 5,000 years old."
-  },
-  {
-   "difficulty": 1,
-   "question": "What is the period when humans first used stone tools called?",
-   "correct": "The Stone Age",
-   "incorrect": [
-    "The Bronze Age",
-    "The Iron Age",
-    "The Ice Age"
-   ],
-   "explanation": "It lasted over 3 million years and ended with metalworking."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which metal age came after the Stone Age?",
-   "correct": "The Bronze Age",
-   "incorrect": [
-    "The Iron Age",
-    "The Gold Age",
-    "The Steel Age"
-   ],
-   "explanation": "Bronze is an alloy of copper and tin; the Iron Age came after."
-  },
-  {
-   "difficulty": 1,
-   "question": "Where did early humans paint the famous animal pictures at Lascaux?",
-   "correct": "On cave walls",
-   "incorrect": [
-    "On animal skins",
-    "On clay pots",
-    "On tree bark"
-   ],
-   "explanation": "The French cave paintings are about 17,000 years old."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which ancient people were famous seafaring traders from what's now Lebanon?",
-   "correct": "The Phoenicians",
-   "incorrect": [
-    "The Vikings",
-    "The Hittites",
-    "The Assyrians"
-   ],
-   "explanation": "Their alphabet became the basis of the Greek and Latin alphabets."
-  },
-  {
-   "difficulty": 1,
-   "question": "In Greek legend, who sailed with the Argonauts to find the Golden Fleece?",
-   "correct": "Jason",
-   "incorrect": [
-    "Odysseus",
-    "Perseus",
-    "Theseus"
-   ],
-   "explanation": "His ship was the Argo."
-  },
-  {
-   "difficulty": 1,
-   "question": "What did Romans wear as a formal draped garment?",
-   "correct": "A toga",
-   "incorrect": [
-    "A kimono",
-    "A sari",
-    "A kilt"
-   ],
-   "explanation": "Only Roman citizens were allowed to wear one."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Roman emperor built a wall across northern Britain?",
-   "correct": "Hadrian",
-   "incorrect": [
-    "Trajan",
-    "Claudius",
-    "Marcus Aurelius"
-   ],
-   "explanation": "Hadrian's Wall, started in AD 122, ran 73 miles coast to coast."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Hun leader was called the 'Scourge of God'?",
-   "correct": "Attila",
-   "incorrect": [
-    "Genghis Khan",
-    "Alaric",
-    "Tamerlane"
-   ],
-   "explanation": "He terrorized the Roman Empire until he died in 453."
-  },
-  {
-   "difficulty": 1,
-   "question": "What did the Greek word 'demos' in 'democracy' mean?",
-   "correct": "The people",
-   "incorrect": [
-    "The law",
-    "The city",
-    "The king"
-   ],
-   "explanation": "Democracy means 'rule by the people.'"
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Persian king's huge army was held up by 300 Spartans at Thermopylae?",
-   "correct": "Xerxes",
-   "incorrect": [
-    "Darius III",
-    "Cyrus the Great",
-    "Cambyses"
-   ],
-   "explanation": "King Leonidas and his men held the pass for three days in 480 BC."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which race is named after a runner who carried news of a Greek victory to Athens?",
-   "correct": "The marathon",
-   "incorrect": [
-    "The relay",
-    "The sprint",
-    "The steeplechase"
-   ],
-   "explanation": "Legend says he ran about 25 miles from the town of Marathon in 490 BC."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Greek doctor is called the 'father of medicine'?",
-   "correct": "Hippocrates",
-   "incorrect": [
-    "Galen",
-    "Aristotle",
-    "Asclepius"
-   ],
-   "explanation": "Doctors' Hippocratic Oath is named after him."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Indian prince gave up his riches and founded Buddhism?",
-   "correct": "Siddhartha Gautama",
-   "incorrect": [
-    "Ashoka",
-    "Chandragupta",
-    "Mahavira"
-   ],
-   "explanation": "He became known as the Buddha, 'the awakened one.'"
-  },
-  {
-   "difficulty": 1,
-   "question": "Which ancient wonder was a garden said to have been built by King Nebuchadnezzar?",
-   "correct": "The Hanging Gardens of Babylon",
-   "incorrect": [
-    "The Gardens of Versailles",
-    "The Gardens of Eden",
-    "The Floating Gardens of Rhodes"
-   ],
-   "explanation": "No trace has ever been found, so some doubt they existed."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Roman god of war gave his name to the red planet?",
-   "correct": "Mars",
-   "incorrect": [
-    "Jupiter",
-    "Mercury",
-    "Saturn"
-   ],
-   "explanation": "The Greeks called him Ares."
-  },
-  {
-   "difficulty": 1,
-   "question": "What were the Roman army's units of about 5,000 soldiers called?",
-   "correct": "Legions",
-   "incorrect": [
-    "Battalions",
-    "Phalanxes",
-    "Regiments"
-   ],
-   "explanation": "Each was led by a legate and split into centuries led by centurions."
-  },
-  {
-   "difficulty": 1,
-   "question": "Who wrote \"The Republic,\" about an ideal state run by philosopher-kings?",
-   "correct": "Plato",
-   "incorrect": [
-    "Aristotle",
-    "Socrates",
-    "Cicero"
-   ],
-   "explanation": "Plato was Socrates' student and Aristotle's teacher."
-  },
-  {
-   "difficulty": 1,
-   "question": "What were the Egyptian tombs carved into cliffs near Luxor called?",
-   "correct": "The Valley of the Kings",
-   "incorrect": [
-    "The Valley of the Queens",
-    "The Field of Reeds",
-    "The Garden of Ra"
-   ],
-   "explanation": "Over 60 tombs have been found there, including Tutankhamun's."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which ancient civilization used cuneiform, wedge-shaped writing on clay tablets?",
-   "correct": "The Sumerians",
-   "incorrect": [
-    "The Egyptians",
-    "The Chinese",
-    "The Maya"
-   ],
-   "explanation": "It's one of the oldest writing systems, from about 3200 BC."
-  },
-  {
-   "difficulty": 1,
-   "question": "What was the 'land between the rivers' where the first cities grew?",
-   "correct": "Mesopotamia",
-   "incorrect": [
-    "Anatolia",
-    "Persia",
-    "Phoenicia"
-   ],
-   "explanation": "It lay between the Tigris and Euphrates, mostly in today's Iraq."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which ancient king of Babylon wrote one of the first sets of laws?",
-   "correct": "Hammurabi",
-   "incorrect": [
-    "Nebuchadnezzar",
-    "Gilgamesh",
-    "Sargon"
-   ],
-   "explanation": "His code, from about 1754 BC, included 'an eye for an eye.'"
-  },
-  {
-   "difficulty": 1,
-   "question": "What is the oldest known great work of literature, about a Sumerian king?",
-   "correct": "The Epic of Gilgamesh",
-   "incorrect": [
-    "The Iliad",
-    "The Aeneid",
-    "Beowulf"
-   ],
-   "explanation": "It includes a flood story much like Noah's."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which jackal-headed Egyptian god watched over the dead?",
-   "correct": "Anubis",
-   "incorrect": [
-    "Horus",
-    "Ra",
-    "Thoth"
-   ],
-   "explanation": "Anubis watched over mummification and the weighing of the heart."
-  },
-  {
-   "difficulty": 1,
-   "question": "What paper-like writing material did the Egyptians make from a river plant?",
-   "correct": "Papyrus",
-   "incorrect": [
-    "Parchment",
-    "Vellum",
-    "Bamboo strips"
-   ],
-   "explanation": "The word 'paper' comes from it."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which pharaoh, known as 'the Great,' ruled for 66 years?",
-   "correct": "Ramses II",
-   "incorrect": [
-    "Tutankhamun",
-    "Khufu",
-    "Akhenaten"
-   ],
-   "explanation": "He built Abu Simbel and had over 100 children."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which two great empires fought the three Punic Wars?",
-   "correct": "Rome and Carthage",
-   "incorrect": [
-    "Rome and Persia",
-    "Athens and Sparta",
-    "Egypt and Persia"
-   ],
-   "explanation": "Rome destroyed Carthage in 146 BC."
-  },
-  {
-   "difficulty": 2,
-   "question": "What famous words did Julius Caesar reportedly say after a quick victory in 47 BC?",
-   "correct": "\"Veni, vidi, vici\"",
-   "incorrect": [
-    "\"Et tu, Brute?\"",
-    "\"Carpe diem\"",
-    "\"Alea iacta est\""
-   ],
-   "explanation": "It means 'I came, I saw, I conquered.'"
-  },
-  {
-   "difficulty": 2,
-   "question": "Which river did Julius Caesar cross in 49 BC, starting a civil war?",
-   "correct": "The Rubicon",
-   "incorrect": [
-    "The Tiber",
-    "The Rhine",
-    "The Po"
-   ],
-   "explanation": "'Crossing the Rubicon' now means a point of no return."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which close friend of Julius Caesar joined the plot to kill him?",
-   "correct": "Brutus",
-   "incorrect": [
-    "Mark Antony",
-    "Cicero",
-    "Pompey"
-   ],
-   "explanation": "Shakespeare has Caesar say, \"Et tu, Brute?\""
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Roman emperor, known as a philosopher, wrote \"Meditations\"?",
-   "correct": "Marcus Aurelius",
-   "incorrect": [
-    "Hadrian",
-    "Trajan",
-    "Augustus"
-   ],
-   "explanation": "He wrote it during military campaigns in the 170s AD."
-  },
-  {
-   "difficulty": 2,
-   "question": "What was the eastern half of the Roman Empire, which lasted until 1453, later called?",
-   "correct": "The Byzantine Empire",
-   "incorrect": [
-    "The Holy Roman Empire",
-    "The Ottoman Empire",
-    "The Persian Empire"
-   ],
-   "explanation": "Its capital was Constantinople, now Istanbul."
-  },
-  {
-   "difficulty": 2,
-   "question": "At which sea battle in 480 BC did the Greek navy defeat Persia?",
-   "correct": "Salamis",
-   "incorrect": [
-    "Actium",
-    "Lepanto",
-    "Marathon"
-   ],
-   "explanation": "Themistocles lured the Persian fleet into a narrow strait."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Greek mathematician wrote \"Elements,\" a geometry textbook used for 2,000 years?",
-   "correct": "Euclid",
-   "incorrect": [
-    "Pythagoras",
-    "Archimedes",
-    "Ptolemy"
-   ],
-   "explanation": "He lived in Alexandria around 300 BC."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Greek scientist correctly estimated Earth's size around 240 BC?",
-   "correct": "Eratosthenes",
-   "incorrect": [
-    "Aristotle",
-    "Ptolemy",
-    "Archimedes"
-   ],
-   "explanation": "He compared shadows in two Egyptian cities at noon."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Indian emperor gave up war and spread Buddhism after a bloody conquest?",
-   "correct": "Ashoka",
-   "incorrect": [
-    "Akbar",
-    "Chandragupta",
-    "Shah Jahan"
-   ],
-   "explanation": "Horrified by the war in Kalinga around 261 BC, he carved Buddhist edicts on pillars."
-  },
-  {
-   "difficulty": 2,
-   "question": "Who was the first emperor to unify China, in 221 BC?",
-   "correct": "Qin Shi Huang",
-   "incorrect": [
-    "Kublai Khan",
-    "Liu Bang",
-    "Wu Zetian"
-   ],
-   "explanation": "China's name may come from his Qin dynasty."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which ancient Chinese general wrote \"The Art of War\"?",
-   "correct": "Sun Tzu",
-   "incorrect": [
-    "Confucius",
-    "Lao Tzu",
-    "Cao Cao"
-   ],
-   "explanation": "Business leaders and generals still quote it."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which important invention did ancient China give the world around AD 105?",
-   "correct": "Paper",
-   "incorrect": [
-    "Glass",
-    "The wheel",
-    "Steel"
-   ],
-   "explanation": "Tradition credits a court official named Cai Lun."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which dynasty ruled China from 206 BC to AD 220 and gave its name to China's main ethnic group?",
-   "correct": "The Han dynasty",
-   "incorrect": [
-    "The Ming dynasty",
-    "The Qin dynasty",
-    "The Tang dynasty"
-   ],
-   "explanation": "Most Chinese people still call themselves Han."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Roman poet wrote the Aeneid, about the hero Aeneas?",
-   "correct": "Virgil",
-   "incorrect": [
-    "Ovid",
-    "Horace",
-    "Homer"
-   ],
-   "explanation": "Augustus encouraged him to write Rome's founding epic."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Roman orator was famous for his speeches against Catiline and Mark Antony?",
-   "correct": "Cicero",
-   "incorrect": [
-    "Seneca",
-    "Cato",
-    "Pliny"
-   ],
-   "explanation": "Antony had him killed in 43 BC."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Roman town was buried by Vesuvius along with Pompeii?",
-   "correct": "Herculaneum",
-   "incorrect": [
-    "Ostia",
-    "Naples",
-    "Capua"
-   ],
-   "explanation": "Hot mud preserved even wooden furniture and scrolls."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which domed Roman temple still stands in Rome and is used as a church?",
-   "correct": "The Pantheon",
-   "incorrect": [
-    "The Parthenon",
-    "The Colosseum",
-    "Circus Maximus"
-   ],
-   "explanation": "Its concrete dome, finished around AD 125, is still the world's largest unreinforced one."
-  },
-  {
-   "difficulty": 2,
-   "question": "What was the huge racetrack in ancient Rome where chariots raced?",
-   "correct": "The Circus Maximus",
-   "incorrect": [
-    "The Colosseum",
-    "The Forum",
-    "The Campus Martius"
-   ],
-   "explanation": "It may have held up to 150,000 spectators."
-  },
-  {
-   "difficulty": 2,
-   "question": "At which 31 BC sea battle did Octavian defeat Antony and Cleopatra?",
-   "correct": "Actium",
-   "incorrect": [
-    "Salamis",
-    "Lepanto",
-    "Zama"
-   ],
-   "explanation": "Octavian soon became Augustus, the first emperor."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Gallic chief surrendered to Julius Caesar at Alesia in 52 BC?",
-   "correct": "Vercingetorix",
-   "incorrect": [
-    "Asterix",
-    "Arminius",
-    "Brennus"
-   ],
-   "explanation": "He was paraded through Rome and executed years later."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which people's name became a word for someone who destroys property, after they sacked Rome in 455?",
-   "correct": "The Vandals",
-   "incorrect": [
-    "The Goths",
-    "The Huns",
-    "The Picts"
-   ],
-   "explanation": "They looted the city for two weeks."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Pacific island is famous for its giant stone moai statues?",
-   "correct": "Easter Island",
-   "incorrect": [
-    "Tahiti",
-    "Fiji",
-    "Hawaii"
-   ],
-   "explanation": "Its Polynesian people carved nearly 1,000 of them."
-  },
-  {
-   "difficulty": 2,
-   "question": "What did the Inca use instead of writing to keep records?",
-   "correct": "Knotted strings called quipu",
-   "incorrect": [
-    "Clay tablets",
-    "Painted pottery",
-    "Carved wooden sticks"
-   ],
-   "explanation": "Colored, knotted cords recorded numbers and possibly stories."
-  },
-  {
-   "difficulty": 2,
-   "question": "What did the Maya famously build to track time, which some wrongly said predicted the end of the world in 2012?",
-   "correct": "A calendar",
-   "incorrect": [
-    "A sundial",
-    "A clock tower",
-    "An observatory map"
-   ],
-   "explanation": "One cycle of their Long Count calendar ended in December 2012."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which ceremonial capital of the Persian Empire did Alexander the Great burn?",
-   "correct": "Persepolis",
-   "incorrect": [
-    "Babylon",
-    "Susa",
-    "Ctesiphon"
-   ],
-   "explanation": "It burned in 330 BC, possibly as revenge for Persia burning Athens."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which city in Egypt did Alexander the Great found in 331 BC?",
-   "correct": "Alexandria",
-   "incorrect": [
-    "Cairo",
-    "Memphis",
-    "Thebes"
-   ],
-   "explanation": "He founded around 20 cities named after himself."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is the 'Ides of March' date on which Caesar was killed?",
-   "correct": "March 15",
-   "incorrect": [
-    "March 1",
-    "March 21",
-    "March 31"
-   ],
-   "explanation": "A seer had warned Caesar to 'beware the Ides of March.'"
-  },
-  {
-   "difficulty": 2,
-   "question": "What was ancient Rome's ruling council of elders called?",
-   "correct": "The Senate",
-   "incorrect": [
-    "The Assembly",
-    "The Parliament",
-    "The Forum"
-   ],
-   "explanation": "'Senate' comes from the Latin 'senex,' meaning old man."
-  },
-  {
-   "difficulty": 2,
-   "question": "What did the letters SPQR on Roman banners stand for?",
-   "correct": "The Senate and People of Rome",
-   "incorrect": [
-    "The Sacred Power of the Roman Queen",
-    "The Shield of the Praetorian Quarter",
-    "The Seven Peaks of Rome"
-   ],
-   "explanation": "In Latin: Senatus Populusque Romanus. It's still on Rome's manhole covers."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Greek philosopher lived in a large jar and told Alexander to 'stand out of my sunlight'?",
-   "correct": "Diogenes",
-   "incorrect": [
-    "Socrates",
-    "Epicurus",
-    "Zeno"
-   ],
-   "explanation": "He was the most famous of the Cynics."
-  },
-  {
-   "difficulty": 2,
-   "question": "Where did ancient Greeks go to ask the Oracle about the future?",
-   "correct": "Delphi",
-   "incorrect": [
-    "Olympia",
-    "Sparta",
-    "Corinth"
-   ],
-   "explanation": "The priestess, the Pythia, spoke for the god Apollo."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which ancient wonder was a tomb so grand that its name now means any large tomb?",
-   "correct": "The Mausoleum at Halicarnassus",
-   "incorrect": [
-    "The Temple of Artemis",
-    "The Statue of Zeus",
-    "The Pyramid of Djoser"
-   ],
-   "explanation": "It was built for the Persian governor Mausolus around 350 BC."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which ancient Greek statue of a god was one of the Seven Wonders?",
-   "correct": "The Statue of Zeus at Olympia",
-   "incorrect": [
-    "The Statue of Athena at Athens",
-    "The Statue of Apollo at Delphi",
-    "The Statue of Poseidon at Corinth"
-   ],
-   "explanation": "The sculptor Phidias made it from ivory and gold."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which emperor moved the Roman capital to a new city on the Bosporus in AD 330?",
-   "correct": "Constantine",
-   "incorrect": [
-    "Justinian",
-    "Theodosius",
-    "Diocletian"
-   ],
-   "explanation": "Constantinople, now Istanbul, was named after him."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Byzantine emperor built the great church Hagia Sophia?",
-   "correct": "Justinian",
-   "incorrect": [
-    "Constantine",
-    "Basil II",
-    "Heraclius"
-   ],
-   "explanation": "It was finished in 537 and was the world's largest cathedral for nearly 1,000 years."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Jewish fortress on a mountaintop held out against Rome until AD 73 or 74?",
-   "correct": "Masada",
-   "incorrect": [
-    "Jericho",
-    "Petra",
-    "Megiddo"
-   ],
-   "explanation": "Its defenders chose death over capture, according to the historian Josephus."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which collection of ancient Jewish texts was found in caves near Qumran in 1947?",
-   "correct": "The Dead Sea Scrolls",
-   "incorrect": [
-    "The Nag Hammadi codices",
-    "The Rosetta Stone",
-    "The Book of Kells"
-   ],
-   "explanation": "A Bedouin shepherd found the first scrolls while looking for a lost goat."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which ancient people built the city of Carthage in North Africa?",
-   "correct": "The Phoenicians",
-   "incorrect": [
-    "The Romans",
-    "The Greeks",
-    "The Egyptians"
-   ],
-   "explanation": "Settlers from Tyre founded it around 814 BC, in today's Tunisia."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which ancient Indian civilization built well-planned cities like Mohenjo-daro?",
-   "correct": "The Indus Valley civilization",
-   "incorrect": [
-    "The Maurya Empire",
-    "The Gupta Empire",
-    "The Vedic civilization"
-   ],
-   "explanation": "Its cities had drains, baths and brick houses around 2500 BC."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which ancient Egyptian pharaoh built the first pyramid, the Step Pyramid?",
-   "correct": "Djoser",
-   "incorrect": [
-    "Khufu",
-    "Sneferu",
-    "Menes"
-   ],
-   "explanation": "His architect Imhotep designed it around 2670 BC at Saqqara."
-  },
-  {
-   "difficulty": 2,
-   "question": "What did ancient Egyptians place mummies' organs in?",
-   "correct": "Canopic jars",
-   "incorrect": [
-    "Clay urns",
-    "Golden boxes",
-    "Linen sacks"
-   ],
-   "explanation": "Four jars held the liver, lungs, stomach and intestines. The heart stayed in the body."
-  }
- ]
+  "pack": "core-easy",
+  "category": "history",
+  "questions": [
+    {
+      "difficulty": 1,
+      "question": "Which ancient people built the pyramids at Giza?",
+      "correct": "The Egyptians",
+      "incorrect": [
+        "The Romans",
+        "The Greeks",
+        "The Persians"
+      ],
+      "explanation": "The Great Pyramid was built for the pharaoh Khufu around 2560 BC."
+    },
+    {
+      "difficulty": 1,
+      "question": "What did ancient Egyptians do to preserve bodies after death?",
+      "correct": "Mummified them",
+      "incorrect": [
+        "Froze them",
+        "Burned them",
+        "Buried them at sea"
+      ],
+      "explanation": "They removed the organs, dried the body with salt and wrapped it in linen."
+    },
+    {
+      "difficulty": 1,
+      "question": "What is the name of the giant lion-bodied statue near the Giza pyramids?",
+      "correct": "The Great Sphinx",
+      "incorrect": [
+        "The Colossus",
+        "The Griffin",
+        "The Minotaur"
+      ],
+      "explanation": "It has a lion's body and a human head, probably the pharaoh Khafre's."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which boy pharaoh's nearly untouched tomb was found in 1922?",
+      "correct": "Tutankhamun",
+      "incorrect": [
+        "Ramses II",
+        "Cleopatra",
+        "Akhenaten"
+      ],
+      "explanation": "Howard Carter found it packed with treasure, including a solid gold coffin."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which famous queen of Egypt was the lover of Mark Antony?",
+      "correct": "Cleopatra",
+      "incorrect": [
+        "Nefertiti",
+        "Hatshepsut",
+        "Boudica"
+      ],
+      "explanation": "She was the last active ruler of Ptolemaic Egypt and died in 30 BC."
+    },
+    {
+      "difficulty": 1,
+      "question": "What is the giant arena in Rome where gladiators fought?",
+      "correct": "The Colosseum",
+      "incorrect": [
+        "The Parthenon",
+        "The Pantheon",
+        "The Forum"
+      ],
+      "explanation": "It opened in AD 80 and held around 50,000 spectators."
+    },
+    {
+      "difficulty": 1,
+      "question": "In which ancient city was democracy born?",
+      "correct": "Athens",
+      "incorrect": [
+        "Sparta",
+        "Rome",
+        "Babylon"
+      ],
+      "explanation": "Athenian citizens began voting on laws around 508 BC."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Greek city-state was famous for its tough warriors?",
+      "correct": "Sparta",
+      "incorrect": [
+        "Athens",
+        "Corinth",
+        "Thebes"
+      ],
+      "explanation": "Spartan boys began military training at age 7."
+    },
+    {
+      "difficulty": 1,
+      "question": "In which country were the first Olympic Games held?",
+      "correct": "Greece",
+      "incorrect": [
+        "Italy",
+        "Egypt",
+        "Turkey"
+      ],
+      "explanation": "They were held at Olympia in honor of Zeus."
+    },
+    {
+      "difficulty": 1,
+      "question": "According to legend, how did the Greeks sneak into the city of Troy?",
+      "correct": "Inside a giant wooden horse",
+      "incorrect": [
+        "Through a secret tunnel",
+        "Dressed as merchants",
+        "By climbing the walls at night"
+      ],
+      "explanation": "Soldiers hid inside the horse, which the Trojans dragged into the city."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which young king from Macedonia conquered an empire stretching to India?",
+      "correct": "Alexander the Great",
+      "incorrect": [
+        "Julius Caesar",
+        "Genghis Khan",
+        "Hannibal"
+      ],
+      "explanation": "He never lost a battle and died at 32 in Babylon."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which very long wall was built to protect China from northern invaders?",
+      "correct": "The Great Wall",
+      "incorrect": [
+        "Hadrian's Wall",
+        "The Berlin Wall",
+        "The Wailing Wall"
+      ],
+      "explanation": "Its many sections were built and rebuilt over about 2,000 years."
+    },
+    {
+      "difficulty": 1,
+      "question": "What did the first emperor of China have buried with him to guard his tomb?",
+      "correct": "An army of clay soldiers",
+      "incorrect": [
+        "Live tigers",
+        "Golden dragons",
+        "Stone elephants"
+      ],
+      "explanation": "The Terracotta Army has about 8,000 life-size figures, each with a different face."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Chinese thinker taught respect for elders, family and good government?",
+      "correct": "Confucius",
+      "incorrect": [
+        "Buddha",
+        "Sun Tzu",
+        "Lao Tzu"
+      ],
+      "explanation": "He lived about 551 to 479 BC; his sayings were collected in the Analects."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which trade route carried Chinese silk to the West?",
+      "correct": "The Silk Road",
+      "incorrect": [
+        "The Spice Trail",
+        "The Amber Road",
+        "The Royal Road"
+      ],
+      "explanation": "It was really a network of routes across Asia."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which ancient Mexican people founded Tenochtitlan, today's Mexico City?",
+      "correct": "The Aztecs",
+      "incorrect": [
+        "The Inca",
+        "The Maya",
+        "The Toltecs"
+      ],
+      "explanation": "They built it on an island in Lake Texcoco in 1325."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Central American civilization built El Castillo at Chichén Itzá?",
+      "correct": "The Maya",
+      "incorrect": [
+        "The Aztecs",
+        "The Inca",
+        "The Olmecs"
+      ],
+      "explanation": "At the equinoxes, shadows make a serpent appear to slither down its steps."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Greek poet is said to have written the Iliad and the Odyssey?",
+      "correct": "Homer",
+      "incorrect": [
+        "Plato",
+        "Sophocles",
+        "Aesop"
+      ],
+      "explanation": "Nobody knows for sure if Homer was a real person."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which ancient storyteller is known for fables like \"The Tortoise and the Hare\"?",
+      "correct": "Aesop",
+      "incorrect": [
+        "Homer",
+        "Ovid",
+        "Virgil"
+      ],
+      "explanation": "He's said to have been a Greek slave who lived around 600 BC."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which mountain did the ancient Greeks believe was home to their gods?",
+      "correct": "Mount Olympus",
+      "incorrect": [
+        "Mount Vesuvius",
+        "Mount Sinai",
+        "Mount Ararat"
+      ],
+      "explanation": "It's Greece's highest mountain, at about 9,570 feet."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Carthaginian general crossed the Alps with elephants to attack Rome?",
+      "correct": "Hannibal",
+      "incorrect": [
+        "Spartacus",
+        "Attila",
+        "Xerxes"
+      ],
+      "explanation": "He did it in 218 BC during the Second Punic War."
+    },
+    {
+      "difficulty": 1,
+      "question": "What were the long raised channels the Romans built to carry water?",
+      "correct": "Aqueducts",
+      "incorrect": [
+        "Viaducts",
+        "Canals",
+        "Moats"
+      ],
+      "explanation": "Some, like the Pont du Gard in France, still stand."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which famous saying claims every road leads to the Roman capital?",
+      "correct": "\"All roads lead to Rome\"",
+      "incorrect": [
+        "\"Rome wasn't built in a day\"",
+        "\"When in Rome\"",
+        "\"Veni, vidi, vici\""
+      ],
+      "explanation": "Rome built about 50,000 miles of paved roads."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which British warrior queen led a revolt against the Romans around AD 60?",
+      "correct": "Boudica",
+      "incorrect": [
+        "Cleopatra",
+        "Zenobia",
+        "Guinevere"
+      ],
+      "explanation": "Her Iceni tribe burned London before being defeated."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which is the only Wonder of the Ancient World still standing?",
+      "correct": "The Great Pyramid of Giza",
+      "incorrect": [
+        "The Hanging Gardens of Babylon",
+        "The Colossus of Rhodes",
+        "The Lighthouse of Alexandria"
+      ],
+      "explanation": "It was the tallest human-made structure for nearly 4,000 years."
+    },
+    {
+      "difficulty": 1,
+      "question": "What was the name of the famous ancient lighthouse in Egypt?",
+      "correct": "The Pharos of Alexandria",
+      "incorrect": [
+        "The Colossus of Rhodes",
+        "The Pharos of Cairo",
+        "The Beacon of Luxor"
+      ],
+      "explanation": "It stood about 330 feet tall; earthquakes destroyed it by 1480."
+    },
+    {
+      "difficulty": 1,
+      "question": "In which modern country did the ancient city of Babylon stand?",
+      "correct": "Iraq",
+      "incorrect": [
+        "Egypt",
+        "Iran",
+        "Turkey"
+      ],
+      "explanation": "Its ruins lie about 50 miles south of Baghdad."
+    },
+    {
+      "difficulty": 1,
+      "question": "What does 'BC' stand for in dates like 500 BC?",
+      "correct": "Before Christ",
+      "incorrect": [
+        "Before Calendar",
+        "Before Civilization",
+        "Before Caesar"
+      ],
+      "explanation": "AD stands for Anno Domini, Latin for 'in the year of the Lord.'"
+    },
+    {
+      "difficulty": 1,
+      "question": "What was the famous library of ancient Egypt that was eventually destroyed?",
+      "correct": "The Library of Alexandria",
+      "incorrect": [
+        "The Library of Thebes",
+        "The Library of Memphis",
+        "The Library of Giza"
+      ],
+      "explanation": "It may have held hundreds of thousands of scrolls."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which stone helped scholars finally read Egyptian hieroglyphics?",
+      "correct": "The Rosetta Stone",
+      "incorrect": [
+        "The Blarney Stone",
+        "The Moonstone",
+        "The Stone of Scone"
+      ],
+      "explanation": "It has the same text in hieroglyphics, Demotic and Greek; it's in the British Museum."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which prehistoric stone circle stands on Salisbury Plain in England?",
+      "correct": "Stonehenge",
+      "incorrect": [
+        "Avebury",
+        "Newgrange",
+        "Carnac"
+      ],
+      "explanation": "Its oldest parts are about 5,000 years old."
+    },
+    {
+      "difficulty": 1,
+      "question": "What is the period when humans first used stone tools called?",
+      "correct": "The Stone Age",
+      "incorrect": [
+        "The Bronze Age",
+        "The Iron Age",
+        "The Ice Age"
+      ],
+      "explanation": "It lasted over 3 million years and ended with metalworking."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which metal age came after the Stone Age?",
+      "correct": "The Bronze Age",
+      "incorrect": [
+        "The Iron Age",
+        "The Gold Age",
+        "The Steel Age"
+      ],
+      "explanation": "Bronze is an alloy of copper and tin; the Iron Age came after."
+    },
+    {
+      "difficulty": 1,
+      "question": "Where did early humans paint the famous animal pictures at Lascaux?",
+      "correct": "On cave walls",
+      "incorrect": [
+        "On animal skins",
+        "On clay pots",
+        "On tree bark"
+      ],
+      "explanation": "The French cave paintings are about 17,000 years old."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which ancient people were famous seafaring traders from what's now Lebanon?",
+      "correct": "The Phoenicians",
+      "incorrect": [
+        "The Vikings",
+        "The Hittites",
+        "The Assyrians"
+      ],
+      "explanation": "Their alphabet became the basis of the Greek and Latin alphabets."
+    },
+    {
+      "difficulty": 1,
+      "question": "In Greek legend, who sailed with the Argonauts to find the Golden Fleece?",
+      "correct": "Jason",
+      "incorrect": [
+        "Odysseus",
+        "Perseus",
+        "Theseus"
+      ],
+      "explanation": "His ship was the Argo."
+    },
+    {
+      "difficulty": 1,
+      "question": "What did Romans wear as a formal draped garment?",
+      "correct": "A toga",
+      "incorrect": [
+        "A kimono",
+        "A sari",
+        "A kilt"
+      ],
+      "explanation": "Only Roman citizens were allowed to wear one."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Roman emperor built a wall across northern Britain?",
+      "correct": "Hadrian",
+      "incorrect": [
+        "Trajan",
+        "Claudius",
+        "Marcus Aurelius"
+      ],
+      "explanation": "Hadrian's Wall, started in AD 122, ran 73 miles coast to coast."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Hun leader was called the 'Scourge of God'?",
+      "correct": "Attila",
+      "incorrect": [
+        "Genghis Khan",
+        "Alaric",
+        "Tamerlane"
+      ],
+      "explanation": "He terrorized the Roman Empire until he died in 453."
+    },
+    {
+      "difficulty": 1,
+      "question": "What did the Greek word 'demos' in 'democracy' mean?",
+      "correct": "The people",
+      "incorrect": [
+        "The law",
+        "The city",
+        "The king"
+      ],
+      "explanation": "Democracy means 'rule by the people.'"
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Persian king's huge army was held up by 300 Spartans at Thermopylae?",
+      "correct": "Xerxes",
+      "incorrect": [
+        "Darius III",
+        "Cyrus the Great",
+        "Cambyses"
+      ],
+      "explanation": "King Leonidas and his men held the pass for three days in 480 BC."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which race is named after a runner who carried news of a Greek victory to Athens?",
+      "correct": "The marathon",
+      "incorrect": [
+        "The relay",
+        "The sprint",
+        "The steeplechase"
+      ],
+      "explanation": "Legend says he ran about 25 miles from the town of Marathon in 490 BC."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Greek doctor is called the 'father of medicine'?",
+      "correct": "Hippocrates",
+      "incorrect": [
+        "Galen",
+        "Aristotle",
+        "Asclepius"
+      ],
+      "explanation": "Doctors' Hippocratic Oath is named after him."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Indian prince gave up his riches and founded Buddhism?",
+      "correct": "Siddhartha Gautama",
+      "incorrect": [
+        "Ashoka",
+        "Chandragupta",
+        "Mahavira"
+      ],
+      "explanation": "He became known as the Buddha, 'the awakened one.'"
+    },
+    {
+      "difficulty": 1,
+      "question": "Which ancient wonder was a garden said to have been built by King Nebuchadnezzar?",
+      "correct": "The Hanging Gardens of Babylon",
+      "incorrect": [
+        "The Gardens of Versailles",
+        "The Gardens of Eden",
+        "The Floating Gardens of Rhodes"
+      ],
+      "explanation": "No trace has ever been found, so some doubt they existed."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Roman god of war gave his name to the red planet?",
+      "correct": "Mars",
+      "incorrect": [
+        "Jupiter",
+        "Mercury",
+        "Saturn"
+      ],
+      "explanation": "The Greeks called him Ares."
+    },
+    {
+      "difficulty": 1,
+      "question": "What were the Roman army's units of about 5,000 soldiers called?",
+      "correct": "Legions",
+      "incorrect": [
+        "Battalions",
+        "Phalanxes",
+        "Regiments"
+      ],
+      "explanation": "Each was led by a legate and split into centuries led by centurions."
+    },
+    {
+      "difficulty": 1,
+      "question": "Who wrote \"The Republic,\" about an ideal state run by philosopher-kings?",
+      "correct": "Plato",
+      "incorrect": [
+        "Aristotle",
+        "Socrates",
+        "Cicero"
+      ],
+      "explanation": "Plato was Socrates' student and Aristotle's teacher."
+    },
+    {
+      "difficulty": 1,
+      "question": "What were the Egyptian tombs carved into cliffs near Luxor called?",
+      "correct": "The Valley of the Kings",
+      "incorrect": [
+        "The Valley of the Queens",
+        "The Field of Reeds",
+        "The Garden of Ra"
+      ],
+      "explanation": "Over 60 tombs have been found there, including Tutankhamun's.",
+      "status": "retired"
+    },
+    {
+      "difficulty": 1,
+      "question": "Which ancient civilization used cuneiform, wedge-shaped writing on clay tablets?",
+      "correct": "The Sumerians",
+      "incorrect": [
+        "The Egyptians",
+        "The Chinese",
+        "The Maya"
+      ],
+      "explanation": "It's one of the oldest writing systems, from about 3200 BC."
+    },
+    {
+      "difficulty": 1,
+      "question": "What was the 'land between the rivers' where the first cities grew?",
+      "correct": "Mesopotamia",
+      "incorrect": [
+        "Anatolia",
+        "Persia",
+        "Phoenicia"
+      ],
+      "explanation": "It lay between the Tigris and Euphrates, mostly in today's Iraq."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which ancient king of Babylon wrote one of the first sets of laws?",
+      "correct": "Hammurabi",
+      "incorrect": [
+        "Nebuchadnezzar",
+        "Gilgamesh",
+        "Sargon"
+      ],
+      "explanation": "His code, from about 1754 BC, included 'an eye for an eye.'"
+    },
+    {
+      "difficulty": 1,
+      "question": "What is the oldest known great work of literature, about a Sumerian king?",
+      "correct": "The Epic of Gilgamesh",
+      "incorrect": [
+        "The Iliad",
+        "The Aeneid",
+        "Beowulf"
+      ],
+      "explanation": "It includes a flood story much like Noah's."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which jackal-headed Egyptian god watched over the dead?",
+      "correct": "Anubis",
+      "incorrect": [
+        "Horus",
+        "Ra",
+        "Thoth"
+      ],
+      "explanation": "Anubis watched over mummification and the weighing of the heart."
+    },
+    {
+      "difficulty": 1,
+      "question": "What paper-like writing material did the Egyptians make from a river plant?",
+      "correct": "Papyrus",
+      "incorrect": [
+        "Parchment",
+        "Vellum",
+        "Bamboo strips"
+      ],
+      "explanation": "The word 'paper' comes from it."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which pharaoh, known as 'the Great,' ruled for 66 years?",
+      "correct": "Ramses II",
+      "incorrect": [
+        "Tutankhamun",
+        "Khufu",
+        "Akhenaten"
+      ],
+      "explanation": "He built Abu Simbel and had over 100 children."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which two great empires fought the three Punic Wars?",
+      "correct": "Rome and Carthage",
+      "incorrect": [
+        "Rome and Persia",
+        "Athens and Sparta",
+        "Egypt and Persia"
+      ],
+      "explanation": "Rome destroyed Carthage in 146 BC."
+    },
+    {
+      "difficulty": 2,
+      "question": "What famous words did Julius Caesar reportedly say after a quick victory in 47 BC?",
+      "correct": "\"Veni, vidi, vici\"",
+      "incorrect": [
+        "\"Et tu, Brute?\"",
+        "\"Carpe diem\"",
+        "\"Alea iacta est\""
+      ],
+      "explanation": "It means 'I came, I saw, I conquered.'"
+    },
+    {
+      "difficulty": 2,
+      "question": "Which river did Julius Caesar cross in 49 BC, starting a civil war?",
+      "correct": "The Rubicon",
+      "incorrect": [
+        "The Tiber",
+        "The Rhine",
+        "The Po"
+      ],
+      "explanation": "'Crossing the Rubicon' now means a point of no return."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which close friend of Julius Caesar joined the plot to kill him?",
+      "correct": "Brutus",
+      "incorrect": [
+        "Mark Antony",
+        "Cicero",
+        "Pompey"
+      ],
+      "explanation": "Shakespeare has Caesar say, \"Et tu, Brute?\""
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Roman emperor, known as a philosopher, wrote \"Meditations\"?",
+      "correct": "Marcus Aurelius",
+      "incorrect": [
+        "Hadrian",
+        "Trajan",
+        "Augustus"
+      ],
+      "explanation": "He wrote it during military campaigns in the 170s AD."
+    },
+    {
+      "difficulty": 2,
+      "question": "What was the eastern half of the Roman Empire, which lasted until 1453, later called?",
+      "correct": "The Byzantine Empire",
+      "incorrect": [
+        "The Holy Roman Empire",
+        "The Ottoman Empire",
+        "The Persian Empire"
+      ],
+      "explanation": "Its capital was Constantinople, now Istanbul."
+    },
+    {
+      "difficulty": 2,
+      "question": "At which sea battle in 480 BC did the Greek navy defeat Persia?",
+      "correct": "Salamis",
+      "incorrect": [
+        "Actium",
+        "Lepanto",
+        "Marathon"
+      ],
+      "explanation": "Themistocles lured the Persian fleet into a narrow strait."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Greek mathematician wrote \"Elements,\" a geometry textbook used for 2,000 years?",
+      "correct": "Euclid",
+      "incorrect": [
+        "Pythagoras",
+        "Archimedes",
+        "Ptolemy"
+      ],
+      "explanation": "He lived in Alexandria around 300 BC."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Greek scientist correctly estimated Earth's size around 240 BC?",
+      "correct": "Eratosthenes",
+      "incorrect": [
+        "Aristotle",
+        "Ptolemy",
+        "Archimedes"
+      ],
+      "explanation": "He compared shadows in two Egyptian cities at noon."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Indian emperor gave up war and spread Buddhism after a bloody conquest?",
+      "correct": "Ashoka",
+      "incorrect": [
+        "Akbar",
+        "Chandragupta",
+        "Shah Jahan"
+      ],
+      "explanation": "Horrified by the war in Kalinga around 261 BC, he carved Buddhist edicts on pillars."
+    },
+    {
+      "difficulty": 2,
+      "question": "Who was the first emperor to unify China, in 221 BC?",
+      "correct": "Qin Shi Huang",
+      "incorrect": [
+        "Kublai Khan",
+        "Liu Bang",
+        "Wu Zetian"
+      ],
+      "explanation": "China's name may come from his Qin dynasty."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which ancient Chinese general wrote \"The Art of War\"?",
+      "correct": "Sun Tzu",
+      "incorrect": [
+        "Confucius",
+        "Lao Tzu",
+        "Cao Cao"
+      ],
+      "explanation": "Business leaders and generals still quote it."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which important invention did ancient China give the world around AD 105?",
+      "correct": "Paper",
+      "incorrect": [
+        "Glass",
+        "The wheel",
+        "Steel"
+      ],
+      "explanation": "Tradition credits a court official named Cai Lun."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which dynasty ruled China from 206 BC to AD 220 and gave its name to China's main ethnic group?",
+      "correct": "The Han dynasty",
+      "incorrect": [
+        "The Ming dynasty",
+        "The Qin dynasty",
+        "The Tang dynasty"
+      ],
+      "explanation": "Most Chinese people still call themselves Han."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Roman poet wrote the Aeneid, about the hero Aeneas?",
+      "correct": "Virgil",
+      "incorrect": [
+        "Ovid",
+        "Horace",
+        "Homer"
+      ],
+      "explanation": "Augustus encouraged him to write Rome's founding epic."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Roman orator was famous for his speeches against Catiline and Mark Antony?",
+      "correct": "Cicero",
+      "incorrect": [
+        "Seneca",
+        "Cato",
+        "Pliny"
+      ],
+      "explanation": "Antony had him killed in 43 BC."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Roman town was buried by Vesuvius along with Pompeii?",
+      "correct": "Herculaneum",
+      "incorrect": [
+        "Ostia",
+        "Naples",
+        "Capua"
+      ],
+      "explanation": "Hot mud preserved even wooden furniture and scrolls."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which domed Roman temple still stands in Rome and is used as a church?",
+      "correct": "The Pantheon",
+      "incorrect": [
+        "The Parthenon",
+        "The Colosseum",
+        "Circus Maximus"
+      ],
+      "explanation": "Its concrete dome, finished around AD 125, is still the world's largest unreinforced one."
+    },
+    {
+      "difficulty": 2,
+      "question": "What was the huge racetrack in ancient Rome where chariots raced?",
+      "correct": "The Circus Maximus",
+      "incorrect": [
+        "The Colosseum",
+        "The Forum",
+        "The Campus Martius"
+      ],
+      "explanation": "It may have held up to 150,000 spectators."
+    },
+    {
+      "difficulty": 2,
+      "question": "At which 31 BC sea battle did Octavian defeat Antony and Cleopatra?",
+      "correct": "Actium",
+      "incorrect": [
+        "Salamis",
+        "Lepanto",
+        "Zama"
+      ],
+      "explanation": "Octavian soon became Augustus, the first emperor."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Gallic chief surrendered to Julius Caesar at Alesia in 52 BC?",
+      "correct": "Vercingetorix",
+      "incorrect": [
+        "Asterix",
+        "Arminius",
+        "Brennus"
+      ],
+      "explanation": "He was paraded through Rome and executed years later."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which people's name became a word for someone who destroys property, after they sacked Rome in 455?",
+      "correct": "The Vandals",
+      "incorrect": [
+        "The Goths",
+        "The Huns",
+        "The Picts"
+      ],
+      "explanation": "They looted the city for two weeks."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Pacific island is famous for its giant stone moai statues?",
+      "correct": "Easter Island",
+      "incorrect": [
+        "Tahiti",
+        "Fiji",
+        "Hawaii"
+      ],
+      "explanation": "Its Polynesian people carved nearly 1,000 of them."
+    },
+    {
+      "difficulty": 2,
+      "question": "What did the Inca use instead of writing to keep records?",
+      "correct": "Knotted strings called quipu",
+      "incorrect": [
+        "Clay tablets",
+        "Painted pottery",
+        "Carved wooden sticks"
+      ],
+      "explanation": "Colored, knotted cords recorded numbers and possibly stories."
+    },
+    {
+      "difficulty": 2,
+      "question": "What did the Maya famously build to track time, which some wrongly said predicted the end of the world in 2012?",
+      "correct": "A calendar",
+      "incorrect": [
+        "A sundial",
+        "A clock tower",
+        "An observatory map"
+      ],
+      "explanation": "One cycle of their Long Count calendar ended in December 2012."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which ceremonial capital of the Persian Empire did Alexander the Great burn?",
+      "correct": "Persepolis",
+      "incorrect": [
+        "Babylon",
+        "Susa",
+        "Ctesiphon"
+      ],
+      "explanation": "It burned in 330 BC, possibly as revenge for Persia burning Athens."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which city in Egypt did Alexander the Great found in 331 BC?",
+      "correct": "Alexandria",
+      "incorrect": [
+        "Cairo",
+        "Memphis",
+        "Thebes"
+      ],
+      "explanation": "He founded around 20 cities named after himself."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is the 'Ides of March' date on which Caesar was killed?",
+      "correct": "March 15",
+      "incorrect": [
+        "March 1",
+        "March 21",
+        "March 31"
+      ],
+      "explanation": "A seer had warned Caesar to 'beware the Ides of March.'"
+    },
+    {
+      "difficulty": 2,
+      "question": "What was ancient Rome's ruling council of elders called?",
+      "correct": "The Senate",
+      "incorrect": [
+        "The Assembly",
+        "The Parliament",
+        "The Forum"
+      ],
+      "explanation": "'Senate' comes from the Latin 'senex,' meaning old man."
+    },
+    {
+      "difficulty": 2,
+      "question": "What did the letters SPQR on Roman banners stand for?",
+      "correct": "The Senate and People of Rome",
+      "incorrect": [
+        "The Sacred Power of the Roman Queen",
+        "The Shield of the Praetorian Quarter",
+        "The Seven Peaks of Rome"
+      ],
+      "explanation": "In Latin: Senatus Populusque Romanus. It's still on Rome's manhole covers."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Greek philosopher lived in a large jar and told Alexander to 'stand out of my sunlight'?",
+      "correct": "Diogenes",
+      "incorrect": [
+        "Socrates",
+        "Epicurus",
+        "Zeno"
+      ],
+      "explanation": "He was the most famous of the Cynics."
+    },
+    {
+      "difficulty": 2,
+      "question": "Where did ancient Greeks go to ask the Oracle about the future?",
+      "correct": "Delphi",
+      "incorrect": [
+        "Olympia",
+        "Sparta",
+        "Corinth"
+      ],
+      "explanation": "The priestess, the Pythia, spoke for the god Apollo."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which ancient wonder was a tomb so grand that its name now means any large tomb?",
+      "correct": "The Mausoleum at Halicarnassus",
+      "incorrect": [
+        "The Temple of Artemis",
+        "The Statue of Zeus",
+        "The Pyramid of Djoser"
+      ],
+      "explanation": "It was built for the Persian governor Mausolus around 350 BC."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which ancient Greek statue of a god was one of the Seven Wonders?",
+      "correct": "The Statue of Zeus at Olympia",
+      "incorrect": [
+        "The Statue of Athena at Athens",
+        "The Statue of Apollo at Delphi",
+        "The Statue of Poseidon at Corinth"
+      ],
+      "explanation": "The sculptor Phidias made it from ivory and gold."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which emperor moved the Roman capital to a new city on the Bosporus in AD 330?",
+      "correct": "Constantine",
+      "incorrect": [
+        "Justinian",
+        "Theodosius",
+        "Diocletian"
+      ],
+      "explanation": "Constantinople, now Istanbul, was named after him."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Byzantine emperor built the great church Hagia Sophia?",
+      "correct": "Justinian",
+      "incorrect": [
+        "Constantine",
+        "Basil II",
+        "Heraclius"
+      ],
+      "explanation": "It was finished in 537 and was the world's largest cathedral for nearly 1,000 years."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Jewish fortress on a mountaintop held out against Rome until AD 73 or 74?",
+      "correct": "Masada",
+      "incorrect": [
+        "Jericho",
+        "Petra",
+        "Megiddo"
+      ],
+      "explanation": "Its defenders chose death over capture, according to the historian Josephus."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which collection of ancient Jewish texts was found in caves near Qumran in 1947?",
+      "correct": "The Dead Sea Scrolls",
+      "incorrect": [
+        "The Nag Hammadi codices",
+        "The Rosetta Stone",
+        "The Book of Kells"
+      ],
+      "explanation": "A Bedouin shepherd found the first scrolls while looking for a lost goat."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which ancient people built the city of Carthage in North Africa?",
+      "correct": "The Phoenicians",
+      "incorrect": [
+        "The Romans",
+        "The Greeks",
+        "The Egyptians"
+      ],
+      "explanation": "Settlers from Tyre founded it around 814 BC, in today's Tunisia."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which ancient Indian civilization built well-planned cities like Mohenjo-daro?",
+      "correct": "The Indus Valley civilization",
+      "incorrect": [
+        "The Maurya Empire",
+        "The Gupta Empire",
+        "The Vedic civilization"
+      ],
+      "explanation": "Its cities had drains, baths and brick houses around 2500 BC."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which ancient Egyptian pharaoh built the first pyramid, the Step Pyramid?",
+      "correct": "Djoser",
+      "incorrect": [
+        "Khufu",
+        "Sneferu",
+        "Menes"
+      ],
+      "explanation": "His architect Imhotep designed it around 2670 BC at Saqqara."
+    },
+    {
+      "difficulty": 2,
+      "question": "What did ancient Egyptians place mummies' organs in?",
+      "correct": "Canopic jars",
+      "incorrect": [
+        "Clay urns",
+        "Golden boxes",
+        "Linen sacks"
+      ],
+      "explanation": "Four jars held the liver, lungs, stomach and intestines. The heart stayed in the body."
+    }
+  ]
 }

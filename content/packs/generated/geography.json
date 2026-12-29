@@ -403,7 +403,8 @@
     "N'Djamena",
     "Ouagadougou"
    ],
-   "explanation": "Malabo is the capital of Equatorial Guinea."
+   "explanation": "Malabo is the capital of Equatorial Guinea.",
+   "status": "retired"
   },
   {
    "id": "gen-geo-capital-of-malabo",
@@ -416,7 +417,8 @@
     "Seychelles",
     "Togo"
    ],
-   "explanation": "Malabo is the capital of Equatorial Guinea, in Africa."
+   "explanation": "Malabo is the capital of Equatorial Guinea, in Africa.",
+   "status": "retired"
   },
   {
    "id": "gen-geo-capital-eritrea",

@@ -1256,7 +1256,8 @@
     "RAID 0",
     "RAID 10",
     "RAID 5"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "technology",

@@ -1,930 +1,933 @@
 {
- "pack": "core-easy",
- "category": "history",
- "questions": [
-  {
-   "difficulty": 1,
-   "question": "What was the name of the Trojan prince who carried off Helen?",
-   "correct": "Paris",
-   "incorrect": [
-    "Hector",
-    "Priam",
-    "Aeneas"
-   ],
-   "explanation": "The French capital isn't named after him; it comes from a Celtic tribe."
-  },
-  {
-   "difficulty": 1,
-   "question": "Who was the faithful wife who waited 20 years for Odysseus to come home?",
-   "correct": "Penelope",
-   "incorrect": [
-    "Helen",
-    "Andromache",
-    "Clytemnestra"
-   ],
-   "explanation": "She unwove her weaving each night to put off suitors."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Greek philosopher said, \"I know that I know nothing\"?",
-   "correct": "Socrates",
-   "incorrect": [
-    "Plato",
-    "Aristotle",
-    "Pythagoras"
-   ],
-   "explanation": "He questioned people to show how little anyone really knew."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which kind of Greek column has a plain, simple top?",
-   "correct": "Doric",
-   "incorrect": [
-    "Ionic",
-    "Corinthian",
-    "Tuscan"
-   ],
-   "explanation": "Ionic columns have scrolls; Corinthian ones have leaves."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Egyptian animal was sacred and sometimes mummified?",
-   "correct": "The cat",
-   "incorrect": [
-    "The dog",
-    "The horse",
-    "The camel"
-   ],
-   "explanation": "Killing a cat could be punished by death."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which beetle was a sacred symbol in ancient Egypt?",
-   "correct": "The scarab",
-   "incorrect": [
-    "The ladybug",
-    "The firefly",
-    "The stag beetle"
-   ],
-   "explanation": "It was linked to the sun god rolling the sun across the sky."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which British archaeologist discovered Tutankhamun's tomb?",
-   "correct": "Howard Carter",
-   "incorrect": [
-    "Indiana Jones",
-    "Lord Carnarvon",
-    "Flinders Petrie"
-   ],
-   "explanation": "Lord Carnarvon paid for the dig; Carter found it in 1922."
-  },
-  {
-   "difficulty": 1,
-   "question": "What famous gold item covered Tutankhamun's face?",
-   "correct": "A death mask",
-   "incorrect": [
-    "A crown",
-    "A shield",
-    "A breastplate"
-   ],
-   "explanation": "It weighs about 22 pounds."
-  },
-  {
-   "difficulty": 1,
-   "question": "What is the largest of the pyramids at Giza called?",
-   "correct": "The Great Pyramid",
-   "incorrect": [
-    "The Step Pyramid",
-    "The Red Pyramid",
-    "The Bent Pyramid"
-   ],
-   "explanation": "It was built for the pharaoh Khufu."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which modern city is near the pyramids of Giza?",
-   "correct": "Cairo",
-   "incorrect": [
-    "Alexandria",
-    "Luxor",
-    "Aswan"
-   ],
-   "explanation": "The city has grown right up to the edge of the plateau."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Egyptian queen was played by Elizabeth Taylor in a famous 1963 film?",
-   "correct": "Cleopatra",
-   "incorrect": [
-    "Nefertiti",
-    "Hatshepsut",
-    "Nefertari"
-   ],
-   "explanation": "It was one of the most expensive films ever made."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which emperor did the Romans worship as a god after his death, a first for Rome's emperors?",
-   "correct": "Augustus",
-   "incorrect": [
-    "Nero",
-    "Caligula",
-    "Hadrian"
-   ],
-   "explanation": "Julius Caesar had been declared a god too, but he was never emperor."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which famous Latin phrase means 'Seize the day'?",
-   "correct": "Carpe diem",
-   "incorrect": [
-    "Veni, vidi, vici",
-    "Et tu, Brute",
-    "Pax Romana"
-   ],
-   "explanation": "It comes from the Roman poet Horace."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which saying means big things take time, referring to the Roman capital?",
-   "correct": "\"Rome wasn't built in a day\"",
-   "incorrect": [
-    "\"All roads lead to Rome\"",
-    "\"When in Rome, do as the Romans do\"",
-    "\"Rome is where the heart is\""
-   ],
-   "explanation": "The saying dates back to medieval France."
-  },
-  {
-   "difficulty": 1,
-   "question": "What were the long Roman letters on monuments, like SPQR, written in?",
-   "correct": "Latin",
-   "incorrect": [
-    "Greek",
-    "Etruscan",
-    "Hebrew"
-   ],
-   "explanation": "Our alphabet comes from the Roman one."
-  },
-  {
-   "difficulty": 1,
-   "question": "What were enslaved people in ancient Rome sometimes given in a ceremony to set them free?",
-   "correct": "A felt cap",
-   "incorrect": [
-    "A golden ring",
-    "A sword",
-    "A toga with a purple stripe"
-   ],
-   "explanation": "The pileus cap became a symbol of liberty, even in the French Revolution."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which color was reserved for Roman emperors' clothing?",
-   "correct": "Purple",
-   "incorrect": [
-    "Red",
-    "Gold",
-    "White"
-   ],
-   "explanation": "Purple dye came from sea snails and was hugely expensive."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Roman city's ruins were famously covered in ash and rediscovered in 1748?",
-   "correct": "Pompeii",
-   "incorrect": [
-    "Ostia",
-    "Carthage",
-    "Ravenna"
-   ],
-   "explanation": "Plaster casts show victims in their last moments."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which great Greek leader is buried in a tomb that has never been found?",
-   "correct": "Alexander the Great",
-   "incorrect": [
-    "Pericles",
-    "Leonidas",
-    "Socrates"
-   ],
-   "explanation": "His body was displayed in Alexandria for centuries, then lost."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which famous wooden animal did the Greeks leave outside Troy?",
-   "correct": "A horse",
-   "incorrect": [
-    "A bull",
-    "A lion",
-    "An eagle"
-   ],
-   "explanation": "A 'Trojan horse' now means a hidden threat, including in computers."
-  },
-  {
-   "difficulty": 1,
-   "question": "How many years did the Trojan War last, according to Homer?",
-   "correct": "Ten",
-   "incorrect": [
-    "Two",
-    "Thirty",
-    "One hundred"
-   ],
-   "explanation": "The Iliad covers only a few weeks of the tenth year."
-  },
-  {
-   "difficulty": 1,
-   "question": "Who was the king of Troy during the Trojan War?",
-   "correct": "Priam",
-   "incorrect": [
-    "Agamemnon",
-    "Menelaus",
-    "Hector"
-   ],
-   "explanation": "He begged Achilles to return his son Hector's body."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Greek king led the Greek armies against Troy?",
-   "correct": "Agamemnon",
-   "incorrect": [
-    "Menelaus",
-    "Odysseus",
-    "Priam"
-   ],
-   "explanation": "He was the brother of Helen's husband, Menelaus."
-  },
-  {
-   "difficulty": 1,
-   "question": "In the Greek alphabet, which letter comes first?",
-   "correct": "Alpha",
-   "incorrect": [
-    "Beta",
-    "Omega",
-    "Delta"
-   ],
-   "explanation": "'Alphabet' comes from the first two letters, alpha and beta."
-  },
-  {
-   "difficulty": 1,
-   "question": "What two kinds of masks are symbols of Greek theater?",
-   "correct": "Comedy and tragedy",
-   "incorrect": [
-    "Hero and villain",
-    "Sun and moon",
-    "Life and death"
-   ],
-   "explanation": "Actors wore masks so audiences far away could see their expressions."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Greek city fought Athens in the Peloponnesian War?",
-   "correct": "Sparta",
-   "incorrect": [
-    "Corinth",
-    "Thebes",
-    "Troy"
-   ],
-   "explanation": "Sparta won in 404 BC."
-  },
-  {
-   "difficulty": 1,
-   "question": "What was the Spartan mothers' famous farewell, telling sons to return 'with your shield or…'?",
-   "correct": "On it",
-   "incorrect": [
-    "Without it",
-    "Behind it",
-    "Beneath the sea"
-   ],
-   "explanation": "Come back victorious, or carried dead on your shield."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which modern sports event was revived in Athens in 1896?",
-   "correct": "The Olympic Games",
-   "incorrect": [
-    "The World Cup",
-    "The Tour de France",
-    "The Marathon des Sables"
-   ],
-   "explanation": "Pierre de Coubertin, a French baron, led the revival."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Persian king tried to invade Greece first, losing at Marathon in 490 BC?",
-   "correct": "Darius I",
-   "incorrect": [
-    "Xerxes",
-    "Cyrus",
-    "Darius III"
-   ],
-   "explanation": "His son Xerxes tried again ten years later."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which great Carthaginian general swore as a boy to be Rome's enemy forever?",
-   "correct": "Hannibal",
-   "incorrect": [
-    "Hamilcar",
-    "Hasdrubal",
-    "Scipio"
-   ],
-   "explanation": "His father Hamilcar made him swear the oath."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Roman emperor ordered a wall built across Britain to keep out the Picts?",
-   "correct": "Hadrian",
-   "incorrect": [
-    "Nero",
-    "Trajan",
-    "Augustus"
-   ],
-   "explanation": "Parts of it still stand across northern England."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which modern city in England was the Roman city of Londinium?",
-   "correct": "London",
-   "incorrect": [
-    "York",
-    "Bath",
-    "Chester"
-   ],
-   "explanation": "The Romans founded it around AD 47."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which English city is famous for its Roman baths fed by hot springs?",
-   "correct": "Bath",
-   "incorrect": [
-    "York",
-    "London",
-    "Oxford"
-   ],
-   "explanation": "The Romans called it Aquae Sulis."
-  },
-  {
-   "difficulty": 1,
-   "question": "What symbol of Roman authority was a bundle of rods tied around an axe?",
-   "correct": "The fasces",
-   "incorrect": [
-    "The aquila",
-    "The laurel",
-    "The scepter"
-   ],
-   "explanation": "Mussolini's Fascists took their name from it."
-  },
-  {
-   "difficulty": 1,
-   "question": "What did victorious Roman generals and emperors wear on their heads?",
-   "correct": "A laurel wreath",
-   "incorrect": [
-    "A gold crown",
-    "A feathered helmet",
-    "A silk turban"
-   ],
-   "explanation": "That's where the phrase 'resting on your laurels' comes from."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which famous ancient wonder was the tomb of the Persian governor Mausolus?",
-   "correct": "The Mausoleum at Halicarnassus",
-   "incorrect": [
-    "The Colossus of Rhodes",
-    "The Temple of Artemis",
-    "The Lighthouse of Alexandria"
-   ],
-   "explanation": "Every 'mausoleum' is named after it."
-  },
-  {
-   "difficulty": 1,
-   "question": "How many Wonders of the Ancient World were there?",
-   "correct": "Seven",
-   "incorrect": [
-    "Five",
-    "Nine",
-    "Twelve"
-   ],
-   "explanation": "Only the Great Pyramid survives."
-  },
-  {
-   "difficulty": 1,
-   "question": "What did the Romans call the Greek hero Odysseus?",
-   "correct": "Ulysses",
-   "incorrect": [
-    "Hercules",
-    "Aeneas",
-    "Achilles"
-   ],
-   "explanation": "James Joyce's novel \"Ulysses\" borrows his story."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Trojan hero fled Troy and became an ancestor of the Romans, according to legend?",
-   "correct": "Aeneas",
-   "incorrect": [
-    "Hector",
-    "Paris",
-    "Priam"
-   ],
-   "explanation": "Virgil's Aeneid tells his story."
-  },
-  {
-   "difficulty": 1,
-   "question": "Who wrote down the laws of motion and gravity in 1687?",
-   "correct": "Isaac Newton",
-   "incorrect": [
-    "Galileo",
-    "Albert Einstein",
-    "Johannes Kepler"
-   ],
-   "explanation": "His book is called the \"Principia.\""
-  },
-  {
-   "difficulty": 1,
-   "question": "Which famous last words did Julius Caesar say in Shakespeare's play?",
-   "correct": "\"Et tu, Brute?\"",
-   "incorrect": [
-    "\"Veni, vidi, vici\"",
-    "\"The die is cast\"",
-    "\"Carpe diem\""
-   ],
-   "explanation": "It means 'You too, Brutus?'"
-  },
-  {
-   "difficulty": 1,
-   "question": "What did Julius Caesar supposedly say when crossing the Rubicon?",
-   "correct": "\"The die is cast\"",
-   "incorrect": [
-    "\"Et tu, Brute?\"",
-    "\"I came, I saw, I conquered\"",
-    "\"Rome will rise\""
-   ],
-   "explanation": "In Latin: \"Alea iacta est.\""
-  },
-  {
-   "difficulty": 1,
-   "question": "Which British prime minister said, \"We shall fight on the beaches\"?",
-   "correct": "Winston Churchill",
-   "incorrect": [
-    "Neville Chamberlain",
-    "Margaret Thatcher",
-    "Tony Blair"
-   ],
-   "explanation": "He said it in 1940, after Dunkirk."
-  },
-  {
-   "difficulty": 1,
-   "question": "Who said, \"That's one small step for man, one giant leap for mankind\"?",
-   "correct": "Neil Armstrong",
-   "incorrect": [
-    "Buzz Aldrin",
-    "John F. Kennedy",
-    "Yuri Gagarin"
-   ],
-   "explanation": "He said it stepping onto the Moon in 1969."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which phrase did Louis XIV supposedly use to describe his power?",
-   "correct": "\"I am the state\"",
-   "incorrect": [
-    "\"Let them eat cake\"",
-    "\"After me, the flood\"",
-    "\"Paris is worth a Mass\""
-   ],
-   "explanation": "In French: \"L'État, c'est moi.\""
-  },
-  {
-   "difficulty": 1,
-   "question": "Which explorer gave his name to the strait at the southern tip of South America?",
-   "correct": "Ferdinand Magellan",
-   "incorrect": [
-    "Francis Drake",
-    "Vasco da Gama",
-    "Amerigo Vespucci"
-   ],
-   "explanation": "He sailed through it in 1520."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which ocean did Magellan name for its calm waters?",
-   "correct": "The Pacific",
-   "incorrect": [
-    "The Atlantic",
-    "The Indian",
-    "The Arctic"
-   ],
-   "explanation": "'Pacific' means peaceful."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which island did Christopher Columbus first land on in 1492?",
-   "correct": "An island in the Bahamas",
-   "incorrect": [
-    "Cuba",
-    "Puerto Rico",
-    "Florida"
-   ],
-   "explanation": "He called it San Salvador; nobody's sure exactly which island it was."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which disaster destroyed much of Lisbon in 1755?",
-   "correct": "An earthquake and tsunami",
-   "incorrect": [
-    "A great fire alone",
-    "A volcanic eruption",
-    "A plague"
-   ],
-   "explanation": "Tens of thousands died on All Saints' Day."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which British ship took Charles Darwin around the world?",
-   "correct": "HMS Beagle",
-   "incorrect": [
-    "HMS Victory",
-    "HMS Endeavour",
-    "HMS Bounty"
-   ],
-   "explanation": "The voyage lasted from 1831 to 1836."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which famous 1789 mutiny happened on a British ship in the Pacific?",
-   "correct": "The Mutiny on the Bounty",
-   "incorrect": [
-    "The Mutiny on the Beagle",
-    "The Mutiny on the Victory",
-    "The Potemkin mutiny"
-   ],
-   "explanation": "Fletcher Christian set Captain Bligh adrift in a small boat."
-  },
-  {
-   "difficulty": 1,
-   "question": "What was the name of the airship that burst into flames in New Jersey in 1937?",
-   "correct": "The Hindenburg",
-   "incorrect": [
-    "The Graf Zeppelin",
-    "The Spirit of St. Louis",
-    "The R101"
-   ],
-   "explanation": "It was filled with flammable hydrogen."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which famous Scottish monster was 'photographed' in 1934, in a picture later revealed as a hoax?",
-   "correct": "The Loch Ness Monster",
-   "incorrect": [
-    "Bigfoot",
-    "The Yeti",
-    "The Kraken"
-   ],
-   "explanation": "The 'surgeon's photo' was a toy submarine with a fake head."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Mughal emperor's wife is buried in the Taj Mahal?",
-   "correct": "Mumtaz Mahal",
-   "incorrect": [
-    "Nur Jahan",
-    "Jodha Bai",
-    "Roshanara"
-   ],
-   "explanation": "She died giving birth to their 14th child in 1631."
-  },
-  {
-   "difficulty": 1,
-   "question": "What material is the Taj Mahal mostly made of?",
-   "correct": "White marble",
-   "incorrect": [
-    "Red sandstone",
-    "Gold",
-    "Granite"
-   ],
-   "explanation": "Its color seems to change with the light through the day."
-  },
-  {
-   "difficulty": 1,
-   "question": "What is Moscow's famous fortress, home of Russia's government, called?",
-   "correct": "The Kremlin",
-   "incorrect": [
-    "The Hermitage",
-    "The Winter Palace",
-    "Red Square"
-   ],
-   "explanation": "'Kremlin' means fortress inside a city."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which colorful onion-domed cathedral stands in Moscow's Red Square?",
-   "correct": "St. Basil's Cathedral",
-   "incorrect": [
-    "St. Peter's Basilica",
-    "Hagia Sophia",
-    "St. Isaac's Cathedral"
-   ],
-   "explanation": "Ivan the Terrible had it built in the 1550s."
-  },
-  {
-   "difficulty": 1,
-   "question": "What did the 'Iron Curtain' divide?",
-   "correct": "Communist Eastern Europe from the West",
-   "incorrect": [
-    "North and South Korea",
-    "East and West Africa",
-    "China and Russia"
-   ],
-   "explanation": "Winston Churchill made the phrase famous in 1946."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which 'Wonder' was a temple to the Greek goddess of hunting at Ephesus?",
-   "correct": "The Temple of Artemis",
-   "incorrect": [
-    "The Temple of Athena",
-    "The Temple of Apollo",
-    "The Temple of Hera"
-   ],
-   "explanation": "A man burned it down in 356 BC just to become famous."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Roman poet wrote \"Metamorphoses,\" a collection of myths about transformations?",
-   "correct": "Ovid",
-   "incorrect": [
-    "Virgil",
-    "Horace",
-    "Catullus"
-   ],
-   "explanation": "Augustus exiled him to the Black Sea in AD 8."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Greek writer's \"Parallel Lives\" compared famous Greeks and Romans?",
-   "correct": "Plutarch",
-   "incorrect": [
-    "Herodotus",
-    "Thucydides",
-    "Polybius"
-   ],
-   "explanation": "Shakespeare used it for his Roman plays."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Roman historian wrote \"The Twelve Caesars,\" full of gossip about the emperors?",
-   "correct": "Suetonius",
-   "incorrect": [
-    "Tacitus",
-    "Livy",
-    "Plutarch"
-   ],
-   "explanation": "It covers Julius Caesar through Domitian."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Roman emperor wrote that he 'found Rome a city of brick and left it a city of marble'?",
-   "correct": "Augustus",
-   "incorrect": [
-    "Nero",
-    "Hadrian",
-    "Trajan"
-   ],
-   "explanation": "He rebuilt temples and public buildings across the city."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Roman emperor built a huge 'Golden House' after the fire of AD 64?",
-   "correct": "Nero",
-   "incorrect": [
-    "Caligula",
-    "Domitian",
-    "Hadrian"
-   ],
-   "explanation": "The Colosseum was later built on part of its grounds."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Roman emperor was killed by his own guards in AD 41, after just four years?",
-   "correct": "Caligula",
-   "incorrect": [
-    "Nero",
-    "Claudius",
-    "Domitian"
-   ],
-   "explanation": "His real name was Gaius; 'Caligula' means 'little boot.'"
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Roman emperor, who limped and stammered, conquered Britain?",
-   "correct": "Claudius",
-   "incorrect": [
-    "Nero",
-    "Tiberius",
-    "Vespasian"
-   ],
-   "explanation": "His family thought him a fool, which may have saved his life."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Roman emperor built a famous villa at Tivoli and loved Greek culture?",
-   "correct": "Hadrian",
-   "incorrect": [
-    "Augustus",
-    "Trajan",
-    "Nero"
-   ],
-   "explanation": "He was the first emperor to wear a full beard, in the Greek style."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Greek king's costly victories over Rome gave us the phrase 'Pyrrhic victory'?",
-   "correct": "Pyrrhus",
-   "incorrect": [
-    "Philip",
-    "Leonidas",
-    "Pericles"
-   ],
-   "explanation": "He reportedly said one more such victory would ruin him."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Greek city in Sicily did Athens disastrously try to conquer in 415 BC?",
-   "correct": "Syracuse",
-   "incorrect": [
-    "Messina",
-    "Palermo",
-    "Catania"
-   ],
-   "explanation": "Almost the entire Athenian force was killed or enslaved."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Athenian politician switched sides to Sparta and then Persia during the Peloponnesian War?",
-   "correct": "Alcibiades",
-   "incorrect": [
-    "Pericles",
-    "Cleon",
-    "Nicias"
-   ],
-   "explanation": "He was a student of Socrates."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which ancient Greek sculptor made the statue of Athena inside the Parthenon?",
-   "correct": "Phidias",
-   "incorrect": [
-    "Praxiteles",
-    "Myron",
-    "Polykleitos"
-   ],
-   "explanation": "It was about 38 feet tall, covered in gold and ivory."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which famous marble statues from the Parthenon are kept in the British Museum?",
-   "correct": "The Elgin Marbles",
-   "incorrect": [
-    "The Venus de Milo",
-    "The Winged Victory",
-    "The Discobolus"
-   ],
-   "explanation": "Greece has long asked for them back."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which armless Greek statue of a goddess is in the Louvre?",
-   "correct": "The Venus de Milo",
-   "incorrect": [
-    "The Winged Victory of Samothrace",
-    "The Elgin Marbles",
-    "The Laocoön"
-   ],
-   "explanation": "It was found on the island of Milos in 1820."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Greek statue of an athlete throwing a disc is world-famous?",
-   "correct": "The Discobolus",
-   "incorrect": [
-    "The Doryphoros",
-    "The Kouros",
-    "The Charioteer"
-   ],
-   "explanation": "The original by Myron is lost; Roman copies survive."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which ancient Greek Bronze Age civilization built the palace at Knossos?",
-   "correct": "The Minoans",
-   "incorrect": [
-    "The Mycenaeans",
-    "The Spartans",
-    "The Dorians"
-   ],
-   "explanation": "It was named after the legendary King Minos."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Bronze Age Greek civilization was led by kings like Agamemnon in legend?",
-   "correct": "The Mycenaeans",
-   "incorrect": [
-    "The Minoans",
-    "The Macedonians",
-    "The Ionians"
-   ],
-   "explanation": "Schliemann found a gold mask at Mycenae that he called the 'Mask of Agamemnon.'"
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Greek island's eruption around 1600 BC may have inspired the Atlantis legend?",
-   "correct": "Santorini",
-   "incorrect": [
-    "Crete",
-    "Rhodes",
-    "Corfu"
-   ],
-   "explanation": "It blew out the middle of the island, leaving today's crescent shape."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Greek philosopher first described the legend of Atlantis?",
-   "correct": "Plato",
-   "incorrect": [
-    "Aristotle",
-    "Homer",
-    "Herodotus"
-   ],
-   "explanation": "He described it in his dialogues \"Timaeus\" and \"Critias.\""
-  },
-  {
-   "difficulty": 2,
-   "question": "Who was the Macedonian queen who was Alexander the Great's mother?",
-   "correct": "Olympias",
-   "incorrect": [
-    "Roxana",
-    "Cleopatra",
-    "Berenice"
-   ],
-   "explanation": "She claimed Alexander was really the son of Zeus."
-  },
-  {
-   "difficulty": 2,
-   "question": "What happened to Alexander the Great's empire after he died?",
-   "correct": "His generals split it up",
-   "incorrect": [
-    "His son ruled it all",
-    "Rome took it at once",
-    "Persia took it back"
-   ],
-   "explanation": "Ptolemy took Egypt and Seleucus took most of Asia."
-  },
-  {
-   "difficulty": 2,
-   "question": "What did the Romans call their emperor's palace hill, which gave us the word 'palace'?",
-   "correct": "The Palatine",
-   "incorrect": [
-    "The Capitoline",
-    "The Aventine",
-    "The Quirinal"
-   ],
-   "explanation": "Augustus and later emperors lived there."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Roman temple on the Capitoline Hill gave the U.S. Capitol its name?",
-   "correct": "The Temple of Jupiter",
-   "incorrect": [
-    "The Temple of Mars",
-    "The Pantheon",
-    "The Temple of Vesta"
-   ],
-   "explanation": "The Capitoline was Rome's most sacred hill."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Roman priestesses kept a sacred fire burning and had to stay unmarried?",
-   "correct": "The Vestal Virgins",
-   "incorrect": [
-    "The Sibyls",
-    "The Muses",
-    "The Graces"
-   ],
-   "explanation": "There were six of them, serving for at least 30 years."
-  },
-  {
-   "difficulty": 2,
-   "question": "Who led the Greek army of 10,000 mercenaries on a long march home from Persia?",
-   "correct": "Xenophon",
-   "incorrect": [
-    "Alcibiades",
-    "Thucydides",
-    "Pericles"
-   ],
-   "explanation": "When they finally saw the Black Sea, they shouted, \"The sea! The sea!\""
-  }
- ]
+  "pack": "core-easy",
+  "category": "history",
+  "questions": [
+    {
+      "difficulty": 1,
+      "question": "What was the name of the Trojan prince who carried off Helen?",
+      "correct": "Paris",
+      "incorrect": [
+        "Hector",
+        "Priam",
+        "Aeneas"
+      ],
+      "explanation": "The French capital isn't named after him; it comes from a Celtic tribe."
+    },
+    {
+      "difficulty": 1,
+      "question": "Who was the faithful wife who waited 20 years for Odysseus to come home?",
+      "correct": "Penelope",
+      "incorrect": [
+        "Helen",
+        "Andromache",
+        "Clytemnestra"
+      ],
+      "explanation": "She unwove her weaving each night to put off suitors."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Greek philosopher said, \"I know that I know nothing\"?",
+      "correct": "Socrates",
+      "incorrect": [
+        "Plato",
+        "Aristotle",
+        "Pythagoras"
+      ],
+      "explanation": "He questioned people to show how little anyone really knew."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which kind of Greek column has a plain, simple top?",
+      "correct": "Doric",
+      "incorrect": [
+        "Ionic",
+        "Corinthian",
+        "Tuscan"
+      ],
+      "explanation": "Ionic columns have scrolls; Corinthian ones have leaves."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Egyptian animal was sacred and sometimes mummified?",
+      "correct": "The cat",
+      "incorrect": [
+        "The dog",
+        "The horse",
+        "The camel"
+      ],
+      "explanation": "Killing a cat could be punished by death.",
+      "status": "retired"
+    },
+    {
+      "difficulty": 1,
+      "question": "Which beetle was a sacred symbol in ancient Egypt?",
+      "correct": "The scarab",
+      "incorrect": [
+        "The ladybug",
+        "The firefly",
+        "The stag beetle"
+      ],
+      "explanation": "It was linked to the sun god rolling the sun across the sky."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which British archaeologist discovered Tutankhamun's tomb?",
+      "correct": "Howard Carter",
+      "incorrect": [
+        "Indiana Jones",
+        "Lord Carnarvon",
+        "Flinders Petrie"
+      ],
+      "explanation": "Lord Carnarvon paid for the dig; Carter found it in 1922."
+    },
+    {
+      "difficulty": 1,
+      "question": "What famous gold item covered Tutankhamun's face?",
+      "correct": "A death mask",
+      "incorrect": [
+        "A crown",
+        "A shield",
+        "A breastplate"
+      ],
+      "explanation": "It weighs about 22 pounds."
+    },
+    {
+      "difficulty": 1,
+      "question": "What is the largest of the pyramids at Giza called?",
+      "correct": "The Great Pyramid",
+      "incorrect": [
+        "The Step Pyramid",
+        "The Red Pyramid",
+        "The Bent Pyramid"
+      ],
+      "explanation": "It was built for the pharaoh Khufu."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which modern city is near the pyramids of Giza?",
+      "correct": "Cairo",
+      "incorrect": [
+        "Alexandria",
+        "Luxor",
+        "Aswan"
+      ],
+      "explanation": "The city has grown right up to the edge of the plateau."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Egyptian queen was played by Elizabeth Taylor in a famous 1963 film?",
+      "correct": "Cleopatra",
+      "incorrect": [
+        "Nefertiti",
+        "Hatshepsut",
+        "Nefertari"
+      ],
+      "explanation": "It was one of the most expensive films ever made."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which emperor did the Romans worship as a god after his death, a first for Rome's emperors?",
+      "correct": "Augustus",
+      "incorrect": [
+        "Nero",
+        "Caligula",
+        "Hadrian"
+      ],
+      "explanation": "Julius Caesar had been declared a god too, but he was never emperor."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which famous Latin phrase means 'Seize the day'?",
+      "correct": "Carpe diem",
+      "incorrect": [
+        "Veni, vidi, vici",
+        "Et tu, Brute",
+        "Pax Romana"
+      ],
+      "explanation": "It comes from the Roman poet Horace."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which saying means big things take time, referring to the Roman capital?",
+      "correct": "\"Rome wasn't built in a day\"",
+      "incorrect": [
+        "\"All roads lead to Rome\"",
+        "\"When in Rome, do as the Romans do\"",
+        "\"Rome is where the heart is\""
+      ],
+      "explanation": "The saying dates back to medieval France."
+    },
+    {
+      "difficulty": 1,
+      "question": "What were the long Roman letters on monuments, like SPQR, written in?",
+      "correct": "Latin",
+      "incorrect": [
+        "Greek",
+        "Etruscan",
+        "Hebrew"
+      ],
+      "explanation": "Our alphabet comes from the Roman one."
+    },
+    {
+      "difficulty": 1,
+      "question": "What were enslaved people in ancient Rome sometimes given in a ceremony to set them free?",
+      "correct": "A felt cap",
+      "incorrect": [
+        "A golden ring",
+        "A sword",
+        "A toga with a purple stripe"
+      ],
+      "explanation": "The pileus cap became a symbol of liberty, even in the French Revolution."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which color was reserved for Roman emperors' clothing?",
+      "correct": "Purple",
+      "incorrect": [
+        "Red",
+        "Gold",
+        "White"
+      ],
+      "explanation": "Purple dye came from sea snails and was hugely expensive."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Roman city's ruins were famously covered in ash and rediscovered in 1748?",
+      "correct": "Pompeii",
+      "incorrect": [
+        "Ostia",
+        "Carthage",
+        "Ravenna"
+      ],
+      "explanation": "Plaster casts show victims in their last moments."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which great Greek leader is buried in a tomb that has never been found?",
+      "correct": "Alexander the Great",
+      "incorrect": [
+        "Pericles",
+        "Leonidas",
+        "Socrates"
+      ],
+      "explanation": "His body was displayed in Alexandria for centuries, then lost.",
+      "status": "retired"
+    },
+    {
+      "difficulty": 1,
+      "question": "Which famous wooden animal did the Greeks leave outside Troy?",
+      "correct": "A horse",
+      "incorrect": [
+        "A bull",
+        "A lion",
+        "An eagle"
+      ],
+      "explanation": "A 'Trojan horse' now means a hidden threat, including in computers."
+    },
+    {
+      "difficulty": 1,
+      "question": "How many years did the Trojan War last, according to Homer?",
+      "correct": "Ten",
+      "incorrect": [
+        "Two",
+        "Thirty",
+        "One hundred"
+      ],
+      "explanation": "The Iliad covers only a few weeks of the tenth year."
+    },
+    {
+      "difficulty": 1,
+      "question": "Who was the king of Troy during the Trojan War?",
+      "correct": "Priam",
+      "incorrect": [
+        "Agamemnon",
+        "Menelaus",
+        "Hector"
+      ],
+      "explanation": "He begged Achilles to return his son Hector's body."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Greek king led the Greek armies against Troy?",
+      "correct": "Agamemnon",
+      "incorrect": [
+        "Menelaus",
+        "Odysseus",
+        "Priam"
+      ],
+      "explanation": "He was the brother of Helen's husband, Menelaus."
+    },
+    {
+      "difficulty": 1,
+      "question": "In the Greek alphabet, which letter comes first?",
+      "correct": "Alpha",
+      "incorrect": [
+        "Beta",
+        "Omega",
+        "Delta"
+      ],
+      "explanation": "'Alphabet' comes from the first two letters, alpha and beta."
+    },
+    {
+      "difficulty": 1,
+      "question": "What two kinds of masks are symbols of Greek theater?",
+      "correct": "Comedy and tragedy",
+      "incorrect": [
+        "Hero and villain",
+        "Sun and moon",
+        "Life and death"
+      ],
+      "explanation": "Actors wore masks so audiences far away could see their expressions."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Greek city fought Athens in the Peloponnesian War?",
+      "correct": "Sparta",
+      "incorrect": [
+        "Corinth",
+        "Thebes",
+        "Troy"
+      ],
+      "explanation": "Sparta won in 404 BC.",
+      "status": "retired"
+    },
+    {
+      "difficulty": 1,
+      "question": "What was the Spartan mothers' famous farewell, telling sons to return 'with your shield or…'?",
+      "correct": "On it",
+      "incorrect": [
+        "Without it",
+        "Behind it",
+        "Beneath the sea"
+      ],
+      "explanation": "Come back victorious, or carried dead on your shield."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which modern sports event was revived in Athens in 1896?",
+      "correct": "The Olympic Games",
+      "incorrect": [
+        "The World Cup",
+        "The Tour de France",
+        "The Marathon des Sables"
+      ],
+      "explanation": "Pierre de Coubertin, a French baron, led the revival."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Persian king tried to invade Greece first, losing at Marathon in 490 BC?",
+      "correct": "Darius I",
+      "incorrect": [
+        "Xerxes",
+        "Cyrus",
+        "Darius III"
+      ],
+      "explanation": "His son Xerxes tried again ten years later."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which great Carthaginian general swore as a boy to be Rome's enemy forever?",
+      "correct": "Hannibal",
+      "incorrect": [
+        "Hamilcar",
+        "Hasdrubal",
+        "Scipio"
+      ],
+      "explanation": "His father Hamilcar made him swear the oath."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Roman emperor ordered a wall built across Britain to keep out the Picts?",
+      "correct": "Hadrian",
+      "incorrect": [
+        "Nero",
+        "Trajan",
+        "Augustus"
+      ],
+      "explanation": "Parts of it still stand across northern England."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which modern city in England was the Roman city of Londinium?",
+      "correct": "London",
+      "incorrect": [
+        "York",
+        "Bath",
+        "Chester"
+      ],
+      "explanation": "The Romans founded it around AD 47."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which English city is famous for its Roman baths fed by hot springs?",
+      "correct": "Bath",
+      "incorrect": [
+        "York",
+        "London",
+        "Oxford"
+      ],
+      "explanation": "The Romans called it Aquae Sulis."
+    },
+    {
+      "difficulty": 1,
+      "question": "What symbol of Roman authority was a bundle of rods tied around an axe?",
+      "correct": "The fasces",
+      "incorrect": [
+        "The aquila",
+        "The laurel",
+        "The scepter"
+      ],
+      "explanation": "Mussolini's Fascists took their name from it."
+    },
+    {
+      "difficulty": 1,
+      "question": "What did victorious Roman generals and emperors wear on their heads?",
+      "correct": "A laurel wreath",
+      "incorrect": [
+        "A gold crown",
+        "A feathered helmet",
+        "A silk turban"
+      ],
+      "explanation": "That's where the phrase 'resting on your laurels' comes from."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which famous ancient wonder was the tomb of the Persian governor Mausolus?",
+      "correct": "The Mausoleum at Halicarnassus",
+      "incorrect": [
+        "The Colossus of Rhodes",
+        "The Temple of Artemis",
+        "The Lighthouse of Alexandria"
+      ],
+      "explanation": "Every 'mausoleum' is named after it."
+    },
+    {
+      "difficulty": 1,
+      "question": "How many Wonders of the Ancient World were there?",
+      "correct": "Seven",
+      "incorrect": [
+        "Five",
+        "Nine",
+        "Twelve"
+      ],
+      "explanation": "Only the Great Pyramid survives."
+    },
+    {
+      "difficulty": 1,
+      "question": "What did the Romans call the Greek hero Odysseus?",
+      "correct": "Ulysses",
+      "incorrect": [
+        "Hercules",
+        "Aeneas",
+        "Achilles"
+      ],
+      "explanation": "James Joyce's novel \"Ulysses\" borrows his story."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Trojan hero fled Troy and became an ancestor of the Romans, according to legend?",
+      "correct": "Aeneas",
+      "incorrect": [
+        "Hector",
+        "Paris",
+        "Priam"
+      ],
+      "explanation": "Virgil's Aeneid tells his story."
+    },
+    {
+      "difficulty": 1,
+      "question": "Who wrote down the laws of motion and gravity in 1687?",
+      "correct": "Isaac Newton",
+      "incorrect": [
+        "Galileo",
+        "Albert Einstein",
+        "Johannes Kepler"
+      ],
+      "explanation": "His book is called the \"Principia.\""
+    },
+    {
+      "difficulty": 1,
+      "question": "Which famous last words did Julius Caesar say in Shakespeare's play?",
+      "correct": "\"Et tu, Brute?\"",
+      "incorrect": [
+        "\"Veni, vidi, vici\"",
+        "\"The die is cast\"",
+        "\"Carpe diem\""
+      ],
+      "explanation": "It means 'You too, Brutus?'"
+    },
+    {
+      "difficulty": 1,
+      "question": "What did Julius Caesar supposedly say when crossing the Rubicon?",
+      "correct": "\"The die is cast\"",
+      "incorrect": [
+        "\"Et tu, Brute?\"",
+        "\"I came, I saw, I conquered\"",
+        "\"Rome will rise\""
+      ],
+      "explanation": "In Latin: \"Alea iacta est.\""
+    },
+    {
+      "difficulty": 1,
+      "question": "Which British prime minister said, \"We shall fight on the beaches\"?",
+      "correct": "Winston Churchill",
+      "incorrect": [
+        "Neville Chamberlain",
+        "Margaret Thatcher",
+        "Tony Blair"
+      ],
+      "explanation": "He said it in 1940, after Dunkirk."
+    },
+    {
+      "difficulty": 1,
+      "question": "Who said, \"That's one small step for man, one giant leap for mankind\"?",
+      "correct": "Neil Armstrong",
+      "incorrect": [
+        "Buzz Aldrin",
+        "John F. Kennedy",
+        "Yuri Gagarin"
+      ],
+      "explanation": "He said it stepping onto the Moon in 1969."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which phrase did Louis XIV supposedly use to describe his power?",
+      "correct": "\"I am the state\"",
+      "incorrect": [
+        "\"Let them eat cake\"",
+        "\"After me, the flood\"",
+        "\"Paris is worth a Mass\""
+      ],
+      "explanation": "In French: \"L'État, c'est moi.\""
+    },
+    {
+      "difficulty": 1,
+      "question": "Which explorer gave his name to the strait at the southern tip of South America?",
+      "correct": "Ferdinand Magellan",
+      "incorrect": [
+        "Francis Drake",
+        "Vasco da Gama",
+        "Amerigo Vespucci"
+      ],
+      "explanation": "He sailed through it in 1520."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which ocean did Magellan name for its calm waters?",
+      "correct": "The Pacific",
+      "incorrect": [
+        "The Atlantic",
+        "The Indian",
+        "The Arctic"
+      ],
+      "explanation": "'Pacific' means peaceful."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which island did Christopher Columbus first land on in 1492?",
+      "correct": "An island in the Bahamas",
+      "incorrect": [
+        "Cuba",
+        "Puerto Rico",
+        "Florida"
+      ],
+      "explanation": "He called it San Salvador; nobody's sure exactly which island it was."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which disaster destroyed much of Lisbon in 1755?",
+      "correct": "An earthquake and tsunami",
+      "incorrect": [
+        "A great fire alone",
+        "A volcanic eruption",
+        "A plague"
+      ],
+      "explanation": "Tens of thousands died on All Saints' Day."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which British ship took Charles Darwin around the world?",
+      "correct": "HMS Beagle",
+      "incorrect": [
+        "HMS Victory",
+        "HMS Endeavour",
+        "HMS Bounty"
+      ],
+      "explanation": "The voyage lasted from 1831 to 1836."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which famous 1789 mutiny happened on a British ship in the Pacific?",
+      "correct": "The Mutiny on the Bounty",
+      "incorrect": [
+        "The Mutiny on the Beagle",
+        "The Mutiny on the Victory",
+        "The Potemkin mutiny"
+      ],
+      "explanation": "Fletcher Christian set Captain Bligh adrift in a small boat."
+    },
+    {
+      "difficulty": 1,
+      "question": "What was the name of the airship that burst into flames in New Jersey in 1937?",
+      "correct": "The Hindenburg",
+      "incorrect": [
+        "The Graf Zeppelin",
+        "The Spirit of St. Louis",
+        "The R101"
+      ],
+      "explanation": "It was filled with flammable hydrogen."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which famous Scottish monster was 'photographed' in 1934, in a picture later revealed as a hoax?",
+      "correct": "The Loch Ness Monster",
+      "incorrect": [
+        "Bigfoot",
+        "The Yeti",
+        "The Kraken"
+      ],
+      "explanation": "The 'surgeon's photo' was a toy submarine with a fake head."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Mughal emperor's wife is buried in the Taj Mahal?",
+      "correct": "Mumtaz Mahal",
+      "incorrect": [
+        "Nur Jahan",
+        "Jodha Bai",
+        "Roshanara"
+      ],
+      "explanation": "She died giving birth to their 14th child in 1631."
+    },
+    {
+      "difficulty": 1,
+      "question": "What material is the Taj Mahal mostly made of?",
+      "correct": "White marble",
+      "incorrect": [
+        "Red sandstone",
+        "Gold",
+        "Granite"
+      ],
+      "explanation": "Its color seems to change with the light through the day."
+    },
+    {
+      "difficulty": 1,
+      "question": "What is Moscow's famous fortress, home of Russia's government, called?",
+      "correct": "The Kremlin",
+      "incorrect": [
+        "The Hermitage",
+        "The Winter Palace",
+        "Red Square"
+      ],
+      "explanation": "'Kremlin' means fortress inside a city."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which colorful onion-domed cathedral stands in Moscow's Red Square?",
+      "correct": "St. Basil's Cathedral",
+      "incorrect": [
+        "St. Peter's Basilica",
+        "Hagia Sophia",
+        "St. Isaac's Cathedral"
+      ],
+      "explanation": "Ivan the Terrible had it built in the 1550s."
+    },
+    {
+      "difficulty": 1,
+      "question": "What did the 'Iron Curtain' divide?",
+      "correct": "Communist Eastern Europe from the West",
+      "incorrect": [
+        "North and South Korea",
+        "East and West Africa",
+        "China and Russia"
+      ],
+      "explanation": "Winston Churchill made the phrase famous in 1946."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which 'Wonder' was a temple to the Greek goddess of hunting at Ephesus?",
+      "correct": "The Temple of Artemis",
+      "incorrect": [
+        "The Temple of Athena",
+        "The Temple of Apollo",
+        "The Temple of Hera"
+      ],
+      "explanation": "A man burned it down in 356 BC just to become famous."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Roman poet wrote \"Metamorphoses,\" a collection of myths about transformations?",
+      "correct": "Ovid",
+      "incorrect": [
+        "Virgil",
+        "Horace",
+        "Catullus"
+      ],
+      "explanation": "Augustus exiled him to the Black Sea in AD 8."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Greek writer's \"Parallel Lives\" compared famous Greeks and Romans?",
+      "correct": "Plutarch",
+      "incorrect": [
+        "Herodotus",
+        "Thucydides",
+        "Polybius"
+      ],
+      "explanation": "Shakespeare used it for his Roman plays."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Roman historian wrote \"The Twelve Caesars,\" full of gossip about the emperors?",
+      "correct": "Suetonius",
+      "incorrect": [
+        "Tacitus",
+        "Livy",
+        "Plutarch"
+      ],
+      "explanation": "It covers Julius Caesar through Domitian."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Roman emperor wrote that he 'found Rome a city of brick and left it a city of marble'?",
+      "correct": "Augustus",
+      "incorrect": [
+        "Nero",
+        "Hadrian",
+        "Trajan"
+      ],
+      "explanation": "He rebuilt temples and public buildings across the city."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Roman emperor built a huge 'Golden House' after the fire of AD 64?",
+      "correct": "Nero",
+      "incorrect": [
+        "Caligula",
+        "Domitian",
+        "Hadrian"
+      ],
+      "explanation": "The Colosseum was later built on part of its grounds."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Roman emperor was killed by his own guards in AD 41, after just four years?",
+      "correct": "Caligula",
+      "incorrect": [
+        "Nero",
+        "Claudius",
+        "Domitian"
+      ],
+      "explanation": "His real name was Gaius; 'Caligula' means 'little boot.'"
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Roman emperor, who limped and stammered, conquered Britain?",
+      "correct": "Claudius",
+      "incorrect": [
+        "Nero",
+        "Tiberius",
+        "Vespasian"
+      ],
+      "explanation": "His family thought him a fool, which may have saved his life."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Roman emperor built a famous villa at Tivoli and loved Greek culture?",
+      "correct": "Hadrian",
+      "incorrect": [
+        "Augustus",
+        "Trajan",
+        "Nero"
+      ],
+      "explanation": "He was the first emperor to wear a full beard, in the Greek style."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Greek king's costly victories over Rome gave us the phrase 'Pyrrhic victory'?",
+      "correct": "Pyrrhus",
+      "incorrect": [
+        "Philip",
+        "Leonidas",
+        "Pericles"
+      ],
+      "explanation": "He reportedly said one more such victory would ruin him."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Greek city in Sicily did Athens disastrously try to conquer in 415 BC?",
+      "correct": "Syracuse",
+      "incorrect": [
+        "Messina",
+        "Palermo",
+        "Catania"
+      ],
+      "explanation": "Almost the entire Athenian force was killed or enslaved."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Athenian politician switched sides to Sparta and then Persia during the Peloponnesian War?",
+      "correct": "Alcibiades",
+      "incorrect": [
+        "Pericles",
+        "Cleon",
+        "Nicias"
+      ],
+      "explanation": "He was a student of Socrates."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which ancient Greek sculptor made the statue of Athena inside the Parthenon?",
+      "correct": "Phidias",
+      "incorrect": [
+        "Praxiteles",
+        "Myron",
+        "Polykleitos"
+      ],
+      "explanation": "It was about 38 feet tall, covered in gold and ivory."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which famous marble statues from the Parthenon are kept in the British Museum?",
+      "correct": "The Elgin Marbles",
+      "incorrect": [
+        "The Venus de Milo",
+        "The Winged Victory",
+        "The Discobolus"
+      ],
+      "explanation": "Greece has long asked for them back."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which armless Greek statue of a goddess is in the Louvre?",
+      "correct": "The Venus de Milo",
+      "incorrect": [
+        "The Winged Victory of Samothrace",
+        "The Elgin Marbles",
+        "The Laocoön"
+      ],
+      "explanation": "It was found on the island of Milos in 1820."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Greek statue of an athlete throwing a disc is world-famous?",
+      "correct": "The Discobolus",
+      "incorrect": [
+        "The Doryphoros",
+        "The Kouros",
+        "The Charioteer"
+      ],
+      "explanation": "The original by Myron is lost; Roman copies survive."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which ancient Greek Bronze Age civilization built the palace at Knossos?",
+      "correct": "The Minoans",
+      "incorrect": [
+        "The Mycenaeans",
+        "The Spartans",
+        "The Dorians"
+      ],
+      "explanation": "It was named after the legendary King Minos."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Bronze Age Greek civilization was led by kings like Agamemnon in legend?",
+      "correct": "The Mycenaeans",
+      "incorrect": [
+        "The Minoans",
+        "The Macedonians",
+        "The Ionians"
+      ],
+      "explanation": "Schliemann found a gold mask at Mycenae that he called the 'Mask of Agamemnon.'"
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Greek island's eruption around 1600 BC may have inspired the Atlantis legend?",
+      "correct": "Santorini",
+      "incorrect": [
+        "Crete",
+        "Rhodes",
+        "Corfu"
+      ],
+      "explanation": "It blew out the middle of the island, leaving today's crescent shape."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Greek philosopher first described the legend of Atlantis?",
+      "correct": "Plato",
+      "incorrect": [
+        "Aristotle",
+        "Homer",
+        "Herodotus"
+      ],
+      "explanation": "He described it in his dialogues \"Timaeus\" and \"Critias.\""
+    },
+    {
+      "difficulty": 2,
+      "question": "Who was the Macedonian queen who was Alexander the Great's mother?",
+      "correct": "Olympias",
+      "incorrect": [
+        "Roxana",
+        "Cleopatra",
+        "Berenice"
+      ],
+      "explanation": "She claimed Alexander was really the son of Zeus."
+    },
+    {
+      "difficulty": 2,
+      "question": "What happened to Alexander the Great's empire after he died?",
+      "correct": "His generals split it up",
+      "incorrect": [
+        "His son ruled it all",
+        "Rome took it at once",
+        "Persia took it back"
+      ],
+      "explanation": "Ptolemy took Egypt and Seleucus took most of Asia."
+    },
+    {
+      "difficulty": 2,
+      "question": "What did the Romans call their emperor's palace hill, which gave us the word 'palace'?",
+      "correct": "The Palatine",
+      "incorrect": [
+        "The Capitoline",
+        "The Aventine",
+        "The Quirinal"
+      ],
+      "explanation": "Augustus and later emperors lived there."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Roman temple on the Capitoline Hill gave the U.S. Capitol its name?",
+      "correct": "The Temple of Jupiter",
+      "incorrect": [
+        "The Temple of Mars",
+        "The Pantheon",
+        "The Temple of Vesta"
+      ],
+      "explanation": "The Capitoline was Rome's most sacred hill."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Roman priestesses kept a sacred fire burning and had to stay unmarried?",
+      "correct": "The Vestal Virgins",
+      "incorrect": [
+        "The Sibyls",
+        "The Muses",
+        "The Graces"
+      ],
+      "explanation": "There were six of them, serving for at least 30 years."
+    },
+    {
+      "difficulty": 2,
+      "question": "Who led the Greek army of 10,000 mercenaries on a long march home from Persia?",
+      "correct": "Xenophon",
+      "incorrect": [
+        "Alcibiades",
+        "Thucydides",
+        "Pericles"
+      ],
+      "explanation": "When they finally saw the Black Sea, they shouted, \"The sea! The sea!\""
+    }
+  ]
 }

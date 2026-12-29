@@ -1703,7 +1703,8 @@
     "Brian",
     "Polynoe"
    ],
-   "explanation": "Anubis is a child of Seth. Seth: God of the desert, storms, and foreigners in ancient Egyptian religion."
+   "explanation": "Anubis is a child of Seth. Seth: God of the desert, storms, and foreigners in ancient Egyptian religion.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-myth-children-mythology-child-hathor-bastet",
@@ -10231,7 +10232,8 @@
     "Anaxagoras",
     "Cadmus"
    ],
-   "explanation": "Oxyntes is a child of Phyllis. Phyllis: daughter of Sithon in Greek mythology."
+   "explanation": "Oxyntes is a child of Phyllis. Phyllis: daughter of Sithon in Greek mythology.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-myth-children-mythology-child-penthilus-damasius",
@@ -12506,7 +12508,8 @@
     "Byzinus",
     "Connla"
    ],
-   "explanation": "Xochiquetzal is a child of Tlazolteotl. Tlazolteotl: goddess of sex in Aztec mythology."
+   "explanation": "Xochiquetzal is a child of Tlazolteotl. Tlazolteotl: goddess of sex in Aztec mythology.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-myth-children-mythology-child-mixcoatl-quetzalcoatl",
@@ -12805,7 +12808,8 @@
     "Triteia",
     "Zeus"
    ],
-   "explanation": "Aeneas is a child of Aphrodite. Aphrodite: Greek goddess of love, beauty, pleasure, and procreation."
+   "explanation": "Aeneas is a child of Aphrodite. Aphrodite: Greek goddess of love, beauty, pleasure, and procreation.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-myth-children-mythology-child-athena-hygieia",
@@ -14495,7 +14499,8 @@
     "Aphrodite",
     "Phosphorus"
    ],
-   "explanation": "Cybele matches the Greek Adrasteia. Adrasteia: mountain goddess in Greek mythology. Adrasteia's Roman counterpart is Cybele."
+   "explanation": "Cybele matches the Greek Adrasteia. Adrasteia: mountain goddess in Greek mythology. Adrasteia's Roman counterpart is Cybele.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-myth-equivalents-mythology-greek-salacia-amphitrite",
@@ -14703,7 +14708,8 @@
     "Eos",
     "Hera"
    ],
-   "explanation": "Sol matches the Greek Apollo. Apollo: god in Greek and later Roman mythology. Apollo's Roman counterpart is Sol."
+   "explanation": "Sol matches the Greek Apollo. Apollo: god in Greek and later Roman mythology. Apollo's Roman counterpart is Sol.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-myth-equivalents-mythology-greek-bassoledulitanus-apollo",
@@ -17043,7 +17049,8 @@
     "Egyptian mythology",
     "Yoruba mythology"
    ],
-   "explanation": "Ceres comes from Roman mythology. Ceres: Roman goddess of agriculture. Ceres's father is Saturn."
+   "explanation": "Ceres comes from Roman mythology. Ceres: Roman goddess of agriculture. Ceres's father is Saturn.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-myth-figures-mythology-myth-apollo-roman-mythology",
@@ -18096,7 +18103,8 @@
     "Yoruba mythology",
     "Chinese mythology"
    ],
-   "explanation": "Harpies comes from Greek mythology. harpies: half-human and half-bird personification of storm winds from Greek and Roman mythology generally depicted as birds with the heads of maidens."
+   "explanation": "Harpies comes from Greek mythology. harpies: half-human and half-bird personification of storm winds from Greek and Roman mythology generally depicted as birds with the heads of maidens.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-myth-figures-mythology-myth-leda-greek-mythology",
@@ -18564,7 +18572,8 @@
     "Etruscan mythology",
     "Hindu mythology"
    ],
-   "explanation": "Cassiopeia comes from Greek mythology. Cassiopeia: figure in Greek mythology; queen of Aethiopia and wife of king Cepheus. Cassiopeia's partner is Cepheus, King of Aethiopia."
+   "explanation": "Cassiopeia comes from Greek mythology. Cassiopeia: figure in Greek mythology; queen of Aethiopia and wife of king Cepheus. Cassiopeia's partner is Cepheus, King of Aethiopia.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-myth-figures-mythology-myth-deucalion-greek-mythology",
@@ -19279,7 +19288,8 @@
     "Egyptian mythology",
     "Maya mythology"
    ],
-   "explanation": "Kisshōten comes from Hindu mythology. Kisshōten: Japanese female deity."
+   "explanation": "Kisshōten comes from Hindu mythology. Kisshōten: Japanese female deity.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-myth-figures-mythology-myth-briseis-greek-mythology",
@@ -19422,7 +19432,8 @@
     "Norse mythology",
     "Maya mythology"
    ],
-   "explanation": "Egbado comes from Yoruba mythology. Egbado: ethnic group."
+   "explanation": "Egbado comes from Yoruba mythology. Egbado: ethnic group.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-myth-figures-mythology-myth-ogun-yoruba-mythology",
@@ -22997,7 +23008,8 @@
     "Etruscan mythology",
     "Greek mythology"
    ],
-   "explanation": "Varuna comes from Hindu mythology. Varuna: deity associated with waters in Hinduism, Buddhism. Varuna's father is Kashyapa. Varuna's mother is Aditi."
+   "explanation": "Varuna comes from Hindu mythology. Varuna: deity associated with waters in Hinduism, Buddhism. Varuna's father is Kashyapa. Varuna's mother is Aditi.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-myth-figures-mythology-myth-balarama-hindu-mythology",
@@ -25116,7 +25128,8 @@
     "Mesopotamian mythology",
     "Roman mythology"
    ],
-   "explanation": "Ascanius comes from Greek mythology. Ascanius: legendary founder of Alba Longa. Ascanius's father is Aeneas."
+   "explanation": "Ascanius comes from Greek mythology. Ascanius: legendary founder of Alba Longa. Ascanius's father is Aeneas.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-myth-figures-mythology-myth-tiresias-greek-mythology",
@@ -30823,7 +30836,8 @@
     "Roman mythology",
     "Celtic mythology"
    ],
-   "explanation": "Laocoön comes from Greek mythology. Laocoön: son of Acoetes in Greek mythology, a trojan priest. Laocoön's partner is Antiope."
+   "explanation": "Laocoön comes from Greek mythology. Laocoön: son of Acoetes in Greek mythology, a trojan priest. Laocoön's partner is Antiope.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-myth-figures-mythology-myth-minos-greek-mythology",
@@ -30927,7 +30941,8 @@
     "Hindu mythology",
     "Roman mythology"
    ],
-   "explanation": "Aeneas comes from Greek mythology. Aeneas: Trojan hero, son of Anchises and Aphrodite. Aeneas's father is Anchises. Aeneas's mother is Aphrodite."
+   "explanation": "Aeneas comes from Greek mythology. Aeneas: Trojan hero, son of Anchises and Aphrodite. Aeneas's father is Anchises. Aeneas's mother is Aphrodite.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-myth-figures-mythology-myth-cerberus-greek-mythology",
@@ -32526,7 +32541,8 @@
     "Maya mythology",
     "Roman mythology"
    ],
-   "explanation": "Hydra comes from Greek mythology. Hydra: ancient serpent-like chthonic water monster, with reptilian traits, that possessed many heads, in Greek mythology. Hydra's father is Typhon. Hydra's mother is Echidna."
+   "explanation": "Hydra comes from Greek mythology. Hydra: ancient serpent-like chthonic water monster, with reptilian traits, that possessed many heads, in Greek mythology. Hydra's father is Typhon. Hydra's mother is Echidna.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-myth-figures-mythology-myth-priam-greek-mythology",
@@ -32877,7 +32893,8 @@
     "Roman mythology",
     "Japanese mythology"
    ],
-   "explanation": "Catha comes from Etruscan mythology. Catha: Etruscan chthonic goddess associated with Śuri."
+   "explanation": "Catha comes from Etruscan mythology. Catha: Etruscan chthonic goddess associated with Śuri.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-myth-figures-mythology-myth-chaac-maya-mythology",
@@ -33072,7 +33089,8 @@
     "Slavic mythology",
     "Aztec mythology"
    ],
-   "explanation": "Thesan comes from Etruscan mythology. Thesan: Etruscan deity of births and sunrise."
+   "explanation": "Thesan comes from Etruscan mythology. Thesan: Etruscan deity of births and sunrise.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-myth-figures-mythology-myth-menrva-etruscan-mythology",
@@ -37388,7 +37406,8 @@
     "Osiris",
     "Sah"
    ],
-   "explanation": "Isis's father is Geb. Isis: Egyptian deity. Isis comes from Egyptian mythology. Isis's mother is Nut. Isis's partner is Osiris."
+   "explanation": "Isis's father is Geb. Isis: Egyptian deity. Isis comes from Egyptian mythology. Isis's mother is Nut. Isis's partner is Osiris.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-myth-figures-mythology-father-prometheus-iapetos",
@@ -37531,7 +37550,8 @@
     "Geb",
     "Amun"
    ],
-   "explanation": "Nut's father is Shu. Nut: goddess of the sky in the Ennead of Egyptian mythology. Nut comes from Egyptian mythology. Nut's mother is Tefnut. Nut's partner is Geb."
+   "explanation": "Nut's father is Shu. Nut: goddess of the sky in the Ennead of Egyptian mythology. Nut comes from Egyptian mythology. Nut's mother is Tefnut. Nut's partner is Geb.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-myth-figures-mythology-father-geb-shu",
@@ -38883,7 +38903,8 @@
     "Paris",
     "Argus"
    ],
-   "explanation": "Oenone's father is Cebren. Oenone: nymph of Greek mythology, wife of Paris. Oenone comes from Greek mythology. Oenone's partner is Paris."
+   "explanation": "Oenone's father is Cebren. Oenone: nymph of Greek mythology, wife of Paris. Oenone comes from Greek mythology. Oenone's partner is Paris.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-myth-figures-mythology-father-thyia-cephissus",
@@ -39676,7 +39697,8 @@
     "King Father of the East",
     "Arjuna"
    ],
-   "explanation": "Mahabali's father is Virochana. Mahabali: mythical character. Mahabali comes from Hindu mythology."
+   "explanation": "Mahabali's father is Virochana. Mahabali: mythical character. Mahabali comes from Hindu mythology.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-myth-figures-mythology-father-chaos-chronos",
@@ -39858,7 +39880,8 @@
     "Shiva",
     "Brahmā"
    ],
-   "explanation": "Andhaka's father is Hiraṇyākṣa. Andhaka: asura, mythological demon. Andhaka comes from Hindu mythology."
+   "explanation": "Andhaka's father is Hiraṇyākṣa. Andhaka: asura, mythological demon. Andhaka comes from Hindu mythology.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-myth-figures-mythology-father-thalassa-aether",
@@ -40950,7 +40973,8 @@
     "Vibhandak Rishi",
     "Nahuṣa"
    ],
-   "explanation": "Sinhika's father is Hiraṇyakaśipu. Sinhika: daughter of Hiranyakashipu, an Asura. Sinhika comes from Hindu mythology."
+   "explanation": "Sinhika's father is Hiraṇyakaśipu. Sinhika: daughter of Hiranyakashipu, an Asura. Sinhika comes from Hindu mythology.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-myth-figures-mythology-father-nikumbha-kumbhakarna",
@@ -41041,7 +41065,8 @@
     "Brahmā",
     "Vrishparva"
    ],
-   "explanation": "Mitra's father is Kashyapa. Mitra: divinity of Indic culture. Mitra comes from Hindu mythology. Mitra's mother is Aditi."
+   "explanation": "Mitra's father is Kashyapa. Mitra: divinity of Indic culture. Mitra comes from Hindu mythology. Mitra's mother is Aditi.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-myth-figures-mythology-father-hiranyakasipu-kashyapa",
@@ -41106,7 +41131,8 @@
     "Kakudmi",
     "Janaka"
    ],
-   "explanation": "Taraka's father is Brahmā. Taraka: Hindu goddess. Taraka comes from Hindu mythology. Taraka's partner is Brihaspati."
+   "explanation": "Taraka's father is Brahmā. Taraka: Hindu goddess. Taraka comes from Hindu mythology. Taraka's partner is Brihaspati.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-myth-figures-mythology-father-lava-rama",
@@ -45539,7 +45565,8 @@
     "Fárbauti",
     "Grím Jotne"
    ],
-   "explanation": "Frigg's father is Fjörgynn. Frigg: Norse deity. Frigg comes from Norse mythology. Frigg's partner is Odin."
+   "explanation": "Frigg's father is Fjörgynn. Frigg: Norse deity. Frigg comes from Norse mythology. Frigg's partner is Odin.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-myth-figures-mythology-father-baldur-odin",
@@ -45682,7 +45709,8 @@
     "Narfi",
     "Völsung"
    ],
-   "explanation": "Jörð's father is Annar. Jörð: Earth goddess in Norse mythology. Jörð comes from Norse mythology. Jörð's mother is Nótt."
+   "explanation": "Jörð's father is Annar. Jörð: Earth goddess in Norse mythology. Jörð comes from Norse mythology. Jörð's mother is Nótt.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-myth-figures-mythology-father-hermod-odin",
@@ -45760,7 +45788,8 @@
     "Ymir",
     "Sigi"
    ],
-   "explanation": "Sigyn's father is Ivaldi. Sigyn: mythical wife of Loki. Sigyn comes from Norse mythology. Sigyn's mother is Freyja. Sigyn's partner is Loki."
+   "explanation": "Sigyn's father is Ivaldi. Sigyn: mythical wife of Loki. Sigyn comes from Norse mythology. Sigyn's mother is Freyja. Sigyn's partner is Loki.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-myth-figures-mythology-father-vali-odin",
@@ -45825,7 +45854,8 @@
     "Nepr",
     "Freyr"
    ],
-   "explanation": "Freyja's father is Njord. Freyja: goddess associated with love, beauty, fertility, sex, war, gold, and seiðr in Norse mythology. Freyja comes from Norse mythology. Freyja's partner is Óðr."
+   "explanation": "Freyja's father is Njord. Freyja: goddess associated with love, beauty, fertility, sex, war, gold, and seiðr in Norse mythology. Freyja comes from Norse mythology. Freyja's partner is Óðr.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-myth-figures-mythology-father-magni-thor",
@@ -51259,7 +51289,8 @@
     "Izanagi",
     "Kagutsuchi"
    ],
-   "explanation": "Izanami's father is Omodaru. Izanami: Goddess of Death and Yomi. Izanami comes from Japanese mythology. Izanami's mother is Ayakashikone. Izanami's partner is Izanagi."
+   "explanation": "Izanami's father is Omodaru. Izanami: Goddess of Death and Yomi. Izanami comes from Japanese mythology. Izanami's mother is Ayakashikone. Izanami's partner is Izanagi.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-myth-figures-mythology-father-izanagi-omodaru",
@@ -54340,7 +54371,8 @@
     "Hadingus",
     "Gilling"
    ],
-   "explanation": "Fornjótr's father is Fornjotur I des Kvenland. Fornjótr: Norse mythical character; giant. Fornjótr comes from Norse mythology. Fornjótr's mother is wife of Fornjotur I des Kvenland."
+   "explanation": "Fornjótr's father is Fornjotur I des Kvenland. Fornjótr: Norse mythical character; giant. Fornjótr comes from Norse mythology. Fornjótr's mother is wife of Fornjotur I des Kvenland.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-myth-figures-mythology-father-brian-lugh",
@@ -54730,7 +54762,8 @@
     "Lugh",
     "Uisneach"
    ],
-   "explanation": "Deichtine's father is Cathbad. Deichtine: Irish mythological figure. Deichtine comes from Celtic mythology. Deichtine's mother is Ness. Deichtine's partner is Súaltam."
+   "explanation": "Deichtine's father is Cathbad. Deichtine: Irish mythological figure. Deichtine comes from Celtic mythology. Deichtine's mother is Ness. Deichtine's partner is Súaltam.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-myth-figures-mythology-father-cuscraid-conchobar-mac-nessa",
@@ -55380,7 +55413,8 @@
     "Ōmeteōtl",
     "Ometecuhtli"
    ],
-   "explanation": "Mictlancihuatl's father is Tōnacātēcuhtli. Mictlancihuatl: aztec deity. Mictlancihuatl comes from Aztec mythology. Mictlancihuatl's partner is Mictlantecuhtli."
+   "explanation": "Mictlancihuatl's father is Tōnacātēcuhtli. Mictlancihuatl: aztec deity. Mictlancihuatl comes from Aztec mythology. Mictlancihuatl's partner is Mictlantecuhtli.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-myth-figures-mythology-father-lugaid-mac-con-roi-cu-roi",
@@ -55926,7 +55960,8 @@
     "Hathor",
     "Isis"
    ],
-   "explanation": "Seth's mother is Nut. Seth: God of the desert, storms, and foreigners in ancient Egyptian religion. Seth comes from Egyptian mythology."
+   "explanation": "Seth's mother is Nut. Seth: God of the desert, storms, and foreigners in ancient Egyptian religion. Seth comes from Egyptian mythology.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-myth-figures-mythology-mother-sobek-neith",
@@ -55978,7 +56013,8 @@
     "Nephthys",
     "Hathor"
    ],
-   "explanation": "Nut's mother is Tefnut. Nut: goddess of the sky in the Ennead of Egyptian mythology. Nut comes from Egyptian mythology. Nut's father is Shu. Nut's partner is Geb."
+   "explanation": "Nut's mother is Tefnut. Nut: goddess of the sky in the Ennead of Egyptian mythology. Nut comes from Egyptian mythology. Nut's father is Shu. Nut's partner is Geb.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-myth-figures-mythology-mother-geb-tefnut",
@@ -56368,7 +56404,8 @@
     "Metis",
     "Juno"
    ],
-   "explanation": "Saturn's mother is Terra. Saturn: god in ancient Roman mythology. Saturn comes from Roman mythology. Saturn's father is Caelus. Saturn's partner is Ops."
+   "explanation": "Saturn's mother is Terra. Saturn: god in ancient Roman mythology. Saturn comes from Roman mythology. Saturn's father is Caelus. Saturn's partner is Ops.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-myth-figures-mythology-mother-vesta-ops",
@@ -57174,7 +57211,8 @@
     "Serket",
     "Khereduankh"
    ],
-   "explanation": "Monthu's mother is Mut. Monthu: falcon-god of war in Ancient Egyptian religion. Monthu comes from Egyptian mythology. Monthu's father is Amun."
+   "explanation": "Monthu's mother is Mut. Monthu: falcon-god of war in Ancient Egyptian religion. Monthu comes from Egyptian mythology. Monthu's father is Amun.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-myth-figures-mythology-mother-perses-eurybia",
@@ -57330,7 +57368,8 @@
     "Laodice",
     "Cybele"
    ],
-   "explanation": "Damysos's mother is Gaia. Damysos: giant in Greek mythology. Damysos comes from Greek mythology. Damysos's father is Uranus."
+   "explanation": "Damysos's mother is Gaia. Damysos: giant in Greek mythology. Damysos comes from Greek mythology. Damysos's father is Uranus.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-myth-figures-mythology-mother-bres-eriu",
@@ -60957,7 +60996,8 @@
     "Chāyā",
     "Queen Mother of the West"
    ],
-   "explanation": "Vishvakarma's mother is Aditi. Vishvakarma: The prototypical designer and architect of systems, architecture, and mechanical sciences.. Vishvakarma comes from Hindu mythology."
+   "explanation": "Vishvakarma's mother is Aditi. Vishvakarma: The prototypical designer and architect of systems, architecture, and mechanical sciences.. Vishvakarma comes from Hindu mythology.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-myth-figures-mythology-mother-rohini-asikni",
@@ -63726,7 +63766,8 @@
     "Gudrun",
     "Grimhild"
    ],
-   "explanation": "Sigurd's mother is Hjördís. Sigurd: fictional character in Germanic and Norse heroic legend, dragon slayer. Sigurd comes from Norse mythology. Sigurd's father is Sigmund."
+   "explanation": "Sigurd's mother is Hjördís. Sigurd: fictional character in Germanic and Norse heroic legend, dragon slayer. Sigurd comes from Norse mythology. Sigurd's father is Sigmund.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-myth-figures-mythology-mother-trebeta-thabata",
@@ -65468,7 +65509,8 @@
     "Tenazuchi",
     "Takuhadachijihime"
    ],
-   "explanation": "Tsukuyomi's mother is Izanami. Tsukuyomi: God of The Moon, Ocean, Calendar, Longevity and Yoru no Osukuni. Tsukuyomi comes from Japanese mythology. Tsukuyomi's father is Izanagi. Tsukuyomi's partner is Amaterasu."
+   "explanation": "Tsukuyomi's mother is Izanami. Tsukuyomi: God of The Moon, Ocean, Calendar, Longevity and Yoru no Osukuni. Tsukuyomi comes from Japanese mythology. Tsukuyomi's father is Izanagi. Tsukuyomi's partner is Amaterasu.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-myth-figures-mythology-mother-izanami-ayakashikone",
@@ -66235,7 +66277,8 @@
     "Ayakashikone",
     "Nunakawa hime"
    ],
-   "explanation": "Susanoo's mother is Izanami. Susanoo: God of The Seas, Storms and Ne no Kuni. Susanoo comes from Japanese mythology. Susanoo's father is Izanagi."
+   "explanation": "Susanoo's mother is Izanami. Susanoo: God of The Seas, Storms and Ne no Kuni. Susanoo comes from Japanese mythology. Susanoo's father is Izanagi.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-myth-figures-mythology-mother-kushinadahime-tenazuchi",
@@ -67782,7 +67825,8 @@
     "Signý",
     "Gróa"
    ],
-   "explanation": "Fornjótr's mother is wife of Fornjotur I des Kvenland. Fornjótr: Norse mythical character; giant. Fornjótr comes from Norse mythology. Fornjótr's father is Fornjotur I des Kvenland."
+   "explanation": "Fornjótr's mother is wife of Fornjotur I des Kvenland. Fornjótr: Norse mythical character; giant. Fornjótr comes from Norse mythology. Fornjótr's father is Fornjotur I des Kvenland.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-myth-figures-mythology-mother-brian-danu",
@@ -68718,7 +68762,8 @@
     "Shu",
     "Osiris"
    ],
-   "explanation": "Amun's partner is Mut. Amun: Egyptian and Berber deity. Amun comes from Egyptian mythology. Amun's father is Nun."
+   "explanation": "Amun's partner is Mut. Amun: Egyptian and Berber deity. Amun comes from Egyptian mythology. Amun's father is Nun.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-myth-figures-mythology-spouse-isis-osiris",
@@ -69056,7 +69101,8 @@
     "Faustulus",
     "Jupiter"
    ],
-   "explanation": "Mars's partner is Nerio. Mars: Roman god of war, guardian of agriculture. Mars comes from Roman mythology. Mars's father is Jupiter. Mars's mother is Juno."
+   "explanation": "Mars's partner is Nerio. Mars: Roman god of war, guardian of agriculture. Mars comes from Roman mythology. Mars's father is Jupiter. Mars's mother is Juno.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-myth-figures-mythology-spouse-jupiter-juno",
@@ -69433,7 +69479,8 @@
     "Lelex",
     "Echemus"
    ],
-   "explanation": "Danaë's partner is Daunus. Danaë: daughter of Acrisius of Argos and Queen Eurydice, mother of Perseus, in Greek mythology. Danaë comes from Greek mythology. Danaë's father is Acrisius. Danaë's mother is Eurydice of Argos."
+   "explanation": "Danaë's partner is Daunus. Danaë: daughter of Acrisius of Argos and Queen Eurydice, mother of Perseus, in Greek mythology. Danaë comes from Greek mythology. Danaë's father is Acrisius. Danaë's mother is Eurydice of Argos.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-myth-figures-mythology-spouse-admetus-alcestis",
@@ -69524,7 +69571,8 @@
     "Marpessa",
     "Asclepius"
    ],
-   "explanation": "Rhadamanthus's partner is Alkmene. Rhadamanthus: Greek mythology character, son of Zeus and Europa. Rhadamanthus comes from Greek mythology. Rhadamanthus's mother is Europa."
+   "explanation": "Rhadamanthus's partner is Alkmene. Rhadamanthus: Greek mythology character, son of Zeus and Europa. Rhadamanthus comes from Greek mythology. Rhadamanthus's mother is Europa.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-myth-figures-mythology-spouse-zethos-aedon",
@@ -70486,7 +70534,8 @@
     "Arcas",
     "Hippodamia"
    ],
-   "explanation": "Agamedes's partner is Epicaste. Agamedes: mythical character, builder of temple at Delphi. Agamedes comes from Greek mythology. Agamedes's father is Erginus."
+   "explanation": "Agamedes's partner is Epicaste. Agamedes: mythical character, builder of temple at Delphi. Agamedes comes from Greek mythology. Agamedes's father is Erginus.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-myth-figures-mythology-spouse-chalciope-phrixus",
@@ -73528,7 +73577,8 @@
     "Jaratkaru",
     "Revatī"
    ],
-   "explanation": "Lalita's partner is Krishna. Lalita: Hindu goddess, Companion of Radha Krishna. Lalita comes from Hindu mythology."
+   "explanation": "Lalita's partner is Krishna. Lalita: Hindu goddess, Companion of Radha Krishna. Lalita comes from Hindu mythology.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-myth-figures-mythology-spouse-tapati-samvarana",
@@ -75491,7 +75541,8 @@
     "Pasithea",
     "Hippodamia"
    ],
-   "explanation": "Corinthos's partner is Gorge. Corinthos: king of Corinth in Greek Mythology. Corinthos comes from Greek mythology."
+   "explanation": "Corinthos's partner is Gorge. Corinthos: king of Corinth in Greek Mythology. Corinthos comes from Greek mythology.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-myth-figures-mythology-spouse-aegiale-diomedes",
@@ -77298,7 +77349,8 @@
     "Omecihuatl",
     "Xochipilli"
    ],
-   "explanation": "Tezcatlipoca's partner is Xochiquetzal. Tezcatlipoca: deity. Tezcatlipoca comes from Aztec mythology."
+   "explanation": "Tezcatlipoca's partner is Xochiquetzal. Tezcatlipoca: deity. Tezcatlipoca comes from Aztec mythology.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-myth-figures-mythology-spouse-bestla-borr",

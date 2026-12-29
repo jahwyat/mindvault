@@ -519,7 +519,8 @@
     "VY Canis Majoris",
     "Betelgeuse",
     "RW Cephei"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "science",
@@ -2466,7 +2467,8 @@
     "Black",
     "Orange",
     "Brown"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "science",

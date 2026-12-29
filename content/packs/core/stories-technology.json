@@ -1,578 +1,578 @@
 {
- "pack": "stories",
- "category": "technology",
- "questions": [
-  {
-   "difficulty": 1,
-   "question": "Which material are most computer chips made from?",
-   "correct": "Silicon",
-   "incorrect": [
-    "Copper",
-    "Graphite",
-    "Glass"
-   ],
-   "explanation": "Silicon Valley in California is named after it."
-  },
-  {
-   "difficulty": 1,
-   "question": "Johannes Gutenberg is famous for building what in Europe around 1440?",
-   "correct": "A printing press with movable type",
-   "incorrect": [
-    "The first telescope",
-    "A mechanical clock",
-    "The first paper mill"
-   ],
-   "explanation": "His press made books cheap; the Gutenberg Bible was finished around 1455."
-  },
-  {
-   "difficulty": 1,
-   "question": "James Watt's improvements to which machine helped power the Industrial Revolution?",
-   "correct": "The steam engine",
-   "incorrect": [
-    "The spinning wheel",
-    "The water wheel",
-    "The windmill"
-   ],
-   "explanation": "His separate condenser made engines far more efficient; the unit of power, the watt, honors him."
-  },
-  {
-   "difficulty": 1,
-   "question": "What does 'GPS' stand for?",
-   "correct": "Global Positioning System",
-   "incorrect": [
-    "General Position Signal",
-    "Global Pathway Service",
-    "Geographic Pointing System"
-   ],
-   "explanation": "It's run by the US Space Force using a constellation of about 30 satellites."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which 'bug' scare at the turn of 2000 involved computers storing years with only two digits?",
-   "correct": "Y2K",
-   "incorrect": [
-    "Heartbleed",
-    "WannaCry",
-    "Millennium Worm"
-   ],
-   "explanation": "Programmers spent billions fixing it, so few systems failed on January 1, 2000."
-  },
-  {
-   "difficulty": 1,
-   "question": "Who sent the first telephone message in 1876, 'Mr. Watson, come here'?",
-   "correct": "Alexander Graham Bell",
-   "incorrect": [
-    "Thomas Edison",
-    "Samuel Morse",
-    "Guglielmo Marconi"
-   ],
-   "explanation": "Bell's patent was granted just hours ahead of a rival's, Elisha Gray's, filing."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which tiny invention is often said to have kicked off the Information Age?",
-   "correct": "The transistor",
-   "incorrect": [
-    "The vacuum tube",
-    "The telegraph",
-    "The radio"
-   ],
-   "explanation": "Transistors replaced bulky vacuum tubes as electronic switches; a modern chip holds billions of them."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which inventor championed alternating current (AC) against Thomas Edison's direct current?",
-   "correct": "Nikola Tesla",
-   "incorrect": [
-    "Guglielmo Marconi",
-    "Michael Faraday",
-    "James Watt"
-   ],
-   "explanation": "Backed by George Westinghouse, AC won the 'War of the Currents' and powers homes today."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which technology did the 'Spinning Jenny' of 1764 transform?",
-   "correct": "Making thread for cloth",
-   "incorrect": [
-    "Printing newspapers",
-    "Grinding flour",
-    "Mining coal"
-   ],
-   "explanation": "James Hargreaves' machine let one worker spin eight or more spools at once."
-  },
-  {
-   "difficulty": 2,
-   "question": "Who invented the cotton gin in 1793?",
-   "correct": "Eli Whitney",
-   "incorrect": [
-    "Cyrus McCormick",
-    "Samuel Colt",
-    "John Deere"
-   ],
-   "explanation": "It cleaned cotton far faster, which tragically expanded slavery in the American South."
-  },
-  {
-   "difficulty": 2,
-   "question": "What business did the Wright brothers run before building airplanes?",
-   "correct": "A bicycle shop",
-   "incorrect": [
-    "A newspaper",
-    "A car garage",
-    "A clock shop"
-   ],
-   "explanation": "Their bike shop in Dayton, Ohio, paid for the experiments and gave them mechanical skill."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which company launched its Macintosh computer in 1984 with a famous Super Bowl ad?",
-   "correct": "Apple",
-   "incorrect": [
-    "IBM",
-    "Microsoft",
-    "Commodore"
-   ],
-   "explanation": "The '1984' ad, directed by Ridley Scott, aired nationally only once."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which operating system kernel did Linus Torvalds create in 1991?",
-   "correct": "Linux",
-   "incorrect": [
-    "Unix",
-    "MS-DOS",
-    "FreeBSD"
-   ],
-   "explanation": "He announced it as 'just a hobby'; it now runs most servers and every Android phone."
-  },
-  {
-   "difficulty": 2,
-   "question": "What does 'HTTP' stand for?",
-   "correct": "Hypertext Transfer Protocol",
-   "incorrect": [
-    "High Transfer Text Process",
-    "Hyperlink Text Transmission Port",
-    "Home Terminal Transfer Program"
-   ],
-   "explanation": "It's the set of rules browsers and web servers use to swap pages."
-  },
-  {
-   "difficulty": 2,
-   "question": "The QWERTY keyboard layout was first designed for what?",
-   "correct": "Typewriters",
-   "incorrect": [
-    "Telegraph machines",
-    "Early computers",
-    "Cash registers"
-   ],
-   "explanation": "Christopher Latham Sholes developed it in the 1870s for his typewriter."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which car did Henry Ford launch in 1908 that put America on wheels?",
-   "correct": "The Model T",
-   "incorrect": [
-    "The Model A",
-    "The Thunderbird",
-    "The Mustang"
-   ],
-   "explanation": "Over 15 million were built; for years it came only in black because black paint dried fastest."
-  },
-  {
-   "difficulty": 3,
-   "question": "In what year was the transistor invented at Bell Labs?",
-   "correct": "1947",
-   "incorrect": [
-    "1937",
-    "1957",
-    "1962"
-   ],
-   "explanation": "John Bardeen and Walter Brattain demonstrated the first working one in December 1947, working under William Shockley."
-  },
-  {
-   "difficulty": 3,
-   "question": "At which research lab was the transistor invented?",
-   "correct": "Bell Labs",
-   "incorrect": [
-    "IBM Research",
-    "Xerox PARC",
-    "MIT Lincoln Laboratory"
-   ],
-   "explanation": "Bell Labs, the research arm of the phone company AT&T, also gave the world the solar cell, Unix and the C language."
-  },
-  {
-   "difficulty": 3,
-   "question": "Jack Kilby and Robert Noyce separately invented what around 1958–59?",
-   "correct": "The integrated circuit",
-   "incorrect": [
-    "The transistor",
-    "The hard drive",
-    "The laser"
-   ],
-   "explanation": "Putting many parts on one chip made modern electronics possible; Kilby won a Nobel Prize in 2000."
-  },
-  {
-   "difficulty": 3,
-   "question": "Moore's Law predicts the number of transistors on a chip doubles about every how long?",
-   "correct": "Two years",
-   "incorrect": [
-    "Six months",
-    "Five years",
-    "Ten years"
-   ],
-   "explanation": "Intel co-founder Gordon Moore made the prediction in 1965 and revised it in 1975."
-  },
-  {
-   "difficulty": 3,
-   "question": "Which company released the first commercial microprocessor, the 4004?",
-   "correct": "Intel",
-   "incorrect": [
-    "IBM",
-    "Texas Instruments",
-    "Motorola"
-   ],
-   "explanation": "It was designed for a Japanese calculator company, Busicom."
-  },
-  {
-   "difficulty": 3,
-   "question": "At which European lab did Tim Berners-Lee invent the World Wide Web?",
-   "correct": "CERN",
-   "incorrect": [
-    "Oxford University",
-    "The Max Planck Institute",
-    "Bletchley Park"
-   ],
-   "explanation": "The first website, info.cern.ch, went online in 1991 and is still up."
-  },
-  {
-   "difficulty": 3,
-   "question": "Which inventor's company built the first central power station, on Pearl Street in Manhattan in 1882?",
-   "correct": "Thomas Edison",
-   "incorrect": [
-    "George Westinghouse",
-    "Nikola Tesla",
-    "Samuel Insull"
-   ],
-   "explanation": "It lit about 400 lamps for 82 customers at first."
-  },
-  {
-   "difficulty": 3,
-   "question": "Who sent the first radio signal across the Atlantic in 1901?",
-   "correct": "Guglielmo Marconi",
-   "incorrect": [
-    "Nikola Tesla",
-    "Heinrich Hertz",
-    "Reginald Fessenden"
-   ],
-   "explanation": "The signal was the letter 'S' in Morse code, sent from Cornwall to Newfoundland."
-  },
-  {
-   "difficulty": 3,
-   "question": "Philo Farnsworth demonstrated the first fully electronic version of what in 1927?",
-   "correct": "Television",
-   "incorrect": [
-    "Radar",
-    "The fax machine",
-    "The microwave oven"
-   ],
-   "explanation": "He said the idea came to him at age 14 while plowing straight rows on his family's farm."
-  },
-  {
-   "difficulty": 3,
-   "question": "Which company made the first handheld mobile phone call in 1973?",
-   "correct": "Motorola",
-   "incorrect": [
-    "Nokia",
-    "AT&T",
-    "Ericsson"
-   ],
-   "explanation": "Engineer Martin Cooper made the call on a street in New York; the phone weighed about 2.5 pounds."
-  },
-  {
-   "difficulty": 3,
-   "question": "What did the first text message, sent in 1992, say?",
-   "correct": "Merry Christmas",
-   "incorrect": [
-    "Hello world",
-    "Can you hear me",
-    "Happy New Year"
-   ],
-   "explanation": "Engineer Neil Papworth sent it from a computer to a Vodafone director's phone."
-  },
-  {
-   "difficulty": 3,
-   "question": "Which symbol did Ray Tomlinson choose to separate the user from the computer in the first email address, in 1971?",
-   "correct": "@ (at sign)",
-   "incorrect": [
-    "# (hash)",
-    "& (ampersand)",
-    "% (percent)"
-   ],
-   "explanation": "He picked it because it wasn't in anyone's name and meant 'at'."
-  },
-  {
-   "difficulty": 3,
-   "question": "The first YouTube video, uploaded in 2005, was filmed where?",
-   "correct": "At a zoo",
-   "incorrect": [
-    "In a dorm room",
-    "At a concert",
-    "On a beach"
-   ],
-   "explanation": "'Me at the zoo' shows co-founder Jawed Karim talking about elephants' long trunks."
-  },
-  {
-   "difficulty": 3,
-   "question": "What was Google's original name when it started in a Stanford dorm?",
-   "correct": "BackRub",
-   "incorrect": [
-    "PageRank",
-    "Googol",
-    "Lookup"
-   ],
-   "explanation": "It ranked pages by their backlinks; the name changed in 1997."
-  },
-  {
-   "difficulty": 3,
-   "question": "In what year did OpenAI release ChatGPT to the public?",
-   "correct": "2022",
-   "incorrect": [
-    "2019",
-    "2020",
-    "2024"
-   ],
-   "explanation": "It launched on November 30, 2022 and reached 100 million users in about two months."
-  },
-  {
-   "difficulty": 3,
-   "question": "Which invention by Samuel Morse sent messages along wires using dots and dashes?",
-   "correct": "The electric telegraph",
-   "incorrect": [
-    "The telephone",
-    "The radio",
-    "The fax machine"
-   ],
-   "explanation": "His Washington–Baltimore line opened in 1844."
-  },
-  {
-   "difficulty": 4,
-   "question": "Which of these men shared the 1956 Nobel Prize in Physics for inventing the transistor?",
-   "correct": "William Shockley",
-   "incorrect": [
-    "Robert Noyce",
-    "Jack Kilby",
-    "Gordon Moore"
-   ],
-   "explanation": "Shockley shared it with John Bardeen and Walter Brattain; his later company drew engineers to what became Silicon Valley."
-  },
-  {
-   "difficulty": 4,
-   "question": "ENIAC, one of the first electronic computers, used about 17,000 of what?",
-   "correct": "Vacuum tubes",
-   "incorrect": [
-    "Transistors",
-    "Relays",
-    "Microchips"
-   ],
-   "explanation": "It filled a room, weighed about 30 tons, and tubes burned out almost daily."
-  },
-  {
-   "difficulty": 4,
-   "question": "Which British code-breaking machine of 1944 is called the first programmable electronic digital computer?",
-   "correct": "Colossus",
-   "incorrect": [
-    "Enigma",
-    "The Bombe",
-    "Manchester Baby"
-   ],
-   "explanation": "Tommy Flowers built it at Bletchley Park to crack German Lorenz codes; it stayed secret until the 1970s."
-  },
-  {
-   "difficulty": 4,
-   "question": "What was the first message ever sent over ARPANET, in 1969?",
-   "correct": "\"LO\"",
-   "incorrect": [
-    "\"HELLO\"",
-    "\"TEST\"",
-    "\"LOGIN OK\""
-   ],
-   "explanation": "They were typing LOGIN, but the system crashed after two letters."
-  },
-  {
-   "difficulty": 4,
-   "question": "What was the first message Samuel Morse sent on his telegraph line in 1844?",
-   "correct": "\"What hath God wrought\"",
-   "incorrect": [
-    "\"Come here, I need you\"",
-    "\"Can you read me\"",
-    "\"The Union stands\""
-   ],
-   "explanation": "The phrase, from the Bible, was suggested by a friend's daughter, Annie Ellsworth."
-  },
-  {
-   "difficulty": 4,
-   "question": "Who demonstrated the computer mouse in the famous 1968 'Mother of All Demos'?",
-   "correct": "Douglas Engelbart",
-   "incorrect": [
-    "Steve Jobs",
-    "Alan Kay",
-    "Grace Hopper"
-   ],
-   "explanation": "His demo also showed hypertext, video calls and shared editing, decades early."
-  },
-  {
-   "difficulty": 4,
-   "question": "Henry Ford's moving assembly line cut the time to build a Model T from over 12 hours to about how long?",
-   "correct": "About 90 minutes",
-   "incorrect": [
-    "About 6 hours",
-    "About 10 minutes",
-    "About 3 days"
-   ],
-   "explanation": "Cars moved past workers on a chain, instead of workers walking around the car."
-  },
-  {
-   "difficulty": 4,
-   "question": "Which 1993 browser was the first to make the Web popular by showing images alongside text?",
-   "correct": "Mosaic",
-   "incorrect": [
-    "Netscape Navigator",
-    "Internet Explorer",
-    "Opera"
-   ],
-   "explanation": "Its lead developer, Marc Andreessen, then co-founded Netscape."
-  },
-  {
-   "difficulty": 4,
-   "question": "Which company developed the compact disc together with Sony?",
-   "correct": "Philips",
-   "incorrect": [
-    "Panasonic",
-    "Toshiba",
-    "Samsung"
-   ],
-   "explanation": "The 74-minute length is often said to have been chosen to fit Beethoven's Ninth Symphony."
-  },
-  {
-   "difficulty": 4,
-   "question": "Which British engineer patented a jet engine design in 1930?",
-   "correct": "Frank Whittle",
-   "incorrect": [
-    "Barnes Wallis",
-    "R. J. Mitchell",
-    "Geoffrey de Havilland"
-   ],
-   "explanation": "In Germany, Hans von Ohain developed one independently; his engine flew first, in 1939."
-  },
-  {
-   "difficulty": 4,
-   "question": "Grace Hopper, a US Navy pioneer, led work on one of the first what?",
-   "correct": "Compilers",
-   "incorrect": [
-    "Video games",
-    "Computer viruses",
-    "Search engines"
-   ],
-   "explanation": "Her compilers let programmers write in English-like words; that work led to the COBOL language."
-  },
-  {
-   "difficulty": 4,
-   "question": "Which language did Dennis Ritchie create at Bell Labs in the early 1970s?",
-   "correct": "C",
-   "incorrect": [
-    "Fortran",
-    "BASIC",
-    "Pascal"
-   ],
-   "explanation": "Unix was rewritten in C, and most modern operating systems trace back to it."
-  },
-  {
-   "difficulty": 4,
-   "question": "What was the first item sold on eBay, back when it was called AuctionWeb in 1995?",
-   "correct": "A broken laser pointer",
-   "incorrect": [
-    "A Pez dispenser",
-    "A used Beanie Baby",
-    "A signed baseball"
-   ],
-   "explanation": "Founder Pierre Omidyar was surprised it sold for $14.83; the buyer collected broken laser pointers."
-  },
-  {
-   "difficulty": 4,
-   "question": "Which company introduced the first commercial personal computer with a graphical interface and mouse, the Star, in 1981?",
-   "correct": "Xerox",
-   "incorrect": [
-    "Apple",
-    "IBM",
-    "Hewlett-Packard"
-   ],
-   "explanation": "Steve Jobs visited Xerox PARC in 1979 and its ideas shaped Apple's Lisa and Macintosh."
-  },
-  {
-   "difficulty": 5,
-   "question": "Which physicist is the only person to win the Nobel Prize in Physics twice, once for the transistor?",
-   "correct": "John Bardeen",
-   "incorrect": [
-    "William Shockley",
-    "Richard Feynman",
-    "Niels Bohr"
-   ],
-   "explanation": "His second, in 1972, was for explaining superconductivity."
-  },
-  {
-   "difficulty": 5,
-   "question": "Martin Cooper made the first handheld cellphone call in 1973. Whom did he call?",
-   "correct": "A rival engineer at Bell Labs",
-   "incorrect": [
-    "His mother",
-    "The White House",
-    "A newspaper editor"
-   ],
-   "explanation": "He called Joel Engel, head of the competing project at AT&T's Bell Labs, to tell him he'd won."
-  },
-  {
-   "difficulty": 5,
-   "question": "The 1947 log entry about a moth found in a relay ('first actual case of bug being found') came from which computer?",
-   "correct": "Harvard Mark II",
-   "incorrect": [
-    "ENIAC",
-    "UNIVAC I",
-    "Colossus"
-   ],
-   "explanation": "The taped-in moth is now at the Smithsonian; engineers already used 'bug' for glitches."
-  },
-  {
-   "difficulty": 5,
-   "question": "What material did early transistors use before silicon took over?",
-   "correct": "Germanium",
-   "incorrect": [
-    "Gallium",
-    "Copper",
-    "Carbon"
-   ],
-   "explanation": "The first transistor in 1947 was germanium; silicon won because it works at higher temperatures."
-  },
-  {
-   "difficulty": 5,
-   "question": "In 1957, the 'traitorous eight' engineers left Shockley's company to found which firm?",
-   "correct": "Fairchild Semiconductor",
-   "incorrect": [
-    "Intel",
-    "Hewlett-Packard",
-    "Texas Instruments"
-   ],
-   "explanation": "Two of them, Robert Noyce and Gordon Moore, later founded Intel."
-  },
-  {
-   "difficulty": 5,
-   "question": "Which company made the first commercial transistor radio, the Regency TR-1, in 1954?",
-   "correct": "Texas Instruments",
-   "incorrect": [
-    "Sony",
-    "RCA",
-    "Zenith"
-   ],
-   "explanation": "TI supplied the transistors and Regency, an Indianapolis firm, built the radio; Sony's first transistor radio followed in 1955."
-  }
- ]
+  "pack": "stories",
+  "category": "technology",
+  "questions": [
+    {
+      "difficulty": 1,
+      "question": "Which material are most computer chips made from?",
+      "correct": "Silicon",
+      "incorrect": [
+        "Copper",
+        "Graphite",
+        "Glass"
+      ],
+      "explanation": "Silicon Valley in California is named after it."
+    },
+    {
+      "difficulty": 1,
+      "question": "Johannes Gutenberg is famous for building what in Europe around 1440?",
+      "correct": "A printing press with movable type",
+      "incorrect": [
+        "The first telescope",
+        "A mechanical clock",
+        "The first paper mill"
+      ],
+      "explanation": "His press made books cheap; the Gutenberg Bible was finished around 1455."
+    },
+    {
+      "difficulty": 1,
+      "question": "James Watt's improvements to which machine helped power the Industrial Revolution?",
+      "correct": "The steam engine",
+      "incorrect": [
+        "The spinning wheel",
+        "The water wheel",
+        "The windmill"
+      ],
+      "explanation": "His separate condenser made engines far more efficient; the unit of power, the watt, honors him."
+    },
+    {
+      "difficulty": 1,
+      "question": "What does 'GPS' stand for?",
+      "correct": "Global Positioning System",
+      "incorrect": [
+        "General Position Signal",
+        "Global Pathway Service",
+        "Geographic Pointing System"
+      ],
+      "explanation": "It's run by the US Space Force using a constellation of about 30 satellites."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which 'bug' scare at the turn of 2000 involved computers storing years with only two digits?",
+      "correct": "Y2K",
+      "incorrect": [
+        "Heartbleed",
+        "WannaCry",
+        "Millennium Worm"
+      ],
+      "explanation": "Programmers spent billions fixing it, so few systems failed on January 1, 2000."
+    },
+    {
+      "difficulty": 1,
+      "question": "Who sent the first telephone message in 1876, 'Mr. Watson, come here'?",
+      "correct": "Alexander Graham Bell",
+      "incorrect": [
+        "Thomas Edison",
+        "Samuel Morse",
+        "Guglielmo Marconi"
+      ]
+    },
+    {
+      "difficulty": 2,
+      "question": "Which tiny invention is often said to have kicked off the Information Age?",
+      "correct": "The transistor",
+      "incorrect": [
+        "The vacuum tube",
+        "The telegraph",
+        "The radio"
+      ],
+      "explanation": "Transistors replaced bulky vacuum tubes as electronic switches; a modern chip holds billions of them."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which inventor championed alternating current (AC) against Thomas Edison's direct current?",
+      "correct": "Nikola Tesla",
+      "incorrect": [
+        "Guglielmo Marconi",
+        "Michael Faraday",
+        "James Watt"
+      ],
+      "explanation": "Backed by George Westinghouse, AC won the 'War of the Currents' and powers homes today."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which technology did the 'Spinning Jenny' of 1764 transform?",
+      "correct": "Making thread for cloth",
+      "incorrect": [
+        "Printing newspapers",
+        "Grinding flour",
+        "Mining coal"
+      ],
+      "explanation": "James Hargreaves' machine let one worker spin eight or more spools at once."
+    },
+    {
+      "difficulty": 2,
+      "question": "Who invented the cotton gin in 1793?",
+      "correct": "Eli Whitney",
+      "incorrect": [
+        "Cyrus McCormick",
+        "Samuel Colt",
+        "John Deere"
+      ],
+      "explanation": "It cleaned cotton far faster, which tragically expanded slavery in the American South."
+    },
+    {
+      "difficulty": 2,
+      "question": "What business did the Wright brothers run before building airplanes?",
+      "correct": "A bicycle shop",
+      "incorrect": [
+        "A newspaper",
+        "A car garage",
+        "A clock shop"
+      ],
+      "explanation": "Their bike shop in Dayton, Ohio, paid for the experiments and gave them mechanical skill."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which company launched its Macintosh computer in 1984 with a famous Super Bowl ad?",
+      "correct": "Apple",
+      "incorrect": [
+        "IBM",
+        "Microsoft",
+        "Commodore"
+      ],
+      "explanation": "The '1984' ad, directed by Ridley Scott, aired nationally only once."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which operating system kernel did Linus Torvalds create in 1991?",
+      "correct": "Linux",
+      "incorrect": [
+        "Unix",
+        "MS-DOS",
+        "FreeBSD"
+      ],
+      "explanation": "He announced it as 'just a hobby'; it now runs most servers and every Android phone."
+    },
+    {
+      "difficulty": 2,
+      "question": "What does 'HTTP' stand for?",
+      "correct": "Hypertext Transfer Protocol",
+      "incorrect": [
+        "High Transfer Text Process",
+        "Hyperlink Text Transmission Port",
+        "Home Terminal Transfer Program"
+      ],
+      "explanation": "It's the set of rules browsers and web servers use to swap pages."
+    },
+    {
+      "difficulty": 2,
+      "question": "The QWERTY keyboard layout was first designed for what?",
+      "correct": "Typewriters",
+      "incorrect": [
+        "Telegraph machines",
+        "Early computers",
+        "Cash registers"
+      ],
+      "explanation": "Christopher Latham Sholes developed it in the 1870s for his typewriter."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which car did Henry Ford launch in 1908 that put America on wheels?",
+      "correct": "The Model T",
+      "incorrect": [
+        "The Model A",
+        "The Thunderbird",
+        "The Mustang"
+      ],
+      "explanation": "Over 15 million were built; for years it came only in black because black paint dried fastest."
+    },
+    {
+      "difficulty": 3,
+      "question": "In what year was the transistor invented at Bell Labs?",
+      "correct": "1947",
+      "incorrect": [
+        "1937",
+        "1957",
+        "1962"
+      ],
+      "explanation": "John Bardeen and Walter Brattain demonstrated the first working one in December 1947, working under William Shockley."
+    },
+    {
+      "difficulty": 3,
+      "question": "At which research lab was the transistor invented?",
+      "correct": "Bell Labs",
+      "incorrect": [
+        "IBM Research",
+        "Xerox PARC",
+        "MIT Lincoln Laboratory"
+      ],
+      "explanation": "Bell Labs, the research arm of the phone company AT&T, also gave the world the solar cell, Unix and the C language."
+    },
+    {
+      "difficulty": 3,
+      "question": "Jack Kilby and Robert Noyce separately invented what around 1958–59?",
+      "correct": "The integrated circuit",
+      "incorrect": [
+        "The transistor",
+        "The hard drive",
+        "The laser"
+      ],
+      "explanation": "Putting many parts on one chip made modern electronics possible; Kilby won a Nobel Prize in 2000."
+    },
+    {
+      "difficulty": 3,
+      "question": "Moore's Law predicts the number of transistors on a chip doubles about every how long?",
+      "correct": "Two years",
+      "incorrect": [
+        "Six months",
+        "Five years",
+        "Ten years"
+      ],
+      "explanation": "Intel co-founder Gordon Moore made the prediction in 1965 and revised it in 1975."
+    },
+    {
+      "difficulty": 3,
+      "question": "Which company released the first commercial microprocessor, the 4004?",
+      "correct": "Intel",
+      "incorrect": [
+        "IBM",
+        "Texas Instruments",
+        "Motorola"
+      ],
+      "explanation": "It was designed for a Japanese calculator company, Busicom."
+    },
+    {
+      "difficulty": 3,
+      "question": "At which European lab did Tim Berners-Lee invent the World Wide Web?",
+      "correct": "CERN",
+      "incorrect": [
+        "Oxford University",
+        "The Max Planck Institute",
+        "Bletchley Park"
+      ],
+      "explanation": "The first website, info.cern.ch, went online in 1991 and is still up."
+    },
+    {
+      "difficulty": 3,
+      "question": "Which inventor's company built the first central power station, on Pearl Street in Manhattan in 1882?",
+      "correct": "Thomas Edison",
+      "incorrect": [
+        "George Westinghouse",
+        "Nikola Tesla",
+        "Samuel Insull"
+      ],
+      "explanation": "It lit about 400 lamps for 82 customers at first."
+    },
+    {
+      "difficulty": 3,
+      "question": "Who sent the first radio signal across the Atlantic in 1901?",
+      "correct": "Guglielmo Marconi",
+      "incorrect": [
+        "Nikola Tesla",
+        "Heinrich Hertz",
+        "Reginald Fessenden"
+      ],
+      "explanation": "The signal was the letter 'S' in Morse code, sent from Cornwall to Newfoundland."
+    },
+    {
+      "difficulty": 3,
+      "question": "Philo Farnsworth demonstrated the first fully electronic version of what in 1927?",
+      "correct": "Television",
+      "incorrect": [
+        "Radar",
+        "The fax machine",
+        "The microwave oven"
+      ],
+      "explanation": "He said the idea came to him at age 14 while plowing straight rows on his family's farm."
+    },
+    {
+      "difficulty": 3,
+      "question": "Which company made the first handheld mobile phone call in 1973?",
+      "correct": "Motorola",
+      "incorrect": [
+        "Nokia",
+        "AT&T",
+        "Ericsson"
+      ],
+      "explanation": "Engineer Martin Cooper made the call on a street in New York; the phone weighed about 2.5 pounds."
+    },
+    {
+      "difficulty": 3,
+      "question": "What did the first text message, sent in 1992, say?",
+      "correct": "Merry Christmas",
+      "incorrect": [
+        "Hello world",
+        "Can you hear me",
+        "Happy New Year"
+      ],
+      "explanation": "Engineer Neil Papworth sent it from a computer to a Vodafone director's phone."
+    },
+    {
+      "difficulty": 3,
+      "question": "Which symbol did Ray Tomlinson choose to separate the user from the computer in the first email address, in 1971?",
+      "correct": "@ (at sign)",
+      "incorrect": [
+        "# (hash)",
+        "& (ampersand)",
+        "% (percent)"
+      ],
+      "explanation": "He picked it because it wasn't in anyone's name and meant 'at'."
+    },
+    {
+      "difficulty": 3,
+      "question": "The first YouTube video, uploaded in 2005, was filmed where?",
+      "correct": "At a zoo",
+      "incorrect": [
+        "In a dorm room",
+        "At a concert",
+        "On a beach"
+      ],
+      "explanation": "'Me at the zoo' shows co-founder Jawed Karim talking about elephants' long trunks."
+    },
+    {
+      "difficulty": 3,
+      "question": "What was Google's original name when it started in a Stanford dorm?",
+      "correct": "BackRub",
+      "incorrect": [
+        "PageRank",
+        "Googol",
+        "Lookup"
+      ],
+      "explanation": "It ranked pages by their backlinks; the name changed in 1997."
+    },
+    {
+      "difficulty": 3,
+      "question": "In what year did OpenAI release ChatGPT to the public?",
+      "correct": "2022",
+      "incorrect": [
+        "2019",
+        "2020",
+        "2024"
+      ],
+      "explanation": "It launched on November 30, 2022 and reached 100 million users in about two months."
+    },
+    {
+      "difficulty": 3,
+      "question": "Which invention by Samuel Morse sent messages along wires using dots and dashes?",
+      "correct": "The electric telegraph",
+      "incorrect": [
+        "The telephone",
+        "The radio",
+        "The fax machine"
+      ],
+      "explanation": "His Washington–Baltimore line opened in 1844."
+    },
+    {
+      "difficulty": 4,
+      "question": "Which of these men shared the 1956 Nobel Prize in Physics for inventing the transistor?",
+      "correct": "William Shockley",
+      "incorrect": [
+        "Robert Noyce",
+        "Jack Kilby",
+        "Gordon Moore"
+      ],
+      "explanation": "Shockley shared it with John Bardeen and Walter Brattain; his later company drew engineers to what became Silicon Valley."
+    },
+    {
+      "difficulty": 4,
+      "question": "ENIAC, one of the first electronic computers, used about 17,000 of what?",
+      "correct": "Vacuum tubes",
+      "incorrect": [
+        "Transistors",
+        "Relays",
+        "Microchips"
+      ],
+      "explanation": "It filled a room, weighed about 30 tons, and tubes burned out almost daily."
+    },
+    {
+      "difficulty": 4,
+      "question": "Which British code-breaking machine of 1944 is called the first programmable electronic digital computer?",
+      "correct": "Colossus",
+      "incorrect": [
+        "Enigma",
+        "The Bombe",
+        "Manchester Baby"
+      ],
+      "explanation": "Tommy Flowers built it at Bletchley Park to crack German Lorenz codes; it stayed secret until the 1970s."
+    },
+    {
+      "difficulty": 4,
+      "question": "What was the first message ever sent over ARPANET, in 1969?",
+      "correct": "\"LO\"",
+      "incorrect": [
+        "\"HELLO\"",
+        "\"TEST\"",
+        "\"LOGIN OK\""
+      ],
+      "explanation": "They were typing LOGIN, but the system crashed after two letters."
+    },
+    {
+      "difficulty": 4,
+      "question": "What was the first message Samuel Morse sent on his telegraph line in 1844?",
+      "correct": "\"What hath God wrought\"",
+      "incorrect": [
+        "\"Come here, I need you\"",
+        "\"Can you read me\"",
+        "\"The Union stands\""
+      ],
+      "explanation": "The phrase, from the Bible, was suggested by a friend's daughter, Annie Ellsworth."
+    },
+    {
+      "difficulty": 4,
+      "question": "Who demonstrated the computer mouse in the famous 1968 'Mother of All Demos'?",
+      "correct": "Douglas Engelbart",
+      "incorrect": [
+        "Steve Jobs",
+        "Alan Kay",
+        "Grace Hopper"
+      ],
+      "explanation": "His demo also showed hypertext, video calls and shared editing, decades early."
+    },
+    {
+      "difficulty": 4,
+      "question": "Henry Ford's moving assembly line cut the time to build a Model T from over 12 hours to about how long?",
+      "correct": "About 90 minutes",
+      "incorrect": [
+        "About 6 hours",
+        "About 10 minutes",
+        "About 3 days"
+      ],
+      "explanation": "Cars moved past workers on a chain, instead of workers walking around the car."
+    },
+    {
+      "difficulty": 4,
+      "question": "Which 1993 browser was the first to make the Web popular by showing images alongside text?",
+      "correct": "Mosaic",
+      "incorrect": [
+        "Netscape Navigator",
+        "Internet Explorer",
+        "Opera"
+      ],
+      "explanation": "Its lead developer, Marc Andreessen, then co-founded Netscape."
+    },
+    {
+      "difficulty": 4,
+      "question": "Which company developed the compact disc together with Sony?",
+      "correct": "Philips",
+      "incorrect": [
+        "Panasonic",
+        "Toshiba",
+        "Samsung"
+      ],
+      "explanation": "The 74-minute length is often said to have been chosen to fit Beethoven's Ninth Symphony."
+    },
+    {
+      "difficulty": 4,
+      "question": "Which British engineer patented a jet engine design in 1930?",
+      "correct": "Frank Whittle",
+      "incorrect": [
+        "Barnes Wallis",
+        "R. J. Mitchell",
+        "Geoffrey de Havilland"
+      ],
+      "explanation": "In Germany, Hans von Ohain developed one independently; his engine flew first, in 1939."
+    },
+    {
+      "difficulty": 4,
+      "question": "Grace Hopper, a US Navy pioneer, led work on one of the first what?",
+      "correct": "Compilers",
+      "incorrect": [
+        "Video games",
+        "Computer viruses",
+        "Search engines"
+      ],
+      "explanation": "Her compilers let programmers write in English-like words; that work led to the COBOL language."
+    },
+    {
+      "difficulty": 4,
+      "question": "Which language did Dennis Ritchie create at Bell Labs in the early 1970s?",
+      "correct": "C",
+      "incorrect": [
+        "Fortran",
+        "BASIC",
+        "Pascal"
+      ],
+      "explanation": "Unix was rewritten in C, and most modern operating systems trace back to it."
+    },
+    {
+      "difficulty": 4,
+      "question": "What was the first item sold on eBay, back when it was called AuctionWeb in 1995?",
+      "correct": "A broken laser pointer",
+      "incorrect": [
+        "A Pez dispenser",
+        "A used Beanie Baby",
+        "A signed baseball"
+      ],
+      "explanation": "Founder Pierre Omidyar was surprised it sold for $14.83; the buyer collected broken laser pointers."
+    },
+    {
+      "difficulty": 4,
+      "question": "Which company introduced the first commercial personal computer with a graphical interface and mouse, the Star, in 1981?",
+      "correct": "Xerox",
+      "incorrect": [
+        "Apple",
+        "IBM",
+        "Hewlett-Packard"
+      ],
+      "explanation": "Steve Jobs visited Xerox PARC in 1979 and its ideas shaped Apple's Lisa and Macintosh."
+    },
+    {
+      "difficulty": 5,
+      "question": "Which physicist is the only person to win the Nobel Prize in Physics twice, once for the transistor?",
+      "correct": "John Bardeen",
+      "incorrect": [
+        "William Shockley",
+        "Richard Feynman",
+        "Niels Bohr"
+      ],
+      "explanation": "His second, in 1972, was for explaining superconductivity."
+    },
+    {
+      "difficulty": 5,
+      "question": "Martin Cooper made the first handheld cellphone call in 1973. Whom did he call?",
+      "correct": "A rival engineer at Bell Labs",
+      "incorrect": [
+        "His mother",
+        "The White House",
+        "A newspaper editor"
+      ],
+      "explanation": "He called Joel Engel, head of the competing project at AT&T's Bell Labs, to tell him he'd won."
+    },
+    {
+      "difficulty": 5,
+      "question": "The 1947 log entry about a moth found in a relay ('first actual case of bug being found') came from which computer?",
+      "correct": "Harvard Mark II",
+      "incorrect": [
+        "ENIAC",
+        "UNIVAC I",
+        "Colossus"
+      ],
+      "explanation": "The taped-in moth is now at the Smithsonian; engineers already used 'bug' for glitches."
+    },
+    {
+      "difficulty": 5,
+      "question": "What material did early transistors use before silicon took over?",
+      "correct": "Germanium",
+      "incorrect": [
+        "Gallium",
+        "Copper",
+        "Carbon"
+      ],
+      "explanation": "The first transistor in 1947 was germanium; silicon won because it works at higher temperatures."
+    },
+    {
+      "difficulty": 5,
+      "question": "In 1957, the 'traitorous eight' engineers left Shockley's company to found which firm?",
+      "correct": "Fairchild Semiconductor",
+      "incorrect": [
+        "Intel",
+        "Hewlett-Packard",
+        "Texas Instruments"
+      ],
+      "explanation": "Two of them, Robert Noyce and Gordon Moore, later founded Intel."
+    },
+    {
+      "difficulty": 5,
+      "question": "Which company made the first commercial transistor radio, the Regency TR-1, in 1954?",
+      "correct": "Texas Instruments",
+      "incorrect": [
+        "Sony",
+        "RCA",
+        "Zenith"
+      ],
+      "explanation": "TI supplied the transistors and Regency, an Indianapolis firm, built the radio; Sony's first transistor radio followed in 1955.",
+      "status": "retired"
+    }
+  ]
 }

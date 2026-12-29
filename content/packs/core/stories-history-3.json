@@ -1,820 +1,819 @@
 {
- "pack": "stories",
- "category": "history",
- "questions": [
-  {
-   "difficulty": 1,
-   "question": "What were the long, narrow ships the Vikings used for raiding called?",
-   "correct": "Longships",
-   "incorrect": [
-    "Galleons",
-    "Junks",
-    "Triremes"
-   ],
-   "explanation": "Their shallow hulls let them sail across oceans and also far up rivers."
-  },
-  {
-   "difficulty": 1,
-   "question": "What was the skull-and-crossbones pirate flag called?",
-   "correct": "The Jolly Roger",
-   "incorrect": [
-    "The Black Pearl",
-    "The Union Jack",
-    "The Red Ensign"
-   ],
-   "explanation": "Many pirates designed their own versions, with hourglasses, spears or skeletons."
-  },
-  {
-   "difficulty": 1,
-   "question": "Sailors on long voyages got scurvy from a lack of what?",
-   "correct": "Vitamin C",
-   "incorrect": [
-    "Salt",
-    "Fresh water",
-    "Protein"
-   ],
-   "explanation": "Scurvy made gums bleed and teeth fall out; citrus fruit prevented it."
-  },
-  {
-   "difficulty": 1,
-   "question": "What did Benjamin Franklin's famous kite experiment show that lightning is?",
-   "correct": "Electricity",
-   "incorrect": [
-    "Burning gas",
-    "Magnetism",
-    "Reflected sunlight"
-   ],
-   "explanation": "He reportedly flew a kite with a metal key during a storm in 1752 and later invented the lightning rod."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which U.S. state was once an independent republic with a 'Lone Star' flag?",
-   "correct": "Texas",
-   "incorrect": [
-    "California",
-    "Florida",
-    "Hawaii"
-   ],
-   "explanation": "The Republic of Texas lasted from 1836 to 1845."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Spanish explorer is said to have searched Florida for the Fountain of Youth?",
-   "correct": "Juan Ponce de León",
-   "incorrect": [
-    "Hernán Cortés",
-    "Hernando de Soto",
-    "Francisco Pizarro"
-   ],
-   "explanation": "He led the first European expedition to Florida in 1513; the fountain story was added after his death."
-  },
-  {
-   "difficulty": 1,
-   "question": "What was 'El Dorado,' which Spanish explorers hunted for in South America?",
-   "correct": "A legendary city of gold",
-   "incorrect": [
-    "A silver mine",
-    "A river of emeralds",
-    "A lost Inca king"
-   ],
-   "explanation": "It began as a story about a chief who covered himself in gold dust."
-  },
-  {
-   "difficulty": 1,
-   "question": "What brought by Europeans killed the most Native Americans after 1492?",
-   "correct": "Diseases like smallpox",
-   "incorrect": [
-    "Guns",
-    "Famine",
-    "Cannons"
-   ],
-   "explanation": "Native peoples had no immunity; epidemics killed far more than battles did."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which famous Depression-era outlaw couple robbed banks across the central U.S.?",
-   "correct": "Bonnie and Clyde",
-   "incorrect": [
-    "Butch and Sundance",
-    "Sid and Nancy",
-    "Ma and Pa Barker"
-   ],
-   "explanation": "Bonnie Parker and Clyde Barrow were killed in a police ambush in Louisiana in 1934."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which prison on an island in San Francisco Bay held Al Capone?",
-   "correct": "Alcatraz",
-   "incorrect": [
-    "Sing Sing",
-    "Rikers Island",
-    "Leavenworth"
-   ],
-   "explanation": "'The Rock' was a federal prison from 1934 to 1963; no escape was ever confirmed successful."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which magician was the world's most famous escape artist in the early 1900s?",
-   "correct": "Harry Houdini",
-   "incorrect": [
-    "David Copperfield",
-    "Harry Blackstone",
-    "Howard Thurston"
-   ],
-   "explanation": "He escaped from straitjackets, handcuffs and a locked tank of water."
-  },
-  {
-   "difficulty": 1,
-   "question": "What did 'Rosie the Riveter' stand for in World War II?",
-   "correct": "Women working in war factories",
-   "incorrect": [
-    "Female pilots",
-    "Army nurses",
-    "Women spies"
-   ],
-   "explanation": "Millions of women took factory jobs while men were away fighting."
-  },
-  {
-   "difficulty": 1,
-   "question": "What were World War II 'victory gardens'?",
-   "correct": "Vegetable gardens planted at home",
-   "incorrect": [
-    "Parks built for soldiers",
-    "Gardens on battlefields",
-    "Memorials for fallen troops"
-   ],
-   "explanation": "Home gardens grew around 40% of America's vegetables, freeing farm food for the troops."
-  },
-  {
-   "difficulty": 1,
-   "question": "In what color was Henry Ford's Model T famously sold?",
-   "correct": "Black",
-   "incorrect": [
-    "Red",
-    "Green",
-    "White"
-   ],
-   "explanation": "Ford joked that buyers could have any color \"so long as it is black,\" since black paint dried fastest."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which hip-swinging toy became a craze in America in 1958?",
-   "correct": "The Hula Hoop",
-   "incorrect": [
-    "The yo-yo",
-    "The Slinky",
-    "The Frisbee"
-   ],
-   "explanation": "Wham-O sold about 25 million in just a few months."
-  },
-  {
-   "difficulty": 1,
-   "question": "Why does the Leaning Tower of Pisa lean?",
-   "correct": "It was built on soft ground",
-   "incorrect": [
-    "An earthquake knocked it over",
-    "It was designed to lean",
-    "A war damaged it"
-   ],
-   "explanation": "It started tilting during construction in the 1170s; engineers stabilized it in the 1990s and 2000s."
-  },
-  {
-   "difficulty": 1,
-   "question": "What famous sign in Los Angeles originally read 'Hollywoodland'?",
-   "correct": "The Hollywood sign",
-   "incorrect": [
-    "The Capitol Records sign",
-    "The Paramount gate",
-    "The Walk of Fame"
-   ],
-   "explanation": "It went up in 1923 to advertise a housing development; 'land' was removed in 1949."
-  },
-  {
-   "difficulty": 2,
-   "question": "Settlers who sneaked into Oklahoma before the 1889 land rush started were nicknamed what?",
-   "correct": "Sooners",
-   "incorrect": [
-    "Boomers",
-    "Squatters",
-    "Rushers"
-   ],
-   "explanation": "The University of Oklahoma's teams are still called the Sooners."
-  },
-  {
-   "difficulty": 2,
-   "question": "What did the Statue of Liberty hold in her left hand besides the torch in her right?",
-   "correct": "A tablet",
-   "incorrect": [
-    "A sword",
-    "A book of laws",
-    "An olive branch"
-   ],
-   "explanation": "It's inscribed JULY IV MDCCLXXVI, the date of the Declaration of Independence."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which French engineer, later famous for a Paris tower, designed the Statue of Liberty's iron frame?",
-   "correct": "Gustave Eiffel",
-   "incorrect": [
-    "Frédéric Bartholdi",
-    "Georges Haussmann",
-    "Louis Pasteur"
-   ],
-   "explanation": "Bartholdi designed the statue's look; Eiffel built the skeleton that holds up the copper skin."
-  },
-  {
-   "difficulty": 2,
-   "question": "Why was 1816 called the 'Year Without a Summer'?",
-   "correct": "A huge volcanic eruption cooled the planet",
-   "incorrect": [
-    "A war burned the crops",
-    "A comet blocked the sun",
-    "The Little Ice Age began"
-   ],
-   "explanation": "Mount Tambora in Indonesia erupted in 1815; New England had snow in June 1816."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which candy bar was named after the Mars family's favorite horse?",
-   "correct": "Snickers",
-   "incorrect": [
-    "Milky Way",
-    "Baby Ruth",
-    "Butterfinger"
-   ],
-   "explanation": "The Mars family's horse was called Snickers; the bar launched in 1930."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which stray dog became the most decorated American war dog of World War I?",
-   "correct": "Sergeant Stubby",
-   "incorrect": [
-    "Rin Tin Tin",
-    "Laika",
-    "Smoky"
-   ],
-   "explanation": "He warned soldiers of gas attacks and once caught a German spy by the seat of his pants."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Hollywood star helped invent frequency-hopping, a forerunner of Wi-Fi and Bluetooth?",
-   "correct": "Hedy Lamarr",
-   "incorrect": [
-    "Marilyn Monroe",
-    "Greta Garbo",
-    "Rita Hayworth"
-   ],
-   "explanation": "She and composer George Antheil patented the idea in 1942 to stop torpedoes being jammed."
-  },
-  {
-   "difficulty": 2,
-   "question": "In 1943, U.S. pennies were made of what metal to save copper for the war?",
-   "correct": "Steel",
-   "incorrect": [
-    "Aluminum",
-    "Tin",
-    "Silver"
-   ],
-   "explanation": "The zinc-coated steel pennies were often mistaken for dimes."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which 'cursed' blue diamond is on display at the Smithsonian?",
-   "correct": "The Hope Diamond",
-   "incorrect": [
-    "The Koh-i-Noor",
-    "The Cullinan",
-    "The Star of India"
-   ],
-   "explanation": "The jeweler Harry Winston donated it in 1958, sending it through the regular mail."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which bank robber, 'Public Enemy No. 1,' was shot by FBI agents outside a Chicago theater in 1934?",
-   "correct": "John Dillinger",
-   "incorrect": [
-    "Pretty Boy Floyd",
-    "Baby Face Nelson",
-    "Al Capone"
-   ],
-   "explanation": "A brothel owner, the 'Lady in Red,' tipped off the FBI."
-  },
-  {
-   "difficulty": 2,
-   "question": "What did the Vikings call the part of North America they reached around the year 1000?",
-   "correct": "Vinland",
-   "incorrect": [
-    "Greenland",
-    "Markland",
-    "Asgard"
-   ],
-   "explanation": "The sagas said wild grapes grew there."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Scottish sea captain was hanged for piracy in 1701, leaving legends of buried treasure?",
-   "correct": "Captain William Kidd",
-   "incorrect": [
-    "Blackbeard",
-    "Henry Morgan",
-    "Calico Jack"
-   ],
-   "explanation": "Treasure hunters are still looking for his loot; a small cache was found on Gardiners Island, New York."
-  },
-  {
-   "difficulty": 2,
-   "question": "Who was the last monarch of the Kingdom of Hawaii?",
-   "correct": "Queen Liliʻuokalani",
-   "incorrect": [
-    "King Kamehameha I",
-    "Queen Kaʻahumanu",
-    "King Kalākaua"
-   ],
-   "explanation": "American businessmen overthrew her in 1893; she also wrote the song \"Aloha ʻOe.\""
-  },
-  {
-   "difficulty": 2,
-   "question": "According to legend, which snack was invented in 1853 when a chef sliced potatoes very thin to annoy a picky customer?",
-   "correct": "Potato chips",
-   "incorrect": [
-    "French fries",
-    "Hash browns",
-    "Tater tots"
-   ],
-   "explanation": "The story credits chef George Crum at Saratoga Springs, New York, but it's probably more legend than fact."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which carrier pigeon saved nearly 200 trapped American soldiers in 1918?",
-   "correct": "Cher Ami",
-   "incorrect": [
-    "G.I. Joe",
-    "Paddy",
-    "Winkie"
-   ],
-   "explanation": "Shot through the chest and missing a leg, he still delivered the message about the 'Lost Battalion.' A 2021 DNA test showed Cher Ami was male."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which explorer led a Spanish expedition hunting the 'Seven Cities of Gold' in the American Southwest?",
-   "correct": "Francisco Vásquez de Coronado",
-   "incorrect": [
-    "Hernando de Soto",
-    "Álvar Núñez Cabeza de Vaca",
-    "Juan Ponce de León"
-   ],
-   "explanation": "From 1540 to 1542 he searched as far as Kansas and found only villages."
-  },
-  {
-   "difficulty": 2,
-   "question": "What did the 1849 California Gold Rush do to San Francisco's population?",
-   "correct": "It exploded from about 1,000 to over 25,000",
-   "incorrect": [
-    "It fell by half",
-    "It barely changed",
-    "It doubled from 50,000 to 100,000"
-   ],
-   "explanation": "Ships were abandoned in the harbor as entire crews ran off to the gold fields."
-  },
-  {
-   "difficulty": 2,
-   "question": "Who sculpted the faces on Mount Rushmore?",
-   "correct": "Gutzon Borglum",
-   "incorrect": [
-    "Daniel Chester French",
-    "Augustus Saint-Gaudens",
-    "Frederic Remington"
-   ],
-   "explanation": "Work ran from 1927 to 1941; his son Lincoln finished it after he died."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which British sailors' nickname came from the citrus juice they drank to prevent scurvy?",
-   "correct": "Limeys",
-   "incorrect": [
-    "Jack Tars",
-    "Bluejackets",
-    "Lemonheads"
-   ],
-   "explanation": "The Royal Navy added lime juice to sailors' rations in the 1800s."
-  },
-  {
-   "difficulty": 4,
-   "question": "Which 1648 treaties ended the Thirty Years' War?",
-   "correct": "The Peace of Westphalia",
-   "incorrect": [
-    "The Treaty of Utrecht",
-    "The Peace of Augsburg",
-    "The Treaty of Paris"
-   ],
-   "explanation": "They're often called the start of the modern system of sovereign states."
-  },
-  {
-   "difficulty": 4,
-   "question": "Which 1494 treaty split newly found lands outside Europe between Spain and Portugal?",
-   "correct": "The Treaty of Tordesillas",
-   "incorrect": [
-    "The Treaty of Westphalia",
-    "The Treaty of Zaragoza",
-    "The Treaty of Madrid"
-   ],
-   "explanation": "The line explains why Brazil speaks Portuguese while most of Latin America speaks Spanish."
-  },
-  {
-   "difficulty": 4,
-   "question": "Which dynasty did China's 1911 revolution bring to an end?",
-   "correct": "The Qing dynasty",
-   "incorrect": [
-    "The Ming dynasty",
-    "The Han dynasty",
-    "The Tang dynasty"
-   ],
-   "explanation": "The Manchu-led Qing had ruled since 1644."
-  },
-  {
-   "difficulty": 4,
-   "question": "At which 1415 battle did English longbowmen beat a much larger French army?",
-   "correct": "Agincourt",
-   "incorrect": [
-    "Crécy",
-    "Poitiers",
-    "Hastings"
-   ],
-   "explanation": "Henry V's victory is the climax of Shakespeare's play \"Henry V.\""
-  },
-  {
-   "difficulty": 4,
-   "question": "The Wars of the Roses were fought between the House of Lancaster and which other house?",
-   "correct": "York",
-   "incorrect": [
-    "Tudor",
-    "Stuart",
-    "Windsor"
-   ],
-   "explanation": "Lancaster's symbol was a red rose and York's a white one."
-  },
-  {
-   "difficulty": 5,
-   "question": "At which 1485 battle was Richard III killed, ending the Wars of the Roses?",
-   "correct": "Bosworth Field",
-   "incorrect": [
-    "Towton",
-    "Tewkesbury",
-    "Barnet"
-   ],
-   "explanation": "His remains were found under a parking lot in Leicester in 2012."
-  },
-  {
-   "difficulty": 4,
-   "question": "Which grandson of Genghis Khan founded China's Yuan dynasty?",
-   "correct": "Kublai Khan",
-   "incorrect": [
-    "Ögedei Khan",
-    "Batu Khan",
-    "Tamerlane"
-   ],
-   "explanation": "Marco Polo claimed to have served at his court."
-  },
-  {
-   "difficulty": 4,
-   "question": "Which war of 1853–1856 included the Charge of the Light Brigade?",
-   "correct": "The Crimean War",
-   "incorrect": [
-    "The Napoleonic Wars",
-    "The Boer War",
-    "The Franco-Prussian War"
-   ],
-   "explanation": "Britain, France and the Ottomans fought Russia; Florence Nightingale nursed the wounded."
-  },
-  {
-   "difficulty": 4,
-   "question": "Which American naval officer forced Japan to open up to trade in 1853–54?",
-   "correct": "Matthew Perry",
-   "incorrect": [
-    "David Farragut",
-    "George Dewey",
-    "John Paul Jones"
-   ],
-   "explanation": "His steam-powered 'black ships' ended over 200 years of Japanese isolation."
-  },
-  {
-   "difficulty": 4,
-   "question": "What was Japan's 1868 return of power to the emperor called?",
-   "correct": "The Meiji Restoration",
-   "incorrect": [
-    "The Taika Reform",
-    "The Edo Revival",
-    "The Showa Restoration"
-   ],
-   "explanation": "It ended rule by the shoguns and rapidly modernized Japan."
-  },
-  {
-   "difficulty": 4,
-   "question": "Which war of 1904–05 made Japan the first Asian power to beat a European one in modern times?",
-   "correct": "The Russo-Japanese War",
-   "incorrect": [
-    "The Sino-Japanese War",
-    "The Boxer Rebellion",
-    "The Crimean War"
-   ],
-   "explanation": "Japan sank most of Russia's Baltic Fleet at the Battle of Tsushima."
-  },
-  {
-   "difficulty": 5,
-   "question": "Which treaty ended the Russo-Japanese War, negotiated with help from Theodore Roosevelt?",
-   "correct": "The Treaty of Portsmouth",
-   "incorrect": [
-    "The Treaty of Shimonoseki",
-    "The Treaty of Nanking",
-    "The Treaty of Kanagawa"
-   ],
-   "explanation": "It was signed in Portsmouth, New Hampshire, in 1905."
-  },
-  {
-   "difficulty": 4,
-   "question": "What did Germany's 1917 Zimmermann Telegram offer Mexico?",
-   "correct": "U.S. land if it joined the war against America",
-   "incorrect": [
-    "Money for its oil",
-    "Weapons to fight France",
-    "A peace treaty with Spain"
-   ],
-   "explanation": "British codebreakers intercepted it; it helped bring the U.S. into World War I."
-  },
-  {
-   "difficulty": 4,
-   "question": "Which 1938 agreement allowed Hitler to take Czechoslovakia's Sudetenland?",
-   "correct": "The Munich Agreement",
-   "incorrect": [
-    "The Treaty of Versailles",
-    "The Molotov–Ribbentrop Pact",
-    "The Anschluss"
-   ],
-   "explanation": "Britain and France agreed to it to avoid war; Czechoslovakia wasn't invited."
-  },
-  {
-   "difficulty": 4,
-   "question": "Which 1939 pact between Nazi Germany and the Soviet Union secretly divided Poland?",
-   "correct": "The Molotov–Ribbentrop Pact",
-   "incorrect": [
-    "The Munich Agreement",
-    "The Pact of Steel",
-    "The Tripartite Pact"
-   ],
-   "explanation": "Germany invaded Poland a week later; the USSR invaded from the east weeks after that."
-  },
-  {
-   "difficulty": 5,
-   "question": "Operation Market Garden, the failed 1944 Allied airborne attack, took place in which country?",
-   "correct": "The Netherlands",
-   "incorrect": [
-    "Belgium",
-    "France",
-    "Germany"
-   ],
-   "explanation": "Its goal was a bridge over the Rhine at Arnhem: 'a bridge too far.'"
-  },
-  {
-   "difficulty": 4,
-   "question": "What was Germany's last major attack on the Western Front, launched in December 1944?",
-   "correct": "The Battle of the Bulge",
-   "incorrect": [
-    "Operation Barbarossa",
-    "The Battle of Kursk",
-    "Operation Sea Lion"
-   ],
-   "explanation": "When asked to surrender at Bastogne, U.S. General McAuliffe replied, \"Nuts!\""
-  },
-  {
-   "difficulty": 4,
-   "question": "What was the 1948–49 operation that flew supplies into blockaded West Berlin?",
-   "correct": "The Berlin Airlift",
-   "incorrect": [
-    "Operation Overlord",
-    "The Marshall Plan",
-    "Operation Paperclip"
-   ],
-   "explanation": "Planes landed about every three minutes at the peak; some pilots dropped candy to children."
-  },
-  {
-   "difficulty": 4,
-   "question": "In which country did Soviet tanks crush a popular uprising in 1956?",
-   "correct": "Hungary",
-   "incorrect": [
-    "Poland",
-    "Czechoslovakia",
-    "Romania"
-   ],
-   "explanation": "About 2,500 Hungarians were killed and 200,000 fled the country."
-  },
-  {
-   "difficulty": 4,
-   "question": "What was the 1968 reform movement in Czechoslovakia, ended by a Soviet invasion, called?",
-   "correct": "The Prague Spring",
-   "incorrect": [
-    "The Velvet Revolution",
-    "Solidarity",
-    "The Thaw"
-   ],
-   "explanation": "Leader Alexander Dubček promised 'socialism with a human face.'"
-  },
-  {
-   "difficulty": 4,
-   "question": "Which Polish trade union, led by Lech Wałęsa, helped bring down communism?",
-   "correct": "Solidarity",
-   "incorrect": [
-    "Unity",
-    "Freedom",
-    "Liberty"
-   ],
-   "explanation": "It began in the Gdańsk shipyards in 1980; Wałęsa became Poland's president in 1990."
-  },
-  {
-   "difficulty": 4,
-   "question": "Which 1973 war began with a surprise attack on Israel on the holiest day of the Jewish year?",
-   "correct": "The Yom Kippur War",
-   "incorrect": [
-    "The Six-Day War",
-    "The Suez Crisis",
-    "The War of Attrition"
-   ],
-   "explanation": "Egypt and Syria attacked on October 6, 1973."
-  },
-  {
-   "difficulty": 4,
-   "question": "Which country did the Soviet Union invade in December 1979?",
-   "correct": "Afghanistan",
-   "incorrect": [
-    "Iran",
-    "Pakistan",
-    "Turkey"
-   ],
-   "explanation": "The war lasted nearly ten years; the U.S. boycotted the 1980 Moscow Olympics in protest."
-  },
-  {
-   "difficulty": 4,
-   "question": "Over which islands did Britain and Argentina fight a war in 1982?",
-   "correct": "The Falkland Islands",
-   "incorrect": [
-    "The Galápagos Islands",
-    "The Canary Islands",
-    "South Georgia Island"
-   ],
-   "explanation": "Argentina calls them the Malvinas; Britain retook them after 74 days."
-  },
-  {
-   "difficulty": 4,
-   "question": "Which formerly enslaved general led the Haitian Revolution against France?",
-   "correct": "Toussaint Louverture",
-   "incorrect": [
-    "Jean-Jacques Dessalines",
-    "Henri Christophe",
-    "Simón Bolívar"
-   ],
-   "explanation": "He was captured by Napoleon's forces and died in a French prison in 1803."
-  },
-  {
-   "difficulty": 4,
-   "question": "Which country became the first independent Black republic, in 1804?",
-   "correct": "Haiti",
-   "incorrect": [
-    "Liberia",
-    "Ethiopia",
-    "Jamaica"
-   ],
-   "explanation": "It was the only nation born from a successful revolt of enslaved people."
-  },
-  {
-   "difficulty": 5,
-   "question": "Which Mughal emperor was known for welcoming debate among Hindus, Muslims, Christians and others?",
-   "correct": "Akbar",
-   "incorrect": [
-    "Aurangzeb",
-    "Babur",
-    "Humayun"
-   ],
-   "explanation": "He couldn't read, yet built a huge library and held religious debates at his court."
-  },
-  {
-   "difficulty": 5,
-   "question": "At which 1896 battle did Ethiopia defeat Italy and keep its independence?",
-   "correct": "Adwa",
-   "incorrect": [
-    "Isandlwana",
-    "Omdurman",
-    "Magdala"
-   ],
-   "explanation": "Emperor Menelik II's victory made Ethiopia a symbol of African independence."
-  },
-  {
-   "difficulty": 4,
-   "question": "Which emperor of Mali was so rich that his 1324 pilgrimage to Mecca crashed gold prices in Cairo?",
-   "correct": "Mansa Musa",
-   "incorrect": [
-    "Sundiata Keita",
-    "Askia Muhammad",
-    "Sonni Ali"
-   ],
-   "explanation": "He gave away so much gold that its value in Egypt dropped for years."
-  },
-  {
-   "difficulty": 5,
-   "question": "Which British prime minister took office at just 24, in 1783?",
-   "correct": "William Pitt the Younger",
-   "incorrect": [
-    "Robert Walpole",
-    "Lord North",
-    "Benjamin Disraeli"
-   ],
-   "explanation": "He's still the youngest prime minister in British history and led Britain against Napoleon."
-  },
-  {
-   "difficulty": 5,
-   "question": "Who led the Peasants' Revolt in England in 1381?",
-   "correct": "Wat Tyler",
-   "incorrect": [
-    "Jack Cade",
-    "Robert Kett",
-    "John Ball"
-   ],
-   "explanation": "He was killed while meeting the 14-year-old King Richard II; the priest John Ball preached for the rebels."
-  },
-  {
-   "difficulty": 4,
-   "question": "In what year did the Great Fire of London destroy much of the city?",
-   "correct": "1666",
-   "incorrect": [
-    "1605",
-    "1688",
-    "1714"
-   ],
-   "explanation": "It started in a bakery on Pudding Lane and burned for four days."
-  },
-  {
-   "difficulty": 4,
-   "question": "Which 1857 uprising in India was against rule by the British East India Company?",
-   "correct": "The Indian Rebellion",
-   "incorrect": [
-    "The Boxer Rebellion",
-    "The Salt March",
-    "The Taiping Rebellion"
-   ],
-   "explanation": "Afterward, the British government took direct control of India."
-  },
-  {
-   "difficulty": 5,
-   "question": "Which Zulu king built his people into a powerful military kingdom in the early 1800s?",
-   "correct": "Shaka",
-   "incorrect": [
-    "Cetshwayo",
-    "Dingane",
-    "Mzilikazi"
-   ],
-   "explanation": "He reorganized Zulu warriors with short stabbing spears and tight formations."
-  },
-  {
-   "difficulty": 4,
-   "question": "Which Gandhi-led 1930 protest marched 240 miles to the sea?",
-   "correct": "The Salt March",
-   "incorrect": [
-    "The Quit India Movement",
-    "The Long March",
-    "The March on Delhi"
-   ],
-   "explanation": "He made salt from seawater to defy the British salt tax."
-  },
-  {
-   "difficulty": 4,
-   "question": "Which leader of Nationalist China fled to Taiwan in 1949?",
-   "correct": "Chiang Kai-shek",
-   "incorrect": [
-    "Sun Yat-sen",
-    "Zhou Enlai",
-    "Puyi"
-   ],
-   "explanation": "He ruled Taiwan as the Republic of China until his death in 1975."
-  },
-  {
-   "difficulty": 4,
-   "question": "Which Vietnamese leader declared independence from France in 1945?",
-   "correct": "Ho Chi Minh",
-   "incorrect": [
-    "Ngo Dinh Diem",
-    "Vo Nguyen Giap",
-    "Pol Pot"
-   ],
-   "explanation": "Saigon was renamed Ho Chi Minh City after North Vietnam won in 1975."
-  },
-  {
-   "difficulty": 5,
-   "question": "Which 1954 battle ended French rule in Indochina?",
-   "correct": "Dien Bien Phu",
-   "incorrect": [
-    "Khe Sanh",
-    "Hue",
-    "Ia Drang"
-   ],
-   "explanation": "The Viet Minh hauled artillery up the hills around the French base by hand."
-  }
- ]
+  "pack": "stories",
+  "category": "history",
+  "questions": [
+    {
+      "difficulty": 1,
+      "question": "What were the long, narrow ships the Vikings used for raiding called?",
+      "correct": "Longships",
+      "incorrect": [
+        "Galleons",
+        "Junks",
+        "Triremes"
+      ],
+      "explanation": "Their shallow hulls let them sail across oceans and also far up rivers."
+    },
+    {
+      "difficulty": 1,
+      "question": "What was the skull-and-crossbones pirate flag called?",
+      "correct": "The Jolly Roger",
+      "incorrect": [
+        "The Black Pearl",
+        "The Union Jack",
+        "The Red Ensign"
+      ],
+      "explanation": "Many pirates designed their own versions, with hourglasses, spears or skeletons."
+    },
+    {
+      "difficulty": 1,
+      "question": "Sailors on long voyages got scurvy from a lack of what?",
+      "correct": "Vitamin C",
+      "incorrect": [
+        "Salt",
+        "Fresh water",
+        "Protein"
+      ],
+      "explanation": "Scurvy made gums bleed and teeth fall out; citrus fruit prevented it."
+    },
+    {
+      "difficulty": 1,
+      "question": "What did Benjamin Franklin's famous kite experiment show that lightning is?",
+      "correct": "Electricity",
+      "incorrect": [
+        "Burning gas",
+        "Magnetism",
+        "Reflected sunlight"
+      ],
+      "explanation": "He reportedly flew a kite with a metal key during a storm in 1752 and later invented the lightning rod."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which U.S. state was once an independent republic with a 'Lone Star' flag?",
+      "correct": "Texas",
+      "incorrect": [
+        "California",
+        "Florida",
+        "Hawaii"
+      ],
+      "explanation": "The Republic of Texas lasted from 1836 to 1845."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Spanish explorer is said to have searched Florida for the Fountain of Youth?",
+      "correct": "Juan Ponce de León",
+      "incorrect": [
+        "Hernán Cortés",
+        "Hernando de Soto",
+        "Francisco Pizarro"
+      ],
+      "explanation": "He led the first European expedition to Florida in 1513; the fountain story was added after his death."
+    },
+    {
+      "difficulty": 1,
+      "question": "What was 'El Dorado,' which Spanish explorers hunted for in South America?",
+      "correct": "A legendary city of gold",
+      "incorrect": [
+        "A silver mine",
+        "A river of emeralds",
+        "A lost Inca king"
+      ],
+      "explanation": "It began as a story about a chief who covered himself in gold dust."
+    },
+    {
+      "difficulty": 1,
+      "question": "What brought by Europeans killed the most Native Americans after 1492?",
+      "correct": "Diseases like smallpox",
+      "incorrect": [
+        "Guns",
+        "Famine",
+        "Cannons"
+      ],
+      "explanation": "Native peoples had no immunity; epidemics killed far more than battles did."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which famous Depression-era outlaw couple robbed banks across the central U.S.?",
+      "correct": "Bonnie and Clyde",
+      "incorrect": [
+        "Butch and Sundance",
+        "Sid and Nancy",
+        "Ma and Pa Barker"
+      ],
+      "explanation": "Bonnie Parker and Clyde Barrow were killed in a police ambush in Louisiana in 1934."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which prison on an island in San Francisco Bay held Al Capone?",
+      "correct": "Alcatraz",
+      "incorrect": [
+        "Sing Sing",
+        "Rikers Island",
+        "Leavenworth"
+      ],
+      "explanation": "'The Rock' was a federal prison from 1934 to 1963; no escape was ever confirmed successful."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which magician was the world's most famous escape artist in the early 1900s?",
+      "correct": "Harry Houdini",
+      "incorrect": [
+        "David Copperfield",
+        "Harry Blackstone",
+        "Howard Thurston"
+      ],
+      "explanation": "He escaped from straitjackets, handcuffs and a locked tank of water."
+    },
+    {
+      "difficulty": 1,
+      "question": "What did 'Rosie the Riveter' stand for in World War II?",
+      "correct": "Women working in war factories",
+      "incorrect": [
+        "Female pilots",
+        "Army nurses",
+        "Women spies"
+      ],
+      "explanation": "Millions of women took factory jobs while men were away fighting."
+    },
+    {
+      "difficulty": 1,
+      "question": "What were World War II 'victory gardens'?",
+      "correct": "Vegetable gardens planted at home",
+      "incorrect": [
+        "Parks built for soldiers",
+        "Gardens on battlefields",
+        "Memorials for fallen troops"
+      ],
+      "explanation": "Home gardens grew around 40% of America's vegetables, freeing farm food for the troops."
+    },
+    {
+      "difficulty": 1,
+      "question": "In what color was Henry Ford's Model T famously sold?",
+      "correct": "Black",
+      "incorrect": [
+        "Red",
+        "Green",
+        "White"
+      ],
+      "explanation": "Ford joked that buyers could have any color \"so long as it is black,\" since black paint dried fastest."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which hip-swinging toy became a craze in America in 1958?",
+      "correct": "The Hula Hoop",
+      "incorrect": [
+        "The yo-yo",
+        "The Slinky",
+        "The Frisbee"
+      ],
+      "explanation": "Wham-O sold about 25 million in just a few months."
+    },
+    {
+      "difficulty": 1,
+      "question": "Why does the Leaning Tower of Pisa lean?",
+      "correct": "It was built on soft ground",
+      "incorrect": [
+        "An earthquake knocked it over",
+        "It was designed to lean",
+        "A war damaged it"
+      ],
+      "explanation": "It started tilting during construction in the 1170s; engineers stabilized it in the 1990s and 2000s."
+    },
+    {
+      "difficulty": 1,
+      "question": "What famous sign in Los Angeles originally read 'Hollywoodland'?",
+      "correct": "The Hollywood sign",
+      "incorrect": [
+        "The Capitol Records sign",
+        "The Paramount gate",
+        "The Walk of Fame"
+      ],
+      "explanation": "It went up in 1923 to advertise a housing development; 'land' was removed in 1949."
+    },
+    {
+      "difficulty": 2,
+      "question": "Settlers who sneaked into Oklahoma before the 1889 land rush started were nicknamed what?",
+      "correct": "Sooners",
+      "incorrect": [
+        "Boomers",
+        "Squatters",
+        "Rushers"
+      ],
+      "explanation": "The University of Oklahoma's teams are still called the Sooners."
+    },
+    {
+      "difficulty": 2,
+      "question": "What did the Statue of Liberty hold in her left hand besides the torch in her right?",
+      "correct": "A tablet",
+      "incorrect": [
+        "A sword",
+        "A book of laws",
+        "An olive branch"
+      ],
+      "explanation": "It's inscribed JULY IV MDCCLXXVI, the date of the Declaration of Independence."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which French engineer, later famous for a Paris tower, designed the Statue of Liberty's iron frame?",
+      "correct": "Gustave Eiffel",
+      "incorrect": [
+        "Frédéric Bartholdi",
+        "Georges Haussmann",
+        "Louis Pasteur"
+      ],
+      "explanation": "Bartholdi designed the statue's look; Eiffel built the skeleton that holds up the copper skin."
+    },
+    {
+      "difficulty": 2,
+      "question": "Why was 1816 called the 'Year Without a Summer'?",
+      "correct": "A huge volcanic eruption cooled the planet",
+      "incorrect": [
+        "A war burned the crops",
+        "A comet blocked the sun",
+        "The Little Ice Age began"
+      ],
+      "explanation": "Mount Tambora in Indonesia erupted in 1815; New England had snow in June 1816."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which candy bar was named after the Mars family's favorite horse?",
+      "correct": "Snickers",
+      "incorrect": [
+        "Milky Way",
+        "Baby Ruth",
+        "Butterfinger"
+      ],
+      "explanation": "The Mars family's horse was called Snickers; the bar launched in 1930."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which stray dog became the most decorated American war dog of World War I?",
+      "correct": "Sergeant Stubby",
+      "incorrect": [
+        "Rin Tin Tin",
+        "Laika",
+        "Smoky"
+      ],
+      "explanation": "He warned soldiers of gas attacks and once caught a German spy by the seat of his pants."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Hollywood star helped invent frequency-hopping, a forerunner of Wi-Fi and Bluetooth?",
+      "correct": "Hedy Lamarr",
+      "incorrect": [
+        "Marilyn Monroe",
+        "Greta Garbo",
+        "Rita Hayworth"
+      ],
+      "explanation": "She and composer George Antheil patented the idea in 1942 to stop torpedoes being jammed."
+    },
+    {
+      "difficulty": 2,
+      "question": "In 1943, U.S. pennies were made of what metal to save copper for the war?",
+      "correct": "Steel",
+      "incorrect": [
+        "Aluminum",
+        "Tin",
+        "Silver"
+      ],
+      "explanation": "The zinc-coated steel pennies were often mistaken for dimes."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which 'cursed' blue diamond is on display at the Smithsonian?",
+      "correct": "The Hope Diamond",
+      "incorrect": [
+        "The Koh-i-Noor",
+        "The Cullinan",
+        "The Star of India"
+      ],
+      "explanation": "The jeweler Harry Winston donated it in 1958, sending it through the regular mail."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which bank robber, 'Public Enemy No. 1,' was shot by FBI agents outside a Chicago theater in 1934?",
+      "correct": "John Dillinger",
+      "incorrect": [
+        "Pretty Boy Floyd",
+        "Baby Face Nelson",
+        "Al Capone"
+      ],
+      "explanation": "A brothel owner, the 'Lady in Red,' tipped off the FBI."
+    },
+    {
+      "difficulty": 2,
+      "question": "What did the Vikings call the part of North America they reached around the year 1000?",
+      "correct": "Vinland",
+      "incorrect": [
+        "Greenland",
+        "Markland",
+        "Asgard"
+      ],
+      "explanation": "The sagas said wild grapes grew there."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Scottish sea captain was hanged for piracy in 1701, leaving legends of buried treasure?",
+      "correct": "Captain William Kidd",
+      "incorrect": [
+        "Blackbeard",
+        "Henry Morgan",
+        "Calico Jack"
+      ],
+      "explanation": "Treasure hunters are still looking for his loot; a small cache was found on Gardiners Island, New York."
+    },
+    {
+      "difficulty": 2,
+      "question": "Who was the last monarch of the Kingdom of Hawaii?",
+      "correct": "Queen Liliʻuokalani",
+      "incorrect": [
+        "King Kamehameha I",
+        "Queen Kaʻahumanu",
+        "King Kalākaua"
+      ],
+      "explanation": "American businessmen overthrew her in 1893; she also wrote the song \"Aloha ʻOe.\""
+    },
+    {
+      "difficulty": 2,
+      "question": "According to legend, which snack was invented in 1853 when a chef sliced potatoes very thin to annoy a picky customer?",
+      "correct": "Potato chips",
+      "incorrect": [
+        "French fries",
+        "Hash browns",
+        "Tater tots"
+      ],
+      "explanation": "The story credits chef George Crum at Saratoga Springs, New York, but it's probably more legend than fact."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which carrier pigeon saved nearly 200 trapped American soldiers in 1918?",
+      "correct": "Cher Ami",
+      "incorrect": [
+        "G.I. Joe",
+        "Paddy",
+        "Winkie"
+      ],
+      "explanation": "Shot through the chest and missing a leg, he still delivered the message about the 'Lost Battalion.' A 2021 DNA test showed Cher Ami was male."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which explorer led a Spanish expedition hunting the 'Seven Cities of Gold' in the American Southwest?",
+      "correct": "Francisco Vásquez de Coronado",
+      "incorrect": [
+        "Hernando de Soto",
+        "Álvar Núñez Cabeza de Vaca",
+        "Juan Ponce de León"
+      ],
+      "explanation": "From 1540 to 1542 he searched as far as Kansas and found only villages."
+    },
+    {
+      "difficulty": 2,
+      "question": "What did the 1849 California Gold Rush do to San Francisco's population?",
+      "correct": "It exploded from about 1,000 to over 25,000",
+      "incorrect": [
+        "It fell by half",
+        "It barely changed",
+        "It doubled from 50,000 to 100,000"
+      ],
+      "explanation": "Ships were abandoned in the harbor as entire crews ran off to the gold fields."
+    },
+    {
+      "difficulty": 2,
+      "question": "Who sculpted the faces on Mount Rushmore?",
+      "correct": "Gutzon Borglum",
+      "incorrect": [
+        "Daniel Chester French",
+        "Augustus Saint-Gaudens",
+        "Frederic Remington"
+      ],
+      "explanation": "Work ran from 1927 to 1941; his son Lincoln finished it after he died."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which British sailors' nickname came from the citrus juice they drank to prevent scurvy?",
+      "correct": "Limeys",
+      "incorrect": [
+        "Jack Tars",
+        "Bluejackets",
+        "Lemonheads"
+      ],
+      "explanation": "The Royal Navy added lime juice to sailors' rations in the 1800s."
+    },
+    {
+      "difficulty": 4,
+      "question": "Which 1648 treaties ended the Thirty Years' War?",
+      "correct": "The Peace of Westphalia",
+      "incorrect": [
+        "The Treaty of Utrecht",
+        "The Peace of Augsburg",
+        "The Treaty of Paris"
+      ],
+      "explanation": "They're often called the start of the modern system of sovereign states."
+    },
+    {
+      "difficulty": 4,
+      "question": "Which 1494 treaty split newly found lands outside Europe between Spain and Portugal?",
+      "correct": "The Treaty of Tordesillas",
+      "incorrect": [
+        "The Treaty of Westphalia",
+        "The Treaty of Zaragoza",
+        "The Treaty of Madrid"
+      ],
+      "explanation": "The line explains why Brazil speaks Portuguese while most of Latin America speaks Spanish."
+    },
+    {
+      "difficulty": 4,
+      "question": "Which dynasty did China's 1911 revolution bring to an end?",
+      "correct": "The Qing dynasty",
+      "incorrect": [
+        "The Ming dynasty",
+        "The Han dynasty",
+        "The Tang dynasty"
+      ],
+      "explanation": "The Manchu-led Qing had ruled since 1644."
+    },
+    {
+      "difficulty": 4,
+      "question": "At which 1415 battle did English longbowmen beat a much larger French army?",
+      "correct": "Agincourt",
+      "incorrect": [
+        "Crécy",
+        "Poitiers",
+        "Hastings"
+      ],
+      "explanation": "Henry V's victory is the climax of Shakespeare's play \"Henry V.\""
+    },
+    {
+      "difficulty": 4,
+      "question": "The Wars of the Roses were fought between the House of Lancaster and which other house?",
+      "correct": "York",
+      "incorrect": [
+        "Tudor",
+        "Stuart",
+        "Windsor"
+      ],
+      "explanation": "Lancaster's symbol was a red rose and York's a white one."
+    },
+    {
+      "difficulty": 5,
+      "question": "At which 1485 battle was Richard III killed, ending the Wars of the Roses?",
+      "correct": "Bosworth Field",
+      "incorrect": [
+        "Towton",
+        "Tewkesbury",
+        "Barnet"
+      ],
+      "explanation": "His remains were found under a parking lot in Leicester in 2012."
+    },
+    {
+      "difficulty": 4,
+      "question": "Which grandson of Genghis Khan founded China's Yuan dynasty?",
+      "correct": "Kublai Khan",
+      "incorrect": [
+        "Ögedei Khan",
+        "Batu Khan",
+        "Tamerlane"
+      ],
+      "explanation": "Marco Polo claimed to have served at his court."
+    },
+    {
+      "difficulty": 4,
+      "question": "Which war of 1853–1856 included the Charge of the Light Brigade?",
+      "correct": "The Crimean War",
+      "incorrect": [
+        "The Napoleonic Wars",
+        "The Boer War",
+        "The Franco-Prussian War"
+      ],
+      "explanation": "Britain, France and the Ottomans fought Russia; Florence Nightingale nursed the wounded."
+    },
+    {
+      "difficulty": 4,
+      "question": "Which American naval officer forced Japan to open up to trade in 1853–54?",
+      "correct": "Matthew Perry",
+      "incorrect": [
+        "David Farragut",
+        "George Dewey",
+        "John Paul Jones"
+      ],
+      "explanation": "His steam-powered 'black ships' ended over 200 years of Japanese isolation."
+    },
+    {
+      "difficulty": 4,
+      "question": "What was Japan's 1868 return of power to the emperor called?",
+      "correct": "The Meiji Restoration",
+      "incorrect": [
+        "The Taika Reform",
+        "The Edo Revival",
+        "The Showa Restoration"
+      ],
+      "explanation": "It ended rule by the shoguns and rapidly modernized Japan."
+    },
+    {
+      "difficulty": 4,
+      "question": "Which war of 1904–05 made Japan the first Asian power to beat a European one in modern times?",
+      "correct": "The Russo-Japanese War",
+      "incorrect": [
+        "The Sino-Japanese War",
+        "The Boxer Rebellion",
+        "The Crimean War"
+      ],
+      "explanation": "Japan sank most of Russia's Baltic Fleet at the Battle of Tsushima."
+    },
+    {
+      "difficulty": 5,
+      "question": "Which treaty ended the Russo-Japanese War, negotiated with help from Theodore Roosevelt?",
+      "correct": "The Treaty of Portsmouth",
+      "incorrect": [
+        "The Treaty of Shimonoseki",
+        "The Treaty of Nanking",
+        "The Treaty of Kanagawa"
+      ]
+    },
+    {
+      "difficulty": 4,
+      "question": "What did Germany's 1917 Zimmermann Telegram offer Mexico?",
+      "correct": "U.S. land if it joined the war against America",
+      "incorrect": [
+        "Money for its oil",
+        "Weapons to fight France",
+        "A peace treaty with Spain"
+      ],
+      "explanation": "British codebreakers intercepted it; it helped bring the U.S. into World War I."
+    },
+    {
+      "difficulty": 4,
+      "question": "Which 1938 agreement allowed Hitler to take Czechoslovakia's Sudetenland?",
+      "correct": "The Munich Agreement",
+      "incorrect": [
+        "The Treaty of Versailles",
+        "The Molotov–Ribbentrop Pact",
+        "The Anschluss"
+      ],
+      "explanation": "Britain and France agreed to it to avoid war; Czechoslovakia wasn't invited."
+    },
+    {
+      "difficulty": 4,
+      "question": "Which 1939 pact between Nazi Germany and the Soviet Union secretly divided Poland?",
+      "correct": "The Molotov–Ribbentrop Pact",
+      "incorrect": [
+        "The Munich Agreement",
+        "The Pact of Steel",
+        "The Tripartite Pact"
+      ],
+      "explanation": "Germany invaded Poland a week later; the USSR invaded from the east weeks after that."
+    },
+    {
+      "difficulty": 5,
+      "question": "Operation Market Garden, the failed 1944 Allied airborne attack, took place in which country?",
+      "correct": "The Netherlands",
+      "incorrect": [
+        "Belgium",
+        "France",
+        "Germany"
+      ],
+      "explanation": "Its goal was a bridge over the Rhine at Arnhem: 'a bridge too far.'"
+    },
+    {
+      "difficulty": 4,
+      "question": "What was Germany's last major attack on the Western Front, launched in December 1944?",
+      "correct": "The Battle of the Bulge",
+      "incorrect": [
+        "Operation Barbarossa",
+        "The Battle of Kursk",
+        "Operation Sea Lion"
+      ],
+      "explanation": "When asked to surrender at Bastogne, U.S. General McAuliffe replied, \"Nuts!\""
+    },
+    {
+      "difficulty": 4,
+      "question": "What was the 1948–49 operation that flew supplies into blockaded West Berlin?",
+      "correct": "The Berlin Airlift",
+      "incorrect": [
+        "Operation Overlord",
+        "The Marshall Plan",
+        "Operation Paperclip"
+      ],
+      "explanation": "Planes landed about every three minutes at the peak; some pilots dropped candy to children."
+    },
+    {
+      "difficulty": 4,
+      "question": "In which country did Soviet tanks crush a popular uprising in 1956?",
+      "correct": "Hungary",
+      "incorrect": [
+        "Poland",
+        "Czechoslovakia",
+        "Romania"
+      ],
+      "explanation": "About 2,500 Hungarians were killed and 200,000 fled the country."
+    },
+    {
+      "difficulty": 4,
+      "question": "What was the 1968 reform movement in Czechoslovakia, ended by a Soviet invasion, called?",
+      "correct": "The Prague Spring",
+      "incorrect": [
+        "The Velvet Revolution",
+        "Solidarity",
+        "The Thaw"
+      ],
+      "explanation": "Leader Alexander Dubček promised 'socialism with a human face.'"
+    },
+    {
+      "difficulty": 4,
+      "question": "Which Polish trade union, led by Lech Wałęsa, helped bring down communism?",
+      "correct": "Solidarity",
+      "incorrect": [
+        "Unity",
+        "Freedom",
+        "Liberty"
+      ],
+      "explanation": "It began in the Gdańsk shipyards in 1980; Wałęsa became Poland's president in 1990."
+    },
+    {
+      "difficulty": 4,
+      "question": "Which 1973 war began with a surprise attack on Israel on the holiest day of the Jewish year?",
+      "correct": "The Yom Kippur War",
+      "incorrect": [
+        "The Six-Day War",
+        "The Suez Crisis",
+        "The War of Attrition"
+      ],
+      "explanation": "Egypt and Syria attacked on October 6, 1973."
+    },
+    {
+      "difficulty": 4,
+      "question": "Which country did the Soviet Union invade in December 1979?",
+      "correct": "Afghanistan",
+      "incorrect": [
+        "Iran",
+        "Pakistan",
+        "Turkey"
+      ],
+      "explanation": "The war lasted nearly ten years; the U.S. boycotted the 1980 Moscow Olympics in protest."
+    },
+    {
+      "difficulty": 4,
+      "question": "Over which islands did Britain and Argentina fight a war in 1982?",
+      "correct": "The Falkland Islands",
+      "incorrect": [
+        "The Galápagos Islands",
+        "The Canary Islands",
+        "South Georgia Island"
+      ],
+      "explanation": "Argentina calls them the Malvinas; Britain retook them after 74 days."
+    },
+    {
+      "difficulty": 4,
+      "question": "Which formerly enslaved general led the Haitian Revolution against France?",
+      "correct": "Toussaint Louverture",
+      "incorrect": [
+        "Jean-Jacques Dessalines",
+        "Henri Christophe",
+        "Simón Bolívar"
+      ],
+      "explanation": "He was captured by Napoleon's forces and died in a French prison in 1803."
+    },
+    {
+      "difficulty": 4,
+      "question": "Which country became the first independent Black republic, in 1804?",
+      "correct": "Haiti",
+      "incorrect": [
+        "Liberia",
+        "Ethiopia",
+        "Jamaica"
+      ],
+      "explanation": "It was the only nation born from a successful revolt of enslaved people."
+    },
+    {
+      "difficulty": 5,
+      "question": "Which Mughal emperor was known for welcoming debate among Hindus, Muslims, Christians and others?",
+      "correct": "Akbar",
+      "incorrect": [
+        "Aurangzeb",
+        "Babur",
+        "Humayun"
+      ],
+      "explanation": "He couldn't read, yet built a huge library and held religious debates at his court."
+    },
+    {
+      "difficulty": 5,
+      "question": "At which 1896 battle did Ethiopia defeat Italy and keep its independence?",
+      "correct": "Adwa",
+      "incorrect": [
+        "Isandlwana",
+        "Omdurman",
+        "Magdala"
+      ],
+      "explanation": "Emperor Menelik II's victory made Ethiopia a symbol of African independence."
+    },
+    {
+      "difficulty": 4,
+      "question": "Which emperor of Mali was so rich that his 1324 pilgrimage to Mecca crashed gold prices in Cairo?",
+      "correct": "Mansa Musa",
+      "incorrect": [
+        "Sundiata Keita",
+        "Askia Muhammad",
+        "Sonni Ali"
+      ],
+      "explanation": "He gave away so much gold that its value in Egypt dropped for years."
+    },
+    {
+      "difficulty": 5,
+      "question": "Which British prime minister took office at just 24, in 1783?",
+      "correct": "William Pitt the Younger",
+      "incorrect": [
+        "Robert Walpole",
+        "Lord North",
+        "Benjamin Disraeli"
+      ],
+      "explanation": "He's still the youngest prime minister in British history and led Britain against Napoleon."
+    },
+    {
+      "difficulty": 5,
+      "question": "Who led the Peasants' Revolt in England in 1381?",
+      "correct": "Wat Tyler",
+      "incorrect": [
+        "Jack Cade",
+        "Robert Kett",
+        "John Ball"
+      ],
+      "explanation": "He was killed while meeting the 14-year-old King Richard II; the priest John Ball preached for the rebels."
+    },
+    {
+      "difficulty": 4,
+      "question": "In what year did the Great Fire of London destroy much of the city?",
+      "correct": "1666",
+      "incorrect": [
+        "1605",
+        "1688",
+        "1714"
+      ],
+      "explanation": "It started in a bakery on Pudding Lane and burned for four days."
+    },
+    {
+      "difficulty": 4,
+      "question": "Which 1857 uprising in India was against rule by the British East India Company?",
+      "correct": "The Indian Rebellion",
+      "incorrect": [
+        "The Boxer Rebellion",
+        "The Salt March",
+        "The Taiping Rebellion"
+      ],
+      "explanation": "Afterward, the British government took direct control of India."
+    },
+    {
+      "difficulty": 5,
+      "question": "Which Zulu king built his people into a powerful military kingdom in the early 1800s?",
+      "correct": "Shaka",
+      "incorrect": [
+        "Cetshwayo",
+        "Dingane",
+        "Mzilikazi"
+      ],
+      "explanation": "He reorganized Zulu warriors with short stabbing spears and tight formations."
+    },
+    {
+      "difficulty": 4,
+      "question": "Which Gandhi-led 1930 protest marched 240 miles to the sea?",
+      "correct": "The Salt March",
+      "incorrect": [
+        "The Quit India Movement",
+        "The Long March",
+        "The March on Delhi"
+      ],
+      "explanation": "He made salt from seawater to defy the British salt tax."
+    },
+    {
+      "difficulty": 4,
+      "question": "Which leader of Nationalist China fled to Taiwan in 1949?",
+      "correct": "Chiang Kai-shek",
+      "incorrect": [
+        "Sun Yat-sen",
+        "Zhou Enlai",
+        "Puyi"
+      ],
+      "explanation": "He ruled Taiwan as the Republic of China until his death in 1975."
+    },
+    {
+      "difficulty": 4,
+      "question": "Which Vietnamese leader declared independence from France in 1945?",
+      "correct": "Ho Chi Minh",
+      "incorrect": [
+        "Ngo Dinh Diem",
+        "Vo Nguyen Giap",
+        "Pol Pot"
+      ],
+      "explanation": "Saigon was renamed Ho Chi Minh City after North Vietnam won in 1975."
+    },
+    {
+      "difficulty": 5,
+      "question": "Which 1954 battle ended French rule in Indochina?",
+      "correct": "Dien Bien Phu",
+      "incorrect": [
+        "Khe Sanh",
+        "Hue",
+        "Ia Drang"
+      ],
+      "explanation": "The Viet Minh hauled artillery up the hills around the French base by hand."
+    }
+  ]
 }

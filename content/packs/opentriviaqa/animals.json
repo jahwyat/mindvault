@@ -420,7 +420,8 @@
     "Ladybug",
     "Beetle",
     "Ant"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "animals",
@@ -1201,7 +1202,8 @@
     "6",
     "7",
     "5"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "animals",
@@ -1300,7 +1302,8 @@
     "long",
     "short",
     "depends on the dog"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "animals",
@@ -1531,7 +1534,8 @@
     "Golden",
     "Spotted",
     "Red"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "animals",
@@ -2037,7 +2041,8 @@
     "2",
     "4",
     "8"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "animals",
@@ -2598,7 +2603,8 @@
     "$10,000",
     "$1,000",
     "$3,000"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "animals",
@@ -3170,7 +3176,8 @@
     "Velvet Revolver",
     "Velvet Underground",
     "AFI"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "animals",
@@ -3940,7 +3947,8 @@
     "Canada",
     "China",
     "United States"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "animals",
@@ -3995,7 +4003,8 @@
     "Mountain Cur",
     "Pharaoh Hound",
     "Lakeland Terrier"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "animals",
@@ -4468,7 +4477,8 @@
     "Mammals",
     "Insects",
     "Reptiles"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "animals",
@@ -5546,7 +5556,8 @@
     "Mammals",
     "Reptiles",
     "Amphibians"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "animals",
@@ -5898,7 +5909,8 @@
     "Selkirk Rex",
     "Singapura",
     "Siamese"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "animals",
@@ -5920,7 +5932,8 @@
     "Selkirk Rex",
     "Kurilian Bobtail",
     "American Curl"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "animals",
@@ -6217,7 +6230,8 @@
     "South America",
     "Australia",
     "Both Americas"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "animals",
@@ -6459,7 +6473,8 @@
     "Two-toed sloths have only six cervical vertebrae instead of seven.",
     "Sloths hairs grow away from their extremities instead of towards them.",
     "Three-toed sloths have nine cervical vertebrae instead of seven."
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "animals",
@@ -7471,7 +7486,8 @@
     "Honolulu Zoo",
     "Disneys Animal Kingdom",
     "Memphis Zoo"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "animals",
@@ -9429,7 +9445,8 @@
     "An insect that injects a plasmodium through its bite",
     "A mite that is carried by poultry",
     "A lizard that carries dangerous unicellular parasites"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "animals",

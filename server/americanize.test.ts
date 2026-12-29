@@ -10,6 +10,7 @@ describe("americanize", () => {
     expect(americanize("a civilisation organised in defence of its honour")).toBe("a civilization organized in defense of its honor");
     expect(americanize("they travelled to the neighbouring town, his favourite")).toBe("they traveled to the neighboring town, his favorite");
     expect(americanize("analysed and centred")).toBe("analyzed and centered");
+    expect(americanize("the constructor of the valueOf toString")).toBe("the constructor of the valueOf toString");
   });
 
   it("leaves names and look-alike words alone", () => {

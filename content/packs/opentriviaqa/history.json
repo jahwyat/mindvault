@@ -123,7 +123,8 @@
     "Operation Overlord",
     "Operation Belgrani",
     "Operation Barbarosa"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "history",
@@ -662,7 +663,8 @@
     "Yokohama",
     "Hiroshima",
     "Osaka"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "history",
@@ -1509,7 +1511,8 @@
     "Breton War of Succession",
     "Onin War",
     "War of Scottish Independence"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "history",
@@ -1905,7 +1908,8 @@
     "George Custer",
     "Judson Kilpatrick",
     "Wesley Merritt"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "history",
@@ -2884,7 +2888,8 @@
     "Rack",
     "Iron Maiden",
     "Hanging cage"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "history",
@@ -3005,7 +3010,8 @@
     "Spartacus",
     "Galen",
     "Leonidas"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "history",
@@ -3280,7 +3286,8 @@
     "Calvinists",
     "Protestants",
     "Catholics"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "history",
@@ -4490,7 +4497,8 @@
     "Napoli",
     "Misenum",
     "Stabiae"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "history",
@@ -4633,7 +4641,8 @@
     "Egypt",
     "the Netherlands",
     "Paris"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "history",
@@ -4688,7 +4697,8 @@
     "Monkey",
     "Guinea pig",
     "Dog"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "history",
@@ -5359,7 +5369,8 @@
     "Italy",
     "Normandy",
     "Africa"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "history",
@@ -5810,7 +5821,8 @@
     "10",
     "8",
     "5"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "history",
@@ -5821,7 +5833,8 @@
     "Seven",
     "Ten",
     "Two"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "history",
@@ -6954,7 +6967,8 @@
     "1943",
     "1939",
     "1941"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "history",
@@ -7108,7 +7122,8 @@
     "Al Gore",
     "Barrack Obama",
     "George W. Bush"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "history",
@@ -8120,7 +8135,8 @@
     "1931",
     "1789",
     "1939"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "history",
@@ -8879,7 +8895,8 @@
     "Sweden",
     "Prussia",
     "France"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "history",
@@ -9561,7 +9578,8 @@
     "in the 9th century",
     "in the 8th century",
     "in the 10th century"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "history",
@@ -9726,7 +9744,8 @@
     "The Soviet Union",
     "the United States",
     "Belgium"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "history",
@@ -10188,7 +10207,8 @@
     "Pliosaurs",
     "Plesiosaurs",
     "Dinosaurs"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "history",
@@ -10309,7 +10329,8 @@
     "Calymmian",
     "Stenian",
     "Ediacaran"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "history",
@@ -10485,7 +10506,8 @@
     "House",
     "Punk",
     "Disco"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "history",
@@ -10639,7 +10661,8 @@
     "Byron Lichtenberg",
     "Bob Crippen",
     "John Glen"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "history",
@@ -10727,7 +10750,8 @@
     "The battle of Leningrad",
     "The battle of Sevastopol",
     "The battle of Moscow"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "history",
@@ -11420,7 +11444,8 @@
     "Poison Spring",
     "Wilsons Creek",
     "Westport"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "history",
@@ -13719,7 +13744,8 @@
     "Augustus",
     "Constantine I",
     "Theodosius I"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "history",
@@ -13807,7 +13833,8 @@
     "Hiroshima and Nagasaki",
     "Tokyo",
     "Dresden"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "history",
@@ -14181,7 +14208,8 @@
     "Maryland",
     "Alaska",
     "Montana"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "history",
@@ -15006,7 +15034,8 @@
     "Claudius",
     "Caligula",
     "Tiberius"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "history",

@@ -1,1942 +1,1940 @@
 {
- "pack": "core-easy",
- "category": "geography",
- "questions": [
-  {
-   "difficulty": 1,
-   "question": "What is the largest ocean on Earth?",
-   "correct": "The Pacific Ocean",
-   "incorrect": [
-    "The Atlantic Ocean",
-    "The Indian Ocean",
-    "The Arctic Ocean"
-   ],
-   "explanation": "The Pacific covers about a third of Earth's surface."
-  },
-  {
-   "difficulty": 1,
-   "question": "What is the largest country in the world by area?",
-   "correct": "Russia",
-   "incorrect": [
-    "Canada",
-    "China",
-    "The United States"
-   ],
-   "explanation": "Russia spans 11 time zones."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which continent is Egypt in?",
-   "correct": "Africa",
-   "incorrect": [
-    "Asia",
-    "Europe",
-    "South America"
-   ],
-   "explanation": "Egypt is in northeast Africa, though the Sinai Peninsula reaches into Asia."
-  },
-  {
-   "difficulty": 1,
-   "question": "What is the capital of France?",
-   "correct": "Paris",
-   "incorrect": [
-    "Lyon",
-    "Marseille",
-    "Nice"
-   ],
-   "explanation": "Paris sits on the Seine River."
-  },
-  {
-   "difficulty": 1,
-   "question": "What is the capital of the United Kingdom?",
-   "correct": "London",
-   "incorrect": [
-    "Manchester",
-    "Edinburgh",
-    "Liverpool"
-   ],
-   "explanation": "London sits on the River Thames."
-  },
-  {
-   "difficulty": 1,
-   "question": "What is the capital of Italy?",
-   "correct": "Rome",
-   "incorrect": [
-    "Milan",
-    "Venice",
-    "Naples"
-   ],
-   "explanation": "Rome is home to the Colosseum and Vatican City."
-  },
-  {
-   "difficulty": 1,
-   "question": "What is the capital of Spain?",
-   "correct": "Madrid",
-   "incorrect": [
-    "Barcelona",
-    "Seville",
-    "Valencia"
-   ],
-   "explanation": "Madrid sits near the center of the country."
-  },
-  {
-   "difficulty": 1,
-   "question": "What is the capital of Germany?",
-   "correct": "Berlin",
-   "incorrect": [
-    "Munich",
-    "Hamburg",
-    "Frankfurt"
-   ],
-   "explanation": "Berlin became the capital of reunified Germany in 1990."
-  },
-  {
-   "difficulty": 1,
-   "question": "What is the capital of Russia?",
-   "correct": "Moscow",
-   "incorrect": [
-    "Saint Petersburg",
-    "Kyiv",
-    "Minsk"
-   ],
-   "explanation": "The Kremlin is in Moscow."
-  },
-  {
-   "difficulty": 1,
-   "question": "What is the capital of China?",
-   "correct": "Beijing",
-   "incorrect": [
-    "Shanghai",
-    "Hong Kong",
-    "Guangzhou"
-   ],
-   "explanation": "Beijing is home to the Forbidden City."
-  },
-  {
-   "difficulty": 1,
-   "question": "What is the capital of Mexico?",
-   "correct": "Mexico City",
-   "incorrect": [
-    "Cancún",
-    "Guadalajara",
-    "Tijuana"
-   ],
-   "explanation": "Mexico City was built on the site of the Aztec capital Tenochtitlan."
-  },
-  {
-   "difficulty": 1,
-   "question": "What is the capital of Egypt?",
-   "correct": "Cairo",
-   "incorrect": [
-    "Alexandria",
-    "Giza",
-    "Luxor"
-   ],
-   "explanation": "Cairo sits on the Nile."
-  },
-  {
-   "difficulty": 1,
-   "question": "What is the capital of the United States?",
-   "correct": "Washington, D.C.",
-   "incorrect": [
-    "New York City",
-    "Philadelphia",
-    "Boston"
-   ],
-   "explanation": "D.C. stands for District of Columbia."
-  },
-  {
-   "difficulty": 1,
-   "question": "What is the capital of Texas?",
-   "correct": "Austin",
-   "incorrect": [
-    "Houston",
-    "Dallas",
-    "San Antonio"
-   ],
-   "explanation": "Austin is the state capital; Houston is the biggest city."
-  },
-  {
-   "difficulty": 1,
-   "question": "What is the capital of California?",
-   "correct": "Sacramento",
-   "incorrect": [
-    "Los Angeles",
-    "San Francisco",
-    "San Diego"
-   ],
-   "explanation": "Sacramento has been the capital since 1854."
-  },
-  {
-   "difficulty": 1,
-   "question": "What is the capital of Florida?",
-   "correct": "Tallahassee",
-   "incorrect": [
-    "Miami",
-    "Orlando",
-    "Tampa"
-   ],
-   "explanation": "Tallahassee is in the Florida Panhandle."
-  },
-  {
-   "difficulty": 1,
-   "question": "What is the capital of New York State?",
-   "correct": "Albany",
-   "incorrect": [
-    "New York City",
-    "Buffalo",
-    "Rochester"
-   ],
-   "explanation": "Albany sits on the Hudson River."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which U.S. state is the largest by area?",
-   "correct": "Alaska",
-   "incorrect": [
-    "Texas",
-    "California",
-    "Montana"
-   ],
-   "explanation": "Alaska is more than twice the size of Texas."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which U.S. state is made up entirely of islands?",
-   "correct": "Hawaii",
-   "incorrect": [
-    "Alaska",
-    "Florida",
-    "Rhode Island"
-   ],
-   "explanation": "Hawaii is a chain of volcanic islands in the Pacific."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which U.S. state is the smallest by area?",
-   "correct": "Rhode Island",
-   "incorrect": [
-    "Delaware",
-    "Connecticut",
-    "Vermont"
-   ],
-   "explanation": "Rhode Island is about 1,500 square miles of land."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which country is directly north of the United States?",
-   "correct": "Canada",
-   "incorrect": [
-    "Mexico",
-    "Russia",
-    "Greenland"
-   ],
-   "explanation": "The U.S.-Canada border is the world's longest international border."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which country is directly south of the United States?",
-   "correct": "Mexico",
-   "incorrect": [
-    "Canada",
-    "Cuba",
-    "Guatemala"
-   ],
-   "explanation": "The U.S.-Mexico border runs about 1,950 miles."
-  },
-  {
-   "difficulty": 1,
-   "question": "What is the longest river in the United States?",
-   "correct": "The Missouri River",
-   "incorrect": [
-    "The Mississippi River",
-    "The Colorado River",
-    "The Ohio River"
-   ],
-   "explanation": "The Missouri is slightly longer than the Mississippi."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which river flows through Egypt?",
-   "correct": "The Nile",
-   "incorrect": [
-    "The Amazon",
-    "The Tigris",
-    "The Congo"
-   ],
-   "explanation": "Nearly all Egyptians live along the Nile."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which river flows through the Grand Canyon?",
-   "correct": "The Colorado River",
-   "incorrect": [
-    "The Mississippi River",
-    "The Rio Grande",
-    "The Snake River"
-   ],
-   "explanation": "The river carved the canyon over millions of years."
-  },
-  {
-   "difficulty": 1,
-   "question": "What is the tallest mountain in the world?",
-   "correct": "Mount Everest",
-   "incorrect": [
-    "K2",
-    "Mount Kilimanjaro",
-    "Denali"
-   ],
-   "explanation": "Everest is on the Nepal-China border."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which mountain range is Mount Everest in?",
-   "correct": "The Himalayas",
-   "incorrect": [
-    "The Andes",
-    "The Alps",
-    "The Rockies"
-   ],
-   "explanation": "Everest sits on the Nepal-China border in the Himalayas."
-  },
-  {
-   "difficulty": 1,
-   "question": "What is the largest desert in Africa?",
-   "correct": "The Sahara",
-   "incorrect": [
-    "The Kalahari",
-    "The Gobi",
-    "The Namib"
-   ],
-   "explanation": "The Sahara is nearly as big as the United States."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which country is shaped like a boot?",
-   "correct": "Italy",
-   "incorrect": [
-    "Greece",
-    "Spain",
-    "Portugal"
-   ],
-   "explanation": "Sicily is the 'football' at the toe."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which country has the most people?",
-   "correct": "India",
-   "incorrect": [
-    "China",
-    "The United States",
-    "Indonesia"
-   ],
-   "explanation": "India passed China in 2023."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which continent is Brazil in?",
-   "correct": "South America",
-   "incorrect": [
-    "Africa",
-    "North America",
-    "Central America"
-   ],
-   "explanation": "Brazil is the largest country in South America."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which continent is Australia in?",
-   "correct": "Oceania",
-   "incorrect": [
-    "Asia",
-    "Africa",
-    "Antarctica"
-   ],
-   "explanation": "Australia is the main landmass of Oceania (sometimes called the Australian continent)."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which continent is the coldest?",
-   "correct": "Antarctica",
-   "incorrect": [
-    "Asia",
-    "Europe",
-    "North America"
-   ],
-   "explanation": "Antarctica holds the record for the lowest temperature on Earth."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which is the largest continent?",
-   "correct": "Asia",
-   "incorrect": [
-    "Africa",
-    "North America",
-    "Europe"
-   ],
-   "explanation": "Asia covers about 30% of Earth's land."
-  },
-  {
-   "difficulty": 1,
-   "question": "In which city is the Eiffel Tower?",
-   "correct": "Paris",
-   "incorrect": [
-    "London",
-    "Rome",
-    "Brussels"
-   ],
-   "explanation": "It was finished in 1889."
-  },
-  {
-   "difficulty": 1,
-   "question": "In which city is the Statue of Liberty?",
-   "correct": "New York City",
-   "incorrect": [
-    "Boston",
-    "Philadelphia",
-    "Washington, D.C."
-   ],
-   "explanation": "It stands on Liberty Island in New York Harbor."
-  },
-  {
-   "difficulty": 1,
-   "question": "In which country is the Great Wall?",
-   "correct": "China",
-   "incorrect": [
-    "Japan",
-    "Mongolia",
-    "Korea"
-   ],
-   "explanation": "Its sections run thousands of miles across northern China."
-  },
-  {
-   "difficulty": 1,
-   "question": "In which country are the Pyramids of Giza?",
-   "correct": "Egypt",
-   "incorrect": [
-    "Mexico",
-    "Sudan",
-    "Iraq"
-   ],
-   "explanation": "They stand just outside Cairo."
-  },
-  {
-   "difficulty": 1,
-   "question": "In which country is the Taj Mahal?",
-   "correct": "India",
-   "incorrect": [
-    "Pakistan",
-    "Iran",
-    "Bangladesh"
-   ],
-   "explanation": "It's in Agra, in northern India."
-  },
-  {
-   "difficulty": 1,
-   "question": "In which city is the Colosseum?",
-   "correct": "Rome",
-   "incorrect": [
-    "Athens",
-    "Florence",
-    "Naples"
-   ],
-   "explanation": "It was finished in 80 AD."
-  },
-  {
-   "difficulty": 1,
-   "question": "In which city is Big Ben?",
-   "correct": "London",
-   "incorrect": [
-    "Paris",
-    "Edinburgh",
-    "Dublin"
-   ],
-   "explanation": "Big Ben is the bell in the Elizabeth Tower at Parliament."
-  },
-  {
-   "difficulty": 1,
-   "question": "In which country is Machu Picchu?",
-   "correct": "Peru",
-   "incorrect": [
-    "Mexico",
-    "Chile",
-    "Bolivia"
-   ],
-   "explanation": "The Inca site sits high in the Andes."
-  },
-  {
-   "difficulty": 1,
-   "question": "In which city is the Golden Gate Bridge?",
-   "correct": "San Francisco",
-   "incorrect": [
-    "Los Angeles",
-    "Seattle",
-    "Portland"
-   ],
-   "explanation": "It opened in 1937."
-  },
-  {
-   "difficulty": 1,
-   "question": "In which city is the Space Needle?",
-   "correct": "Seattle",
-   "incorrect": [
-    "Portland",
-    "Chicago",
-    "Houston"
-   ],
-   "explanation": "It was built for the 1962 World's Fair."
-  },
-  {
-   "difficulty": 1,
-   "question": "In which city is the Gateway Arch?",
-   "correct": "St. Louis",
-   "incorrect": [
-    "Kansas City",
-    "Chicago",
-    "Denver"
-   ],
-   "explanation": "The arch celebrates westward expansion."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which city is nicknamed 'The Big Apple'?",
-   "correct": "New York City",
-   "incorrect": [
-    "Chicago",
-    "Los Angeles",
-    "Boston"
-   ],
-   "explanation": "The name was popularized in the 1920s."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which city is nicknamed 'The Windy City'?",
-   "correct": "Chicago",
-   "incorrect": [
-    "New York City",
-    "Boston",
-    "Denver"
-   ],
-   "explanation": "Chicago sits on Lake Michigan."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which U.S. city is famous for casinos and the Strip?",
-   "correct": "Las Vegas",
-   "incorrect": [
-    "Reno",
-    "Atlantic City",
-    "Phoenix"
-   ],
-   "explanation": "Las Vegas is in the Nevada desert."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which U.S. city is home to Hollywood?",
-   "correct": "Los Angeles",
-   "incorrect": [
-    "San Diego",
-    "San Francisco",
-    "Las Vegas"
-   ],
-   "explanation": "Hollywood is a neighborhood of Los Angeles."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which city is famous for Mardi Gras and jazz?",
-   "correct": "New Orleans",
-   "incorrect": [
-    "Memphis",
-    "Atlanta",
-    "Miami"
-   ],
-   "explanation": "New Orleans is in Louisiana."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which U.S. city is known as 'Music City'?",
-   "correct": "Nashville",
-   "incorrect": [
-    "Memphis",
-    "Austin",
-    "New Orleans"
-   ],
-   "explanation": "Nashville is the home of country music."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which state is known as the Sunshine State?",
-   "correct": "Florida",
-   "incorrect": [
-    "California",
-    "Arizona",
-    "Hawaii"
-   ],
-   "explanation": "The nickname became official in 1970."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which state is known as the Lone Star State?",
-   "correct": "Texas",
-   "incorrect": [
-    "Arizona",
-    "Oklahoma",
-    "Nevada"
-   ],
-   "explanation": "It comes from the single star on the Texas flag."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which state is home to Mount Rushmore?",
-   "correct": "South Dakota",
-   "incorrect": [
-    "North Dakota",
-    "Montana",
-    "Wyoming"
-   ],
-   "explanation": "It's in the Black Hills."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which state is home to the Grand Canyon?",
-   "correct": "Arizona",
-   "incorrect": [
-    "Nevada",
-    "Utah",
-    "New Mexico"
-   ],
-   "explanation": "Grand Canyon National Park is in northern Arizona."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which state is home to Yellowstone National Park (mostly)?",
-   "correct": "Wyoming",
-   "incorrect": [
-    "Montana",
-    "Idaho",
-    "Colorado"
-   ],
-   "explanation": "Small parts reach into Montana and Idaho."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which country is home to kangaroos in the wild?",
-   "correct": "Australia",
-   "incorrect": [
-    "New Zealand",
-    "South Africa",
-    "Brazil"
-   ],
-   "explanation": "Kangaroos are native only to Australia and New Guinea."
-  },
-  {
-   "difficulty": 1,
-   "question": "What is the largest island in the world?",
-   "correct": "Greenland",
-   "incorrect": [
-    "Australia",
-    "Madagascar",
-    "Borneo"
-   ],
-   "explanation": "Australia is counted as a continent, not an island."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which country is Greenland part of?",
-   "correct": "Denmark",
-   "incorrect": [
-    "Norway",
-    "Canada",
-    "Iceland"
-   ],
-   "explanation": "Greenland is an autonomous territory of the Kingdom of Denmark."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which ocean lies between the Americas and Europe?",
-   "correct": "The Atlantic Ocean",
-   "incorrect": [
-    "The Pacific Ocean",
-    "The Indian Ocean",
-    "The Arctic Ocean"
-   ],
-   "explanation": "Columbus crossed the Atlantic in 1492."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which ocean is off the west coast of the United States?",
-   "correct": "The Pacific Ocean",
-   "incorrect": [
-    "The Atlantic Ocean",
-    "The Indian Ocean",
-    "The Arctic Ocean"
-   ],
-   "explanation": "California, Oregon and Washington face the Pacific."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which body of water lies between Florida and Mexico?",
-   "correct": "The Gulf of Mexico",
-   "incorrect": [
-    "The Caribbean Sea",
-    "Hudson Bay",
-    "The Bering Sea"
-   ],
-   "explanation": "Texas and Louisiana also border the gulf."
-  },
-  {
-   "difficulty": 1,
-   "question": "What are the five big lakes between the U.S. and Canada called?",
-   "correct": "The Great Lakes",
-   "incorrect": [
-    "The Finger Lakes",
-    "The Grand Lakes",
-    "The Northern Lakes"
-   ],
-   "explanation": "They hold about a fifth of the world's surface fresh water."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which country is home to the city of Tokyo?",
-   "correct": "Japan",
-   "incorrect": [
-    "China",
-    "South Korea",
-    "Thailand"
-   ],
-   "explanation": "Tokyo is the capital of Japan."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which country is home to the city of Toronto?",
-   "correct": "Canada",
-   "incorrect": [
-    "The United States",
-    "Australia",
-    "The United Kingdom"
-   ],
-   "explanation": "Toronto is Canada's largest city."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which country is home to Rio de Janeiro?",
-   "correct": "Brazil",
-   "incorrect": [
-    "Argentina",
-    "Portugal",
-    "Mexico"
-   ],
-   "explanation": "Rio is famous for Carnival and Christ the Redeemer."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which country is home to Sydney?",
-   "correct": "Australia",
-   "incorrect": [
-    "New Zealand",
-    "Canada",
-    "South Africa"
-   ],
-   "explanation": "Sydney has the famous Opera House."
-  },
-  {
-   "difficulty": 1,
-   "question": "What language is mainly spoken in Brazil?",
-   "correct": "Portuguese",
-   "incorrect": [
-    "Spanish",
-    "Brazilian",
-    "English"
-   ],
-   "explanation": "Brazil was a Portuguese colony."
-  },
-  {
-   "difficulty": 1,
-   "question": "What language is mainly spoken in Mexico?",
-   "correct": "Spanish",
-   "incorrect": [
-    "Portuguese",
-    "Mexican",
-    "English"
-   ],
-   "explanation": "Mexico has the most Spanish speakers of any country."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which country uses the yen?",
-   "correct": "Japan",
-   "incorrect": [
-    "China",
-    "South Korea",
-    "Vietnam"
-   ],
-   "explanation": "The yen has been Japan's currency since 1871."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which country uses the peso and borders the U.S.?",
-   "correct": "Mexico",
-   "incorrect": [
-    "Canada",
-    "Cuba",
-    "Spain"
-   ],
-   "explanation": "Several Latin American countries use pesos."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which continent has the most countries?",
-   "correct": "Africa",
-   "incorrect": [
-    "Europe",
-    "Asia",
-    "South America"
-   ],
-   "explanation": "Africa has 54 countries."
-  },
-  {
-   "difficulty": 1,
-   "question": "Death Valley is part of which desert?",
-   "correct": "The Mojave Desert",
-   "incorrect": [
-    "The Sahara",
-    "The Gobi Desert",
-    "The Atacama Desert"
-   ],
-   "explanation": "Death Valley is in the Mojave in California."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which U.S. state is famous for potatoes?",
-   "correct": "Idaho",
-   "incorrect": [
-    "Iowa",
-    "Maine",
-    "Kansas"
-   ],
-   "explanation": "Idaho grows about a third of U.S. potatoes."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which U.S. state is famous for cheese and the Green Bay Packers?",
-   "correct": "Wisconsin",
-   "incorrect": [
-    "Minnesota",
-    "Michigan",
-    "Iowa"
-   ],
-   "explanation": "Wisconsin is called America's Dairyland."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which country's flag is a red maple leaf on white with red bands?",
-   "correct": "Canada",
-   "incorrect": [
-    "Switzerland",
-    "Japan",
-    "Denmark"
-   ],
-   "explanation": "The maple leaf flag was adopted in 1965."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which country's flag is a red circle on a white background?",
-   "correct": "Japan",
-   "incorrect": [
-    "China",
-    "South Korea",
-    "Bangladesh"
-   ],
-   "explanation": "The red disc represents the sun."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which country's flag has 50 stars?",
-   "correct": "The United States",
-   "incorrect": [
-    "Australia",
-    "Brazil",
-    "China"
-   ],
-   "explanation": "Each star represents a state."
-  },
-  {
-   "difficulty": 1,
-   "question": "How many U.S. states are there?",
-   "correct": "50",
-   "incorrect": [
-    "48",
-    "52",
-    "51"
-   ],
-   "explanation": "Hawaii and Alaska became the 49th and 50th in 1959."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which country is the island of Sicily part of?",
-   "correct": "Italy",
-   "incorrect": [
-    "Greece",
-    "Spain",
-    "Malta"
-   ],
-   "explanation": "Sicily is the largest island in the Mediterranean."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which country is the city of Venice in, famous for its canals?",
-   "correct": "Italy",
-   "incorrect": [
-    "France",
-    "Greece",
-    "Spain"
-   ],
-   "explanation": "Venice is built on more than 100 small islands."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which European country is famous for tulips and windmills?",
-   "correct": "The Netherlands",
-   "incorrect": [
-    "Belgium",
-    "Denmark",
-    "Switzerland"
-   ],
-   "explanation": "Its capital is Amsterdam."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which country is famous for its Alps, chocolate and watches?",
-   "correct": "Switzerland",
-   "incorrect": [
-    "Austria",
-    "Belgium",
-    "Sweden"
-   ],
-   "explanation": "Its capital is Bern."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which country is home to Dublin?",
-   "correct": "Ireland",
-   "incorrect": [
-    "Scotland",
-    "Wales",
-    "England"
-   ],
-   "explanation": "Dublin is Ireland's capital."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which country is home to Edinburgh?",
-   "correct": "Scotland",
-   "incorrect": [
-    "Ireland",
-    "England",
-    "Wales"
-   ],
-   "explanation": "Edinburgh is Scotland's capital."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which country is home to the city of Athens?",
-   "correct": "Greece",
-   "incorrect": [
-    "Italy",
-    "Turkey",
-    "Cyprus"
-   ],
-   "explanation": "Athens is Greece's capital."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which South American country is long and thin along the Pacific coast?",
-   "correct": "Chile",
-   "incorrect": [
-    "Peru",
-    "Argentina",
-    "Ecuador"
-   ],
-   "explanation": "Chile is about 2,600 miles long but rarely over 200 miles wide."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which river is the largest in the world by water flow?",
-   "correct": "The Amazon",
-   "incorrect": [
-    "The Nile",
-    "The Mississippi",
-    "The Yangtze"
-   ],
-   "explanation": "The Amazon carries more water than the next several rivers combined."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which rainforest is the largest in the world?",
-   "correct": "The Amazon rainforest",
-   "incorrect": [
-    "The Congo rainforest",
-    "The Daintree",
-    "The Borneo rainforest"
-   ],
-   "explanation": "Most of it is in Brazil."
-  },
-  {
-   "difficulty": 1,
-   "question": "What is the imaginary line around the middle of Earth called?",
-   "correct": "The equator",
-   "incorrect": [
-    "The prime meridian",
-    "The Tropic of Cancer",
-    "The International Date Line"
-   ],
-   "explanation": "It divides the Northern and Southern Hemispheres."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which famous waterfall sits on the U.S.-Canada border?",
-   "correct": "Niagara Falls",
-   "incorrect": [
-    "Victoria Falls",
-    "Angel Falls",
-    "Yosemite Falls"
-   ],
-   "explanation": "It lies between New York and Ontario."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which U.S. state is home to Disney World?",
-   "correct": "Florida",
-   "incorrect": [
-    "California",
-    "Texas",
-    "Georgia"
-   ],
-   "explanation": "Walt Disney World is near Orlando; Disneyland is in California."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which U.S. state is home to Disneyland?",
-   "correct": "California",
-   "incorrect": [
-    "Florida",
-    "Nevada",
-    "Arizona"
-   ],
-   "explanation": "Disneyland opened in Anaheim in 1955."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which country is the city of Moscow in?",
-   "correct": "Russia",
-   "incorrect": [
-    "Ukraine",
-    "Poland",
-    "Belarus"
-   ],
-   "explanation": "Moscow is Russia's capital and largest city."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which U.S. state is home to the city of Seattle?",
-   "correct": "Washington",
-   "incorrect": [
-    "Oregon",
-    "California",
-    "Idaho"
-   ],
-   "explanation": "Washington State is not the same as Washington, D.C."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which U.S. state is home to the city of Chicago?",
-   "correct": "Illinois",
-   "incorrect": [
-    "Indiana",
-    "Michigan",
-    "Ohio"
-   ],
-   "explanation": "Springfield, not Chicago, is the capital of Illinois."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which U.S. state is home to the city of Boston?",
-   "correct": "Massachusetts",
-   "incorrect": [
-    "Connecticut",
-    "New York",
-    "Maine"
-   ],
-   "explanation": "Boston is also the state capital."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which U.S. state is home to the city of Denver?",
-   "correct": "Colorado",
-   "incorrect": [
-    "Utah",
-    "Wyoming",
-    "Kansas"
-   ],
-   "explanation": "Denver is called the Mile High City."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is the capital of Canada?",
-   "correct": "Ottawa",
-   "incorrect": [
-    "Toronto",
-    "Vancouver",
-    "Montreal"
-   ],
-   "explanation": "Ottawa was chosen as the capital in 1857."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is the capital of Australia?",
-   "correct": "Canberra",
-   "incorrect": [
-    "Sydney",
-    "Melbourne",
-    "Perth"
-   ],
-   "explanation": "Canberra was purpose-built as a compromise between Sydney and Melbourne."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is the capital of Brazil?",
-   "correct": "Brasília",
-   "incorrect": [
-    "Rio de Janeiro",
-    "São Paulo",
-    "Salvador"
-   ],
-   "explanation": "Brasília became the capital in 1960."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is the capital of Turkey?",
-   "correct": "Ankara",
-   "incorrect": [
-    "Istanbul",
-    "Izmir",
-    "Antalya"
-   ],
-   "explanation": "Istanbul is bigger, but Ankara is the capital."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is the capital of Switzerland?",
-   "correct": "Bern",
-   "incorrect": [
-    "Zurich",
-    "Geneva",
-    "Basel"
-   ],
-   "explanation": "Bern is the federal city."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is the capital of South Korea?",
-   "correct": "Seoul",
-   "incorrect": [
-    "Busan",
-    "Pyongyang",
-    "Incheon"
-   ],
-   "explanation": "Pyongyang is North Korea's capital."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is the capital of Argentina?",
-   "correct": "Buenos Aires",
-   "incorrect": [
-    "Santiago",
-    "Montevideo",
-    "Lima"
-   ],
-   "explanation": "Buenos Aires sits on the Río de la Plata."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is the capital of Ireland?",
-   "correct": "Dublin",
-   "incorrect": [
-    "Cork",
-    "Belfast",
-    "Galway"
-   ],
-   "explanation": "Belfast is the capital of Northern Ireland, part of the UK."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is the capital of Greece?",
-   "correct": "Athens",
-   "incorrect": [
-    "Sparta",
-    "Thessaloniki",
-    "Corinth"
-   ],
-   "explanation": "The Acropolis overlooks Athens."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is the capital of Portugal?",
-   "correct": "Lisbon",
-   "incorrect": [
-    "Porto",
-    "Madrid",
-    "Faro"
-   ],
-   "explanation": "Lisbon is one of Europe's oldest cities."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is the capital of Japan?",
-   "correct": "Tokyo",
-   "incorrect": [
-    "Kyoto",
-    "Osaka",
-    "Hiroshima"
-   ],
-   "explanation": "Kyoto was the old imperial capital."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is the capital of India?",
-   "correct": "New Delhi",
-   "incorrect": [
-    "Mumbai",
-    "Kolkata",
-    "Bangalore"
-   ],
-   "explanation": "Mumbai is the biggest city; New Delhi is the capital."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is the capital of Washington State?",
-   "correct": "Olympia",
-   "incorrect": [
-    "Seattle",
-    "Spokane",
-    "Tacoma"
-   ],
-   "explanation": "Olympia is at the south end of Puget Sound."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is the capital of Illinois?",
-   "correct": "Springfield",
-   "incorrect": [
-    "Chicago",
-    "Peoria",
-    "Rockford"
-   ],
-   "explanation": "Lincoln lived in Springfield before becoming president."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is the capital of Pennsylvania?",
-   "correct": "Harrisburg",
-   "incorrect": [
-    "Philadelphia",
-    "Pittsburgh",
-    "Scranton"
-   ],
-   "explanation": "Harrisburg sits on the Susquehanna River."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is the capital of Georgia (the U.S. state)?",
-   "correct": "Atlanta",
-   "incorrect": [
-    "Savannah",
-    "Augusta",
-    "Macon"
-   ],
-   "explanation": "Atlanta is also Georgia's largest city."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is the capital of Colorado?",
-   "correct": "Denver",
-   "incorrect": [
-    "Boulder",
-    "Colorado Springs",
-    "Aspen"
-   ],
-   "explanation": "Denver sits a mile above sea level."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is the capital of Massachusetts?",
-   "correct": "Boston",
-   "incorrect": [
-    "Cambridge",
-    "Worcester",
-    "Salem"
-   ],
-   "explanation": "Boston is one of the oldest U.S. cities."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is the capital of Arizona?",
-   "correct": "Phoenix",
-   "incorrect": [
-    "Tucson",
-    "Flagstaff",
-    "Mesa"
-   ],
-   "explanation": "Phoenix is the largest state capital by population."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is the capital of Nevada?",
-   "correct": "Carson City",
-   "incorrect": [
-    "Las Vegas",
-    "Reno",
-    "Henderson"
-   ],
-   "explanation": "Las Vegas is much bigger, but Carson City is the capital."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is the capital of Tennessee?",
-   "correct": "Nashville",
-   "incorrect": [
-    "Memphis",
-    "Knoxville",
-    "Chattanooga"
-   ],
-   "explanation": "Nashville is also called Music City."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is the capital of Louisiana?",
-   "correct": "Baton Rouge",
-   "incorrect": [
-    "New Orleans",
-    "Shreveport",
-    "Lafayette"
-   ],
-   "explanation": "New Orleans is bigger, but Baton Rouge is the capital."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is the capital of Hawaii?",
-   "correct": "Honolulu",
-   "incorrect": [
-    "Hilo",
-    "Maui",
-    "Pearl City"
-   ],
-   "explanation": "Honolulu is on the island of Oahu."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is the capital of Ohio?",
-   "correct": "Columbus",
-   "incorrect": [
-    "Cleveland",
-    "Cincinnati",
-    "Toledo"
-   ],
-   "explanation": "Columbus is also Ohio's biggest city."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is the capital of Michigan?",
-   "correct": "Lansing",
-   "incorrect": [
-    "Detroit",
-    "Grand Rapids",
-    "Ann Arbor"
-   ],
-   "explanation": "Detroit is the largest city."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is the longest river in the world?",
-   "correct": "The Nile",
-   "incorrect": [
-    "The Amazon",
-    "The Mississippi",
-    "The Yangtze"
-   ],
-   "explanation": "Some measurements put the Amazon longer, but the Nile is the traditional answer."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which mountain range runs along the west side of South America?",
-   "correct": "The Andes",
-   "incorrect": [
-    "The Rockies",
-    "The Alps",
-    "The Appalachians"
-   ],
-   "explanation": "The Andes are the world's longest continental mountain range."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which mountain range runs through the western United States and Canada?",
-   "correct": "The Rocky Mountains",
-   "incorrect": [
-    "The Appalachians",
-    "The Andes",
-    "The Sierra Madre"
-   ],
-   "explanation": "The Rockies stretch from New Mexico to British Columbia."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which mountain range runs along the eastern United States?",
-   "correct": "The Appalachian Mountains",
-   "incorrect": [
-    "The Rocky Mountains",
-    "The Sierra Nevada",
-    "The Cascades"
-   ],
-   "explanation": "The Appalachian Trail follows them."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is the highest mountain in North America?",
-   "correct": "Denali",
-   "incorrect": [
-    "Mount Whitney",
-    "Mount Rainier",
-    "Pikes Peak"
-   ],
-   "explanation": "Denali, in Alaska, was called Mount McKinley for a time."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is the highest mountain in Africa?",
-   "correct": "Mount Kilimanjaro",
-   "incorrect": [
-    "Mount Kenya",
-    "Mount Everest",
-    "Mount Elbrus"
-   ],
-   "explanation": "Kilimanjaro is in Tanzania."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which sea is so salty that people easily float in it?",
-   "correct": "The Dead Sea",
-   "incorrect": [
-    "The Red Sea",
-    "The Black Sea",
-    "The Caspian Sea"
-   ],
-   "explanation": "It lies between Israel, the West Bank and Jordan."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is the largest lake in the world by area?",
-   "correct": "The Caspian Sea",
-   "incorrect": [
-    "Lake Superior",
-    "Lake Victoria",
-    "Lake Baikal"
-   ],
-   "explanation": "Despite its name, it's usually counted as a lake."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which is the largest of the Great Lakes?",
-   "correct": "Lake Superior",
-   "incorrect": [
-    "Lake Michigan",
-    "Lake Huron",
-    "Lake Erie"
-   ],
-   "explanation": "Superior is the largest freshwater lake by area."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Great Lake is entirely inside the United States?",
-   "correct": "Lake Michigan",
-   "incorrect": [
-    "Lake Superior",
-    "Lake Erie",
-    "Lake Ontario"
-   ],
-   "explanation": "The other four are shared with Canada."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which canal connects the Atlantic and Pacific Oceans?",
-   "correct": "The Panama Canal",
-   "incorrect": [
-    "The Suez Canal",
-    "The Erie Canal",
-    "The Kiel Canal"
-   ],
-   "explanation": "It opened in 1914."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which canal connects the Mediterranean and Red Seas?",
-   "correct": "The Suez Canal",
-   "incorrect": [
-    "The Panama Canal",
-    "The Corinth Canal",
-    "The Kiel Canal"
-   ],
-   "explanation": "It opened in Egypt in 1869."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which country is both in Europe and Asia and has Istanbul?",
-   "correct": "Turkey",
-   "incorrect": [
-    "Greece",
-    "Russia",
-    "Iran"
-   ],
-   "explanation": "Istanbul straddles the Bosphorus Strait."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which two countries share the longest border in the world?",
-   "correct": "The United States and Canada",
-   "incorrect": [
-    "Russia and China",
-    "Argentina and Chile",
-    "Russia and Kazakhstan"
-   ],
-   "explanation": "It runs about 5,500 miles."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which country has the city of Marrakesh?",
-   "correct": "Morocco",
-   "incorrect": [
-    "Egypt",
-    "Tunisia",
-    "Algeria"
-   ],
-   "explanation": "Marrakesh is famous for its markets."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which country has the city of Cape Town?",
-   "correct": "South Africa",
-   "incorrect": [
-    "Kenya",
-    "Nigeria",
-    "Egypt"
-   ],
-   "explanation": "Table Mountain overlooks Cape Town."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which country has the city of Mumbai?",
-   "correct": "India",
-   "incorrect": [
-    "Pakistan",
-    "Bangladesh",
-    "Sri Lanka"
-   ],
-   "explanation": "Mumbai was formerly called Bombay."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which country has the city of Barcelona?",
-   "correct": "Spain",
-   "incorrect": [
-    "Portugal",
-    "Italy",
-    "France"
-   ],
-   "explanation": "Barcelona is the capital of Catalonia."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which country has the city of Munich?",
-   "correct": "Germany",
-   "incorrect": [
-    "Austria",
-    "Switzerland",
-    "Poland"
-   ],
-   "explanation": "Munich hosts Oktoberfest."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which country has the city of Amsterdam?",
-   "correct": "The Netherlands",
-   "incorrect": [
-    "Belgium",
-    "Denmark",
-    "Germany"
-   ],
-   "explanation": "Amsterdam is the Dutch capital."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which country has the city of Vancouver?",
-   "correct": "Canada",
-   "incorrect": [
-    "The United States",
-    "Australia",
-    "New Zealand"
-   ],
-   "explanation": "Vancouver is in British Columbia."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which country has the city of Shanghai?",
-   "correct": "China",
-   "incorrect": [
-    "Japan",
-    "South Korea",
-    "Taiwan"
-   ],
-   "explanation": "Shanghai is China's largest city."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which country has the city of Havana?",
-   "correct": "Cuba",
-   "incorrect": [
-    "Mexico",
-    "Puerto Rico",
-    "The Dominican Republic"
-   ],
-   "explanation": "Havana is Cuba's capital."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which country has the city of Bangkok?",
-   "correct": "Thailand",
-   "incorrect": [
-    "Vietnam",
-    "Cambodia",
-    "Malaysia"
-   ],
-   "explanation": "Bangkok is Thailand's capital."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Hawaiian island is home to Honolulu?",
-   "correct": "Oahu",
-   "incorrect": [
-    "Maui",
-    "Kauai",
-    "The Big Island"
-   ],
-   "explanation": "Pearl Harbor is also on Oahu."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which U.S. state has the most people?",
-   "correct": "California",
-   "incorrect": [
-    "Texas",
-    "Florida",
-    "New York"
-   ],
-   "explanation": "California has nearly 40 million residents."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which state is called the Empire State?",
-   "correct": "New York",
-   "incorrect": [
-    "Pennsylvania",
-    "Massachusetts",
-    "Virginia"
-   ],
-   "explanation": "The Empire State Building is named after the nickname."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which state is called the Golden State?",
-   "correct": "California",
-   "incorrect": [
-    "Nevada",
-    "Arizona",
-    "Colorado"
-   ],
-   "explanation": "The name comes from the Gold Rush."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which state is called the Garden State?",
-   "correct": "New Jersey",
-   "incorrect": [
-    "Delaware",
-    "Connecticut",
-    "Maryland"
-   ],
-   "explanation": "It's printed on New Jersey license plates."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which state is called the Peach State?",
-   "correct": "Georgia",
-   "incorrect": [
-    "South Carolina",
-    "Alabama",
-    "Florida"
-   ],
-   "explanation": "Georgia has long been known for peaches."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which state is called the Bluegrass State?",
-   "correct": "Kentucky",
-   "incorrect": [
-    "Tennessee",
-    "Virginia",
-    "West Virginia"
-   ],
-   "explanation": "Kentucky is famous for horse racing."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which state is home to the city of Detroit?",
-   "correct": "Michigan",
-   "incorrect": [
-    "Ohio",
-    "Illinois",
-    "Indiana"
-   ],
-   "explanation": "Detroit is called the Motor City."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which state is home to the city of Miami?",
-   "correct": "Florida",
-   "incorrect": [
-    "Georgia",
-    "Alabama",
-    "South Carolina"
-   ],
-   "explanation": "Miami is on Florida's southeast coast."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which state is home to the city of Phoenix?",
-   "correct": "Arizona",
-   "incorrect": [
-    "New Mexico",
-    "Nevada",
-    "Texas"
-   ],
-   "explanation": "Phoenix is Arizona's capital."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which state is home to the city of Portland and the city of Eugene?",
-   "correct": "Oregon",
-   "incorrect": [
-    "Washington",
-    "Maine",
-    "Idaho"
-   ],
-   "explanation": "Maine also has a Portland, but not a Eugene."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which state borders Texas to the north, mostly along the Red River?",
-   "correct": "Oklahoma",
-   "incorrect": [
-    "Kansas",
-    "Arkansas",
-    "New Mexico"
-   ],
-   "explanation": "The Red River forms much of the border."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which river forms much of the border between Texas and Mexico?",
-   "correct": "The Rio Grande",
-   "incorrect": [
-    "The Colorado River",
-    "The Red River",
-    "The Pecos River"
-   ],
-   "explanation": "In Mexico it's called the Río Bravo."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which big city sits near where the Mississippi River meets the Gulf of Mexico?",
-   "correct": "New Orleans",
-   "incorrect": [
-    "Memphis",
-    "St. Louis",
-    "Baton Rouge"
-   ],
-   "explanation": "The river empties into the Gulf of Mexico below New Orleans."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which island country lies just south of Florida?",
-   "correct": "Cuba",
-   "incorrect": [
-    "Jamaica",
-    "Haiti",
-    "The Bahamas"
-   ],
-   "explanation": "Cuba is about 90 miles from Key West."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which U.S. territory is a Caribbean island whose people are U.S. citizens?",
-   "correct": "Puerto Rico",
-   "incorrect": [
-    "Cuba",
-    "Jamaica",
-    "Bermuda"
-   ],
-   "explanation": "Puerto Ricans have been U.S. citizens since 1917."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Southeast Asian country has the most active volcanoes?",
-   "correct": "Indonesia",
-   "incorrect": [
-    "Thailand",
-    "Vietnam",
-    "Malaysia"
-   ],
-   "explanation": "Indonesia has more active volcanoes than any other country."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which desert covers much of Mongolia and northern China?",
-   "correct": "The Gobi Desert",
-   "incorrect": [
-    "The Sahara",
-    "The Mojave",
-    "The Kalahari"
-   ],
-   "explanation": "The Gobi is a cold desert."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is the smallest country in the world?",
-   "correct": "Vatican City",
-   "incorrect": [
-    "Monaco",
-    "San Marino",
-    "Liechtenstein"
-   ],
-   "explanation": "It's about 0.2 square miles, inside Rome."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which country is completely surrounded by South Africa?",
-   "correct": "Lesotho",
-   "incorrect": [
-    "Eswatini",
-    "Botswana",
-    "Namibia"
-   ],
-   "explanation": "Lesotho is a mountain kingdom."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which country is home to Mount Fuji?",
-   "correct": "Japan",
-   "incorrect": [
-    "China",
-    "South Korea",
-    "Nepal"
-   ],
-   "explanation": "Fuji is a volcano near Tokyo."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which country is home to Bali?",
-   "correct": "Indonesia",
-   "incorrect": [
-    "Thailand",
-    "The Philippines",
-    "Malaysia"
-   ],
-   "explanation": "Bali is one of Indonesia's 17,000 islands."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which country is home to the Outback?",
-   "correct": "Australia",
-   "incorrect": [
-    "South Africa",
-    "New Zealand",
-    "Argentina"
-   ],
-   "explanation": "The Outback is Australia's vast, dry interior."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which country is home to the fjords and the city of Bergen?",
-   "correct": "Norway",
-   "incorrect": [
-    "Sweden",
-    "Finland",
-    "Iceland"
-   ],
-   "explanation": "Norway's coast is lined with fjords."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which country is known as the Land of the Rising Sun?",
-   "correct": "Japan",
-   "incorrect": [
-    "China",
-    "South Korea",
-    "Thailand"
-   ],
-   "explanation": "The Japanese name Nihon means 'origin of the sun'."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which country is home to the Serengeti?",
-   "correct": "Tanzania",
-   "incorrect": [
-    "South Africa",
-    "Egypt",
-    "Nigeria"
-   ],
-   "explanation": "The Serengeti is famous for its great migration."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which line of longitude passes through Greenwich, London?",
-   "correct": "The prime meridian",
-   "incorrect": [
-    "The equator",
-    "The Tropic of Capricorn",
-    "The International Date Line"
-   ],
-   "explanation": "It's 0 degrees longitude."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which African country has the most people?",
-   "correct": "Nigeria",
-   "incorrect": [
-    "Egypt",
-    "South Africa",
-    "Ethiopia"
-   ],
-   "explanation": "Nigeria has more than 200 million people."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which country is both a country and a continent?",
-   "correct": "Australia",
-   "incorrect": [
-    "Greenland",
-    "Antarctica",
-    "Madagascar"
-   ],
-   "explanation": "Australia is the only country that's also a whole continent."
-  }
- ]
+  "pack": "core-easy",
+  "category": "geography",
+  "questions": [
+    {
+      "difficulty": 1,
+      "question": "What is the largest ocean on Earth?",
+      "correct": "The Pacific Ocean",
+      "incorrect": [
+        "The Atlantic Ocean",
+        "The Indian Ocean",
+        "The Arctic Ocean"
+      ],
+      "explanation": "The Pacific covers about a third of Earth's surface."
+    },
+    {
+      "difficulty": 1,
+      "question": "What is the largest country in the world by area?",
+      "correct": "Russia",
+      "incorrect": [
+        "Canada",
+        "China",
+        "The United States"
+      ],
+      "explanation": "Russia spans 11 time zones."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which continent is Egypt in?",
+      "correct": "Africa",
+      "incorrect": [
+        "Asia",
+        "Europe",
+        "South America"
+      ],
+      "explanation": "Egypt is in northeast Africa, though the Sinai Peninsula reaches into Asia."
+    },
+    {
+      "difficulty": 1,
+      "question": "What is the capital of France?",
+      "correct": "Paris",
+      "incorrect": [
+        "Lyon",
+        "Marseille",
+        "Nice"
+      ],
+      "explanation": "Paris sits on the Seine River."
+    },
+    {
+      "difficulty": 1,
+      "question": "What is the capital of the United Kingdom?",
+      "correct": "London",
+      "incorrect": [
+        "Manchester",
+        "Edinburgh",
+        "Liverpool"
+      ],
+      "explanation": "London sits on the River Thames."
+    },
+    {
+      "difficulty": 1,
+      "question": "What is the capital of Italy?",
+      "correct": "Rome",
+      "incorrect": [
+        "Milan",
+        "Venice",
+        "Naples"
+      ],
+      "explanation": "Rome is home to the Colosseum and Vatican City."
+    },
+    {
+      "difficulty": 1,
+      "question": "What is the capital of Spain?",
+      "correct": "Madrid",
+      "incorrect": [
+        "Barcelona",
+        "Seville",
+        "Valencia"
+      ],
+      "explanation": "Madrid sits near the center of the country."
+    },
+    {
+      "difficulty": 1,
+      "question": "What is the capital of Germany?",
+      "correct": "Berlin",
+      "incorrect": [
+        "Munich",
+        "Hamburg",
+        "Frankfurt"
+      ],
+      "explanation": "Berlin became the capital of reunified Germany in 1990."
+    },
+    {
+      "difficulty": 1,
+      "question": "What is the capital of Russia?",
+      "correct": "Moscow",
+      "incorrect": [
+        "Saint Petersburg",
+        "Kyiv",
+        "Minsk"
+      ],
+      "explanation": "The Kremlin is in Moscow."
+    },
+    {
+      "difficulty": 1,
+      "question": "What is the capital of China?",
+      "correct": "Beijing",
+      "incorrect": [
+        "Shanghai",
+        "Hong Kong",
+        "Guangzhou"
+      ],
+      "explanation": "Beijing is home to the Forbidden City."
+    },
+    {
+      "difficulty": 1,
+      "question": "What is the capital of Mexico?",
+      "correct": "Mexico City",
+      "incorrect": [
+        "Cancún",
+        "Guadalajara",
+        "Tijuana"
+      ],
+      "explanation": "Mexico City was built on the site of the Aztec capital Tenochtitlan."
+    },
+    {
+      "difficulty": 1,
+      "question": "What is the capital of Egypt?",
+      "correct": "Cairo",
+      "incorrect": [
+        "Alexandria",
+        "Giza",
+        "Luxor"
+      ],
+      "explanation": "Cairo sits on the Nile."
+    },
+    {
+      "difficulty": 1,
+      "question": "What is the capital of the United States?",
+      "correct": "Washington, D.C.",
+      "incorrect": [
+        "New York City",
+        "Philadelphia",
+        "Boston"
+      ],
+      "explanation": "D.C. stands for District of Columbia."
+    },
+    {
+      "difficulty": 1,
+      "question": "What is the capital of Texas?",
+      "correct": "Austin",
+      "incorrect": [
+        "Houston",
+        "Dallas",
+        "San Antonio"
+      ],
+      "explanation": "Austin is the state capital; Houston is the biggest city."
+    },
+    {
+      "difficulty": 1,
+      "question": "What is the capital of California?",
+      "correct": "Sacramento",
+      "incorrect": [
+        "Los Angeles",
+        "San Francisco",
+        "San Diego"
+      ],
+      "explanation": "Sacramento has been the capital since 1854."
+    },
+    {
+      "difficulty": 1,
+      "question": "What is the capital of Florida?",
+      "correct": "Tallahassee",
+      "incorrect": [
+        "Miami",
+        "Orlando",
+        "Tampa"
+      ],
+      "explanation": "Tallahassee is in the Florida Panhandle."
+    },
+    {
+      "difficulty": 1,
+      "question": "What is the capital of New York State?",
+      "correct": "Albany",
+      "incorrect": [
+        "New York City",
+        "Buffalo",
+        "Rochester"
+      ],
+      "explanation": "Albany sits on the Hudson River."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which U.S. state is the largest by area?",
+      "correct": "Alaska",
+      "incorrect": [
+        "Texas",
+        "California",
+        "Montana"
+      ],
+      "explanation": "Alaska is more than twice the size of Texas."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which U.S. state is made up entirely of islands?",
+      "correct": "Hawaii",
+      "incorrect": [
+        "Alaska",
+        "Florida",
+        "Rhode Island"
+      ],
+      "explanation": "Hawaii is a chain of volcanic islands in the Pacific."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which U.S. state is the smallest by area?",
+      "correct": "Rhode Island",
+      "incorrect": [
+        "Delaware",
+        "Connecticut",
+        "Vermont"
+      ]
+    },
+    {
+      "difficulty": 1,
+      "question": "Which country is directly north of the United States?",
+      "correct": "Canada",
+      "incorrect": [
+        "Mexico",
+        "Russia",
+        "Greenland"
+      ],
+      "explanation": "The U.S.-Canada border is the world's longest international border."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which country is directly south of the United States?",
+      "correct": "Mexico",
+      "incorrect": [
+        "Canada",
+        "Cuba",
+        "Guatemala"
+      ],
+      "explanation": "The U.S.-Mexico border runs about 1,950 miles."
+    },
+    {
+      "difficulty": 1,
+      "question": "What is the longest river in the United States?",
+      "correct": "The Missouri River",
+      "incorrect": [
+        "The Mississippi River",
+        "The Colorado River",
+        "The Ohio River"
+      ],
+      "explanation": "The Missouri is slightly longer than the Mississippi."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which river flows through Egypt?",
+      "correct": "The Nile",
+      "incorrect": [
+        "The Amazon",
+        "The Tigris",
+        "The Congo"
+      ],
+      "explanation": "Nearly all Egyptians live along the Nile."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which river flows through the Grand Canyon?",
+      "correct": "The Colorado River",
+      "incorrect": [
+        "The Mississippi River",
+        "The Rio Grande",
+        "The Snake River"
+      ],
+      "explanation": "The river carved the canyon over millions of years."
+    },
+    {
+      "difficulty": 1,
+      "question": "What is the tallest mountain in the world?",
+      "correct": "Mount Everest",
+      "incorrect": [
+        "K2",
+        "Mount Kilimanjaro",
+        "Denali"
+      ],
+      "explanation": "Everest is on the Nepal-China border."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which mountain range is Mount Everest in?",
+      "correct": "The Himalayas",
+      "incorrect": [
+        "The Andes",
+        "The Alps",
+        "The Rockies"
+      ],
+      "explanation": "Everest sits on the Nepal-China border in the Himalayas."
+    },
+    {
+      "difficulty": 1,
+      "question": "What is the largest desert in Africa?",
+      "correct": "The Sahara",
+      "incorrect": [
+        "The Kalahari",
+        "The Gobi",
+        "The Namib"
+      ],
+      "explanation": "The Sahara is nearly as big as the United States."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which country is shaped like a boot?",
+      "correct": "Italy",
+      "incorrect": [
+        "Greece",
+        "Spain",
+        "Portugal"
+      ],
+      "explanation": "Sicily is the 'football' at the toe."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which country has the most people?",
+      "correct": "India",
+      "incorrect": [
+        "China",
+        "The United States",
+        "Indonesia"
+      ],
+      "explanation": "India passed China in 2023."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which continent is Brazil in?",
+      "correct": "South America",
+      "incorrect": [
+        "Africa",
+        "North America",
+        "Central America"
+      ],
+      "explanation": "Brazil is the largest country in South America."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which continent is Australia in?",
+      "correct": "Oceania",
+      "incorrect": [
+        "Asia",
+        "Africa",
+        "Antarctica"
+      ],
+      "explanation": "Australia is the main landmass of Oceania (sometimes called the Australian continent)."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which continent is the coldest?",
+      "correct": "Antarctica",
+      "incorrect": [
+        "Asia",
+        "Europe",
+        "North America"
+      ],
+      "explanation": "Antarctica holds the record for the lowest temperature on Earth."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which is the largest continent?",
+      "correct": "Asia",
+      "incorrect": [
+        "Africa",
+        "North America",
+        "Europe"
+      ],
+      "explanation": "Asia covers about 30% of Earth's land."
+    },
+    {
+      "difficulty": 1,
+      "question": "In which city is the Eiffel Tower?",
+      "correct": "Paris",
+      "incorrect": [
+        "London",
+        "Rome",
+        "Brussels"
+      ],
+      "explanation": "It was finished in 1889."
+    },
+    {
+      "difficulty": 1,
+      "question": "In which city is the Statue of Liberty?",
+      "correct": "New York City",
+      "incorrect": [
+        "Boston",
+        "Philadelphia",
+        "Washington, D.C."
+      ],
+      "explanation": "It stands on Liberty Island in New York Harbor."
+    },
+    {
+      "difficulty": 1,
+      "question": "In which country is the Great Wall?",
+      "correct": "China",
+      "incorrect": [
+        "Japan",
+        "Mongolia",
+        "Korea"
+      ],
+      "explanation": "Its sections run thousands of miles across northern China."
+    },
+    {
+      "difficulty": 1,
+      "question": "In which country are the Pyramids of Giza?",
+      "correct": "Egypt",
+      "incorrect": [
+        "Mexico",
+        "Sudan",
+        "Iraq"
+      ],
+      "explanation": "They stand just outside Cairo."
+    },
+    {
+      "difficulty": 1,
+      "question": "In which country is the Taj Mahal?",
+      "correct": "India",
+      "incorrect": [
+        "Pakistan",
+        "Iran",
+        "Bangladesh"
+      ],
+      "explanation": "It's in Agra, in northern India."
+    },
+    {
+      "difficulty": 1,
+      "question": "In which city is the Colosseum?",
+      "correct": "Rome",
+      "incorrect": [
+        "Athens",
+        "Florence",
+        "Naples"
+      ],
+      "explanation": "It was finished in 80 AD."
+    },
+    {
+      "difficulty": 1,
+      "question": "In which city is Big Ben?",
+      "correct": "London",
+      "incorrect": [
+        "Paris",
+        "Edinburgh",
+        "Dublin"
+      ],
+      "explanation": "Big Ben is the bell in the Elizabeth Tower at Parliament."
+    },
+    {
+      "difficulty": 1,
+      "question": "In which country is Machu Picchu?",
+      "correct": "Peru",
+      "incorrect": [
+        "Mexico",
+        "Chile",
+        "Bolivia"
+      ],
+      "explanation": "The Inca site sits high in the Andes."
+    },
+    {
+      "difficulty": 1,
+      "question": "In which city is the Golden Gate Bridge?",
+      "correct": "San Francisco",
+      "incorrect": [
+        "Los Angeles",
+        "Seattle",
+        "Portland"
+      ],
+      "explanation": "It opened in 1937."
+    },
+    {
+      "difficulty": 1,
+      "question": "In which city is the Space Needle?",
+      "correct": "Seattle",
+      "incorrect": [
+        "Portland",
+        "Chicago",
+        "Houston"
+      ],
+      "explanation": "It was built for the 1962 World's Fair."
+    },
+    {
+      "difficulty": 1,
+      "question": "In which city is the Gateway Arch?",
+      "correct": "St. Louis",
+      "incorrect": [
+        "Kansas City",
+        "Chicago",
+        "Denver"
+      ],
+      "explanation": "The arch celebrates westward expansion."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which city is nicknamed 'The Big Apple'?",
+      "correct": "New York City",
+      "incorrect": [
+        "Chicago",
+        "Los Angeles",
+        "Boston"
+      ],
+      "explanation": "The name was popularized in the 1920s."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which city is nicknamed 'The Windy City'?",
+      "correct": "Chicago",
+      "incorrect": [
+        "New York City",
+        "Boston",
+        "Denver"
+      ],
+      "explanation": "Chicago sits on Lake Michigan."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which U.S. city is famous for casinos and the Strip?",
+      "correct": "Las Vegas",
+      "incorrect": [
+        "Reno",
+        "Atlantic City",
+        "Phoenix"
+      ],
+      "explanation": "Las Vegas is in the Nevada desert."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which U.S. city is home to Hollywood?",
+      "correct": "Los Angeles",
+      "incorrect": [
+        "San Diego",
+        "San Francisco",
+        "Las Vegas"
+      ],
+      "explanation": "Hollywood is a neighborhood of Los Angeles."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which city is famous for Mardi Gras and jazz?",
+      "correct": "New Orleans",
+      "incorrect": [
+        "Memphis",
+        "Atlanta",
+        "Miami"
+      ],
+      "explanation": "New Orleans is in Louisiana."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which U.S. city is known as 'Music City'?",
+      "correct": "Nashville",
+      "incorrect": [
+        "Memphis",
+        "Austin",
+        "New Orleans"
+      ],
+      "explanation": "Nashville is the home of country music."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which state is known as the Sunshine State?",
+      "correct": "Florida",
+      "incorrect": [
+        "California",
+        "Arizona",
+        "Hawaii"
+      ],
+      "explanation": "The nickname became official in 1970."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which state is known as the Lone Star State?",
+      "correct": "Texas",
+      "incorrect": [
+        "Arizona",
+        "Oklahoma",
+        "Nevada"
+      ],
+      "explanation": "It comes from the single star on the Texas flag."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which state is home to Mount Rushmore?",
+      "correct": "South Dakota",
+      "incorrect": [
+        "North Dakota",
+        "Montana",
+        "Wyoming"
+      ],
+      "explanation": "It's in the Black Hills."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which state is home to the Grand Canyon?",
+      "correct": "Arizona",
+      "incorrect": [
+        "Nevada",
+        "Utah",
+        "New Mexico"
+      ],
+      "explanation": "Grand Canyon National Park is in northern Arizona."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which state is home to Yellowstone National Park (mostly)?",
+      "correct": "Wyoming",
+      "incorrect": [
+        "Montana",
+        "Idaho",
+        "Colorado"
+      ],
+      "explanation": "Small parts reach into Montana and Idaho."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which country is home to kangaroos in the wild?",
+      "correct": "Australia",
+      "incorrect": [
+        "New Zealand",
+        "South Africa",
+        "Brazil"
+      ],
+      "explanation": "Kangaroos are native only to Australia and New Guinea."
+    },
+    {
+      "difficulty": 1,
+      "question": "What is the largest island in the world?",
+      "correct": "Greenland",
+      "incorrect": [
+        "Australia",
+        "Madagascar",
+        "Borneo"
+      ],
+      "explanation": "Australia is counted as a continent, not an island."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which country is Greenland part of?",
+      "correct": "Denmark",
+      "incorrect": [
+        "Norway",
+        "Canada",
+        "Iceland"
+      ],
+      "explanation": "Greenland is an autonomous territory of the Kingdom of Denmark."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which ocean lies between the Americas and Europe?",
+      "correct": "The Atlantic Ocean",
+      "incorrect": [
+        "The Pacific Ocean",
+        "The Indian Ocean",
+        "The Arctic Ocean"
+      ],
+      "explanation": "Columbus crossed the Atlantic in 1492."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which ocean is off the west coast of the United States?",
+      "correct": "The Pacific Ocean",
+      "incorrect": [
+        "The Atlantic Ocean",
+        "The Indian Ocean",
+        "The Arctic Ocean"
+      ],
+      "explanation": "California, Oregon and Washington face the Pacific."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which body of water lies between Florida and Mexico?",
+      "correct": "The Gulf of Mexico",
+      "incorrect": [
+        "The Caribbean Sea",
+        "Hudson Bay",
+        "The Bering Sea"
+      ],
+      "explanation": "Texas and Louisiana also border the gulf."
+    },
+    {
+      "difficulty": 1,
+      "question": "What are the five big lakes between the U.S. and Canada called?",
+      "correct": "The Great Lakes",
+      "incorrect": [
+        "The Finger Lakes",
+        "The Grand Lakes",
+        "The Northern Lakes"
+      ],
+      "explanation": "They hold about a fifth of the world's surface fresh water."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which country is home to the city of Tokyo?",
+      "correct": "Japan",
+      "incorrect": [
+        "China",
+        "South Korea",
+        "Thailand"
+      ],
+      "explanation": "Tokyo is the capital of Japan."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which country is home to the city of Toronto?",
+      "correct": "Canada",
+      "incorrect": [
+        "The United States",
+        "Australia",
+        "The United Kingdom"
+      ],
+      "explanation": "Toronto is Canada's largest city."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which country is home to Rio de Janeiro?",
+      "correct": "Brazil",
+      "incorrect": [
+        "Argentina",
+        "Portugal",
+        "Mexico"
+      ],
+      "explanation": "Rio is famous for Carnival and Christ the Redeemer."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which country is home to Sydney?",
+      "correct": "Australia",
+      "incorrect": [
+        "New Zealand",
+        "Canada",
+        "South Africa"
+      ],
+      "explanation": "Sydney has the famous Opera House."
+    },
+    {
+      "difficulty": 1,
+      "question": "What language is mainly spoken in Brazil?",
+      "correct": "Portuguese",
+      "incorrect": [
+        "Spanish",
+        "Brazilian",
+        "English"
+      ],
+      "explanation": "Brazil was a Portuguese colony."
+    },
+    {
+      "difficulty": 1,
+      "question": "What language is mainly spoken in Mexico?",
+      "correct": "Spanish",
+      "incorrect": [
+        "Portuguese",
+        "Mexican",
+        "English"
+      ],
+      "explanation": "Mexico has the most Spanish speakers of any country."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which country uses the yen?",
+      "correct": "Japan",
+      "incorrect": [
+        "China",
+        "South Korea",
+        "Vietnam"
+      ],
+      "explanation": "The yen has been Japan's currency since 1871."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which country uses the peso and borders the U.S.?",
+      "correct": "Mexico",
+      "incorrect": [
+        "Canada",
+        "Cuba",
+        "Spain"
+      ],
+      "explanation": "Several Latin American countries use pesos."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which continent has the most countries?",
+      "correct": "Africa",
+      "incorrect": [
+        "Europe",
+        "Asia",
+        "South America"
+      ],
+      "explanation": "Africa has 54 countries."
+    },
+    {
+      "difficulty": 1,
+      "question": "Death Valley is part of which desert?",
+      "correct": "The Mojave Desert",
+      "incorrect": [
+        "The Sahara",
+        "The Gobi Desert",
+        "The Atacama Desert"
+      ],
+      "explanation": "Death Valley is in the Mojave in California."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which U.S. state is famous for potatoes?",
+      "correct": "Idaho",
+      "incorrect": [
+        "Iowa",
+        "Maine",
+        "Kansas"
+      ],
+      "explanation": "Idaho grows about a third of U.S. potatoes."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which U.S. state is famous for cheese and the Green Bay Packers?",
+      "correct": "Wisconsin",
+      "incorrect": [
+        "Minnesota",
+        "Michigan",
+        "Iowa"
+      ],
+      "explanation": "Wisconsin is called America's Dairyland."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which country's flag is a red maple leaf on white with red bands?",
+      "correct": "Canada",
+      "incorrect": [
+        "Switzerland",
+        "Japan",
+        "Denmark"
+      ],
+      "explanation": "The maple leaf flag was adopted in 1965."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which country's flag is a red circle on a white background?",
+      "correct": "Japan",
+      "incorrect": [
+        "China",
+        "South Korea",
+        "Bangladesh"
+      ],
+      "explanation": "The red disc represents the sun."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which country's flag has 50 stars?",
+      "correct": "The United States",
+      "incorrect": [
+        "Australia",
+        "Brazil",
+        "China"
+      ],
+      "explanation": "Each star represents a state."
+    },
+    {
+      "difficulty": 1,
+      "question": "How many U.S. states are there?",
+      "correct": "50",
+      "incorrect": [
+        "48",
+        "52",
+        "51"
+      ]
+    },
+    {
+      "difficulty": 1,
+      "question": "Which country is the island of Sicily part of?",
+      "correct": "Italy",
+      "incorrect": [
+        "Greece",
+        "Spain",
+        "Malta"
+      ],
+      "explanation": "Sicily is the largest island in the Mediterranean."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which country is the city of Venice in, famous for its canals?",
+      "correct": "Italy",
+      "incorrect": [
+        "France",
+        "Greece",
+        "Spain"
+      ],
+      "explanation": "Venice is built on more than 100 small islands."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which European country is famous for tulips and windmills?",
+      "correct": "The Netherlands",
+      "incorrect": [
+        "Belgium",
+        "Denmark",
+        "Switzerland"
+      ],
+      "explanation": "Its capital is Amsterdam."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which country is famous for its Alps, chocolate and watches?",
+      "correct": "Switzerland",
+      "incorrect": [
+        "Austria",
+        "Belgium",
+        "Sweden"
+      ],
+      "explanation": "Its capital is Bern."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which country is home to Dublin?",
+      "correct": "Ireland",
+      "incorrect": [
+        "Scotland",
+        "Wales",
+        "England"
+      ],
+      "explanation": "Dublin is Ireland's capital."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which country is home to Edinburgh?",
+      "correct": "Scotland",
+      "incorrect": [
+        "Ireland",
+        "England",
+        "Wales"
+      ],
+      "explanation": "Edinburgh is Scotland's capital."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which country is home to the city of Athens?",
+      "correct": "Greece",
+      "incorrect": [
+        "Italy",
+        "Turkey",
+        "Cyprus"
+      ],
+      "explanation": "Athens is Greece's capital."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which South American country is long and thin along the Pacific coast?",
+      "correct": "Chile",
+      "incorrect": [
+        "Peru",
+        "Argentina",
+        "Ecuador"
+      ],
+      "explanation": "Chile is about 2,600 miles long but rarely over 200 miles wide."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which river is the largest in the world by water flow?",
+      "correct": "The Amazon",
+      "incorrect": [
+        "The Nile",
+        "The Mississippi",
+        "The Yangtze"
+      ],
+      "explanation": "The Amazon carries more water than the next several rivers combined."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which rainforest is the largest in the world?",
+      "correct": "The Amazon rainforest",
+      "incorrect": [
+        "The Congo rainforest",
+        "The Daintree",
+        "The Borneo rainforest"
+      ],
+      "explanation": "Most of it is in Brazil."
+    },
+    {
+      "difficulty": 1,
+      "question": "What is the imaginary line around the middle of Earth called?",
+      "correct": "The equator",
+      "incorrect": [
+        "The prime meridian",
+        "The Tropic of Cancer",
+        "The International Date Line"
+      ],
+      "explanation": "It divides the Northern and Southern Hemispheres."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which famous waterfall sits on the U.S.-Canada border?",
+      "correct": "Niagara Falls",
+      "incorrect": [
+        "Victoria Falls",
+        "Angel Falls",
+        "Yosemite Falls"
+      ],
+      "explanation": "It lies between New York and Ontario."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which U.S. state is home to Disney World?",
+      "correct": "Florida",
+      "incorrect": [
+        "California",
+        "Texas",
+        "Georgia"
+      ],
+      "explanation": "Walt Disney World is near Orlando; Disneyland is in California."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which U.S. state is home to Disneyland?",
+      "correct": "California",
+      "incorrect": [
+        "Florida",
+        "Nevada",
+        "Arizona"
+      ],
+      "explanation": "Disneyland opened in Anaheim in 1955."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which country is the city of Moscow in?",
+      "correct": "Russia",
+      "incorrect": [
+        "Ukraine",
+        "Poland",
+        "Belarus"
+      ],
+      "explanation": "Moscow is Russia's capital and largest city."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which U.S. state is home to the city of Seattle?",
+      "correct": "Washington",
+      "incorrect": [
+        "Oregon",
+        "California",
+        "Idaho"
+      ],
+      "explanation": "Washington State is not the same as Washington, D.C."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which U.S. state is home to the city of Chicago?",
+      "correct": "Illinois",
+      "incorrect": [
+        "Indiana",
+        "Michigan",
+        "Ohio"
+      ],
+      "explanation": "Springfield, not Chicago, is the capital of Illinois."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which U.S. state is home to the city of Boston?",
+      "correct": "Massachusetts",
+      "incorrect": [
+        "Connecticut",
+        "New York",
+        "Maine"
+      ],
+      "explanation": "Boston is also the state capital."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which U.S. state is home to the city of Denver?",
+      "correct": "Colorado",
+      "incorrect": [
+        "Utah",
+        "Wyoming",
+        "Kansas"
+      ],
+      "explanation": "Denver is called the Mile High City."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is the capital of Canada?",
+      "correct": "Ottawa",
+      "incorrect": [
+        "Toronto",
+        "Vancouver",
+        "Montreal"
+      ],
+      "explanation": "Ottawa was chosen as the capital in 1857."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is the capital of Australia?",
+      "correct": "Canberra",
+      "incorrect": [
+        "Sydney",
+        "Melbourne",
+        "Perth"
+      ],
+      "explanation": "Canberra was purpose-built as a compromise between Sydney and Melbourne."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is the capital of Brazil?",
+      "correct": "Brasília",
+      "incorrect": [
+        "Rio de Janeiro",
+        "São Paulo",
+        "Salvador"
+      ],
+      "explanation": "Brasília became the capital in 1960."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is the capital of Turkey?",
+      "correct": "Ankara",
+      "incorrect": [
+        "Istanbul",
+        "Izmir",
+        "Antalya"
+      ],
+      "explanation": "Istanbul is bigger, but Ankara is the capital."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is the capital of Switzerland?",
+      "correct": "Bern",
+      "incorrect": [
+        "Zurich",
+        "Geneva",
+        "Basel"
+      ],
+      "explanation": "Bern is the federal city."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is the capital of South Korea?",
+      "correct": "Seoul",
+      "incorrect": [
+        "Busan",
+        "Pyongyang",
+        "Incheon"
+      ],
+      "explanation": "Pyongyang is North Korea's capital."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is the capital of Argentina?",
+      "correct": "Buenos Aires",
+      "incorrect": [
+        "Santiago",
+        "Montevideo",
+        "Lima"
+      ],
+      "explanation": "Buenos Aires sits on the Río de la Plata."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is the capital of Ireland?",
+      "correct": "Dublin",
+      "incorrect": [
+        "Cork",
+        "Belfast",
+        "Galway"
+      ],
+      "explanation": "Belfast is the capital of Northern Ireland, part of the UK."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is the capital of Greece?",
+      "correct": "Athens",
+      "incorrect": [
+        "Sparta",
+        "Thessaloniki",
+        "Corinth"
+      ],
+      "explanation": "The Acropolis overlooks Athens."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is the capital of Portugal?",
+      "correct": "Lisbon",
+      "incorrect": [
+        "Porto",
+        "Madrid",
+        "Faro"
+      ],
+      "explanation": "Lisbon is one of Europe's oldest cities."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is the capital of Japan?",
+      "correct": "Tokyo",
+      "incorrect": [
+        "Kyoto",
+        "Osaka",
+        "Hiroshima"
+      ],
+      "explanation": "Kyoto was the old imperial capital."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is the capital of India?",
+      "correct": "New Delhi",
+      "incorrect": [
+        "Mumbai",
+        "Kolkata",
+        "Bangalore"
+      ],
+      "explanation": "Mumbai is the biggest city; New Delhi is the capital."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is the capital of Washington State?",
+      "correct": "Olympia",
+      "incorrect": [
+        "Seattle",
+        "Spokane",
+        "Tacoma"
+      ],
+      "explanation": "Olympia is at the south end of Puget Sound."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is the capital of Illinois?",
+      "correct": "Springfield",
+      "incorrect": [
+        "Chicago",
+        "Peoria",
+        "Rockford"
+      ],
+      "explanation": "Lincoln lived in Springfield before becoming president."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is the capital of Pennsylvania?",
+      "correct": "Harrisburg",
+      "incorrect": [
+        "Philadelphia",
+        "Pittsburgh",
+        "Scranton"
+      ],
+      "explanation": "Harrisburg sits on the Susquehanna River."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is the capital of Georgia (the U.S. state)?",
+      "correct": "Atlanta",
+      "incorrect": [
+        "Savannah",
+        "Augusta",
+        "Macon"
+      ],
+      "explanation": "Atlanta is also Georgia's largest city."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is the capital of Colorado?",
+      "correct": "Denver",
+      "incorrect": [
+        "Boulder",
+        "Colorado Springs",
+        "Aspen"
+      ],
+      "explanation": "Denver sits a mile above sea level."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is the capital of Massachusetts?",
+      "correct": "Boston",
+      "incorrect": [
+        "Cambridge",
+        "Worcester",
+        "Salem"
+      ],
+      "explanation": "Boston is one of the oldest U.S. cities."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is the capital of Arizona?",
+      "correct": "Phoenix",
+      "incorrect": [
+        "Tucson",
+        "Flagstaff",
+        "Mesa"
+      ],
+      "explanation": "Phoenix is the largest state capital by population."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is the capital of Nevada?",
+      "correct": "Carson City",
+      "incorrect": [
+        "Las Vegas",
+        "Reno",
+        "Henderson"
+      ],
+      "explanation": "Las Vegas is much bigger, but Carson City is the capital."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is the capital of Tennessee?",
+      "correct": "Nashville",
+      "incorrect": [
+        "Memphis",
+        "Knoxville",
+        "Chattanooga"
+      ],
+      "explanation": "Nashville is also called Music City."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is the capital of Louisiana?",
+      "correct": "Baton Rouge",
+      "incorrect": [
+        "New Orleans",
+        "Shreveport",
+        "Lafayette"
+      ],
+      "explanation": "New Orleans is bigger, but Baton Rouge is the capital."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is the capital of Hawaii?",
+      "correct": "Honolulu",
+      "incorrect": [
+        "Hilo",
+        "Maui",
+        "Pearl City"
+      ],
+      "explanation": "Honolulu is on the island of Oahu."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is the capital of Ohio?",
+      "correct": "Columbus",
+      "incorrect": [
+        "Cleveland",
+        "Cincinnati",
+        "Toledo"
+      ],
+      "explanation": "Columbus is also Ohio's biggest city."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is the capital of Michigan?",
+      "correct": "Lansing",
+      "incorrect": [
+        "Detroit",
+        "Grand Rapids",
+        "Ann Arbor"
+      ],
+      "explanation": "Detroit is the largest city."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is the longest river in the world?",
+      "correct": "The Nile",
+      "incorrect": [
+        "The Amazon",
+        "The Mississippi",
+        "The Yangtze"
+      ],
+      "explanation": "Some measurements put the Amazon longer, but the Nile is the traditional answer."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which mountain range runs along the west side of South America?",
+      "correct": "The Andes",
+      "incorrect": [
+        "The Rockies",
+        "The Alps",
+        "The Appalachians"
+      ],
+      "explanation": "The Andes are the world's longest continental mountain range."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which mountain range runs through the western United States and Canada?",
+      "correct": "The Rocky Mountains",
+      "incorrect": [
+        "The Appalachians",
+        "The Andes",
+        "The Sierra Madre"
+      ],
+      "explanation": "The Rockies stretch from New Mexico to British Columbia."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which mountain range runs along the eastern United States?",
+      "correct": "The Appalachian Mountains",
+      "incorrect": [
+        "The Rocky Mountains",
+        "The Sierra Nevada",
+        "The Cascades"
+      ],
+      "explanation": "The Appalachian Trail follows them."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is the highest mountain in North America?",
+      "correct": "Denali",
+      "incorrect": [
+        "Mount Whitney",
+        "Mount Rainier",
+        "Pikes Peak"
+      ],
+      "explanation": "Denali, in Alaska, was called Mount McKinley for a time."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is the highest mountain in Africa?",
+      "correct": "Mount Kilimanjaro",
+      "incorrect": [
+        "Mount Kenya",
+        "Mount Everest",
+        "Mount Elbrus"
+      ],
+      "explanation": "Kilimanjaro is in Tanzania."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which sea is so salty that people easily float in it?",
+      "correct": "The Dead Sea",
+      "incorrect": [
+        "The Red Sea",
+        "The Black Sea",
+        "The Caspian Sea"
+      ],
+      "explanation": "It lies between Israel, the West Bank and Jordan."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is the largest lake in the world by area?",
+      "correct": "The Caspian Sea",
+      "incorrect": [
+        "Lake Superior",
+        "Lake Victoria",
+        "Lake Baikal"
+      ],
+      "explanation": "Despite its name, it's usually counted as a lake."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which is the largest of the Great Lakes?",
+      "correct": "Lake Superior",
+      "incorrect": [
+        "Lake Michigan",
+        "Lake Huron",
+        "Lake Erie"
+      ],
+      "explanation": "Superior is the largest freshwater lake by area."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Great Lake is entirely inside the United States?",
+      "correct": "Lake Michigan",
+      "incorrect": [
+        "Lake Superior",
+        "Lake Erie",
+        "Lake Ontario"
+      ],
+      "explanation": "The other four are shared with Canada."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which canal connects the Atlantic and Pacific Oceans?",
+      "correct": "The Panama Canal",
+      "incorrect": [
+        "The Suez Canal",
+        "The Erie Canal",
+        "The Kiel Canal"
+      ],
+      "explanation": "It opened in 1914."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which canal connects the Mediterranean and Red Seas?",
+      "correct": "The Suez Canal",
+      "incorrect": [
+        "The Panama Canal",
+        "The Corinth Canal",
+        "The Kiel Canal"
+      ],
+      "explanation": "It opened in Egypt in 1869."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which country is both in Europe and Asia and has Istanbul?",
+      "correct": "Turkey",
+      "incorrect": [
+        "Greece",
+        "Russia",
+        "Iran"
+      ],
+      "explanation": "Istanbul straddles the Bosphorus Strait."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which two countries share the longest border in the world?",
+      "correct": "The United States and Canada",
+      "incorrect": [
+        "Russia and China",
+        "Argentina and Chile",
+        "Russia and Kazakhstan"
+      ],
+      "explanation": "It runs about 5,500 miles."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which country has the city of Marrakesh?",
+      "correct": "Morocco",
+      "incorrect": [
+        "Egypt",
+        "Tunisia",
+        "Algeria"
+      ],
+      "explanation": "Marrakesh is famous for its markets."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which country has the city of Cape Town?",
+      "correct": "South Africa",
+      "incorrect": [
+        "Kenya",
+        "Nigeria",
+        "Egypt"
+      ],
+      "explanation": "Table Mountain overlooks Cape Town."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which country has the city of Mumbai?",
+      "correct": "India",
+      "incorrect": [
+        "Pakistan",
+        "Bangladesh",
+        "Sri Lanka"
+      ],
+      "explanation": "Mumbai was formerly called Bombay."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which country has the city of Barcelona?",
+      "correct": "Spain",
+      "incorrect": [
+        "Portugal",
+        "Italy",
+        "France"
+      ],
+      "explanation": "Barcelona is the capital of Catalonia."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which country has the city of Munich?",
+      "correct": "Germany",
+      "incorrect": [
+        "Austria",
+        "Switzerland",
+        "Poland"
+      ],
+      "explanation": "Munich hosts Oktoberfest."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which country has the city of Amsterdam?",
+      "correct": "The Netherlands",
+      "incorrect": [
+        "Belgium",
+        "Denmark",
+        "Germany"
+      ],
+      "explanation": "Amsterdam is the Dutch capital."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which country has the city of Vancouver?",
+      "correct": "Canada",
+      "incorrect": [
+        "The United States",
+        "Australia",
+        "New Zealand"
+      ],
+      "explanation": "Vancouver is in British Columbia."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which country has the city of Shanghai?",
+      "correct": "China",
+      "incorrect": [
+        "Japan",
+        "South Korea",
+        "Taiwan"
+      ],
+      "explanation": "Shanghai is China's largest city."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which country has the city of Havana?",
+      "correct": "Cuba",
+      "incorrect": [
+        "Mexico",
+        "Puerto Rico",
+        "The Dominican Republic"
+      ],
+      "explanation": "Havana is Cuba's capital."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which country has the city of Bangkok?",
+      "correct": "Thailand",
+      "incorrect": [
+        "Vietnam",
+        "Cambodia",
+        "Malaysia"
+      ],
+      "explanation": "Bangkok is Thailand's capital."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Hawaiian island is home to Honolulu?",
+      "correct": "Oahu",
+      "incorrect": [
+        "Maui",
+        "Kauai",
+        "The Big Island"
+      ],
+      "explanation": "Pearl Harbor is also on Oahu."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which U.S. state has the most people?",
+      "correct": "California",
+      "incorrect": [
+        "Texas",
+        "Florida",
+        "New York"
+      ],
+      "explanation": "California has nearly 40 million residents."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which state is called the Empire State?",
+      "correct": "New York",
+      "incorrect": [
+        "Pennsylvania",
+        "Massachusetts",
+        "Virginia"
+      ],
+      "explanation": "The Empire State Building is named after the nickname."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which state is called the Golden State?",
+      "correct": "California",
+      "incorrect": [
+        "Nevada",
+        "Arizona",
+        "Colorado"
+      ],
+      "explanation": "The name comes from the Gold Rush."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which state is called the Garden State?",
+      "correct": "New Jersey",
+      "incorrect": [
+        "Delaware",
+        "Connecticut",
+        "Maryland"
+      ],
+      "explanation": "It's printed on New Jersey license plates."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which state is called the Peach State?",
+      "correct": "Georgia",
+      "incorrect": [
+        "South Carolina",
+        "Alabama",
+        "Florida"
+      ],
+      "explanation": "Georgia has long been known for peaches."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which state is called the Bluegrass State?",
+      "correct": "Kentucky",
+      "incorrect": [
+        "Tennessee",
+        "Virginia",
+        "West Virginia"
+      ],
+      "explanation": "Kentucky is famous for horse racing."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which state is home to the city of Detroit?",
+      "correct": "Michigan",
+      "incorrect": [
+        "Ohio",
+        "Illinois",
+        "Indiana"
+      ],
+      "explanation": "Detroit is called the Motor City."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which state is home to the city of Miami?",
+      "correct": "Florida",
+      "incorrect": [
+        "Georgia",
+        "Alabama",
+        "South Carolina"
+      ],
+      "explanation": "Miami is on Florida's southeast coast."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which state is home to the city of Phoenix?",
+      "correct": "Arizona",
+      "incorrect": [
+        "New Mexico",
+        "Nevada",
+        "Texas"
+      ],
+      "explanation": "Phoenix is Arizona's capital."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which state is home to the city of Portland and the city of Eugene?",
+      "correct": "Oregon",
+      "incorrect": [
+        "Washington",
+        "Maine",
+        "Idaho"
+      ],
+      "explanation": "Maine also has a Portland, but not a Eugene."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which state borders Texas to the north, mostly along the Red River?",
+      "correct": "Oklahoma",
+      "incorrect": [
+        "Kansas",
+        "Arkansas",
+        "New Mexico"
+      ],
+      "explanation": "The Red River forms much of the border."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which river forms much of the border between Texas and Mexico?",
+      "correct": "The Rio Grande",
+      "incorrect": [
+        "The Colorado River",
+        "The Red River",
+        "The Pecos River"
+      ],
+      "explanation": "In Mexico it's called the Río Bravo."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which big city sits near where the Mississippi River meets the Gulf of Mexico?",
+      "correct": "New Orleans",
+      "incorrect": [
+        "Memphis",
+        "St. Louis",
+        "Baton Rouge"
+      ],
+      "explanation": "The river empties into the Gulf of Mexico below New Orleans."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which island country lies just south of Florida?",
+      "correct": "Cuba",
+      "incorrect": [
+        "Jamaica",
+        "Haiti",
+        "The Bahamas"
+      ],
+      "explanation": "Cuba is about 90 miles from Key West."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which U.S. territory is a Caribbean island whose people are U.S. citizens?",
+      "correct": "Puerto Rico",
+      "incorrect": [
+        "Cuba",
+        "Jamaica",
+        "Bermuda"
+      ],
+      "explanation": "Puerto Ricans have been U.S. citizens since 1917."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Southeast Asian country has the most active volcanoes?",
+      "correct": "Indonesia",
+      "incorrect": [
+        "Thailand",
+        "Vietnam",
+        "Malaysia"
+      ],
+      "explanation": "Indonesia has more active volcanoes than any other country."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which desert covers much of Mongolia and northern China?",
+      "correct": "The Gobi Desert",
+      "incorrect": [
+        "The Sahara",
+        "The Mojave",
+        "The Kalahari"
+      ],
+      "explanation": "The Gobi is a cold desert."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is the smallest country in the world?",
+      "correct": "Vatican City",
+      "incorrect": [
+        "Monaco",
+        "San Marino",
+        "Liechtenstein"
+      ],
+      "explanation": "It's about 0.2 square miles, inside Rome."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which country is completely surrounded by South Africa?",
+      "correct": "Lesotho",
+      "incorrect": [
+        "Eswatini",
+        "Botswana",
+        "Namibia"
+      ],
+      "explanation": "Lesotho is a mountain kingdom."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which country is home to Mount Fuji?",
+      "correct": "Japan",
+      "incorrect": [
+        "China",
+        "South Korea",
+        "Nepal"
+      ],
+      "explanation": "Fuji is a volcano near Tokyo."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which country is home to Bali?",
+      "correct": "Indonesia",
+      "incorrect": [
+        "Thailand",
+        "The Philippines",
+        "Malaysia"
+      ],
+      "explanation": "Bali is one of Indonesia's 17,000 islands."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which country is home to the Outback?",
+      "correct": "Australia",
+      "incorrect": [
+        "South Africa",
+        "New Zealand",
+        "Argentina"
+      ],
+      "explanation": "The Outback is Australia's vast, dry interior."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which country is home to the fjords and the city of Bergen?",
+      "correct": "Norway",
+      "incorrect": [
+        "Sweden",
+        "Finland",
+        "Iceland"
+      ],
+      "explanation": "Norway's coast is lined with fjords."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which country is known as the Land of the Rising Sun?",
+      "correct": "Japan",
+      "incorrect": [
+        "China",
+        "South Korea",
+        "Thailand"
+      ],
+      "explanation": "The Japanese name Nihon means 'origin of the sun'."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which country is home to the Serengeti?",
+      "correct": "Tanzania",
+      "incorrect": [
+        "South Africa",
+        "Egypt",
+        "Nigeria"
+      ],
+      "explanation": "The Serengeti is famous for its great migration."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which line of longitude passes through Greenwich, London?",
+      "correct": "The prime meridian",
+      "incorrect": [
+        "The equator",
+        "The Tropic of Capricorn",
+        "The International Date Line"
+      ],
+      "explanation": "It's 0 degrees longitude."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which African country has the most people?",
+      "correct": "Nigeria",
+      "incorrect": [
+        "Egypt",
+        "South Africa",
+        "Ethiopia"
+      ],
+      "explanation": "Nigeria has more than 200 million people."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which country is both a country and a continent?",
+      "correct": "Australia",
+      "incorrect": [
+        "Greenland",
+        "Antarctica",
+        "Madagascar"
+      ],
+      "explanation": "Australia is the only country that's also a whole continent."
+    }
+  ]
 }

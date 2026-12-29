@@ -145,7 +145,8 @@ function SettingsPanel({ profile, muted, onMuted, onProfile, onSignedOut, onClos
                 <a href="https://opentdb.com" target="_blank" rel="noreferrer">Open Trivia Database</a>, and{" "}
                 <a href="https://github.com/uberspot/OpenTriviaQA" target="_blank" rel="noreferrer">OpenTriviaQA</a>, used under{" "}
                 <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer">CC BY-SA 4.0</a>. Many facts come from{" "}
-                <a href="https://www.wikidata.org" target="_blank" rel="noreferrer">Wikidata</a>.{" "}
+                <a href="https://www.wikidata.org" target="_blank" rel="noreferrer">Wikidata</a>, and many explanations are adapted from{" "}
+                <a href="https://en.wikipedia.org" target="_blank" rel="noreferrer">Wikipedia</a> (CC BY-SA 4.0).{" "}
                 <a href={page("/privacy.html")} target="_blank" rel="noreferrer">Privacy</a> · <a href={page("/terms.html")} target="_blank" rel="noreferrer">Terms</a>
               </p>
             </section>

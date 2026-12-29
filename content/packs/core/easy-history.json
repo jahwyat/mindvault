@@ -1,1975 +1,1974 @@
 {
- "pack": "core-easy",
- "category": "history",
- "questions": [
-  {
-   "difficulty": 1,
-   "question": "Who was the first President of the United States?",
-   "correct": "George Washington",
-   "incorrect": [
-    "John Adams",
-    "Thomas Jefferson",
-    "Benjamin Franklin"
-   ],
-   "explanation": "Washington served two terms, from 1789 to 1797."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which president is on the U.S. penny?",
-   "correct": "Abraham Lincoln",
-   "incorrect": [
-    "George Washington",
-    "Thomas Jefferson",
-    "Theodore Roosevelt"
-   ],
-   "explanation": "Lincoln has been on the penny since 1909."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which president is on the U.S. one-dollar bill?",
-   "correct": "George Washington",
-   "incorrect": [
-    "Abraham Lincoln",
-    "Benjamin Franklin",
-    "Andrew Jackson"
-   ],
-   "explanation": "Washington's portrait is based on a painting by Gilbert Stuart."
-  },
-  {
-   "difficulty": 1,
-   "question": "Who wrote most of the Declaration of Independence?",
-   "correct": "Thomas Jefferson",
-   "incorrect": [
-    "George Washington",
-    "John Hancock",
-    "Alexander Hamilton"
-   ],
-   "explanation": "Jefferson drafted it in 1776; Congress edited it before approving it."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which ship carried the Pilgrims to America?",
-   "correct": "The Mayflower",
-   "incorrect": [
-    "The Santa Maria",
-    "The Titanic",
-    "The Endeavour"
-   ],
-   "explanation": "The Mayflower landed at Plymouth in 1620."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which ocean liner sank after hitting an iceberg on its first voyage?",
-   "correct": "Titanic",
-   "incorrect": [
-    "Lusitania",
-    "Queen Mary",
-    "Britannic"
-   ],
-   "explanation": "The Titanic sank in the North Atlantic in April 1912."
-  },
-  {
-   "difficulty": 1,
-   "question": "Who was the first person to walk on the Moon?",
-   "correct": "Neil Armstrong",
-   "incorrect": [
-    "Buzz Aldrin",
-    "Yuri Gagarin",
-    "John Glenn"
-   ],
-   "explanation": "Armstrong stepped onto the Moon during Apollo 11 in 1969."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which civil rights leader gave the 'I Have a Dream' speech?",
-   "correct": "Martin Luther King Jr.",
-   "incorrect": [
-    "Malcolm X",
-    "Rosa Parks",
-    "Frederick Douglass"
-   ],
-   "explanation": "He delivered it at the March on Washington in 1963."
-  },
-  {
-   "difficulty": 1,
-   "question": "Who refused to give up her bus seat in Montgomery, Alabama, in 1955?",
-   "correct": "Rosa Parks",
-   "incorrect": [
-    "Harriet Tubman",
-    "Sojourner Truth",
-    "Coretta Scott King"
-   ],
-   "explanation": "Her arrest sparked the Montgomery bus boycott."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which war was fought between the North and the South in the United States?",
-   "correct": "The Civil War",
-   "incorrect": [
-    "The Revolutionary War",
-    "The War of 1812",
-    "The Spanish-American War"
-   ],
-   "explanation": "The American Civil War lasted from 1861 to 1865."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which country did the American colonies fight for independence?",
-   "correct": "Great Britain",
-   "incorrect": [
-    "France",
-    "Spain",
-    "The Netherlands"
-   ],
-   "explanation": "The Revolutionary War ended British rule over the thirteen colonies."
-  },
-  {
-   "difficulty": 1,
-   "question": "Who led Nazi Germany during World War II?",
-   "correct": "Adolf Hitler",
-   "incorrect": [
-    "Benito Mussolini",
-    "Joseph Stalin",
-    "Francisco Franco"
-   ],
-   "explanation": "Hitler led Germany from 1933 until his death in 1945."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which country bombed Pearl Harbor in 1941?",
-   "correct": "Japan",
-   "incorrect": [
-    "Germany",
-    "Italy",
-    "The Soviet Union"
-   ],
-   "explanation": "The attack brought the United States into World War II."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which famous wall divided a German city during the Cold War?",
-   "correct": "The Berlin Wall",
-   "incorrect": [
-    "Hadrian's Wall",
-    "The Great Wall",
-    "The Western Wall"
-   ],
-   "explanation": "It divided East and West Berlin until it fell in 1989."
-  },
-  {
-   "difficulty": 1,
-   "question": "Who was the British prime minister for most of World War II?",
-   "correct": "Winston Churchill",
-   "incorrect": [
-    "Neville Chamberlain",
-    "Clement Attlee",
-    "Margaret Thatcher"
-   ],
-   "explanation": "Churchill led Britain from 1940 to 1945."
-  },
-  {
-   "difficulty": 1,
-   "question": "In which region of France did the D-Day landings take place?",
-   "correct": "Normandy",
-   "incorrect": [
-    "Brittany",
-    "Provence",
-    "Alsace"
-   ],
-   "explanation": "The Allied landings on June 6, 1944, were on the Normandy coast."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which explorer is credited with reaching the Americas in 1492?",
-   "correct": "Christopher Columbus",
-   "incorrect": [
-    "Ferdinand Magellan",
-    "Vasco da Gama",
-    "Amerigo Vespucci"
-   ],
-   "explanation": "Columbus sailed for Spain and landed in the Bahamas."
-  },
-  {
-   "difficulty": 1,
-   "question": "Who was the French emperor defeated at Waterloo?",
-   "correct": "Napoleon Bonaparte",
-   "incorrect": [
-    "Louis XIV",
-    "Charlemagne",
-    "Louis XVI"
-   ],
-   "explanation": "Napoleon lost at Waterloo in 1815 and was exiled to Saint Helena."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which English king had six wives?",
-   "correct": "Henry VIII",
-   "incorrect": [
-    "Henry V",
-    "Richard III",
-    "Edward VI"
-   ],
-   "explanation": "His wives were famously 'divorced, beheaded, died, divorced, beheaded, survived.'"
-  },
-  {
-   "difficulty": 1,
-   "question": "Which country gave the Statue of Liberty to the United States?",
-   "correct": "France",
-   "incorrect": [
-    "Britain",
-    "Spain",
-    "Italy"
-   ],
-   "explanation": "It was a gift from the people of France, dedicated in 1886."
-  },
-  {
-   "difficulty": 1,
-   "question": "What was the name of the U.S. program that landed astronauts on the Moon?",
-   "correct": "Apollo",
-   "incorrect": [
-    "Gemini",
-    "Mercury",
-    "Artemis"
-   ],
-   "explanation": "Apollo 11 made the first landing; six Apollo missions landed in total."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which country launched Sputnik, the first artificial satellite?",
-   "correct": "The Soviet Union",
-   "incorrect": [
-    "The United States",
-    "China",
-    "Germany"
-   ],
-   "explanation": "Sputnik 1 went up in 1957 and kicked off the Space Race."
-  },
-  {
-   "difficulty": 1,
-   "question": "Who was the first person in space?",
-   "correct": "Yuri Gagarin",
-   "incorrect": [
-    "Neil Armstrong",
-    "Alan Shepard",
-    "John Glenn"
-   ],
-   "explanation": "The Soviet cosmonaut orbited Earth in 1961."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which president issued the Emancipation Proclamation?",
-   "correct": "Abraham Lincoln",
-   "incorrect": [
-    "Ulysses S. Grant",
-    "Andrew Johnson",
-    "George Washington"
-   ],
-   "explanation": "It declared enslaved people in Confederate states to be free."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which president was assassinated in Dallas in 1963?",
-   "correct": "John F. Kennedy",
-   "incorrect": [
-    "Abraham Lincoln",
-    "William McKinley",
-    "James Garfield"
-   ],
-   "explanation": "Kennedy was shot during a motorcade through Dealey Plaza."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which president resigned because of the Watergate scandal?",
-   "correct": "Richard Nixon",
-   "incorrect": [
-    "Gerald Ford",
-    "Lyndon B. Johnson",
-    "Jimmy Carter"
-   ],
-   "explanation": "Nixon resigned in 1974, the only president to do so."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which U.S. president was in office during the attacks of September 11, 2001?",
-   "correct": "George W. Bush",
-   "incorrect": [
-    "Bill Clinton",
-    "Barack Obama",
-    "George H. W. Bush"
-   ],
-   "explanation": "Bush had taken office in January 2001."
-  },
-  {
-   "difficulty": 1,
-   "question": "Who was the first African American president of the United States?",
-   "correct": "Barack Obama",
-   "incorrect": [
-    "Joe Biden",
-    "Colin Powell",
-    "Jesse Jackson"
-   ],
-   "explanation": "Obama served two terms, from 2009 to 2017."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which city did the U.S. drop the first atomic bomb on?",
-   "correct": "Hiroshima",
-   "incorrect": [
-    "Nagasaki",
-    "Tokyo",
-    "Osaka"
-   ],
-   "explanation": "Hiroshima was bombed on August 6, 1945; Nagasaki three days later."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which war is the 'Tet Offensive' associated with?",
-   "correct": "The Vietnam War",
-   "incorrect": [
-    "The Korean War",
-    "World War II",
-    "The Gulf War"
-   ],
-   "explanation": "North Vietnamese forces launched the Tet Offensive in 1968."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which famous ship did Captain Edward Smith command?",
-   "correct": "Titanic",
-   "incorrect": [
-    "Bismarck",
-    "Lusitania",
-    "Mayflower"
-   ],
-   "explanation": "Smith went down with the Titanic in 1912."
-  },
-  {
-   "difficulty": 1,
-   "question": "What did the 19th Amendment give American women?",
-   "correct": "The right to vote",
-   "incorrect": [
-    "The right to own property",
-    "The right to work",
-    "The right to serve in the military"
-   ],
-   "explanation": "It was ratified in 1920."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which famous document did King John of England sign at Runnymede?",
-   "correct": "Magna Carta",
-   "incorrect": [
-    "The Bill of Rights",
-    "The Domesday Book",
-    "The Treaty of Paris"
-   ],
-   "explanation": "Magna Carta (1215) limited the power of the king."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which leader is associated with India's non-violent independence movement?",
-   "correct": "Mahatma Gandhi",
-   "incorrect": [
-    "Jawaharlal Nehru",
-    "Nelson Mandela",
-    "Muhammad Ali Jinnah"
-   ],
-   "explanation": "Gandhi led campaigns of non-violent resistance against British rule."
-  },
-  {
-   "difficulty": 1,
-   "question": "Who became South Africa's first Black president after decades in prison?",
-   "correct": "Nelson Mandela",
-   "incorrect": [
-    "Desmond Tutu",
-    "Thabo Mbeki",
-    "Jacob Zuma"
-   ],
-   "explanation": "Mandela served 27 years in prison and became president in 1994."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which famous inventor is credited with the first practical light bulb?",
-   "correct": "Thomas Edison",
-   "incorrect": [
-    "Nikola Tesla",
-    "Alexander Graham Bell",
-    "Benjamin Franklin"
-   ],
-   "explanation": "Edison's lab developed a long-lasting carbon-filament bulb."
-  },
-  {
-   "difficulty": 1,
-   "question": "Who is credited with inventing the telephone?",
-   "correct": "Alexander Graham Bell",
-   "incorrect": [
-    "Thomas Edison",
-    "Samuel Morse",
-    "Guglielmo Marconi"
-   ],
-   "explanation": "Bell received the patent for the telephone in 1876."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which brothers made the first powered airplane flight?",
-   "correct": "The Wright brothers",
-   "incorrect": [
-    "The Grimm brothers",
-    "The Marx brothers",
-    "The Montgolfier brothers"
-   ],
-   "explanation": "Orville and Wilbur Wright flew at Kitty Hawk, North Carolina, in 1903."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which nurse became famous as 'The Lady with the Lamp'?",
-   "correct": "Florence Nightingale",
-   "incorrect": [
-    "Clara Barton",
-    "Mary Seacole",
-    "Edith Cavell"
-   ],
-   "explanation": "She cared for soldiers during the Crimean War."
-  },
-  {
-   "difficulty": 1,
-   "question": "Who led the Underground Railroad and helped enslaved people escape to freedom?",
-   "correct": "Harriet Tubman",
-   "incorrect": [
-    "Rosa Parks",
-    "Sojourner Truth",
-    "Susan B. Anthony"
-   ],
-   "explanation": "Tubman made about 13 trips back to rescue around 70 people."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which disaster in 1986 happened at a nuclear plant in Ukraine?",
-   "correct": "Chernobyl",
-   "incorrect": [
-    "Fukushima",
-    "Three Mile Island",
-    "Windscale"
-   ],
-   "explanation": "A reactor exploded at the Chernobyl plant, then part of the Soviet Union."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which empire was ruled by tsars?",
-   "correct": "The Russian Empire",
-   "incorrect": [
-    "The Ottoman Empire",
-    "The British Empire",
-    "The Holy Roman Empire"
-   ],
-   "explanation": "The last tsar, Nicholas II, was overthrown in 1917."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which country did the Soviet Union mostly become after it broke up?",
-   "correct": "Russia",
-   "incorrect": [
-    "Ukraine",
-    "Kazakhstan",
-    "Poland"
-   ],
-   "explanation": "The USSR dissolved in 1991; Russia was its largest successor."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which world leader is known for 'The Little Red Book'?",
-   "correct": "Mao Zedong",
-   "incorrect": [
-    "Joseph Stalin",
-    "Fidel Castro",
-    "Ho Chi Minh"
-   ],
-   "explanation": "It is a collection of quotations from Chairman Mao."
-  },
-  {
-   "difficulty": 1,
-   "question": "Who led the communist revolution in Cuba?",
-   "correct": "Fidel Castro",
-   "incorrect": [
-    "Che Guevara",
-    "Hugo Chávez",
-    "Juan Perón"
-   ],
-   "explanation": "Castro took power in 1959 and ruled for decades."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which war was fought partly in the trenches of the Western Front?",
-   "correct": "World War I",
-   "incorrect": [
-    "The Vietnam War",
-    "The Korean War",
-    "The Gulf War"
-   ],
-   "explanation": "Trench warfare defined the Western Front from 1914 to 1918."
-  },
-  {
-   "difficulty": 1,
-   "question": "Whose assassination in Sarajevo helped start World War I?",
-   "correct": "Archduke Franz Ferdinand",
-   "incorrect": [
-    "Tsar Nicholas II",
-    "Kaiser Wilhelm II",
-    "King George V"
-   ],
-   "explanation": "He was shot by Gavrilo Princip in June 1914."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which famous diary was written by a Jewish girl hiding in Amsterdam?",
-   "correct": "The Diary of Anne Frank",
-   "incorrect": [
-    "The Book Thief",
-    "Night",
-    "Schindler's List"
-   ],
-   "explanation": "Anne Frank kept her diary while hiding from the Nazis."
-  },
-  {
-   "difficulty": 1,
-   "question": "What was the name of the alliance the U.S. and Western Europe formed in 1949?",
-   "correct": "NATO",
-   "incorrect": [
-    "The Warsaw Pact",
-    "The United Nations",
-    "The European Union"
-   ],
-   "explanation": "NATO is the North Atlantic Treaty Organization."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Paris landmark was built for the 1889 World's Fair?",
-   "correct": "The Eiffel Tower",
-   "incorrect": [
-    "Notre-Dame",
-    "The Arc de Triomphe",
-    "The Louvre"
-   ],
-   "explanation": "It was built for the 1889 World's Fair."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which famous pirate was known as Blackbeard?",
-   "correct": "Edward Teach",
-   "incorrect": [
-    "William Kidd",
-    "Henry Morgan",
-    "Bartholomew Roberts"
-   ],
-   "explanation": "Edward Teach (or Thatch) terrorized the Caribbean and the American coast."
-  },
-  {
-   "difficulty": 1,
-   "question": "The Boston Tea Party was a protest against taxes from which country?",
-   "correct": "Great Britain",
-   "incorrect": [
-    "France",
-    "The Netherlands",
-    "Spain"
-   ],
-   "explanation": "Colonists dumped British tea into Boston Harbor in 1773."
-  },
-  {
-   "difficulty": 1,
-   "question": "What was the Cold War rivalry mainly between?",
-   "correct": "The United States and the Soviet Union",
-   "incorrect": [
-    "Britain and France",
-    "China and Japan",
-    "Germany and Russia"
-   ],
-   "explanation": "It lasted from the late 1940s until 1991."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which crisis in 1962 nearly led to nuclear war over missiles on an island?",
-   "correct": "The Cuban Missile Crisis",
-   "incorrect": [
-    "The Berlin Crisis",
-    "The Suez Crisis",
-    "The Korean Crisis"
-   ],
-   "explanation": "Soviet missiles in Cuba led to a 13-day standoff."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which famous route did 19th-century settlers follow west across the U.S.?",
-   "correct": "The Oregon Trail",
-   "incorrect": [
-    "Route 66",
-    "The Silk Road",
-    "The Appalachian Trail"
-   ],
-   "explanation": "Hundreds of thousands traveled it by wagon."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which event is commemorated on the Fourth of July?",
-   "correct": "The Declaration of Independence",
-   "incorrect": [
-    "The end of the Civil War",
-    "The signing of the Constitution",
-    "The Battle of Yorktown"
-   ],
-   "explanation": "The Declaration was adopted on July 4, 1776."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which president is famous for the New Deal?",
-   "correct": "Franklin D. Roosevelt",
-   "incorrect": [
-    "Herbert Hoover",
-    "Harry Truman",
-    "Woodrow Wilson"
-   ],
-   "explanation": "The New Deal responded to the Great Depression."
-  },
-  {
-   "difficulty": 1,
-   "question": "What was the economic collapse of the 1930s called?",
-   "correct": "The Great Depression",
-   "incorrect": [
-    "The Great Recession",
-    "The Dust Bowl",
-    "The Panic"
-   ],
-   "explanation": "It began with the 1929 stock market crash."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which general led the Confederate army?",
-   "correct": "Robert E. Lee",
-   "incorrect": [
-    "Ulysses S. Grant",
-    "William T. Sherman",
-    "Stonewall Jackson"
-   ],
-   "explanation": "Lee surrendered at Appomattox in 1865."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which general led the Union army to victory in the Civil War?",
-   "correct": "Ulysses S. Grant",
-   "incorrect": [
-    "Robert E. Lee",
-    "George McClellan",
-    "Stonewall Jackson"
-   ],
-   "explanation": "Grant later became the 18th president."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which famous speech by Lincoln begins 'Four score and seven years ago'?",
-   "correct": "The Gettysburg Address",
-   "incorrect": [
-    "The Emancipation Proclamation",
-    "His second inaugural",
-    "The House Divided speech"
-   ],
-   "explanation": "He gave it in 1863 at a Civil War cemetery."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which wall did Ronald Reagan ask Gorbachev to 'tear down'?",
-   "correct": "The Berlin Wall",
-   "incorrect": [
-    "The Great Wall",
-    "The Iron Curtain",
-    "The Western Wall"
-   ],
-   "explanation": "Reagan said it in Berlin in 1987."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which country was ruled by pharaohs?",
-   "correct": "Egypt",
-   "incorrect": [
-    "Greece",
-    "Persia",
-    "Mesopotamia"
-   ],
-   "explanation": "Pharaohs ruled ancient Egypt for about 3,000 years."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which famous French queen is (wrongly) quoted as saying 'Let them eat cake'?",
-   "correct": "Marie Antoinette",
-   "incorrect": [
-    "Catherine de' Medici",
-    "Joséphine",
-    "Anne of Austria"
-   ],
-   "explanation": "There's no evidence she ever said it."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which revolution began with the storming of the Bastille?",
-   "correct": "The French Revolution",
-   "incorrect": [
-    "The American Revolution",
-    "The Russian Revolution",
-    "The Glorious Revolution"
-   ],
-   "explanation": "The Bastille fell on July 14, 1789."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which famous dynasty built most of the Great Wall that stands today?",
-   "correct": "The Ming dynasty",
-   "incorrect": [
-    "The Qin dynasty",
-    "The Han dynasty",
-    "The Tang dynasty"
-   ],
-   "explanation": "Most of the surviving brick wall dates from the Ming era."
-  },
-  {
-   "difficulty": 1,
-   "question": "What did the Wright brothers fly at Kitty Hawk?",
-   "correct": "The first powered airplane",
-   "incorrect": [
-    "The first hot-air balloon",
-    "The first helicopter",
-    "The first glider"
-   ],
-   "explanation": "Their 1903 flight lasted 12 seconds."
-  },
-  {
-   "difficulty": 1,
-   "question": "Who was the first woman to win a Nobel Prize?",
-   "correct": "Marie Curie",
-   "incorrect": [
-    "Florence Nightingale",
-    "Mother Teresa",
-    "Ada Lovelace"
-   ],
-   "explanation": "She won in 1903 for physics, and again in 1911 for chemistry."
-  },
-  {
-   "difficulty": 1,
-   "question": "What was the name of Hitler's Nazi secret police?",
-   "correct": "The Gestapo",
-   "incorrect": [
-    "The KGB",
-    "The Stasi",
-    "The SAS"
-   ],
-   "explanation": "The Gestapo was the secret state police of Nazi Germany."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which country's leader was known as 'Il Duce'?",
-   "correct": "Italy",
-   "incorrect": [
-    "Germany",
-    "Spain",
-    "Portugal"
-   ],
-   "explanation": "Benito Mussolini ruled Italy as a fascist dictator."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which country's emperor was Hirohito during World War II?",
-   "correct": "Japan",
-   "incorrect": [
-    "China",
-    "Korea",
-    "Thailand"
-   ],
-   "explanation": "Hirohito reigned from 1926 to 1989."
-  },
-  {
-   "difficulty": 1,
-   "question": "Who was the U.S. president when World War II ended?",
-   "correct": "Harry S. Truman",
-   "incorrect": [
-    "Franklin D. Roosevelt",
-    "Dwight D. Eisenhower",
-    "Herbert Hoover"
-   ],
-   "explanation": "Truman took over when FDR died in April 1945."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which general led the D-Day invasion and later became president?",
-   "correct": "Dwight D. Eisenhower",
-   "incorrect": [
-    "Douglas MacArthur",
-    "George Patton",
-    "Omar Bradley"
-   ],
-   "explanation": "Eisenhower was Supreme Allied Commander in Europe."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which famous Mongol leader built one of the largest empires in history?",
-   "correct": "Genghis Khan",
-   "incorrect": [
-    "Kublai Khan",
-    "Attila the Hun",
-    "Tamerlane"
-   ],
-   "explanation": "His empire stretched across most of Asia."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Italian city-state was home to the Medici family?",
-   "correct": "Florence",
-   "incorrect": [
-    "Venice",
-    "Milan",
-    "Naples"
-   ],
-   "explanation": "The Medici banking family ruled Florence for generations."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which explorer's crew made the first voyage around the world?",
-   "correct": "Ferdinand Magellan's",
-   "incorrect": [
-    "Christopher Columbus's",
-    "James Cook's",
-    "Francis Drake's"
-   ],
-   "explanation": "Magellan died on the way; his crew finished the trip in 1522."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which document begins 'We the People'?",
-   "correct": "The U.S. Constitution",
-   "incorrect": [
-    "The Declaration of Independence",
-    "The Bill of Rights",
-    "The Gettysburg Address"
-   ],
-   "explanation": "The Constitution was signed in 1787."
-  },
-  {
-   "difficulty": 1,
-   "question": "What are the first ten amendments to the U.S. Constitution called?",
-   "correct": "The Bill of Rights",
-   "incorrect": [
-    "The Articles of Confederation",
-    "The Federalist Papers",
-    "The Preamble"
-   ],
-   "explanation": "They were ratified in 1791."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which famous ship did Sir Francis Drake sail around the world?",
-   "correct": "The Golden Hind",
-   "incorrect": [
-    "The Mayflower",
-    "The Victory",
-    "The Bounty"
-   ],
-   "explanation": "Drake completed the voyage in 1580."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which famous queen ruled Britain for most of the 1800s?",
-   "correct": "Queen Victoria",
-   "incorrect": [
-    "Queen Elizabeth I",
-    "Queen Anne",
-    "Queen Mary"
-   ],
-   "explanation": "Her reign gave its name to the Victorian era."
-  },
-  {
-   "difficulty": 1,
-   "question": "Who was the longest-reigning British monarch?",
-   "correct": "Queen Elizabeth II",
-   "incorrect": [
-    "Queen Victoria",
-    "King George III",
-    "King Henry VIII"
-   ],
-   "explanation": "She reigned for 70 years, from 1952 to 2022."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which country invaded Poland in 1939, starting World War II in Europe?",
-   "correct": "Germany",
-   "incorrect": [
-    "The Soviet Union",
-    "Italy",
-    "Austria"
-   ],
-   "explanation": "Britain and France declared war two days later."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which famous U.S. document did John Hancock sign with an extra-large signature?",
-   "correct": "The Declaration of Independence",
-   "incorrect": [
-    "The Constitution",
-    "The Bill of Rights",
-    "The Treaty of Paris"
-   ],
-   "explanation": "'John Hancock' became slang for a signature."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which country did the U.S. fight in the Korean War alongside South Korea?",
-   "correct": "North Korea",
-   "incorrect": [
-    "Japan",
-    "Vietnam",
-    "Taiwan"
-   ],
-   "explanation": "China also fought on North Korea's side."
-  },
-  {
-   "difficulty": 1,
-   "question": "What was the U.S. space shuttle that exploded shortly after launch in 1986?",
-   "correct": "Challenger",
-   "incorrect": [
-    "Columbia",
-    "Discovery",
-    "Atlantis"
-   ],
-   "explanation": "All seven crew members were lost."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which disaster struck New Orleans in 2005?",
-   "correct": "Hurricane Katrina",
-   "incorrect": [
-    "Hurricane Sandy",
-    "Hurricane Andrew",
-    "Hurricane Harvey"
-   ],
-   "explanation": "Katrina flooded about 80 percent of the city."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which famous rebel group fought in the American Revolution as citizen soldiers ready at a minute's notice?",
-   "correct": "The Minutemen",
-   "incorrect": [
-    "The Redcoats",
-    "The Rough Riders",
-    "The Green Mountain Boys"
-   ],
-   "explanation": "Minutemen fought at Lexington and Concord."
-  },
-  {
-   "difficulty": 1,
-   "question": "What color coats did British soldiers wear during the American Revolution?",
-   "correct": "Red",
-   "incorrect": [
-    "Blue",
-    "Green",
-    "Gray"
-   ],
-   "explanation": "They were nicknamed 'Redcoats'."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which famous leader led the Soviet Union during World War II?",
-   "correct": "Joseph Stalin",
-   "incorrect": [
-    "Vladimir Lenin",
-    "Nikita Khrushchev",
-    "Leon Trotsky"
-   ],
-   "explanation": "Stalin led the USSR from the 1920s until 1953."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which country did the U.S. invade in 2003 to remove Saddam Hussein?",
-   "correct": "Iraq",
-   "incorrect": [
-    "Iran",
-    "Afghanistan",
-    "Syria"
-   ],
-   "explanation": "The Iraq War began in March 2003."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which ship's mutiny in 1789 is one of history's most famous?",
-   "correct": "HMS Bounty",
-   "incorrect": [
-    "HMS Victory",
-    "The Mayflower",
-    "USS Constitution"
-   ],
-   "explanation": "The crew rebelled against Captain William Bligh."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which famous landmark was a gift celebrating friendship between France and the U.S.?",
-   "correct": "The Statue of Liberty",
-   "incorrect": [
-    "The Washington Monument",
-    "The Liberty Bell",
-    "Mount Rushmore"
-   ],
-   "explanation": "It was designed by Frédéric Auguste Bartholdi."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which of these presidents is carved into Mount Rushmore?",
-   "correct": "Theodore Roosevelt",
-   "incorrect": [
-    "Franklin D. Roosevelt",
-    "John F. Kennedy",
-    "Ronald Reagan"
-   ],
-   "explanation": "It shows Washington, Jefferson, Theodore Roosevelt and Lincoln."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which country's revolution in 1917 brought the Bolsheviks to power?",
-   "correct": "Russia",
-   "incorrect": [
-    "China",
-    "Germany",
-    "France"
-   ],
-   "explanation": "Lenin's Bolsheviks seized power in October 1917."
-  },
-  {
-   "difficulty": 1,
-   "question": "What did Churchill say had descended across Europe in 1946?",
-   "correct": "An iron curtain",
-   "incorrect": [
-    "A velvet curtain",
-    "A steel curtain",
-    "A dark cloud"
-   ],
-   "explanation": "His 1946 'Iron Curtain' speech described the divide between East and West."
-  },
-  {
-   "difficulty": 1,
-   "question": "What was the name of the first successful English colony in America?",
-   "correct": "Jamestown",
-   "incorrect": [
-    "Plymouth",
-    "Roanoke",
-    "Boston"
-   ],
-   "explanation": "Jamestown, Virginia, was founded in 1607."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which lost colony mysteriously vanished in North Carolina?",
-   "correct": "Roanoke",
-   "incorrect": [
-    "Jamestown",
-    "Plymouth",
-    "St. Augustine"
-   ],
-   "explanation": "The settlers had disappeared by 1590, leaving only the word 'CROATOAN'."
-  },
-  {
-   "difficulty": 2,
-   "question": "In what year did Columbus first reach the Americas?",
-   "correct": "1492",
-   "incorrect": [
-    "1066",
-    "1588",
-    "1607"
-   ],
-   "explanation": "He landed in the Bahamas in October 1492."
-  },
-  {
-   "difficulty": 2,
-   "question": "In what year was the Declaration of Independence adopted?",
-   "correct": "1776",
-   "incorrect": [
-    "1789",
-    "1812",
-    "1765"
-   ],
-   "explanation": "Congress adopted it on July 4, 1776."
-  },
-  {
-   "difficulty": 2,
-   "question": "In what year did World War II end?",
-   "correct": "1945",
-   "incorrect": [
-    "1944",
-    "1946",
-    "1918"
-   ],
-   "explanation": "Germany surrendered in May 1945, Japan in September."
-  },
-  {
-   "difficulty": 2,
-   "question": "In what year did World War I begin?",
-   "correct": "1914",
-   "incorrect": [
-    "1918",
-    "1939",
-    "1905"
-   ],
-   "explanation": "It began in the summer of 1914."
-  },
-  {
-   "difficulty": 2,
-   "question": "In what year did Apollo 11 land on the Moon?",
-   "correct": "1969",
-   "incorrect": [
-    "1959",
-    "1972",
-    "1965"
-   ],
-   "explanation": "Armstrong and Aldrin landed on July 20, 1969."
-  },
-  {
-   "difficulty": 2,
-   "question": "In what year did the Berlin Wall fall?",
-   "correct": "1989",
-   "incorrect": [
-    "1991",
-    "1979",
-    "1961"
-   ],
-   "explanation": "Crowds crossed freely starting November 9, 1989."
-  },
-  {
-   "difficulty": 2,
-   "question": "In what year did the Titanic sink?",
-   "correct": "1912",
-   "incorrect": [
-    "1905",
-    "1921",
-    "1898"
-   ],
-   "explanation": "It sank on April 15, 1912."
-  },
-  {
-   "difficulty": 2,
-   "question": "In what year did the American Civil War end?",
-   "correct": "1865",
-   "incorrect": [
-    "1861",
-    "1876",
-    "1850"
-   ],
-   "explanation": "Lee surrendered at Appomattox in April 1865."
-  },
-  {
-   "difficulty": 2,
-   "question": "In what year did the September 11 attacks happen?",
-   "correct": "2001",
-   "incorrect": [
-    "1999",
-    "2003",
-    "2000"
-   ],
-   "explanation": "Nineteen hijackers attacked on September 11, 2001."
-  },
-  {
-   "difficulty": 2,
-   "question": "In what year did the Pilgrims land at Plymouth?",
-   "correct": "1620",
-   "incorrect": [
-    "1492",
-    "1776",
-    "1701"
-   ],
-   "explanation": "The Mayflower arrived in late 1620."
-  },
-  {
-   "difficulty": 2,
-   "question": "In what year did the stock market crash that began the Great Depression?",
-   "correct": "1929",
-   "incorrect": [
-    "1939",
-    "1919",
-    "1933"
-   ],
-   "explanation": "Black Tuesday was October 29, 1929."
-  },
-  {
-   "difficulty": 2,
-   "question": "In what year was the Battle of Hastings?",
-   "correct": "1066",
-   "incorrect": [
-    "1215",
-    "1415",
-    "966"
-   ],
-   "explanation": "William the Conqueror won at Hastings in 1066."
-  },
-  {
-   "difficulty": 2,
-   "question": "In what year did Japan attack Pearl Harbor?",
-   "correct": "1941",
-   "incorrect": [
-    "1939",
-    "1944",
-    "1937"
-   ],
-   "explanation": "The attack came on December 7, 1941."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which 1863 battle is considered the turning point of the Civil War?",
-   "correct": "Gettysburg",
-   "incorrect": [
-    "Bull Run",
-    "Antietam",
-    "Fort Sumter"
-   ],
-   "explanation": "Lee's invasion of the North failed at Gettysburg."
-  },
-  {
-   "difficulty": 2,
-   "question": "Where were the first shots of the American Civil War fired?",
-   "correct": "Fort Sumter",
-   "incorrect": [
-    "Gettysburg",
-    "Bull Run",
-    "Harpers Ferry"
-   ],
-   "explanation": "Confederates fired on the fort in Charleston Harbor in April 1861."
-  },
-  {
-   "difficulty": 2,
-   "question": "At which battle did the British surrender, effectively ending the Revolutionary War?",
-   "correct": "Yorktown",
-   "incorrect": [
-    "Saratoga",
-    "Bunker Hill",
-    "Lexington"
-   ],
-   "explanation": "Cornwallis surrendered at Yorktown in 1781."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Texas mission was the site of a famous 1836 siege?",
-   "correct": "The Alamo",
-   "incorrect": [
-    "San Jacinto",
-    "Goliad",
-    "Fort Worth"
-   ],
-   "explanation": "'Remember the Alamo!' became a rallying cry."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which country sold Alaska to the United States?",
-   "correct": "Russia",
-   "incorrect": [
-    "Canada",
-    "Britain",
-    "Japan"
-   ],
-   "explanation": "Secretary of State William Seward arranged the 1867 purchase."
-  },
-  {
-   "difficulty": 2,
-   "question": "Who was president when the stock market crashed in 1929?",
-   "correct": "Herbert Hoover",
-   "incorrect": [
-    "Calvin Coolidge",
-    "Woodrow Wilson",
-    "Franklin D. Roosevelt"
-   ],
-   "explanation": "Hoover had taken office earlier that year."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which explorers led an expedition to the Pacific Northwest after the Louisiana Purchase?",
-   "correct": "Lewis and Clark",
-   "incorrect": [
-    "Marquette and Joliet",
-    "Stanley and Livingstone",
-    "Mason and Dixon"
-   ],
-   "explanation": "Their Corps of Discovery set out in 1804."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Shoshone woman helped guide Lewis and Clark?",
-   "correct": "Sacagawea",
-   "incorrect": [
-    "Pocahontas",
-    "Squanto",
-    "Tecumseh"
-   ],
-   "explanation": "She traveled with the expedition as an interpreter."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Powhatan woman is famous for her connection to Jamestown's John Smith?",
-   "correct": "Pocahontas",
-   "incorrect": [
-    "Sacagawea",
-    "Squanto",
-    "Sitting Bull"
-   ],
-   "explanation": "She later married John Rolfe and traveled to England."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which battle is known as 'Custer's Last Stand'?",
-   "correct": "Little Bighorn",
-   "incorrect": [
-    "Wounded Knee",
-    "Gettysburg",
-    "The Alamo"
-   ],
-   "explanation": "Custer's force was wiped out in Montana in 1876."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which president was nicknamed 'Honest Abe'?",
-   "correct": "Abraham Lincoln",
-   "incorrect": [
-    "George Washington",
-    "Thomas Jefferson",
-    "Andrew Jackson"
-   ],
-   "explanation": "The nickname came from his early years in Illinois."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which future president led the Rough Riders?",
-   "correct": "Theodore Roosevelt",
-   "incorrect": [
-    "Franklin D. Roosevelt",
-    "Ulysses S. Grant",
-    "Andrew Jackson"
-   ],
-   "explanation": "He led them in Cuba during the Spanish-American War."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which president is on the $20 bill?",
-   "correct": "Andrew Jackson",
-   "incorrect": [
-    "Alexander Hamilton",
-    "Ulysses S. Grant",
-    "Thomas Jefferson"
-   ],
-   "explanation": "Jackson has been on the $20 since 1928."
-  },
-  {
-   "difficulty": 2,
-   "question": "Who is on the $100 bill?",
-   "correct": "Benjamin Franklin",
-   "incorrect": [
-    "George Washington",
-    "Alexander Hamilton",
-    "Abraham Lincoln"
-   ],
-   "explanation": "Franklin was never president but is on the $100."
-  },
-  {
-   "difficulty": 2,
-   "question": "Who is on the $10 bill?",
-   "correct": "Alexander Hamilton",
-   "incorrect": [
-    "Benjamin Franklin",
-    "Andrew Jackson",
-    "Thomas Jefferson"
-   ],
-   "explanation": "Hamilton was the first Secretary of the Treasury."
-  },
-  {
-   "difficulty": 2,
-   "question": "Who was the first president to live in the White House?",
-   "correct": "John Adams",
-   "incorrect": [
-    "George Washington",
-    "Thomas Jefferson",
-    "James Madison"
-   ],
-   "explanation": "Adams moved in in 1800; Washington never lived there."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which president was elected four times?",
-   "correct": "Franklin D. Roosevelt",
-   "incorrect": [
-    "Theodore Roosevelt",
-    "Ronald Reagan",
-    "Dwight D. Eisenhower"
-   ],
-   "explanation": "The 22nd Amendment now limits presidents to two terms."
-  },
-  {
-   "difficulty": 2,
-   "question": "Who was the first woman to fly solo across the Atlantic?",
-   "correct": "Amelia Earhart",
-   "incorrect": [
-    "Bessie Coleman",
-    "Harriet Quimby",
-    "Sally Ride"
-   ],
-   "explanation": "She flew it in 1932 and disappeared over the Pacific in 1937."
-  },
-  {
-   "difficulty": 2,
-   "question": "Who made the first solo nonstop flight across the Atlantic?",
-   "correct": "Charles Lindbergh",
-   "incorrect": [
-    "Amelia Earhart",
-    "Orville Wright",
-    "Howard Hughes"
-   ],
-   "explanation": "He flew the Spirit of St. Louis to Paris in 1927."
-  },
-  {
-   "difficulty": 2,
-   "question": "What was the codename for the Allied invasion of Normandy?",
-   "correct": "Operation Overlord",
-   "incorrect": [
-    "Operation Barbarossa",
-    "Operation Desert Storm",
-    "Operation Torch"
-   ],
-   "explanation": "D-Day was the first day of Overlord."
-  },
-  {
-   "difficulty": 2,
-   "question": "What was Germany's codename for its 1941 invasion of the Soviet Union?",
-   "correct": "Operation Barbarossa",
-   "incorrect": [
-    "Operation Overlord",
-    "Operation Sea Lion",
-    "Operation Market Garden"
-   ],
-   "explanation": "It was the largest invasion in history."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Soviet city's WWII battle became the turning point on the Eastern Front?",
-   "correct": "Stalingrad",
-   "incorrect": [
-    "Moscow",
-    "Kyiv",
-    "Minsk"
-   ],
-   "explanation": "The German army there surrendered in early 1943."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which island battle is famous for the photo of Marines raising the flag?",
-   "correct": "Iwo Jima",
-   "incorrect": [
-    "Okinawa",
-    "Guadalcanal",
-    "Midway"
-   ],
-   "explanation": "The photo was taken on Mount Suribachi in 1945."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which 1942 naval battle was a turning point in the Pacific War?",
-   "correct": "Midway",
-   "incorrect": [
-    "Pearl Harbor",
-    "Iwo Jima",
-    "Coral Sea"
-   ],
-   "explanation": "The U.S. sank four Japanese aircraft carriers."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which city was split into East and West during the Cold War?",
-   "correct": "Berlin",
-   "incorrect": [
-    "Vienna",
-    "Moscow",
-    "Warsaw"
-   ],
-   "explanation": "Berlin sat inside East Germany."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Soviet leader introduced glasnost and perestroika?",
-   "correct": "Mikhail Gorbachev",
-   "incorrect": [
-    "Boris Yeltsin",
-    "Leonid Brezhnev",
-    "Nikita Khrushchev"
-   ],
-   "explanation": "His reforms helped end the Cold War."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which British prime minister was called the 'Iron Lady'?",
-   "correct": "Margaret Thatcher",
-   "incorrect": [
-    "Theresa May",
-    "Queen Elizabeth II",
-    "Golda Meir"
-   ],
-   "explanation": "Thatcher led Britain from 1979 to 1990."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which 1919 treaty formally ended World War I with Germany?",
-   "correct": "The Treaty of Versailles",
-   "incorrect": [
-    "The Treaty of Paris",
-    "The Treaty of Ghent",
-    "The Geneva Convention"
-   ],
-   "explanation": "It was signed in the Palace of Versailles."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which liner's sinking by a German U-boat in 1915 turned Americans against Germany?",
-   "correct": "The Lusitania",
-   "incorrect": [
-    "The Titanic",
-    "The Maine",
-    "The Arizona"
-   ],
-   "explanation": "Nearly 1,200 people died, 128 of them Americans."
-  },
-  {
-   "difficulty": 2,
-   "question": "The explosion of the USS Maine helped start which war?",
-   "correct": "The Spanish-American War",
-   "incorrect": [
-    "The War of 1812",
-    "World War I",
-    "The Mexican-American War"
-   ],
-   "explanation": "It blew up in Havana Harbor in 1898."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which English queen's navy defeated the Spanish Armada?",
-   "correct": "Elizabeth I",
-   "incorrect": [
-    "Mary I",
-    "Victoria",
-    "Anne"
-   ],
-   "explanation": "The Armada was defeated in 1588."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which French teenager led armies in the Hundred Years' War?",
-   "correct": "Joan of Arc",
-   "incorrect": [
-    "Marie Antoinette",
-    "Catherine de' Medici",
-    "Eleanor of Aquitaine"
-   ],
-   "explanation": "She was burned at the stake in 1431."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which plague killed about a third of Europe in the 1300s?",
-   "correct": "The Black Death",
-   "incorrect": [
-    "Smallpox",
-    "Cholera",
-    "The Spanish flu"
-   ],
-   "explanation": "The bubonic plague swept Europe from 1347."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which flu pandemic swept the world in 1918?",
-   "correct": "The Spanish flu",
-   "incorrect": [
-    "The Black Death",
-    "Swine flu",
-    "The Asian flu"
-   ],
-   "explanation": "It killed tens of millions worldwide."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Mexican general led the attack on the Alamo?",
-   "correct": "Santa Anna",
-   "incorrect": [
-    "Pancho Villa",
-    "Emiliano Zapata",
-    "Benito Juárez"
-   ],
-   "explanation": "He was defeated weeks later at San Jacinto."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which 1954 Supreme Court case ruled school segregation unconstitutional?",
-   "correct": "Brown v. Board of Education",
-   "incorrect": [
-    "Roe v. Wade",
-    "Plessy v. Ferguson",
-    "Marbury v. Madison"
-   ],
-   "explanation": "The court rejected 'separate but equal' in public schools."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which American won four gold medals at the 1936 Berlin Olympics?",
-   "correct": "Jesse Owens",
-   "incorrect": [
-    "Jackie Robinson",
-    "Joe Louis",
-    "Carl Lewis"
-   ],
-   "explanation": "His wins undercut Hitler's racist propaganda."
-  },
-  {
-   "difficulty": 2,
-   "question": "Who broke Major League Baseball's color barrier in 1947?",
-   "correct": "Jackie Robinson",
-   "incorrect": [
-    "Hank Aaron",
-    "Willie Mays",
-    "Satchel Paige"
-   ],
-   "explanation": "He played for the Brooklyn Dodgers."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which gold rush began in 1848 at Sutter's Mill?",
-   "correct": "The California Gold Rush",
-   "incorrect": [
-    "The Klondike Gold Rush",
-    "The Alaska Gold Rush",
-    "The Colorado Gold Rush"
-   ],
-   "explanation": "Hundreds of thousands rushed west."
-  },
-  {
-   "difficulty": 2,
-   "question": "What were the 1849 California gold seekers nicknamed?",
-   "correct": "Forty-Niners",
-   "incorrect": [
-    "Sooners",
-    "Pioneers",
-    "Minutemen"
-   ],
-   "explanation": "San Francisco's NFL team is named after them."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which ancient trade route linked China to the Mediterranean?",
-   "correct": "The Silk Road",
-   "incorrect": [
-    "The Spice Route",
-    "The Amber Road",
-    "The Oregon Trail"
-   ],
-   "explanation": "Silk, spices and ideas moved along it for centuries."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Venetian traveler's account of Kublai Khan's China became famous?",
-   "correct": "Marco Polo",
-   "incorrect": [
-    "Christopher Columbus",
-    "Amerigo Vespucci",
-    "John Cabot"
-   ],
-   "explanation": "His travel book made China famous in Europe."
-  },
-  {
-   "difficulty": 2,
-   "question": "Who was the first European to reach India by sailing around Africa?",
-   "correct": "Vasco da Gama",
-   "incorrect": [
-    "Christopher Columbus",
-    "Ferdinand Magellan",
-    "Bartolomeu Dias"
-   ],
-   "explanation": "He arrived in 1498."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which country colonized Brazil?",
-   "correct": "Portugal",
-   "incorrect": [
-    "Spain",
-    "France",
-    "The Netherlands"
-   ],
-   "explanation": "That's why Brazilians speak Portuguese."
-  },
-  {
-   "difficulty": 2,
-   "question": "What was New York City called when it was a Dutch colony?",
-   "correct": "New Amsterdam",
-   "incorrect": [
-    "New Holland",
-    "New Rotterdam",
-    "Fort Orange"
-   ],
-   "explanation": "The English took it and renamed it in 1664."
-  },
-  {
-   "difficulty": 2,
-   "question": "Who wrote 'Common Sense', the 1776 pamphlet urging independence?",
-   "correct": "Thomas Paine",
-   "incorrect": [
-    "Thomas Jefferson",
-    "Benjamin Franklin",
-    "John Adams"
-   ],
-   "explanation": "It sold more than 100,000 copies."
-  },
-  {
-   "difficulty": 2,
-   "question": "According to legend, who sewed the first American flag?",
-   "correct": "Betsy Ross",
-   "incorrect": [
-    "Martha Washington",
-    "Abigail Adams",
-    "Dolley Madison"
-   ],
-   "explanation": "Historians doubt the story, but the legend is famous."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which American general plotted to hand West Point to the British?",
-   "correct": "Benedict Arnold",
-   "incorrect": [
-    "Aaron Burr",
-    "John André",
-    "Charles Lee"
-   ],
-   "explanation": "His name became a byword for traitor."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which vice president killed Alexander Hamilton in a duel?",
-   "correct": "Aaron Burr",
-   "incorrect": [
-    "Thomas Jefferson",
-    "John Adams",
-    "James Madison"
-   ],
-   "explanation": "The duel took place in 1804."
-  },
-  {
-   "difficulty": 2,
-   "question": "During which war was 'The Star-Spangled Banner' written?",
-   "correct": "The War of 1812",
-   "incorrect": [
-    "The Revolutionary War",
-    "The Civil War",
-    "The Mexican-American War"
-   ],
-   "explanation": "Francis Scott Key watched the bombardment of Fort McHenry in 1814."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which First Lady saved George Washington's portrait when the British burned the White House?",
-   "correct": "Dolley Madison",
-   "incorrect": [
-    "Martha Washington",
-    "Abigail Adams",
-    "Mary Todd Lincoln"
-   ],
-   "explanation": "The British burned Washington in 1814."
-  },
-  {
-   "difficulty": 2,
-   "question": "What was the 1930s drought disaster on the Great Plains called?",
-   "correct": "The Dust Bowl",
-   "incorrect": [
-    "The Rust Belt",
-    "The Sun Belt",
-    "The Great Drought"
-   ],
-   "explanation": "Huge dust storms drove families west."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which gangster ran Chicago's crime scene during Prohibition?",
-   "correct": "Al Capone",
-   "incorrect": [
-    "John Dillinger",
-    "Bugsy Siegel",
-    "Lucky Luciano"
-   ],
-   "explanation": "He was finally convicted of tax evasion."
-  },
-  {
-   "difficulty": 2,
-   "question": "What did Prohibition ban in the United States?",
-   "correct": "Alcohol",
-   "incorrect": [
-    "Tobacco",
-    "Gambling",
-    "Firearms"
-   ],
-   "explanation": "It lasted from 1920 to 1933."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Russian royal family was executed in 1918?",
-   "correct": "The Romanovs",
-   "incorrect": [
-    "The Habsburgs",
-    "The Tudors",
-    "The Bourbons"
-   ],
-   "explanation": "Tsar Nicholas II and his family were killed by the Bolsheviks."
-  },
-  {
-   "difficulty": 2,
-   "question": "In which Beijing square were pro-democracy protesters crushed in 1989?",
-   "correct": "Tiananmen Square",
-   "incorrect": [
-    "Red Square",
-    "Times Square",
-    "Trafalgar Square"
-   ],
-   "explanation": "The 'Tank Man' photo comes from the crackdown."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which country did Iraq invade in 1990, leading to the Gulf War?",
-   "correct": "Kuwait",
-   "incorrect": [
-    "Iran",
-    "Saudi Arabia",
-    "Jordan"
-   ],
-   "explanation": "A U.S.-led coalition drove Iraq out in 1991."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which al-Qaeda leader was killed by U.S. Navy SEALs in 2011?",
-   "correct": "Osama bin Laden",
-   "incorrect": [
-    "Saddam Hussein",
-    "Abu Bakr al-Baghdadi",
-    "Muammar Gaddafi"
-   ],
-   "explanation": "He was found in Abbottabad, Pakistan."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which African American scientist is famous for his work with peanuts?",
-   "correct": "George Washington Carver",
-   "incorrect": [
-    "Booker T. Washington",
-    "Frederick Douglass",
-    "W. E. B. Du Bois"
-   ],
-   "explanation": "He developed hundreds of uses for peanuts and sweet potatoes."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which formerly enslaved man became a famous abolitionist speaker and writer?",
-   "correct": "Frederick Douglass",
-   "incorrect": [
-    "Booker T. Washington",
-    "Nat Turner",
-    "Dred Scott"
-   ],
-   "explanation": "His 1845 autobiography became a bestseller."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which 1960s civil rights leader was assassinated in Memphis?",
-   "correct": "Martin Luther King Jr.",
-   "incorrect": [
-    "Malcolm X",
-    "Medgar Evers",
-    "John Lewis"
-   ],
-   "explanation": "He was killed on April 4, 1968."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which U.S. senator was assassinated while running for president in 1968?",
-   "correct": "Robert F. Kennedy",
-   "incorrect": [
-    "Edward Kennedy",
-    "Hubert Humphrey",
-    "Eugene McCarthy"
-   ],
-   "explanation": "He was shot in Los Angeles in June 1968."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which president is famous for saying 'The buck stops here'?",
-   "correct": "Harry S. Truman",
-   "incorrect": [
-    "Dwight D. Eisenhower",
-    "John F. Kennedy",
-    "Ronald Reagan"
-   ],
-   "explanation": "A sign with the motto sat on his desk."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which president said 'Ask not what your country can do for you'?",
-   "correct": "John F. Kennedy",
-   "incorrect": [
-    "Franklin D. Roosevelt",
-    "Ronald Reagan",
-    "Barack Obama"
-   ],
-   "explanation": "It's from his 1961 inaugural address."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which president said 'The only thing we have to fear is fear itself'?",
-   "correct": "Franklin D. Roosevelt",
-   "incorrect": [
-    "Abraham Lincoln",
-    "Winston Churchill",
-    "John F. Kennedy"
-   ],
-   "explanation": "It's from his first inaugural address in 1933."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which famous ocean liner's sister ships were the Olympic and the Britannic?",
-   "correct": "Titanic",
-   "incorrect": [
-    "Lusitania",
-    "Queen Mary",
-    "Mauretania"
-   ],
-   "explanation": "All three were built by Harland and Wolff in Belfast."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which aircraft dropped the atomic bomb on Hiroshima?",
-   "correct": "The Enola Gay",
-   "incorrect": [
-    "The Memphis Belle",
-    "Bockscar",
-    "Air Force One"
-   ],
-   "explanation": "The B-29 was named after the pilot's mother."
-  },
-  {
-   "difficulty": 2,
-   "question": "What was the U.S. project that built the first atomic bombs called?",
-   "correct": "The Manhattan Project",
-   "incorrect": [
-    "The Apollo Program",
-    "Project Mercury",
-    "The Marshall Plan"
-   ],
-   "explanation": "It was led by General Leslie Groves and J. Robert Oppenheimer."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which U.S. plan helped rebuild Western Europe after WWII?",
-   "correct": "The Marshall Plan",
-   "incorrect": [
-    "The New Deal",
-    "The Truman Doctrine",
-    "The Monroe Doctrine"
-   ],
-   "explanation": "It was named after Secretary of State George Marshall."
-  }
- ]
+  "pack": "core-easy",
+  "category": "history",
+  "questions": [
+    {
+      "difficulty": 1,
+      "question": "Who was the first President of the United States?",
+      "correct": "George Washington",
+      "incorrect": [
+        "John Adams",
+        "Thomas Jefferson",
+        "Benjamin Franklin"
+      ],
+      "explanation": "Washington served two terms, from 1789 to 1797."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which president is on the U.S. penny?",
+      "correct": "Abraham Lincoln",
+      "incorrect": [
+        "George Washington",
+        "Thomas Jefferson",
+        "Theodore Roosevelt"
+      ],
+      "explanation": "Lincoln has been on the penny since 1909."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which president is on the U.S. one-dollar bill?",
+      "correct": "George Washington",
+      "incorrect": [
+        "Abraham Lincoln",
+        "Benjamin Franklin",
+        "Andrew Jackson"
+      ],
+      "explanation": "Washington's portrait is based on a painting by Gilbert Stuart."
+    },
+    {
+      "difficulty": 1,
+      "question": "Who wrote most of the Declaration of Independence?",
+      "correct": "Thomas Jefferson",
+      "incorrect": [
+        "George Washington",
+        "John Hancock",
+        "Alexander Hamilton"
+      ],
+      "explanation": "Jefferson drafted it in 1776; Congress edited it before approving it."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which ship carried the Pilgrims to America?",
+      "correct": "The Mayflower",
+      "incorrect": [
+        "The Santa Maria",
+        "The Titanic",
+        "The Endeavour"
+      ],
+      "explanation": "The Mayflower landed at Plymouth in 1620."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which ocean liner sank after hitting an iceberg on its first voyage?",
+      "correct": "Titanic",
+      "incorrect": [
+        "Lusitania",
+        "Queen Mary",
+        "Britannic"
+      ],
+      "explanation": "The Titanic sank in the North Atlantic in April 1912."
+    },
+    {
+      "difficulty": 1,
+      "question": "Who was the first person to walk on the Moon?",
+      "correct": "Neil Armstrong",
+      "incorrect": [
+        "Buzz Aldrin",
+        "Yuri Gagarin",
+        "John Glenn"
+      ],
+      "explanation": "Armstrong stepped onto the Moon during Apollo 11 in 1969."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which civil rights leader gave the 'I Have a Dream' speech?",
+      "correct": "Martin Luther King Jr.",
+      "incorrect": [
+        "Malcolm X",
+        "Rosa Parks",
+        "Frederick Douglass"
+      ],
+      "explanation": "He delivered it at the March on Washington in 1963."
+    },
+    {
+      "difficulty": 1,
+      "question": "Who refused to give up her bus seat in Montgomery, Alabama, in 1955?",
+      "correct": "Rosa Parks",
+      "incorrect": [
+        "Harriet Tubman",
+        "Sojourner Truth",
+        "Coretta Scott King"
+      ],
+      "explanation": "Her arrest sparked the Montgomery bus boycott."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which war was fought between the North and the South in the United States?",
+      "correct": "The Civil War",
+      "incorrect": [
+        "The Revolutionary War",
+        "The War of 1812",
+        "The Spanish-American War"
+      ],
+      "explanation": "The American Civil War lasted from 1861 to 1865."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which country did the American colonies fight for independence?",
+      "correct": "Great Britain",
+      "incorrect": [
+        "France",
+        "Spain",
+        "The Netherlands"
+      ],
+      "explanation": "The Revolutionary War ended British rule over the thirteen colonies."
+    },
+    {
+      "difficulty": 1,
+      "question": "Who led Nazi Germany during World War II?",
+      "correct": "Adolf Hitler",
+      "incorrect": [
+        "Benito Mussolini",
+        "Joseph Stalin",
+        "Francisco Franco"
+      ],
+      "explanation": "Hitler led Germany from 1933 until his death in 1945."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which country bombed Pearl Harbor in 1941?",
+      "correct": "Japan",
+      "incorrect": [
+        "Germany",
+        "Italy",
+        "The Soviet Union"
+      ],
+      "explanation": "The attack brought the United States into World War II."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which famous wall divided a German city during the Cold War?",
+      "correct": "The Berlin Wall",
+      "incorrect": [
+        "Hadrian's Wall",
+        "The Great Wall",
+        "The Western Wall"
+      ],
+      "explanation": "It divided East and West Berlin until it fell in 1989."
+    },
+    {
+      "difficulty": 1,
+      "question": "Who was the British prime minister for most of World War II?",
+      "correct": "Winston Churchill",
+      "incorrect": [
+        "Neville Chamberlain",
+        "Clement Attlee",
+        "Margaret Thatcher"
+      ],
+      "explanation": "Churchill led Britain from 1940 to 1945."
+    },
+    {
+      "difficulty": 1,
+      "question": "In which region of France did the D-Day landings take place?",
+      "correct": "Normandy",
+      "incorrect": [
+        "Brittany",
+        "Provence",
+        "Alsace"
+      ],
+      "explanation": "The Allied landings on June 6, 1944, were on the Normandy coast."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which explorer is credited with reaching the Americas in 1492?",
+      "correct": "Christopher Columbus",
+      "incorrect": [
+        "Ferdinand Magellan",
+        "Vasco da Gama",
+        "Amerigo Vespucci"
+      ],
+      "explanation": "Columbus sailed for Spain and landed in the Bahamas."
+    },
+    {
+      "difficulty": 1,
+      "question": "Who was the French emperor defeated at Waterloo?",
+      "correct": "Napoleon Bonaparte",
+      "incorrect": [
+        "Louis XIV",
+        "Charlemagne",
+        "Louis XVI"
+      ],
+      "explanation": "Napoleon lost at Waterloo in 1815 and was exiled to Saint Helena."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which English king had six wives?",
+      "correct": "Henry VIII",
+      "incorrect": [
+        "Henry V",
+        "Richard III",
+        "Edward VI"
+      ],
+      "explanation": "His wives were famously 'divorced, beheaded, died, divorced, beheaded, survived.'"
+    },
+    {
+      "difficulty": 1,
+      "question": "Which country gave the Statue of Liberty to the United States?",
+      "correct": "France",
+      "incorrect": [
+        "Britain",
+        "Spain",
+        "Italy"
+      ],
+      "explanation": "It was a gift from the people of France, dedicated in 1886."
+    },
+    {
+      "difficulty": 1,
+      "question": "What was the name of the U.S. program that landed astronauts on the Moon?",
+      "correct": "Apollo",
+      "incorrect": [
+        "Gemini",
+        "Mercury",
+        "Artemis"
+      ],
+      "explanation": "Apollo 11 made the first landing; six Apollo missions landed in total."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which country launched Sputnik, the first artificial satellite?",
+      "correct": "The Soviet Union",
+      "incorrect": [
+        "The United States",
+        "China",
+        "Germany"
+      ],
+      "explanation": "Sputnik 1 went up in 1957 and kicked off the Space Race."
+    },
+    {
+      "difficulty": 1,
+      "question": "Who was the first person in space?",
+      "correct": "Yuri Gagarin",
+      "incorrect": [
+        "Neil Armstrong",
+        "Alan Shepard",
+        "John Glenn"
+      ],
+      "explanation": "The Soviet cosmonaut orbited Earth in 1961."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which president issued the Emancipation Proclamation?",
+      "correct": "Abraham Lincoln",
+      "incorrect": [
+        "Ulysses S. Grant",
+        "Andrew Johnson",
+        "George Washington"
+      ],
+      "explanation": "It declared enslaved people in Confederate states to be free."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which president was assassinated in Dallas in 1963?",
+      "correct": "John F. Kennedy",
+      "incorrect": [
+        "Abraham Lincoln",
+        "William McKinley",
+        "James Garfield"
+      ],
+      "explanation": "Kennedy was shot during a motorcade through Dealey Plaza."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which president resigned because of the Watergate scandal?",
+      "correct": "Richard Nixon",
+      "incorrect": [
+        "Gerald Ford",
+        "Lyndon B. Johnson",
+        "Jimmy Carter"
+      ],
+      "explanation": "Nixon resigned in 1974, the only president to do so."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which U.S. president was in office during the attacks of September 11, 2001?",
+      "correct": "George W. Bush",
+      "incorrect": [
+        "Bill Clinton",
+        "Barack Obama",
+        "George H. W. Bush"
+      ],
+      "explanation": "Bush had taken office in January 2001."
+    },
+    {
+      "difficulty": 1,
+      "question": "Who was the first African American president of the United States?",
+      "correct": "Barack Obama",
+      "incorrect": [
+        "Joe Biden",
+        "Colin Powell",
+        "Jesse Jackson"
+      ],
+      "explanation": "Obama served two terms, from 2009 to 2017."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which city did the U.S. drop the first atomic bomb on?",
+      "correct": "Hiroshima",
+      "incorrect": [
+        "Nagasaki",
+        "Tokyo",
+        "Osaka"
+      ],
+      "explanation": "Hiroshima was bombed on August 6, 1945; Nagasaki three days later."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which war is the 'Tet Offensive' associated with?",
+      "correct": "The Vietnam War",
+      "incorrect": [
+        "The Korean War",
+        "World War II",
+        "The Gulf War"
+      ],
+      "explanation": "North Vietnamese forces launched the Tet Offensive in 1968."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which famous ship did Captain Edward Smith command?",
+      "correct": "Titanic",
+      "incorrect": [
+        "Bismarck",
+        "Lusitania",
+        "Mayflower"
+      ],
+      "explanation": "Smith went down with the Titanic in 1912."
+    },
+    {
+      "difficulty": 1,
+      "question": "What did the 19th Amendment give American women?",
+      "correct": "The right to vote",
+      "incorrect": [
+        "The right to own property",
+        "The right to work",
+        "The right to serve in the military"
+      ],
+      "explanation": "It was ratified in 1920."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which famous document did King John of England sign at Runnymede?",
+      "correct": "Magna Carta",
+      "incorrect": [
+        "The Bill of Rights",
+        "The Domesday Book",
+        "The Treaty of Paris"
+      ],
+      "explanation": "Magna Carta (1215) limited the power of the king."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which leader is associated with India's non-violent independence movement?",
+      "correct": "Mahatma Gandhi",
+      "incorrect": [
+        "Jawaharlal Nehru",
+        "Nelson Mandela",
+        "Muhammad Ali Jinnah"
+      ],
+      "explanation": "Gandhi led campaigns of non-violent resistance against British rule."
+    },
+    {
+      "difficulty": 1,
+      "question": "Who became South Africa's first Black president after decades in prison?",
+      "correct": "Nelson Mandela",
+      "incorrect": [
+        "Desmond Tutu",
+        "Thabo Mbeki",
+        "Jacob Zuma"
+      ],
+      "explanation": "Mandela served 27 years in prison and became president in 1994."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which famous inventor is credited with the first practical light bulb?",
+      "correct": "Thomas Edison",
+      "incorrect": [
+        "Nikola Tesla",
+        "Alexander Graham Bell",
+        "Benjamin Franklin"
+      ],
+      "explanation": "Edison's lab developed a long-lasting carbon-filament bulb."
+    },
+    {
+      "difficulty": 1,
+      "question": "Who is credited with inventing the telephone?",
+      "correct": "Alexander Graham Bell",
+      "incorrect": [
+        "Thomas Edison",
+        "Samuel Morse",
+        "Guglielmo Marconi"
+      ],
+      "explanation": "Bell received the patent for the telephone in 1876."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which brothers made the first powered airplane flight?",
+      "correct": "The Wright brothers",
+      "incorrect": [
+        "The Grimm brothers",
+        "The Marx brothers",
+        "The Montgolfier brothers"
+      ],
+      "explanation": "Orville and Wilbur Wright flew at Kitty Hawk, North Carolina, in 1903."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which nurse became famous as 'The Lady with the Lamp'?",
+      "correct": "Florence Nightingale",
+      "incorrect": [
+        "Clara Barton",
+        "Mary Seacole",
+        "Edith Cavell"
+      ],
+      "explanation": "She cared for soldiers during the Crimean War."
+    },
+    {
+      "difficulty": 1,
+      "question": "Who led the Underground Railroad and helped enslaved people escape to freedom?",
+      "correct": "Harriet Tubman",
+      "incorrect": [
+        "Rosa Parks",
+        "Sojourner Truth",
+        "Susan B. Anthony"
+      ],
+      "explanation": "Tubman made about 13 trips back to rescue around 70 people."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which disaster in 1986 happened at a nuclear plant in Ukraine?",
+      "correct": "Chernobyl",
+      "incorrect": [
+        "Fukushima",
+        "Three Mile Island",
+        "Windscale"
+      ],
+      "explanation": "A reactor exploded at the Chernobyl plant, then part of the Soviet Union."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which empire was ruled by tsars?",
+      "correct": "The Russian Empire",
+      "incorrect": [
+        "The Ottoman Empire",
+        "The British Empire",
+        "The Holy Roman Empire"
+      ],
+      "explanation": "The last tsar, Nicholas II, was overthrown in 1917."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which country did the Soviet Union mostly become after it broke up?",
+      "correct": "Russia",
+      "incorrect": [
+        "Ukraine",
+        "Kazakhstan",
+        "Poland"
+      ],
+      "explanation": "The USSR dissolved in 1991; Russia was its largest successor."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which world leader is known for 'The Little Red Book'?",
+      "correct": "Mao Zedong",
+      "incorrect": [
+        "Joseph Stalin",
+        "Fidel Castro",
+        "Ho Chi Minh"
+      ],
+      "explanation": "It is a collection of quotations from Chairman Mao."
+    },
+    {
+      "difficulty": 1,
+      "question": "Who led the communist revolution in Cuba?",
+      "correct": "Fidel Castro",
+      "incorrect": [
+        "Che Guevara",
+        "Hugo Chávez",
+        "Juan Perón"
+      ],
+      "explanation": "Castro took power in 1959 and ruled for decades."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which war was fought partly in the trenches of the Western Front?",
+      "correct": "World War I",
+      "incorrect": [
+        "The Vietnam War",
+        "The Korean War",
+        "The Gulf War"
+      ],
+      "explanation": "Trench warfare defined the Western Front from 1914 to 1918."
+    },
+    {
+      "difficulty": 1,
+      "question": "Whose assassination in Sarajevo helped start World War I?",
+      "correct": "Archduke Franz Ferdinand",
+      "incorrect": [
+        "Tsar Nicholas II",
+        "Kaiser Wilhelm II",
+        "King George V"
+      ],
+      "explanation": "He was shot by Gavrilo Princip in June 1914."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which famous diary was written by a Jewish girl hiding in Amsterdam?",
+      "correct": "The Diary of Anne Frank",
+      "incorrect": [
+        "The Book Thief",
+        "Night",
+        "Schindler's List"
+      ],
+      "explanation": "Anne Frank kept her diary while hiding from the Nazis."
+    },
+    {
+      "difficulty": 1,
+      "question": "What was the name of the alliance the U.S. and Western Europe formed in 1949?",
+      "correct": "NATO",
+      "incorrect": [
+        "The Warsaw Pact",
+        "The United Nations",
+        "The European Union"
+      ],
+      "explanation": "NATO is the North Atlantic Treaty Organization."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Paris landmark was built for the 1889 World's Fair?",
+      "correct": "The Eiffel Tower",
+      "incorrect": [
+        "Notre-Dame",
+        "The Arc de Triomphe",
+        "The Louvre"
+      ],
+      "explanation": "It was built for the 1889 World's Fair."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which famous pirate was known as Blackbeard?",
+      "correct": "Edward Teach",
+      "incorrect": [
+        "William Kidd",
+        "Henry Morgan",
+        "Bartholomew Roberts"
+      ],
+      "explanation": "Edward Teach (or Thatch) terrorized the Caribbean and the American coast."
+    },
+    {
+      "difficulty": 1,
+      "question": "The Boston Tea Party was a protest against taxes from which country?",
+      "correct": "Great Britain",
+      "incorrect": [
+        "France",
+        "The Netherlands",
+        "Spain"
+      ],
+      "explanation": "Colonists dumped British tea into Boston Harbor in 1773."
+    },
+    {
+      "difficulty": 1,
+      "question": "What was the Cold War rivalry mainly between?",
+      "correct": "The United States and the Soviet Union",
+      "incorrect": [
+        "Britain and France",
+        "China and Japan",
+        "Germany and Russia"
+      ],
+      "explanation": "It lasted from the late 1940s until 1991."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which crisis in 1962 nearly led to nuclear war over missiles on an island?",
+      "correct": "The Cuban Missile Crisis",
+      "incorrect": [
+        "The Berlin Crisis",
+        "The Suez Crisis",
+        "The Korean Crisis"
+      ],
+      "explanation": "Soviet missiles in Cuba led to a 13-day standoff."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which famous route did 19th-century settlers follow west across the U.S.?",
+      "correct": "The Oregon Trail",
+      "incorrect": [
+        "Route 66",
+        "The Silk Road",
+        "The Appalachian Trail"
+      ],
+      "explanation": "Hundreds of thousands traveled it by wagon."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which event is commemorated on the Fourth of July?",
+      "correct": "The Declaration of Independence",
+      "incorrect": [
+        "The end of the Civil War",
+        "The signing of the Constitution",
+        "The Battle of Yorktown"
+      ],
+      "explanation": "The Declaration was adopted on July 4, 1776."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which president is famous for the New Deal?",
+      "correct": "Franklin D. Roosevelt",
+      "incorrect": [
+        "Herbert Hoover",
+        "Harry Truman",
+        "Woodrow Wilson"
+      ],
+      "explanation": "The New Deal responded to the Great Depression."
+    },
+    {
+      "difficulty": 1,
+      "question": "What was the economic collapse of the 1930s called?",
+      "correct": "The Great Depression",
+      "incorrect": [
+        "The Great Recession",
+        "The Dust Bowl",
+        "The Panic"
+      ],
+      "explanation": "It began with the 1929 stock market crash."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which general led the Confederate army?",
+      "correct": "Robert E. Lee",
+      "incorrect": [
+        "Ulysses S. Grant",
+        "William T. Sherman",
+        "Stonewall Jackson"
+      ],
+      "explanation": "Lee surrendered at Appomattox in 1865."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which general led the Union army to victory in the Civil War?",
+      "correct": "Ulysses S. Grant",
+      "incorrect": [
+        "Robert E. Lee",
+        "George McClellan",
+        "Stonewall Jackson"
+      ],
+      "explanation": "Grant later became the 18th president."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which famous speech by Lincoln begins 'Four score and seven years ago'?",
+      "correct": "The Gettysburg Address",
+      "incorrect": [
+        "The Emancipation Proclamation",
+        "His second inaugural",
+        "The House Divided speech"
+      ],
+      "explanation": "He gave it in 1863 at a Civil War cemetery."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which wall did Ronald Reagan ask Gorbachev to 'tear down'?",
+      "correct": "The Berlin Wall",
+      "incorrect": [
+        "The Great Wall",
+        "The Iron Curtain",
+        "The Western Wall"
+      ],
+      "explanation": "Reagan said it in Berlin in 1987."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which country was ruled by pharaohs?",
+      "correct": "Egypt",
+      "incorrect": [
+        "Greece",
+        "Persia",
+        "Mesopotamia"
+      ],
+      "explanation": "Pharaohs ruled ancient Egypt for about 3,000 years."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which famous French queen is (wrongly) quoted as saying 'Let them eat cake'?",
+      "correct": "Marie Antoinette",
+      "incorrect": [
+        "Catherine de' Medici",
+        "Joséphine",
+        "Anne of Austria"
+      ],
+      "explanation": "There's no evidence she ever said it."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which revolution began with the storming of the Bastille?",
+      "correct": "The French Revolution",
+      "incorrect": [
+        "The American Revolution",
+        "The Russian Revolution",
+        "The Glorious Revolution"
+      ],
+      "explanation": "The Bastille fell on July 14, 1789."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which famous dynasty built most of the Great Wall that stands today?",
+      "correct": "The Ming dynasty",
+      "incorrect": [
+        "The Qin dynasty",
+        "The Han dynasty",
+        "The Tang dynasty"
+      ],
+      "explanation": "Most of the surviving brick wall dates from the Ming era."
+    },
+    {
+      "difficulty": 1,
+      "question": "What did the Wright brothers fly at Kitty Hawk?",
+      "correct": "The first powered airplane",
+      "incorrect": [
+        "The first hot-air balloon",
+        "The first helicopter",
+        "The first glider"
+      ],
+      "explanation": "Their 1903 flight lasted 12 seconds."
+    },
+    {
+      "difficulty": 1,
+      "question": "Who was the first woman to win a Nobel Prize?",
+      "correct": "Marie Curie",
+      "incorrect": [
+        "Florence Nightingale",
+        "Mother Teresa",
+        "Ada Lovelace"
+      ],
+      "explanation": "She won in 1903 for physics, and again in 1911 for chemistry."
+    },
+    {
+      "difficulty": 1,
+      "question": "What was the name of Hitler's Nazi secret police?",
+      "correct": "The Gestapo",
+      "incorrect": [
+        "The KGB",
+        "The Stasi",
+        "The SAS"
+      ],
+      "explanation": "The Gestapo was the secret state police of Nazi Germany."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which country's leader was known as 'Il Duce'?",
+      "correct": "Italy",
+      "incorrect": [
+        "Germany",
+        "Spain",
+        "Portugal"
+      ],
+      "explanation": "Benito Mussolini ruled Italy as a fascist dictator."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which country's emperor was Hirohito during World War II?",
+      "correct": "Japan",
+      "incorrect": [
+        "China",
+        "Korea",
+        "Thailand"
+      ],
+      "explanation": "Hirohito reigned from 1926 to 1989."
+    },
+    {
+      "difficulty": 1,
+      "question": "Who was the U.S. president when World War II ended?",
+      "correct": "Harry S. Truman",
+      "incorrect": [
+        "Franklin D. Roosevelt",
+        "Dwight D. Eisenhower",
+        "Herbert Hoover"
+      ],
+      "explanation": "Truman took over when FDR died in April 1945."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which general led the D-Day invasion and later became president?",
+      "correct": "Dwight D. Eisenhower",
+      "incorrect": [
+        "Douglas MacArthur",
+        "George Patton",
+        "Omar Bradley"
+      ],
+      "explanation": "Eisenhower was Supreme Allied Commander in Europe."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which famous Mongol leader built one of the largest empires in history?",
+      "correct": "Genghis Khan",
+      "incorrect": [
+        "Kublai Khan",
+        "Attila the Hun",
+        "Tamerlane"
+      ]
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Italian city-state was home to the Medici family?",
+      "correct": "Florence",
+      "incorrect": [
+        "Venice",
+        "Milan",
+        "Naples"
+      ],
+      "explanation": "The Medici banking family ruled Florence for generations."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which explorer's crew made the first voyage around the world?",
+      "correct": "Ferdinand Magellan's",
+      "incorrect": [
+        "Christopher Columbus's",
+        "James Cook's",
+        "Francis Drake's"
+      ],
+      "explanation": "Magellan died on the way; his crew finished the trip in 1522."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which document begins 'We the People'?",
+      "correct": "The U.S. Constitution",
+      "incorrect": [
+        "The Declaration of Independence",
+        "The Bill of Rights",
+        "The Gettysburg Address"
+      ],
+      "explanation": "The Constitution was signed in 1787."
+    },
+    {
+      "difficulty": 1,
+      "question": "What are the first ten amendments to the U.S. Constitution called?",
+      "correct": "The Bill of Rights",
+      "incorrect": [
+        "The Articles of Confederation",
+        "The Federalist Papers",
+        "The Preamble"
+      ],
+      "explanation": "They were ratified in 1791."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which famous ship did Sir Francis Drake sail around the world?",
+      "correct": "The Golden Hind",
+      "incorrect": [
+        "The Mayflower",
+        "The Victory",
+        "The Bounty"
+      ],
+      "explanation": "Drake completed the voyage in 1580."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which famous queen ruled Britain for most of the 1800s?",
+      "correct": "Queen Victoria",
+      "incorrect": [
+        "Queen Elizabeth I",
+        "Queen Anne",
+        "Queen Mary"
+      ],
+      "explanation": "Her reign gave its name to the Victorian era."
+    },
+    {
+      "difficulty": 1,
+      "question": "Who was the longest-reigning British monarch?",
+      "correct": "Queen Elizabeth II",
+      "incorrect": [
+        "Queen Victoria",
+        "King George III",
+        "King Henry VIII"
+      ],
+      "explanation": "She reigned for 70 years, from 1952 to 2022."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which country invaded Poland in 1939, starting World War II in Europe?",
+      "correct": "Germany",
+      "incorrect": [
+        "The Soviet Union",
+        "Italy",
+        "Austria"
+      ],
+      "explanation": "Britain and France declared war two days later."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which famous U.S. document did John Hancock sign with an extra-large signature?",
+      "correct": "The Declaration of Independence",
+      "incorrect": [
+        "The Constitution",
+        "The Bill of Rights",
+        "The Treaty of Paris"
+      ],
+      "explanation": "'John Hancock' became slang for a signature."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which country did the U.S. fight in the Korean War alongside South Korea?",
+      "correct": "North Korea",
+      "incorrect": [
+        "Japan",
+        "Vietnam",
+        "Taiwan"
+      ],
+      "explanation": "China also fought on North Korea's side."
+    },
+    {
+      "difficulty": 1,
+      "question": "What was the U.S. space shuttle that exploded shortly after launch in 1986?",
+      "correct": "Challenger",
+      "incorrect": [
+        "Columbia",
+        "Discovery",
+        "Atlantis"
+      ],
+      "explanation": "All seven crew members were lost."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which disaster struck New Orleans in 2005?",
+      "correct": "Hurricane Katrina",
+      "incorrect": [
+        "Hurricane Sandy",
+        "Hurricane Andrew",
+        "Hurricane Harvey"
+      ],
+      "explanation": "Katrina flooded about 80 percent of the city."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which famous rebel group fought in the American Revolution as citizen soldiers ready at a minute's notice?",
+      "correct": "The Minutemen",
+      "incorrect": [
+        "The Redcoats",
+        "The Rough Riders",
+        "The Green Mountain Boys"
+      ],
+      "explanation": "Minutemen fought at Lexington and Concord."
+    },
+    {
+      "difficulty": 1,
+      "question": "What color coats did British soldiers wear during the American Revolution?",
+      "correct": "Red",
+      "incorrect": [
+        "Blue",
+        "Green",
+        "Gray"
+      ],
+      "explanation": "They were nicknamed 'Redcoats'."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which famous leader led the Soviet Union during World War II?",
+      "correct": "Joseph Stalin",
+      "incorrect": [
+        "Vladimir Lenin",
+        "Nikita Khrushchev",
+        "Leon Trotsky"
+      ],
+      "explanation": "Stalin led the USSR from the 1920s until 1953."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which country did the U.S. invade in 2003 to remove Saddam Hussein?",
+      "correct": "Iraq",
+      "incorrect": [
+        "Iran",
+        "Afghanistan",
+        "Syria"
+      ],
+      "explanation": "The Iraq War began in March 2003."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which ship's mutiny in 1789 is one of history's most famous?",
+      "correct": "HMS Bounty",
+      "incorrect": [
+        "HMS Victory",
+        "The Mayflower",
+        "USS Constitution"
+      ],
+      "explanation": "The crew rebelled against Captain William Bligh."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which famous landmark was a gift celebrating friendship between France and the U.S.?",
+      "correct": "The Statue of Liberty",
+      "incorrect": [
+        "The Washington Monument",
+        "The Liberty Bell",
+        "Mount Rushmore"
+      ],
+      "explanation": "It was designed by Frédéric Auguste Bartholdi."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which of these presidents is carved into Mount Rushmore?",
+      "correct": "Theodore Roosevelt",
+      "incorrect": [
+        "Franklin D. Roosevelt",
+        "John F. Kennedy",
+        "Ronald Reagan"
+      ],
+      "explanation": "It shows Washington, Jefferson, Theodore Roosevelt and Lincoln."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which country's revolution in 1917 brought the Bolsheviks to power?",
+      "correct": "Russia",
+      "incorrect": [
+        "China",
+        "Germany",
+        "France"
+      ],
+      "explanation": "Lenin's Bolsheviks seized power in October 1917."
+    },
+    {
+      "difficulty": 1,
+      "question": "What did Churchill say had descended across Europe in 1946?",
+      "correct": "An iron curtain",
+      "incorrect": [
+        "A velvet curtain",
+        "A steel curtain",
+        "A dark cloud"
+      ],
+      "explanation": "His 1946 'Iron Curtain' speech described the divide between East and West."
+    },
+    {
+      "difficulty": 1,
+      "question": "What was the name of the first successful English colony in America?",
+      "correct": "Jamestown",
+      "incorrect": [
+        "Plymouth",
+        "Roanoke",
+        "Boston"
+      ],
+      "explanation": "Jamestown, Virginia, was founded in 1607."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which lost colony mysteriously vanished in North Carolina?",
+      "correct": "Roanoke",
+      "incorrect": [
+        "Jamestown",
+        "Plymouth",
+        "St. Augustine"
+      ],
+      "explanation": "The settlers had disappeared by 1590, leaving only the word 'CROATOAN'."
+    },
+    {
+      "difficulty": 2,
+      "question": "In what year did Columbus first reach the Americas?",
+      "correct": "1492",
+      "incorrect": [
+        "1066",
+        "1588",
+        "1607"
+      ],
+      "explanation": "He landed in the Bahamas in October 1492."
+    },
+    {
+      "difficulty": 2,
+      "question": "In what year was the Declaration of Independence adopted?",
+      "correct": "1776",
+      "incorrect": [
+        "1789",
+        "1812",
+        "1765"
+      ],
+      "explanation": "Congress adopted it on July 4, 1776."
+    },
+    {
+      "difficulty": 2,
+      "question": "In what year did World War II end?",
+      "correct": "1945",
+      "incorrect": [
+        "1944",
+        "1946",
+        "1918"
+      ],
+      "explanation": "Germany surrendered in May 1945, Japan in September."
+    },
+    {
+      "difficulty": 2,
+      "question": "In what year did World War I begin?",
+      "correct": "1914",
+      "incorrect": [
+        "1918",
+        "1939",
+        "1905"
+      ],
+      "explanation": "It began in the summer of 1914."
+    },
+    {
+      "difficulty": 2,
+      "question": "In what year did Apollo 11 land on the Moon?",
+      "correct": "1969",
+      "incorrect": [
+        "1959",
+        "1972",
+        "1965"
+      ],
+      "explanation": "Armstrong and Aldrin landed on July 20, 1969."
+    },
+    {
+      "difficulty": 2,
+      "question": "In what year did the Berlin Wall fall?",
+      "correct": "1989",
+      "incorrect": [
+        "1991",
+        "1979",
+        "1961"
+      ],
+      "explanation": "Crowds crossed freely starting November 9, 1989."
+    },
+    {
+      "difficulty": 2,
+      "question": "In what year did the Titanic sink?",
+      "correct": "1912",
+      "incorrect": [
+        "1905",
+        "1921",
+        "1898"
+      ],
+      "explanation": "It sank on April 15, 1912."
+    },
+    {
+      "difficulty": 2,
+      "question": "In what year did the American Civil War end?",
+      "correct": "1865",
+      "incorrect": [
+        "1861",
+        "1876",
+        "1850"
+      ],
+      "explanation": "Lee surrendered at Appomattox in April 1865."
+    },
+    {
+      "difficulty": 2,
+      "question": "In what year did the September 11 attacks happen?",
+      "correct": "2001",
+      "incorrect": [
+        "1999",
+        "2003",
+        "2000"
+      ],
+      "explanation": "Nineteen hijackers attacked on September 11, 2001."
+    },
+    {
+      "difficulty": 2,
+      "question": "In what year did the Pilgrims land at Plymouth?",
+      "correct": "1620",
+      "incorrect": [
+        "1492",
+        "1776",
+        "1701"
+      ],
+      "explanation": "The Mayflower arrived in late 1620."
+    },
+    {
+      "difficulty": 2,
+      "question": "In what year did the stock market crash that began the Great Depression?",
+      "correct": "1929",
+      "incorrect": [
+        "1939",
+        "1919",
+        "1933"
+      ],
+      "explanation": "Black Tuesday was October 29, 1929."
+    },
+    {
+      "difficulty": 2,
+      "question": "In what year was the Battle of Hastings?",
+      "correct": "1066",
+      "incorrect": [
+        "1215",
+        "1415",
+        "966"
+      ],
+      "explanation": "William the Conqueror won at Hastings in 1066."
+    },
+    {
+      "difficulty": 2,
+      "question": "In what year did Japan attack Pearl Harbor?",
+      "correct": "1941",
+      "incorrect": [
+        "1939",
+        "1944",
+        "1937"
+      ],
+      "explanation": "The attack came on December 7, 1941."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which 1863 battle is considered the turning point of the Civil War?",
+      "correct": "Gettysburg",
+      "incorrect": [
+        "Bull Run",
+        "Antietam",
+        "Fort Sumter"
+      ],
+      "explanation": "Lee's invasion of the North failed at Gettysburg."
+    },
+    {
+      "difficulty": 2,
+      "question": "Where were the first shots of the American Civil War fired?",
+      "correct": "Fort Sumter",
+      "incorrect": [
+        "Gettysburg",
+        "Bull Run",
+        "Harpers Ferry"
+      ],
+      "explanation": "Confederates fired on the fort in Charleston Harbor in April 1861."
+    },
+    {
+      "difficulty": 2,
+      "question": "At which battle did the British surrender, effectively ending the Revolutionary War?",
+      "correct": "Yorktown",
+      "incorrect": [
+        "Saratoga",
+        "Bunker Hill",
+        "Lexington"
+      ],
+      "explanation": "Cornwallis surrendered at Yorktown in 1781."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Texas mission was the site of a famous 1836 siege?",
+      "correct": "The Alamo",
+      "incorrect": [
+        "San Jacinto",
+        "Goliad",
+        "Fort Worth"
+      ],
+      "explanation": "'Remember the Alamo!' became a rallying cry."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which country sold Alaska to the United States?",
+      "correct": "Russia",
+      "incorrect": [
+        "Canada",
+        "Britain",
+        "Japan"
+      ],
+      "explanation": "Secretary of State William Seward arranged the 1867 purchase."
+    },
+    {
+      "difficulty": 2,
+      "question": "Who was president when the stock market crashed in 1929?",
+      "correct": "Herbert Hoover",
+      "incorrect": [
+        "Calvin Coolidge",
+        "Woodrow Wilson",
+        "Franklin D. Roosevelt"
+      ],
+      "explanation": "Hoover had taken office earlier that year."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which explorers led an expedition to the Pacific Northwest after the Louisiana Purchase?",
+      "correct": "Lewis and Clark",
+      "incorrect": [
+        "Marquette and Joliet",
+        "Stanley and Livingstone",
+        "Mason and Dixon"
+      ],
+      "explanation": "Their Corps of Discovery set out in 1804."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Shoshone woman helped guide Lewis and Clark?",
+      "correct": "Sacagawea",
+      "incorrect": [
+        "Pocahontas",
+        "Squanto",
+        "Tecumseh"
+      ],
+      "explanation": "She traveled with the expedition as an interpreter."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Powhatan woman is famous for her connection to Jamestown's John Smith?",
+      "correct": "Pocahontas",
+      "incorrect": [
+        "Sacagawea",
+        "Squanto",
+        "Sitting Bull"
+      ],
+      "explanation": "She later married John Rolfe and traveled to England."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which battle is known as 'Custer's Last Stand'?",
+      "correct": "Little Bighorn",
+      "incorrect": [
+        "Wounded Knee",
+        "Gettysburg",
+        "The Alamo"
+      ],
+      "explanation": "Custer's force was wiped out in Montana in 1876."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which president was nicknamed 'Honest Abe'?",
+      "correct": "Abraham Lincoln",
+      "incorrect": [
+        "George Washington",
+        "Thomas Jefferson",
+        "Andrew Jackson"
+      ],
+      "explanation": "The nickname came from his early years in Illinois."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which future president led the Rough Riders?",
+      "correct": "Theodore Roosevelt",
+      "incorrect": [
+        "Franklin D. Roosevelt",
+        "Ulysses S. Grant",
+        "Andrew Jackson"
+      ],
+      "explanation": "He led them in Cuba during the Spanish-American War."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which president is on the $20 bill?",
+      "correct": "Andrew Jackson",
+      "incorrect": [
+        "Alexander Hamilton",
+        "Ulysses S. Grant",
+        "Thomas Jefferson"
+      ],
+      "explanation": "Jackson has been on the $20 since 1928."
+    },
+    {
+      "difficulty": 2,
+      "question": "Who is on the $100 bill?",
+      "correct": "Benjamin Franklin",
+      "incorrect": [
+        "George Washington",
+        "Alexander Hamilton",
+        "Abraham Lincoln"
+      ],
+      "explanation": "Franklin was never president but is on the $100."
+    },
+    {
+      "difficulty": 2,
+      "question": "Who is on the $10 bill?",
+      "correct": "Alexander Hamilton",
+      "incorrect": [
+        "Benjamin Franklin",
+        "Andrew Jackson",
+        "Thomas Jefferson"
+      ],
+      "explanation": "Hamilton was the first Secretary of the Treasury."
+    },
+    {
+      "difficulty": 2,
+      "question": "Who was the first president to live in the White House?",
+      "correct": "John Adams",
+      "incorrect": [
+        "George Washington",
+        "Thomas Jefferson",
+        "James Madison"
+      ],
+      "explanation": "Adams moved in in 1800; Washington never lived there."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which president was elected four times?",
+      "correct": "Franklin D. Roosevelt",
+      "incorrect": [
+        "Theodore Roosevelt",
+        "Ronald Reagan",
+        "Dwight D. Eisenhower"
+      ],
+      "explanation": "The 22nd Amendment now limits presidents to two terms."
+    },
+    {
+      "difficulty": 2,
+      "question": "Who was the first woman to fly solo across the Atlantic?",
+      "correct": "Amelia Earhart",
+      "incorrect": [
+        "Bessie Coleman",
+        "Harriet Quimby",
+        "Sally Ride"
+      ],
+      "explanation": "She flew it in 1932 and disappeared over the Pacific in 1937."
+    },
+    {
+      "difficulty": 2,
+      "question": "Who made the first solo nonstop flight across the Atlantic?",
+      "correct": "Charles Lindbergh",
+      "incorrect": [
+        "Amelia Earhart",
+        "Orville Wright",
+        "Howard Hughes"
+      ],
+      "explanation": "He flew the Spirit of St. Louis to Paris in 1927."
+    },
+    {
+      "difficulty": 2,
+      "question": "What was the codename for the Allied invasion of Normandy?",
+      "correct": "Operation Overlord",
+      "incorrect": [
+        "Operation Barbarossa",
+        "Operation Desert Storm",
+        "Operation Torch"
+      ],
+      "explanation": "D-Day was the first day of Overlord."
+    },
+    {
+      "difficulty": 2,
+      "question": "What was Germany's codename for its 1941 invasion of the Soviet Union?",
+      "correct": "Operation Barbarossa",
+      "incorrect": [
+        "Operation Overlord",
+        "Operation Sea Lion",
+        "Operation Market Garden"
+      ],
+      "explanation": "It was the largest invasion in history."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Soviet city's WWII battle became the turning point on the Eastern Front?",
+      "correct": "Stalingrad",
+      "incorrect": [
+        "Moscow",
+        "Kyiv",
+        "Minsk"
+      ],
+      "explanation": "The German army there surrendered in early 1943."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which island battle is famous for the photo of Marines raising the flag?",
+      "correct": "Iwo Jima",
+      "incorrect": [
+        "Okinawa",
+        "Guadalcanal",
+        "Midway"
+      ],
+      "explanation": "The photo was taken on Mount Suribachi in 1945."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which 1942 naval battle was a turning point in the Pacific War?",
+      "correct": "Midway",
+      "incorrect": [
+        "Pearl Harbor",
+        "Iwo Jima",
+        "Coral Sea"
+      ],
+      "explanation": "The U.S. sank four Japanese aircraft carriers."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which city was split into East and West during the Cold War?",
+      "correct": "Berlin",
+      "incorrect": [
+        "Vienna",
+        "Moscow",
+        "Warsaw"
+      ],
+      "explanation": "Berlin sat inside East Germany."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Soviet leader introduced glasnost and perestroika?",
+      "correct": "Mikhail Gorbachev",
+      "incorrect": [
+        "Boris Yeltsin",
+        "Leonid Brezhnev",
+        "Nikita Khrushchev"
+      ],
+      "explanation": "His reforms helped end the Cold War."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which British prime minister was called the 'Iron Lady'?",
+      "correct": "Margaret Thatcher",
+      "incorrect": [
+        "Theresa May",
+        "Queen Elizabeth II",
+        "Golda Meir"
+      ],
+      "explanation": "Thatcher led Britain from 1979 to 1990."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which 1919 treaty formally ended World War I with Germany?",
+      "correct": "The Treaty of Versailles",
+      "incorrect": [
+        "The Treaty of Paris",
+        "The Treaty of Ghent",
+        "The Geneva Convention"
+      ],
+      "explanation": "It was signed in the Palace of Versailles."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which liner's sinking by a German U-boat in 1915 turned Americans against Germany?",
+      "correct": "The Lusitania",
+      "incorrect": [
+        "The Titanic",
+        "The Maine",
+        "The Arizona"
+      ],
+      "explanation": "Nearly 1,200 people died, 128 of them Americans."
+    },
+    {
+      "difficulty": 2,
+      "question": "The explosion of the USS Maine helped start which war?",
+      "correct": "The Spanish-American War",
+      "incorrect": [
+        "The War of 1812",
+        "World War I",
+        "The Mexican-American War"
+      ],
+      "explanation": "It blew up in Havana Harbor in 1898."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which English queen's navy defeated the Spanish Armada?",
+      "correct": "Elizabeth I",
+      "incorrect": [
+        "Mary I",
+        "Victoria",
+        "Anne"
+      ],
+      "explanation": "The Armada was defeated in 1588."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which French teenager led armies in the Hundred Years' War?",
+      "correct": "Joan of Arc",
+      "incorrect": [
+        "Marie Antoinette",
+        "Catherine de' Medici",
+        "Eleanor of Aquitaine"
+      ],
+      "explanation": "She was burned at the stake in 1431."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which plague killed about a third of Europe in the 1300s?",
+      "correct": "The Black Death",
+      "incorrect": [
+        "Smallpox",
+        "Cholera",
+        "The Spanish flu"
+      ],
+      "explanation": "The bubonic plague swept Europe from 1347."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which flu pandemic swept the world in 1918?",
+      "correct": "The Spanish flu",
+      "incorrect": [
+        "The Black Death",
+        "Swine flu",
+        "The Asian flu"
+      ],
+      "explanation": "It killed tens of millions worldwide."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Mexican general led the attack on the Alamo?",
+      "correct": "Santa Anna",
+      "incorrect": [
+        "Pancho Villa",
+        "Emiliano Zapata",
+        "Benito Juárez"
+      ],
+      "explanation": "He was defeated weeks later at San Jacinto."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which 1954 Supreme Court case ruled school segregation unconstitutional?",
+      "correct": "Brown v. Board of Education",
+      "incorrect": [
+        "Roe v. Wade",
+        "Plessy v. Ferguson",
+        "Marbury v. Madison"
+      ],
+      "explanation": "The court rejected 'separate but equal' in public schools."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which American won four gold medals at the 1936 Berlin Olympics?",
+      "correct": "Jesse Owens",
+      "incorrect": [
+        "Jackie Robinson",
+        "Joe Louis",
+        "Carl Lewis"
+      ],
+      "explanation": "His wins undercut Hitler's racist propaganda."
+    },
+    {
+      "difficulty": 2,
+      "question": "Who broke Major League Baseball's color barrier in 1947?",
+      "correct": "Jackie Robinson",
+      "incorrect": [
+        "Hank Aaron",
+        "Willie Mays",
+        "Satchel Paige"
+      ],
+      "explanation": "He played for the Brooklyn Dodgers."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which gold rush began in 1848 at Sutter's Mill?",
+      "correct": "The California Gold Rush",
+      "incorrect": [
+        "The Klondike Gold Rush",
+        "The Alaska Gold Rush",
+        "The Colorado Gold Rush"
+      ],
+      "explanation": "Hundreds of thousands rushed west."
+    },
+    {
+      "difficulty": 2,
+      "question": "What were the 1849 California gold seekers nicknamed?",
+      "correct": "Forty-Niners",
+      "incorrect": [
+        "Sooners",
+        "Pioneers",
+        "Minutemen"
+      ],
+      "explanation": "San Francisco's NFL team is named after them."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which ancient trade route linked China to the Mediterranean?",
+      "correct": "The Silk Road",
+      "incorrect": [
+        "The Spice Route",
+        "The Amber Road",
+        "The Oregon Trail"
+      ],
+      "explanation": "Silk, spices and ideas moved along it for centuries."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Venetian traveler's account of Kublai Khan's China became famous?",
+      "correct": "Marco Polo",
+      "incorrect": [
+        "Christopher Columbus",
+        "Amerigo Vespucci",
+        "John Cabot"
+      ],
+      "explanation": "His travel book made China famous in Europe."
+    },
+    {
+      "difficulty": 2,
+      "question": "Who was the first European to reach India by sailing around Africa?",
+      "correct": "Vasco da Gama",
+      "incorrect": [
+        "Christopher Columbus",
+        "Ferdinand Magellan",
+        "Bartolomeu Dias"
+      ],
+      "explanation": "He arrived in 1498."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which country colonized Brazil?",
+      "correct": "Portugal",
+      "incorrect": [
+        "Spain",
+        "France",
+        "The Netherlands"
+      ],
+      "explanation": "That's why Brazilians speak Portuguese."
+    },
+    {
+      "difficulty": 2,
+      "question": "What was New York City called when it was a Dutch colony?",
+      "correct": "New Amsterdam",
+      "incorrect": [
+        "New Holland",
+        "New Rotterdam",
+        "Fort Orange"
+      ],
+      "explanation": "The English took it and renamed it in 1664."
+    },
+    {
+      "difficulty": 2,
+      "question": "Who wrote 'Common Sense', the 1776 pamphlet urging independence?",
+      "correct": "Thomas Paine",
+      "incorrect": [
+        "Thomas Jefferson",
+        "Benjamin Franklin",
+        "John Adams"
+      ],
+      "explanation": "It sold more than 100,000 copies."
+    },
+    {
+      "difficulty": 2,
+      "question": "According to legend, who sewed the first American flag?",
+      "correct": "Betsy Ross",
+      "incorrect": [
+        "Martha Washington",
+        "Abigail Adams",
+        "Dolley Madison"
+      ],
+      "explanation": "Historians doubt the story, but the legend is famous."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which American general plotted to hand West Point to the British?",
+      "correct": "Benedict Arnold",
+      "incorrect": [
+        "Aaron Burr",
+        "John André",
+        "Charles Lee"
+      ],
+      "explanation": "His name became a byword for traitor."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which vice president killed Alexander Hamilton in a duel?",
+      "correct": "Aaron Burr",
+      "incorrect": [
+        "Thomas Jefferson",
+        "John Adams",
+        "James Madison"
+      ],
+      "explanation": "The duel took place in 1804."
+    },
+    {
+      "difficulty": 2,
+      "question": "During which war was 'The Star-Spangled Banner' written?",
+      "correct": "The War of 1812",
+      "incorrect": [
+        "The Revolutionary War",
+        "The Civil War",
+        "The Mexican-American War"
+      ],
+      "explanation": "Francis Scott Key watched the bombardment of Fort McHenry in 1814."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which First Lady saved George Washington's portrait when the British burned the White House?",
+      "correct": "Dolley Madison",
+      "incorrect": [
+        "Martha Washington",
+        "Abigail Adams",
+        "Mary Todd Lincoln"
+      ],
+      "explanation": "The British burned Washington in 1814."
+    },
+    {
+      "difficulty": 2,
+      "question": "What was the 1930s drought disaster on the Great Plains called?",
+      "correct": "The Dust Bowl",
+      "incorrect": [
+        "The Rust Belt",
+        "The Sun Belt",
+        "The Great Drought"
+      ],
+      "explanation": "Huge dust storms drove families west."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which gangster ran Chicago's crime scene during Prohibition?",
+      "correct": "Al Capone",
+      "incorrect": [
+        "John Dillinger",
+        "Bugsy Siegel",
+        "Lucky Luciano"
+      ],
+      "explanation": "He was finally convicted of tax evasion."
+    },
+    {
+      "difficulty": 2,
+      "question": "What did Prohibition ban in the United States?",
+      "correct": "Alcohol",
+      "incorrect": [
+        "Tobacco",
+        "Gambling",
+        "Firearms"
+      ],
+      "explanation": "It lasted from 1920 to 1933."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Russian royal family was executed in 1918?",
+      "correct": "The Romanovs",
+      "incorrect": [
+        "The Habsburgs",
+        "The Tudors",
+        "The Bourbons"
+      ],
+      "explanation": "Tsar Nicholas II and his family were killed by the Bolsheviks."
+    },
+    {
+      "difficulty": 2,
+      "question": "In which Beijing square were pro-democracy protesters crushed in 1989?",
+      "correct": "Tiananmen Square",
+      "incorrect": [
+        "Red Square",
+        "Times Square",
+        "Trafalgar Square"
+      ],
+      "explanation": "The 'Tank Man' photo comes from the crackdown."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which country did Iraq invade in 1990, leading to the Gulf War?",
+      "correct": "Kuwait",
+      "incorrect": [
+        "Iran",
+        "Saudi Arabia",
+        "Jordan"
+      ],
+      "explanation": "A U.S.-led coalition drove Iraq out in 1991."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which al-Qaeda leader was killed by U.S. Navy SEALs in 2011?",
+      "correct": "Osama bin Laden",
+      "incorrect": [
+        "Saddam Hussein",
+        "Abu Bakr al-Baghdadi",
+        "Muammar Gaddafi"
+      ],
+      "explanation": "He was found in Abbottabad, Pakistan."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which African American scientist is famous for his work with peanuts?",
+      "correct": "George Washington Carver",
+      "incorrect": [
+        "Booker T. Washington",
+        "Frederick Douglass",
+        "W. E. B. Du Bois"
+      ],
+      "explanation": "He developed hundreds of uses for peanuts and sweet potatoes."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which formerly enslaved man became a famous abolitionist speaker and writer?",
+      "correct": "Frederick Douglass",
+      "incorrect": [
+        "Booker T. Washington",
+        "Nat Turner",
+        "Dred Scott"
+      ],
+      "explanation": "His 1845 autobiography became a bestseller."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which 1960s civil rights leader was assassinated in Memphis?",
+      "correct": "Martin Luther King Jr.",
+      "incorrect": [
+        "Malcolm X",
+        "Medgar Evers",
+        "John Lewis"
+      ],
+      "explanation": "He was killed on April 4, 1968."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which U.S. senator was assassinated while running for president in 1968?",
+      "correct": "Robert F. Kennedy",
+      "incorrect": [
+        "Edward Kennedy",
+        "Hubert Humphrey",
+        "Eugene McCarthy"
+      ],
+      "explanation": "He was shot in Los Angeles in June 1968."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which president is famous for saying 'The buck stops here'?",
+      "correct": "Harry S. Truman",
+      "incorrect": [
+        "Dwight D. Eisenhower",
+        "John F. Kennedy",
+        "Ronald Reagan"
+      ],
+      "explanation": "A sign with the motto sat on his desk."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which president said 'Ask not what your country can do for you'?",
+      "correct": "John F. Kennedy",
+      "incorrect": [
+        "Franklin D. Roosevelt",
+        "Ronald Reagan",
+        "Barack Obama"
+      ],
+      "explanation": "It's from his 1961 inaugural address."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which president said 'The only thing we have to fear is fear itself'?",
+      "correct": "Franklin D. Roosevelt",
+      "incorrect": [
+        "Abraham Lincoln",
+        "Winston Churchill",
+        "John F. Kennedy"
+      ],
+      "explanation": "It's from his first inaugural address in 1933."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which famous ocean liner's sister ships were the Olympic and the Britannic?",
+      "correct": "Titanic",
+      "incorrect": [
+        "Lusitania",
+        "Queen Mary",
+        "Mauretania"
+      ],
+      "explanation": "All three were built by Harland and Wolff in Belfast."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which aircraft dropped the atomic bomb on Hiroshima?",
+      "correct": "The Enola Gay",
+      "incorrect": [
+        "The Memphis Belle",
+        "Bockscar",
+        "Air Force One"
+      ],
+      "explanation": "The B-29 was named after the pilot's mother."
+    },
+    {
+      "difficulty": 2,
+      "question": "What was the U.S. project that built the first atomic bombs called?",
+      "correct": "The Manhattan Project",
+      "incorrect": [
+        "The Apollo Program",
+        "Project Mercury",
+        "The Marshall Plan"
+      ],
+      "explanation": "It was led by General Leslie Groves and J. Robert Oppenheimer."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which U.S. plan helped rebuild Western Europe after WWII?",
+      "correct": "The Marshall Plan",
+      "incorrect": [
+        "The New Deal",
+        "The Truman Doctrine",
+        "The Monroe Doctrine"
+      ],
+      "explanation": "It was named after Secretary of State George Marshall."
+    }
+  ]
 }

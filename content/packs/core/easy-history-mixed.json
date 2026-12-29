@@ -1,1073 +1,1072 @@
 {
- "pack": "core-easy",
- "category": "history",
- "questions": [
-  {
-   "difficulty": 1,
-   "question": "What did Vikings wear on their heads in battle?",
-   "correct": "Simple iron or leather helmets",
-   "incorrect": [
-    "Horned helmets",
-    "Feathered crowns",
-    "Gold masks"
-   ],
-   "explanation": "Horned Viking helmets were invented for 1800s operas and paintings."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Norse god carried a hammer called Mjölnir?",
-   "correct": "Thor",
-   "incorrect": [
-    "Odin",
-    "Loki",
-    "Freyr"
-   ],
-   "explanation": "Thursday is named after him."
-  },
-  {
-   "difficulty": 1,
-   "question": "What was the Viking hall of slain warriors in the afterlife called?",
-   "correct": "Valhalla",
-   "incorrect": [
-    "Asgard",
-    "Olympus",
-    "Avalon"
-   ],
-   "explanation": "Odin's Valkyries chose who went there."
-  },
-  {
-   "difficulty": 1,
-   "question": "What alphabet did the Vikings carve on stones?",
-   "correct": "Runes",
-   "incorrect": [
-    "Hieroglyphs",
-    "Cuneiform",
-    "Latin letters"
-   ],
-   "explanation": "Thousands of rune stones survive in Scandinavia."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which English monastery's 793 raid is often called the start of the Viking Age?",
-   "correct": "Lindisfarne",
-   "incorrect": [
-    "Canterbury",
-    "Westminster",
-    "Iona"
-   ],
-   "explanation": "Monks there had made the Lindisfarne Gospels."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Viking descendants from northern France conquered England in 1066?",
-   "correct": "The Normans",
-   "incorrect": [
-    "The Saxons",
-    "The Danes",
-    "The Franks"
-   ],
-   "explanation": "'Norman' comes from 'Northman.'"
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Germanic peoples settled England after the Romans left, giving it its name?",
-   "correct": "The Angles and Saxons",
-   "incorrect": [
-    "The Goths and Vandals",
-    "The Celts and Picts",
-    "The Franks and Normans"
-   ],
-   "explanation": "England means 'land of the Angles.'"
-  },
-  {
-   "difficulty": 1,
-   "question": "What did medieval Europeans believe the world's shape was?",
-   "correct": "Round",
-   "incorrect": [
-    "Flat",
-    "Square",
-    "Shaped like a bowl"
-   ],
-   "explanation": "Educated people knew Earth was round since ancient Greek times; the 'flat Earth' belief is a myth."
-  },
-  {
-   "difficulty": 1,
-   "question": "What was the capital of the Inca Empire?",
-   "correct": "Cusco",
-   "incorrect": [
-    "Lima",
-    "Quito",
-    "Machu Picchu"
-   ],
-   "explanation": "It's in the mountains of Peru."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which animal did the Inca use to carry goods across the Andes?",
-   "correct": "The llama",
-   "incorrect": [
-    "The horse",
-    "The camel",
-    "The ox"
-   ],
-   "explanation": "Horses didn't exist in the Americas until Europeans brought them."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which food crop from the Americas became a staple in Europe after 1500?",
-   "correct": "The potato",
-   "incorrect": [
-    "Rice",
-    "Wheat",
-    "Barley"
-   ],
-   "explanation": "It came from the Andes and fed Europe's growing population."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which drink did the Aztecs make from cacao beans?",
-   "correct": "Chocolate",
-   "incorrect": [
-    "Coffee",
-    "Tea",
-    "Tequila"
-   ],
-   "explanation": "They drank it bitter and spicy; Europeans added sugar."
-  },
-  {
-   "difficulty": 1,
-   "question": "What was the exchange of plants, animals and diseases between the Americas and Europe after 1492 called?",
-   "correct": "The Columbian Exchange",
-   "incorrect": [
-    "The Silk Road",
-    "The Triangle Trade",
-    "The Spice Trade"
-   ],
-   "explanation": "Horses went west; potatoes and tomatoes went east."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which spices drove Europeans to find a sea route to Asia?",
-   "correct": "Pepper, cinnamon and cloves",
-   "incorrect": [
-    "Salt and sugar",
-    "Vanilla and chili",
-    "Mustard and garlic"
-   ],
-   "explanation": "Pepper was once so valuable it was called 'black gold.'"
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Dutch company was the first to sell shares to the public, in 1602?",
-   "correct": "The Dutch East India Company",
-   "incorrect": [
-    "The Hudson's Bay Company",
-    "The British East India Company",
-    "The Medici Bank"
-   ],
-   "explanation": "It traded spices and had its own army."
-  },
-  {
-   "difficulty": 1,
-   "question": "What did the Dutch call New York City when they founded it?",
-   "correct": "New Amsterdam",
-   "incorrect": [
-    "New Holland",
-    "New Rotterdam",
-    "Fort Orange"
-   ],
-   "explanation": "The English took it in 1664 and renamed it after the Duke of York."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which flower caused a famous 'mania' in the Netherlands in the 1630s?",
-   "correct": "The tulip",
-   "incorrect": [
-    "The rose",
-    "The orchid",
-    "The daisy"
-   ],
-   "explanation": "Single bulbs reportedly sold for the price of a house."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which great fire destroyed much of a capital city in 1666?",
-   "correct": "The Great Fire of London",
-   "incorrect": [
-    "The Great Fire of Rome",
-    "The Great Chicago Fire",
-    "The Great Fire of Paris"
-   ],
-   "explanation": "It started in a bakery on Pudding Lane."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which architect rebuilt St. Paul's Cathedral after the Great Fire of London?",
-   "correct": "Christopher Wren",
-   "incorrect": [
-    "Inigo Jones",
-    "John Nash",
-    "Isambard Brunel"
-   ],
-   "explanation": "He's buried inside it."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which famous London clock tower is often called by the name of its bell, Big Ben?",
-   "correct": "The Elizabeth Tower",
-   "incorrect": [
-    "The Victoria Tower",
-    "The Tower of London",
-    "The Shard"
-   ],
-   "explanation": "It was renamed for Queen Elizabeth II in 2012."
-  },
-  {
-   "difficulty": 1,
-   "question": "What are the guards at the Tower of London called?",
-   "correct": "Beefeaters",
-   "incorrect": [
-    "Grenadiers",
-    "Musketeers",
-    "Bobbies"
-   ],
-   "explanation": "Their official name is Yeoman Warders."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which jewels are kept at the Tower of London?",
-   "correct": "The Crown Jewels",
-   "incorrect": [
-    "The Hope Diamond",
-    "The Fabergé eggs",
-    "The Romanov jewels"
-   ],
-   "explanation": "In 1671 a man named Thomas Blood nearly stole them."
-  },
-  {
-   "difficulty": 1,
-   "question": "Whose failed 1605 plot is remembered with bonfires every November 5 in Britain?",
-   "correct": "Guy Fawkes",
-   "incorrect": [
-    "Guy of Warwick",
-    "Guy Ritchie",
-    "Guy de Montfort"
-   ],
-   "explanation": "People burn 'guys' on bonfires and set off fireworks."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which British king lost the American colonies?",
-   "correct": "George III",
-   "incorrect": [
-    "George I",
-    "George IV",
-    "William IV"
-   ],
-   "explanation": "He reigned from 1760 to 1820."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which king's stammer and wartime speech inspired the film \"The King's Speech\"?",
-   "correct": "George VI",
-   "incorrect": [
-    "Edward VIII",
-    "George V",
-    "Charles III"
-   ],
-   "explanation": "He was Elizabeth II's father."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which French king's palace became the setting for the treaty ending World War I?",
-   "correct": "Louis XIV's Versailles",
-   "incorrect": [
-    "Napoleon's Fontainebleau",
-    "Louis XVI's Tuileries",
-    "Francis I's Chambord"
-   ],
-   "explanation": "The treaty was signed in the Hall of Mirrors in 1919."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Paris arch was ordered by Napoleon to honor his armies?",
-   "correct": "The Arc de Triomphe",
-   "incorrect": [
-    "The Eiffel Tower",
-    "The Pantheon",
-    "Sacré-Cœur"
-   ],
-   "explanation": "France's Tomb of the Unknown Soldier lies beneath it."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which former royal palace in Paris is now the world's most visited art museum?",
-   "correct": "The Louvre",
-   "incorrect": [
-    "Versailles",
-    "The Orsay",
-    "The Pompidou"
-   ],
-   "explanation": "It became a museum in 1793, during the Revolution."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Italian city is home to the leaning tower?",
-   "correct": "Pisa",
-   "incorrect": [
-    "Florence",
-    "Venice",
-    "Rome"
-   ],
-   "explanation": "Galileo, who was born in Pisa, supposedly dropped balls from it."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which church in Vatican City is built over the tomb of St. Peter?",
-   "correct": "St. Peter's Basilica",
-   "incorrect": [
-    "The Sistine Chapel",
-    "St. Paul's Cathedral",
-    "The Lateran Basilica"
-   ],
-   "explanation": "Michelangelo designed its dome."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Swiss soldiers have guarded the pope since 1506?",
-   "correct": "The Swiss Guard",
-   "incorrect": [
-    "The Papal Knights",
-    "The Holy Legion",
-    "The Vatican Rangers"
-   ],
-   "explanation": "They still wear striped Renaissance-style uniforms."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Spanish ruler of the 1500s had a famous 'Invincible' fleet?",
-   "correct": "Philip II",
-   "incorrect": [
-    "Charles V",
-    "Ferdinand",
-    "Philip V"
-   ],
-   "explanation": "The Armada was defeated by England in 1588."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which explorer greeted a missing missionary with \"Dr. Livingstone, I presume\"?",
-   "correct": "Henry Morton Stanley",
-   "incorrect": [
-    "Richard Burton",
-    "David Livingstone",
-    "Mungo Park"
-   ],
-   "explanation": "He found Livingstone in Tanzania in 1871."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which waterfall did David Livingstone name after Queen Victoria?",
-   "correct": "Victoria Falls",
-   "incorrect": [
-    "Niagara Falls",
-    "Angel Falls",
-    "Iguazu Falls"
-   ],
-   "explanation": "Local people call it 'the smoke that thunders.'"
-  },
-  {
-   "difficulty": 1,
-   "question": "Which ancient Chinese philosophy is based on the 'Tao,' or 'the Way'?",
-   "correct": "Taoism",
-   "incorrect": [
-    "Confucianism",
-    "Buddhism",
-    "Shinto"
-   ],
-   "explanation": "Its founder is traditionally said to be Lao Tzu."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Chinese dynasty is famous for its blue-and-white porcelain?",
-   "correct": "The Ming dynasty",
-   "incorrect": [
-    "The Han dynasty",
-    "The Qin dynasty",
-    "The Song dynasty"
-   ],
-   "explanation": "It ruled from 1368 to 1644."
-  },
-  {
-   "difficulty": 1,
-   "question": "What was the last Chinese imperial dynasty?",
-   "correct": "The Qing",
-   "incorrect": [
-    "The Ming",
-    "The Han",
-    "The Tang"
-   ],
-   "explanation": "It ended in 1912."
-  },
-  {
-   "difficulty": 1,
-   "question": "Who founded the Republic of China in 1912?",
-   "correct": "Sun Yat-sen",
-   "incorrect": [
-    "Mao Zedong",
-    "Chiang Kai-shek",
-    "Puyi"
-   ],
-   "explanation": "He's honored in both mainland China and Taiwan."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Japanese city was the capital for over 1,000 years?",
-   "correct": "Kyoto",
-   "incorrect": [
-    "Tokyo",
-    "Osaka",
-    "Hiroshima"
-   ],
-   "explanation": "The capital moved to Tokyo in 1868."
-  },
-  {
-   "difficulty": 1,
-   "question": "What was Tokyo called before 1868?",
-   "correct": "Edo",
-   "incorrect": [
-    "Kyoto",
-    "Nara",
-    "Osaka"
-   ],
-   "explanation": "The shoguns ruled from Edo."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Japanese warriors were spies and assassins dressed in black, according to legend?",
-   "correct": "Ninja",
-   "incorrect": [
-    "Samurai",
-    "Shogun",
-    "Ronin"
-   ],
-   "explanation": "Real ninja usually dressed like ordinary people to blend in."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Mongol leader's real name was Temüjin?",
-   "correct": "Genghis Khan",
-   "incorrect": [
-    "Kublai Khan",
-    "Tamerlane",
-    "Ögedei Khan"
-   ],
-   "explanation": "'Genghis Khan' is a title meaning something like 'universal ruler.'"
-  },
-  {
-   "difficulty": 1,
-   "question": "What were the tent homes of the Mongols called?",
-   "correct": "Yurts",
-   "incorrect": [
-    "Teepees",
-    "Igloos",
-    "Wigwams"
-   ],
-   "explanation": "They could be taken down and moved quickly."
-  },
-  {
-   "difficulty": 1,
-   "question": "What gave Mongol armies their speed and power?",
-   "correct": "Horses and archers",
-   "incorrect": [
-    "Cannons",
-    "Elephants",
-    "Warships"
-   ],
-   "explanation": "Each warrior often had several horses so he could swap when one tired."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which number did Indian mathematicians help develop that Europe didn't have?",
-   "correct": "Zero",
-   "incorrect": [
-    "One",
-    "Ten",
-    "Pi"
-   ],
-   "explanation": "Our numerals are called Hindu-Arabic numerals."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which famous East India Company took control of most of India?",
-   "correct": "The British East India Company",
-   "incorrect": [
-    "The Dutch East India Company",
-    "The French East India Company",
-    "The Hudson's Bay Company"
-   ],
-   "explanation": "It ruled until 1858."
-  },
-  {
-   "difficulty": 1,
-   "question": "What was British rule over India from 1858 to 1947 called?",
-   "correct": "The British Raj",
-   "incorrect": [
-    "The Commonwealth",
-    "The Dominion",
-    "The Protectorate"
-   ],
-   "explanation": "'Raj' means rule in Hindi."
-  },
-  {
-   "difficulty": 1,
-   "question": "What did Gandhi make from seawater to protest a British tax in 1930?",
-   "correct": "Salt",
-   "incorrect": [
-    "Sugar",
-    "Cloth",
-    "Tea"
-   ],
-   "explanation": "He walked 240 miles to the sea with thousands of followers."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which island country was called Ceylon until 1972?",
-   "correct": "Sri Lanka",
-   "incorrect": [
-    "Madagascar",
-    "Malaysia",
-    "Myanmar"
-   ],
-   "explanation": "It became independent from Britain in 1948."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Asian country was called Siam until 1939?",
-   "correct": "Thailand",
-   "incorrect": [
-    "Myanmar",
-    "Vietnam",
-    "Cambodia"
-   ],
-   "explanation": "It's the only Southeast Asian country never colonized by Europeans."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which country was called Burma until 1989?",
-   "correct": "Myanmar",
-   "incorrect": [
-    "Thailand",
-    "Laos",
-    "Bangladesh"
-   ],
-   "explanation": "Many people still use both names."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which African country was called the Gold Coast before independence?",
-   "correct": "Ghana",
-   "incorrect": [
-    "Nigeria",
-    "Ivory Coast",
-    "Senegal"
-   ],
-   "explanation": "It became independent in 1957."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which country was called Rhodesia before 1980?",
-   "correct": "Zimbabwe",
-   "incorrect": [
-    "Zambia",
-    "Botswana",
-    "Namibia"
-   ],
-   "explanation": "It was named after the British businessman Cecil Rhodes."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Russian city was called Leningrad during Soviet times?",
-   "correct": "St. Petersburg",
-   "incorrect": [
-    "Moscow",
-    "Volgograd",
-    "Kaliningrad"
-   ],
-   "explanation": "It got its old name back in 1991."
-  },
-  {
-   "difficulty": 1,
-   "question": "What was Istanbul called during the Byzantine Empire?",
-   "correct": "Constantinople",
-   "incorrect": [
-    "Byzantium Nova",
-    "Ankara",
-    "Antioch"
-   ],
-   "explanation": "Before that it was the Greek city of Byzantium."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Vietnamese city was called Saigon until 1976?",
-   "correct": "Ho Chi Minh City",
-   "incorrect": [
-    "Hanoi",
-    "Da Nang",
-    "Hue"
-   ],
-   "explanation": "It was renamed after the North Vietnamese leader."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which country's flag had a hammer and sickle?",
-   "correct": "The Soviet Union",
-   "incorrect": [
-    "China",
-    "Cuba",
-    "North Korea"
-   ],
-   "explanation": "The symbols stood for workers and farmers."
-  },
-  {
-   "difficulty": 1,
-   "question": "What was the Soviet secret police and spy agency called during the Cold War?",
-   "correct": "The KGB",
-   "incorrect": [
-    "The CIA",
-    "The Gestapo",
-    "MI6"
-   ],
-   "explanation": "Vladimir Putin was once a KGB officer."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which British spy agency is famous from the James Bond stories?",
-   "correct": "MI6",
-   "incorrect": [
-    "MI5",
-    "The KGB",
-    "Scotland Yard"
-   ],
-   "explanation": "Its official name is the Secret Intelligence Service."
-  },
-  {
-   "difficulty": 1,
-   "question": "What were the forced labor camps of the Soviet Union called?",
-   "correct": "The Gulag",
-   "incorrect": [
-    "The Kremlin",
-    "The Lubyanka",
-    "The Politburo"
-   ],
-   "explanation": "Millions were sent there under Stalin."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Soviet dog was the first animal to orbit Earth?",
-   "correct": "Laika",
-   "incorrect": [
-    "Belka",
-    "Strelka",
-    "Sputnik"
-   ],
-   "explanation": "She didn't survive the 1957 flight."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Apollo mission had to return to Earth after an oxygen tank exploded?",
-   "correct": "Apollo 13",
-   "incorrect": [
-    "Apollo 11",
-    "Apollo 1",
-    "Apollo 17"
-   ],
-   "explanation": "\"Houston, we've had a problem.\" All three astronauts survived."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which network, created in the U.S. in 1969, grew into the internet?",
-   "correct": "ARPANET",
-   "incorrect": [
-    "SKYNET",
-    "Telstar",
-    "Ethernet"
-   ],
-   "explanation": "The first message sent was 'LO.' The system crashed before 'LOGIN' was done."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which company released the first iPhone in 2007?",
-   "correct": "Apple",
-   "incorrect": [
-    "Microsoft",
-    "Samsung",
-    "Nokia"
-   ],
-   "explanation": "Steve Jobs introduced it on stage."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Italian inventor is credited with the first long-distance radio messages?",
-   "correct": "Guglielmo Marconi",
-   "incorrect": [
-    "Nikola Tesla",
-    "Alessandro Volta",
-    "Galileo Galilei"
-   ],
-   "explanation": "He sent a signal across the Atlantic in 1901."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Serbian-American inventor developed alternating current (AC) power systems?",
-   "correct": "Nikola Tesla",
-   "incorrect": [
-    "Thomas Edison",
-    "George Westinghouse",
-    "Michael Faraday"
-   ],
-   "explanation": "Edison backed direct current (DC) in the 'War of the Currents.'"
-  },
-  {
-   "difficulty": 1,
-   "question": "Which German engineer built the first true gasoline-powered car, in 1885?",
-   "correct": "Karl Benz",
-   "incorrect": [
-    "Gottlieb Daimler",
-    "Henry Ford",
-    "Rudolf Diesel"
-   ],
-   "explanation": "His wife Bertha took it on the first long road trip in 1888."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Swedish inventor of dynamite left his fortune to create famous prizes?",
-   "correct": "Alfred Nobel",
-   "incorrect": [
-    "Anders Celsius",
-    "Carl Linnaeus",
-    "Ivar Kreuger"
-   ],
-   "explanation": "The first Nobel Prizes were given in 1901."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which 'Iron Lady' of Israel was its first woman prime minister?",
-   "correct": "Golda Meir",
-   "incorrect": [
-    "Margaret Thatcher",
-    "Indira Gandhi",
-    "Tzipi Livni"
-   ],
-   "explanation": "She grew up in Milwaukee, Wisconsin."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Burmese leader won the Nobel Peace Prize in 1991 while under house arrest?",
-   "correct": "Aung San Suu Kyi",
-   "incorrect": [
-    "Corazon Aquino",
-    "Benazir Bhutto",
-    "Malala Yousafzai"
-   ],
-   "explanation": "She spent about 15 years under house arrest."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Pakistani schoolgirl survived being shot by the Taliban and won the Nobel Peace Prize?",
-   "correct": "Malala Yousafzai",
-   "incorrect": [
-    "Benazir Bhutto",
-    "Greta Thunberg",
-    "Aung San Suu Kyi"
-   ],
-   "explanation": "At 17, she became the youngest Nobel laureate, in 2014."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which nun won the Nobel Peace Prize for her work with the poor in Kolkata?",
-   "correct": "Mother Teresa",
-   "incorrect": [
-    "Florence Nightingale",
-    "Joan of Arc",
-    "Clara Barton"
-   ],
-   "explanation": "She won it in 1979 and was made a saint in 2016."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Tibetan leader fled to India in 1959?",
-   "correct": "The Dalai Lama",
-   "incorrect": [
-    "The Panchen Lama",
-    "The Aga Khan",
-    "The Karmapa"
-   ],
-   "explanation": "The 14th Dalai Lama won the Nobel Peace Prize in 1989."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which pandemic shut down much of the world in 2020?",
-   "correct": "COVID-19",
-   "incorrect": [
-    "SARS",
-    "Swine flu",
-    "Ebola"
-   ],
-   "explanation": "It was first identified in Wuhan, China, in late 2019."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which country did Russia invade in February 2022?",
-   "correct": "Ukraine",
-   "incorrect": [
-    "Georgia",
-    "Poland",
-    "Finland"
-   ],
-   "explanation": "Russia had already seized Ukraine's Crimea in 2014."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which British monarch took the throne in 2022?",
-   "correct": "Charles III",
-   "incorrect": [
-    "William V",
-    "George VII",
-    "Edward IX"
-   ],
-   "explanation": "He was crowned in May 2023."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which iceberg-struck ship's wreck was found by Robert Ballard in 1985?",
-   "correct": "The Titanic",
-   "incorrect": [
-    "The Lusitania",
-    "The Bismarck",
-    "The Edmund Fitzgerald"
-   ],
-   "explanation": "It lies about 12,500 feet down in the North Atlantic."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Greek philosopher-scientist is called the 'father of biology'?",
-   "correct": "Aristotle",
-   "incorrect": [
-    "Plato",
-    "Hippocrates",
-    "Socrates"
-   ],
-   "explanation": "He studied and classified hundreds of animals."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Roman goddess of wisdom matched the Greek Athena?",
-   "correct": "Minerva",
-   "incorrect": [
-    "Juno",
-    "Diana",
-    "Vesta"
-   ],
-   "explanation": "Her symbol was the owl."
-  },
-  {
-   "difficulty": 1,
-   "question": "What was the Roman province in today's Israel and Palestine called in Jesus' time?",
-   "correct": "Judea",
-   "incorrect": [
-    "Galatia",
-    "Syria Magna",
-    "Phoenicia"
-   ],
-   "explanation": "Pontius Pilate was its governor."
-  },
-  {
-   "difficulty": 1,
-   "question": "What was the name of the sea route around Africa's southern tip?",
-   "correct": "The Cape of Good Hope route",
-   "incorrect": [
-    "The Northwest Passage",
-    "The Strait of Magellan",
-    "The Suez route"
-   ],
-   "explanation": "Vasco da Gama used it to reach India in 1498."
-  },
-  {
-   "difficulty": 1,
-   "question": "What did Roman legions build each night when on the march?",
-   "correct": "A fortified camp",
-   "incorrect": [
-    "A bridge",
-    "A temple",
-    "Nothing, they slept in the open"
-   ],
-   "explanation": "Soldiers dug a ditch and built a wall around their tents every evening."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Roman leader was murdered in the Theater of Pompey, not the Senate House?",
-   "correct": "Julius Caesar",
-   "incorrect": [
-    "Augustus",
-    "Caligula",
-    "Nero"
-   ],
-   "explanation": "The Senate was meeting there because its usual building was being rebuilt."
-  },
-  {
-   "difficulty": 1,
-   "question": "How many times was Julius Caesar stabbed, according to ancient writers?",
-   "correct": "23",
-   "incorrect": [
-    "3",
-    "7",
-    "100"
-   ],
-   "explanation": "A doctor who examined the body said only one wound was fatal."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which British warrior queen's statue with a chariot stands near the Houses of Parliament?",
-   "correct": "Boudica",
-   "incorrect": [
-    "Victoria",
-    "Elizabeth I",
-    "Britannia"
-   ],
-   "explanation": "The statue was put up in 1902."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Egyptian structure did the Greek historian Herodotus say took 20 years and 100,000 workers?",
-   "correct": "The Great Pyramid",
-   "incorrect": [
-    "The Sphinx",
-    "The Lighthouse of Alexandria",
-    "Abu Simbel"
-   ],
-   "explanation": "Modern estimates suggest about 20,000–30,000 paid workers, not slaves."
-  },
-  {
-   "difficulty": 1,
-   "question": "Who built the pyramids, according to modern archaeologists?",
-   "correct": "Paid Egyptian workers",
-   "incorrect": [
-    "Enslaved Israelites",
-    "Greek engineers",
-    "Roman soldiers"
-   ],
-   "explanation": "Workers' villages and tombs were found near Giza."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which massive temple complex at Luxor was dedicated to the god Amun?",
-   "correct": "Karnak",
-   "incorrect": [
-    "Abu Simbel",
-    "Saqqara",
-    "Giza"
-   ],
-   "explanation": "It's one of the largest religious sites ever built."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Egyptian city was the capital of the New Kingdom, home of the Valley of the Kings?",
-   "correct": "Thebes",
-   "incorrect": [
-    "Memphis",
-    "Alexandria",
-    "Cairo"
-   ],
-   "explanation": "Today the city is Luxor."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which young pharaoh's death at about 19 has made people wonder if he was murdered?",
-   "correct": "Tutankhamun",
-   "incorrect": [
-    "Ramses II",
-    "Akhenaten",
-    "Khufu"
-   ],
-   "explanation": "Studies now point to illness and a broken leg, not murder."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which two Roman leaders formed the Second Triumvirate with Lepidus?",
-   "correct": "Octavian and Mark Antony",
-   "incorrect": [
-    "Caesar and Pompey",
-    "Brutus and Cassius",
-    "Cicero and Cato"
-   ],
-   "explanation": "They formed it in 43 BC to hunt down Caesar's killers."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which emperor made Christianity the official religion of the Roman Empire in 380?",
-   "correct": "Theodosius I",
-   "incorrect": [
-    "Constantine",
-    "Justinian",
-    "Julian"
-   ],
-   "explanation": "Constantine had made it legal; Theodosius made it the state religion."
-  },
-  {
-   "difficulty": 2,
-   "question": "What did the Romans call the area across the Rhine and Danube where they couldn't conquer?",
-   "correct": "Germania",
-   "incorrect": [
-    "Gaul",
-    "Dacia",
-    "Pannonia"
-   ],
-   "explanation": "After Teutoburg, Rome gave up trying to conquer it."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Greek mathematician of Alexandria was a famous female scholar killed by a mob in 415?",
-   "correct": "Hypatia",
-   "incorrect": [
-    "Sappho",
-    "Aspasia",
-    "Theano"
-   ],
-   "explanation": "She taught mathematics and philosophy."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Greek woman poet from Lesbos was called 'the tenth Muse'?",
-   "correct": "Sappho",
-   "incorrect": [
-    "Hypatia",
-    "Aspasia",
-    "Corinna"
-   ],
-   "explanation": "Only fragments of her poems survive."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Spartan victory in 479 BC ended the Persian invasion of Greece?",
-   "correct": "Plataea",
-   "incorrect": [
-    "Thermopylae",
-    "Salamis",
-    "Marathon"
-   ],
-   "explanation": "It was the largest land battle of the war."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which group of Greek city-states, led by Athens, was formed against Persia in 478 BC?",
-   "correct": "The Delian League",
-   "incorrect": [
-    "The Peloponnesian League",
-    "The Achaean League",
-    "The Hanseatic League"
-   ],
-   "explanation": "Athens turned it into its own empire."
-  }
- ]
+  "pack": "core-easy",
+  "category": "history",
+  "questions": [
+    {
+      "difficulty": 1,
+      "question": "What did Vikings wear on their heads in battle?",
+      "correct": "Simple iron or leather helmets",
+      "incorrect": [
+        "Horned helmets",
+        "Feathered crowns",
+        "Gold masks"
+      ],
+      "explanation": "Horned Viking helmets were invented for 1800s operas and paintings."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Norse god carried a hammer called Mjölnir?",
+      "correct": "Thor",
+      "incorrect": [
+        "Odin",
+        "Loki",
+        "Freyr"
+      ],
+      "explanation": "Thursday is named after him."
+    },
+    {
+      "difficulty": 1,
+      "question": "What was the Viking hall of slain warriors in the afterlife called?",
+      "correct": "Valhalla",
+      "incorrect": [
+        "Asgard",
+        "Olympus",
+        "Avalon"
+      ],
+      "explanation": "Odin's Valkyries chose who went there."
+    },
+    {
+      "difficulty": 1,
+      "question": "What alphabet did the Vikings carve on stones?",
+      "correct": "Runes",
+      "incorrect": [
+        "Hieroglyphs",
+        "Cuneiform",
+        "Latin letters"
+      ],
+      "explanation": "Thousands of rune stones survive in Scandinavia."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which English monastery's 793 raid is often called the start of the Viking Age?",
+      "correct": "Lindisfarne",
+      "incorrect": [
+        "Canterbury",
+        "Westminster",
+        "Iona"
+      ],
+      "explanation": "Monks there had made the Lindisfarne Gospels."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Viking descendants from northern France conquered England in 1066?",
+      "correct": "The Normans",
+      "incorrect": [
+        "The Saxons",
+        "The Danes",
+        "The Franks"
+      ],
+      "explanation": "'Norman' comes from 'Northman.'"
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Germanic peoples settled England after the Romans left, giving it its name?",
+      "correct": "The Angles and Saxons",
+      "incorrect": [
+        "The Goths and Vandals",
+        "The Celts and Picts",
+        "The Franks and Normans"
+      ],
+      "explanation": "England means 'land of the Angles.'"
+    },
+    {
+      "difficulty": 1,
+      "question": "What did medieval Europeans believe the world's shape was?",
+      "correct": "Round",
+      "incorrect": [
+        "Flat",
+        "Square",
+        "Shaped like a bowl"
+      ],
+      "explanation": "Educated people knew Earth was round since ancient Greek times; the 'flat Earth' belief is a myth."
+    },
+    {
+      "difficulty": 1,
+      "question": "What was the capital of the Inca Empire?",
+      "correct": "Cusco",
+      "incorrect": [
+        "Lima",
+        "Quito",
+        "Machu Picchu"
+      ],
+      "explanation": "It's in the mountains of Peru."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which animal did the Inca use to carry goods across the Andes?",
+      "correct": "The llama",
+      "incorrect": [
+        "The horse",
+        "The camel",
+        "The ox"
+      ]
+    },
+    {
+      "difficulty": 1,
+      "question": "Which food crop from the Americas became a staple in Europe after 1500?",
+      "correct": "The potato",
+      "incorrect": [
+        "Rice",
+        "Wheat",
+        "Barley"
+      ],
+      "explanation": "It came from the Andes and fed Europe's growing population."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which drink did the Aztecs make from cacao beans?",
+      "correct": "Chocolate",
+      "incorrect": [
+        "Coffee",
+        "Tea",
+        "Tequila"
+      ],
+      "explanation": "They drank it bitter and spicy; Europeans added sugar."
+    },
+    {
+      "difficulty": 1,
+      "question": "What was the exchange of plants, animals and diseases between the Americas and Europe after 1492 called?",
+      "correct": "The Columbian Exchange",
+      "incorrect": [
+        "The Silk Road",
+        "The Triangle Trade",
+        "The Spice Trade"
+      ],
+      "explanation": "Horses went west; potatoes and tomatoes went east."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which spices drove Europeans to find a sea route to Asia?",
+      "correct": "Pepper, cinnamon and cloves",
+      "incorrect": [
+        "Salt and sugar",
+        "Vanilla and chili",
+        "Mustard and garlic"
+      ],
+      "explanation": "Pepper was once so valuable it was called 'black gold.'"
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Dutch company was the first to sell shares to the public, in 1602?",
+      "correct": "The Dutch East India Company",
+      "incorrect": [
+        "The Hudson's Bay Company",
+        "The British East India Company",
+        "The Medici Bank"
+      ],
+      "explanation": "It traded spices and had its own army."
+    },
+    {
+      "difficulty": 1,
+      "question": "What did the Dutch call New York City when they founded it?",
+      "correct": "New Amsterdam",
+      "incorrect": [
+        "New Holland",
+        "New Rotterdam",
+        "Fort Orange"
+      ],
+      "explanation": "The English took it in 1664 and renamed it after the Duke of York."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which flower caused a famous 'mania' in the Netherlands in the 1630s?",
+      "correct": "The tulip",
+      "incorrect": [
+        "The rose",
+        "The orchid",
+        "The daisy"
+      ],
+      "explanation": "Single bulbs reportedly sold for the price of a house."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which great fire destroyed much of a capital city in 1666?",
+      "correct": "The Great Fire of London",
+      "incorrect": [
+        "The Great Fire of Rome",
+        "The Great Chicago Fire",
+        "The Great Fire of Paris"
+      ],
+      "explanation": "It started in a bakery on Pudding Lane."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which architect rebuilt St. Paul's Cathedral after the Great Fire of London?",
+      "correct": "Christopher Wren",
+      "incorrect": [
+        "Inigo Jones",
+        "John Nash",
+        "Isambard Brunel"
+      ],
+      "explanation": "He's buried inside it."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which famous London clock tower is often called by the name of its bell, Big Ben?",
+      "correct": "The Elizabeth Tower",
+      "incorrect": [
+        "The Victoria Tower",
+        "The Tower of London",
+        "The Shard"
+      ],
+      "explanation": "It was renamed for Queen Elizabeth II in 2012."
+    },
+    {
+      "difficulty": 1,
+      "question": "What are the guards at the Tower of London called?",
+      "correct": "Beefeaters",
+      "incorrect": [
+        "Grenadiers",
+        "Musketeers",
+        "Bobbies"
+      ],
+      "explanation": "Their official name is Yeoman Warders."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which jewels are kept at the Tower of London?",
+      "correct": "The Crown Jewels",
+      "incorrect": [
+        "The Hope Diamond",
+        "The Fabergé eggs",
+        "The Romanov jewels"
+      ],
+      "explanation": "In 1671 a man named Thomas Blood nearly stole them."
+    },
+    {
+      "difficulty": 1,
+      "question": "Whose failed 1605 plot is remembered with bonfires every November 5 in Britain?",
+      "correct": "Guy Fawkes",
+      "incorrect": [
+        "Guy of Warwick",
+        "Guy Ritchie",
+        "Guy de Montfort"
+      ],
+      "explanation": "People burn 'guys' on bonfires and set off fireworks."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which British king lost the American colonies?",
+      "correct": "George III",
+      "incorrect": [
+        "George I",
+        "George IV",
+        "William IV"
+      ],
+      "explanation": "He reigned from 1760 to 1820."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which king's stammer and wartime speech inspired the film \"The King's Speech\"?",
+      "correct": "George VI",
+      "incorrect": [
+        "Edward VIII",
+        "George V",
+        "Charles III"
+      ],
+      "explanation": "He was Elizabeth II's father."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which French king's palace became the setting for the treaty ending World War I?",
+      "correct": "Louis XIV's Versailles",
+      "incorrect": [
+        "Napoleon's Fontainebleau",
+        "Louis XVI's Tuileries",
+        "Francis I's Chambord"
+      ],
+      "explanation": "The treaty was signed in the Hall of Mirrors in 1919."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Paris arch was ordered by Napoleon to honor his armies?",
+      "correct": "The Arc de Triomphe",
+      "incorrect": [
+        "The Eiffel Tower",
+        "The Pantheon",
+        "Sacré-Cœur"
+      ],
+      "explanation": "France's Tomb of the Unknown Soldier lies beneath it."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which former royal palace in Paris is now the world's most visited art museum?",
+      "correct": "The Louvre",
+      "incorrect": [
+        "Versailles",
+        "The Orsay",
+        "The Pompidou"
+      ],
+      "explanation": "It became a museum in 1793, during the Revolution."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Italian city is home to the leaning tower?",
+      "correct": "Pisa",
+      "incorrect": [
+        "Florence",
+        "Venice",
+        "Rome"
+      ],
+      "explanation": "Galileo, who was born in Pisa, supposedly dropped balls from it."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which church in Vatican City is built over the tomb of St. Peter?",
+      "correct": "St. Peter's Basilica",
+      "incorrect": [
+        "The Sistine Chapel",
+        "St. Paul's Cathedral",
+        "The Lateran Basilica"
+      ],
+      "explanation": "Michelangelo designed its dome."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Swiss soldiers have guarded the pope since 1506?",
+      "correct": "The Swiss Guard",
+      "incorrect": [
+        "The Papal Knights",
+        "The Holy Legion",
+        "The Vatican Rangers"
+      ],
+      "explanation": "They still wear striped Renaissance-style uniforms."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Spanish ruler of the 1500s had a famous 'Invincible' fleet?",
+      "correct": "Philip II",
+      "incorrect": [
+        "Charles V",
+        "Ferdinand",
+        "Philip V"
+      ],
+      "explanation": "The Armada was defeated by England in 1588."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which explorer greeted a missing missionary with \"Dr. Livingstone, I presume\"?",
+      "correct": "Henry Morton Stanley",
+      "incorrect": [
+        "Richard Burton",
+        "David Livingstone",
+        "Mungo Park"
+      ],
+      "explanation": "He found Livingstone in Tanzania in 1871."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which waterfall did David Livingstone name after Queen Victoria?",
+      "correct": "Victoria Falls",
+      "incorrect": [
+        "Niagara Falls",
+        "Angel Falls",
+        "Iguazu Falls"
+      ],
+      "explanation": "Local people call it 'the smoke that thunders.'"
+    },
+    {
+      "difficulty": 1,
+      "question": "Which ancient Chinese philosophy is based on the 'Tao,' or 'the Way'?",
+      "correct": "Taoism",
+      "incorrect": [
+        "Confucianism",
+        "Buddhism",
+        "Shinto"
+      ],
+      "explanation": "Its founder is traditionally said to be Lao Tzu."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Chinese dynasty is famous for its blue-and-white porcelain?",
+      "correct": "The Ming dynasty",
+      "incorrect": [
+        "The Han dynasty",
+        "The Qin dynasty",
+        "The Song dynasty"
+      ],
+      "explanation": "It ruled from 1368 to 1644."
+    },
+    {
+      "difficulty": 1,
+      "question": "What was the last Chinese imperial dynasty?",
+      "correct": "The Qing",
+      "incorrect": [
+        "The Ming",
+        "The Han",
+        "The Tang"
+      ],
+      "explanation": "It ended in 1912."
+    },
+    {
+      "difficulty": 1,
+      "question": "Who founded the Republic of China in 1912?",
+      "correct": "Sun Yat-sen",
+      "incorrect": [
+        "Mao Zedong",
+        "Chiang Kai-shek",
+        "Puyi"
+      ],
+      "explanation": "He's honored in both mainland China and Taiwan."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Japanese city was the capital for over 1,000 years?",
+      "correct": "Kyoto",
+      "incorrect": [
+        "Tokyo",
+        "Osaka",
+        "Hiroshima"
+      ],
+      "explanation": "The capital moved to Tokyo in 1868."
+    },
+    {
+      "difficulty": 1,
+      "question": "What was Tokyo called before 1868?",
+      "correct": "Edo",
+      "incorrect": [
+        "Kyoto",
+        "Nara",
+        "Osaka"
+      ],
+      "explanation": "The shoguns ruled from Edo."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Japanese warriors were spies and assassins dressed in black, according to legend?",
+      "correct": "Ninja",
+      "incorrect": [
+        "Samurai",
+        "Shogun",
+        "Ronin"
+      ],
+      "explanation": "Real ninja usually dressed like ordinary people to blend in."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Mongol leader's real name was Temüjin?",
+      "correct": "Genghis Khan",
+      "incorrect": [
+        "Kublai Khan",
+        "Tamerlane",
+        "Ögedei Khan"
+      ],
+      "explanation": "'Genghis Khan' is a title meaning something like 'universal ruler.'"
+    },
+    {
+      "difficulty": 1,
+      "question": "What were the tent homes of the Mongols called?",
+      "correct": "Yurts",
+      "incorrect": [
+        "Teepees",
+        "Igloos",
+        "Wigwams"
+      ],
+      "explanation": "They could be taken down and moved quickly."
+    },
+    {
+      "difficulty": 1,
+      "question": "What gave Mongol armies their speed and power?",
+      "correct": "Horses and archers",
+      "incorrect": [
+        "Cannons",
+        "Elephants",
+        "Warships"
+      ],
+      "explanation": "Each warrior often had several horses so he could swap when one tired."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which number did Indian mathematicians help develop that Europe didn't have?",
+      "correct": "Zero",
+      "incorrect": [
+        "One",
+        "Ten",
+        "Pi"
+      ],
+      "explanation": "Our numerals are called Hindu-Arabic numerals."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which famous East India Company took control of most of India?",
+      "correct": "The British East India Company",
+      "incorrect": [
+        "The Dutch East India Company",
+        "The French East India Company",
+        "The Hudson's Bay Company"
+      ],
+      "explanation": "It ruled until 1858."
+    },
+    {
+      "difficulty": 1,
+      "question": "What was British rule over India from 1858 to 1947 called?",
+      "correct": "The British Raj",
+      "incorrect": [
+        "The Commonwealth",
+        "The Dominion",
+        "The Protectorate"
+      ],
+      "explanation": "'Raj' means rule in Hindi."
+    },
+    {
+      "difficulty": 1,
+      "question": "What did Gandhi make from seawater to protest a British tax in 1930?",
+      "correct": "Salt",
+      "incorrect": [
+        "Sugar",
+        "Cloth",
+        "Tea"
+      ],
+      "explanation": "He walked 240 miles to the sea with thousands of followers."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which island country was called Ceylon until 1972?",
+      "correct": "Sri Lanka",
+      "incorrect": [
+        "Madagascar",
+        "Malaysia",
+        "Myanmar"
+      ],
+      "explanation": "It became independent from Britain in 1948."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Asian country was called Siam until 1939?",
+      "correct": "Thailand",
+      "incorrect": [
+        "Myanmar",
+        "Vietnam",
+        "Cambodia"
+      ],
+      "explanation": "It's the only Southeast Asian country never colonized by Europeans."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which country was called Burma until 1989?",
+      "correct": "Myanmar",
+      "incorrect": [
+        "Thailand",
+        "Laos",
+        "Bangladesh"
+      ],
+      "explanation": "Many people still use both names."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which African country was called the Gold Coast before independence?",
+      "correct": "Ghana",
+      "incorrect": [
+        "Nigeria",
+        "Ivory Coast",
+        "Senegal"
+      ],
+      "explanation": "It became independent in 1957."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which country was called Rhodesia before 1980?",
+      "correct": "Zimbabwe",
+      "incorrect": [
+        "Zambia",
+        "Botswana",
+        "Namibia"
+      ],
+      "explanation": "It was named after the British businessman Cecil Rhodes."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Russian city was called Leningrad during Soviet times?",
+      "correct": "St. Petersburg",
+      "incorrect": [
+        "Moscow",
+        "Volgograd",
+        "Kaliningrad"
+      ],
+      "explanation": "It got its old name back in 1991."
+    },
+    {
+      "difficulty": 1,
+      "question": "What was Istanbul called during the Byzantine Empire?",
+      "correct": "Constantinople",
+      "incorrect": [
+        "Byzantium Nova",
+        "Ankara",
+        "Antioch"
+      ],
+      "explanation": "Before that it was the Greek city of Byzantium."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Vietnamese city was called Saigon until 1976?",
+      "correct": "Ho Chi Minh City",
+      "incorrect": [
+        "Hanoi",
+        "Da Nang",
+        "Hue"
+      ],
+      "explanation": "It was renamed after the North Vietnamese leader."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which country's flag had a hammer and sickle?",
+      "correct": "The Soviet Union",
+      "incorrect": [
+        "China",
+        "Cuba",
+        "North Korea"
+      ],
+      "explanation": "The symbols stood for workers and farmers."
+    },
+    {
+      "difficulty": 1,
+      "question": "What was the Soviet secret police and spy agency called during the Cold War?",
+      "correct": "The KGB",
+      "incorrect": [
+        "The CIA",
+        "The Gestapo",
+        "MI6"
+      ],
+      "explanation": "Vladimir Putin was once a KGB officer."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which British spy agency is famous from the James Bond stories?",
+      "correct": "MI6",
+      "incorrect": [
+        "MI5",
+        "The KGB",
+        "Scotland Yard"
+      ],
+      "explanation": "Its official name is the Secret Intelligence Service."
+    },
+    {
+      "difficulty": 1,
+      "question": "What were the forced labor camps of the Soviet Union called?",
+      "correct": "The Gulag",
+      "incorrect": [
+        "The Kremlin",
+        "The Lubyanka",
+        "The Politburo"
+      ],
+      "explanation": "Millions were sent there under Stalin."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Soviet dog was the first animal to orbit Earth?",
+      "correct": "Laika",
+      "incorrect": [
+        "Belka",
+        "Strelka",
+        "Sputnik"
+      ],
+      "explanation": "She didn't survive the 1957 flight."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Apollo mission had to return to Earth after an oxygen tank exploded?",
+      "correct": "Apollo 13",
+      "incorrect": [
+        "Apollo 11",
+        "Apollo 1",
+        "Apollo 17"
+      ],
+      "explanation": "\"Houston, we've had a problem.\" All three astronauts survived."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which network, created in the U.S. in 1969, grew into the internet?",
+      "correct": "ARPANET",
+      "incorrect": [
+        "SKYNET",
+        "Telstar",
+        "Ethernet"
+      ],
+      "explanation": "The first message sent was 'LO.' The system crashed before 'LOGIN' was done."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which company released the first iPhone in 2007?",
+      "correct": "Apple",
+      "incorrect": [
+        "Microsoft",
+        "Samsung",
+        "Nokia"
+      ],
+      "explanation": "Steve Jobs introduced it on stage."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Italian inventor is credited with the first long-distance radio messages?",
+      "correct": "Guglielmo Marconi",
+      "incorrect": [
+        "Nikola Tesla",
+        "Alessandro Volta",
+        "Galileo Galilei"
+      ],
+      "explanation": "He sent a signal across the Atlantic in 1901."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Serbian-American inventor developed alternating current (AC) power systems?",
+      "correct": "Nikola Tesla",
+      "incorrect": [
+        "Thomas Edison",
+        "George Westinghouse",
+        "Michael Faraday"
+      ],
+      "explanation": "Edison backed direct current (DC) in the 'War of the Currents.'"
+    },
+    {
+      "difficulty": 1,
+      "question": "Which German engineer built the first true gasoline-powered car, in 1885?",
+      "correct": "Karl Benz",
+      "incorrect": [
+        "Gottlieb Daimler",
+        "Henry Ford",
+        "Rudolf Diesel"
+      ],
+      "explanation": "His wife Bertha took it on the first long road trip in 1888."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Swedish inventor of dynamite left his fortune to create famous prizes?",
+      "correct": "Alfred Nobel",
+      "incorrect": [
+        "Anders Celsius",
+        "Carl Linnaeus",
+        "Ivar Kreuger"
+      ],
+      "explanation": "The first Nobel Prizes were given in 1901."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which 'Iron Lady' of Israel was its first woman prime minister?",
+      "correct": "Golda Meir",
+      "incorrect": [
+        "Margaret Thatcher",
+        "Indira Gandhi",
+        "Tzipi Livni"
+      ],
+      "explanation": "She grew up in Milwaukee, Wisconsin."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Burmese leader won the Nobel Peace Prize in 1991 while under house arrest?",
+      "correct": "Aung San Suu Kyi",
+      "incorrect": [
+        "Corazon Aquino",
+        "Benazir Bhutto",
+        "Malala Yousafzai"
+      ],
+      "explanation": "She spent about 15 years under house arrest."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Pakistani schoolgirl survived being shot by the Taliban and won the Nobel Peace Prize?",
+      "correct": "Malala Yousafzai",
+      "incorrect": [
+        "Benazir Bhutto",
+        "Greta Thunberg",
+        "Aung San Suu Kyi"
+      ],
+      "explanation": "At 17, she became the youngest Nobel laureate, in 2014."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which nun won the Nobel Peace Prize for her work with the poor in Kolkata?",
+      "correct": "Mother Teresa",
+      "incorrect": [
+        "Florence Nightingale",
+        "Joan of Arc",
+        "Clara Barton"
+      ],
+      "explanation": "She won it in 1979 and was made a saint in 2016."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Tibetan leader fled to India in 1959?",
+      "correct": "The Dalai Lama",
+      "incorrect": [
+        "The Panchen Lama",
+        "The Aga Khan",
+        "The Karmapa"
+      ],
+      "explanation": "The 14th Dalai Lama won the Nobel Peace Prize in 1989."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which pandemic shut down much of the world in 2020?",
+      "correct": "COVID-19",
+      "incorrect": [
+        "SARS",
+        "Swine flu",
+        "Ebola"
+      ],
+      "explanation": "It was first identified in Wuhan, China, in late 2019."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which country did Russia invade in February 2022?",
+      "correct": "Ukraine",
+      "incorrect": [
+        "Georgia",
+        "Poland",
+        "Finland"
+      ],
+      "explanation": "Russia had already seized Ukraine's Crimea in 2014."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which British monarch took the throne in 2022?",
+      "correct": "Charles III",
+      "incorrect": [
+        "William V",
+        "George VII",
+        "Edward IX"
+      ],
+      "explanation": "He was crowned in May 2023."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which iceberg-struck ship's wreck was found by Robert Ballard in 1985?",
+      "correct": "The Titanic",
+      "incorrect": [
+        "The Lusitania",
+        "The Bismarck",
+        "The Edmund Fitzgerald"
+      ],
+      "explanation": "It lies about 12,500 feet down in the North Atlantic."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Greek philosopher-scientist is called the 'father of biology'?",
+      "correct": "Aristotle",
+      "incorrect": [
+        "Plato",
+        "Hippocrates",
+        "Socrates"
+      ],
+      "explanation": "He studied and classified hundreds of animals."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Roman goddess of wisdom matched the Greek Athena?",
+      "correct": "Minerva",
+      "incorrect": [
+        "Juno",
+        "Diana",
+        "Vesta"
+      ],
+      "explanation": "Her symbol was the owl."
+    },
+    {
+      "difficulty": 1,
+      "question": "What was the Roman province in today's Israel and Palestine called in Jesus' time?",
+      "correct": "Judea",
+      "incorrect": [
+        "Galatia",
+        "Syria Magna",
+        "Phoenicia"
+      ],
+      "explanation": "Pontius Pilate was its governor."
+    },
+    {
+      "difficulty": 1,
+      "question": "What was the name of the sea route around Africa's southern tip?",
+      "correct": "The Cape of Good Hope route",
+      "incorrect": [
+        "The Northwest Passage",
+        "The Strait of Magellan",
+        "The Suez route"
+      ],
+      "explanation": "Vasco da Gama used it to reach India in 1498."
+    },
+    {
+      "difficulty": 1,
+      "question": "What did Roman legions build each night when on the march?",
+      "correct": "A fortified camp",
+      "incorrect": [
+        "A bridge",
+        "A temple",
+        "Nothing, they slept in the open"
+      ],
+      "explanation": "Soldiers dug a ditch and built a wall around their tents every evening."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Roman leader was murdered in the Theater of Pompey, not the Senate House?",
+      "correct": "Julius Caesar",
+      "incorrect": [
+        "Augustus",
+        "Caligula",
+        "Nero"
+      ],
+      "explanation": "The Senate was meeting there because its usual building was being rebuilt."
+    },
+    {
+      "difficulty": 1,
+      "question": "How many times was Julius Caesar stabbed, according to ancient writers?",
+      "correct": "23",
+      "incorrect": [
+        "3",
+        "7",
+        "100"
+      ],
+      "explanation": "A doctor who examined the body said only one wound was fatal."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which British warrior queen's statue with a chariot stands near the Houses of Parliament?",
+      "correct": "Boudica",
+      "incorrect": [
+        "Victoria",
+        "Elizabeth I",
+        "Britannia"
+      ],
+      "explanation": "The statue was put up in 1902."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Egyptian structure did the Greek historian Herodotus say took 20 years and 100,000 workers?",
+      "correct": "The Great Pyramid",
+      "incorrect": [
+        "The Sphinx",
+        "The Lighthouse of Alexandria",
+        "Abu Simbel"
+      ],
+      "explanation": "Modern estimates suggest about 20,000–30,000 paid workers, not slaves."
+    },
+    {
+      "difficulty": 1,
+      "question": "Who built the pyramids, according to modern archaeologists?",
+      "correct": "Paid Egyptian workers",
+      "incorrect": [
+        "Enslaved Israelites",
+        "Greek engineers",
+        "Roman soldiers"
+      ],
+      "explanation": "Workers' villages and tombs were found near Giza."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which massive temple complex at Luxor was dedicated to the god Amun?",
+      "correct": "Karnak",
+      "incorrect": [
+        "Abu Simbel",
+        "Saqqara",
+        "Giza"
+      ],
+      "explanation": "It's one of the largest religious sites ever built."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Egyptian city was the capital of the New Kingdom, home of the Valley of the Kings?",
+      "correct": "Thebes",
+      "incorrect": [
+        "Memphis",
+        "Alexandria",
+        "Cairo"
+      ],
+      "explanation": "Today the city is Luxor."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which young pharaoh's death at about 19 has made people wonder if he was murdered?",
+      "correct": "Tutankhamun",
+      "incorrect": [
+        "Ramses II",
+        "Akhenaten",
+        "Khufu"
+      ],
+      "explanation": "Studies now point to illness and a broken leg, not murder."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which two Roman leaders formed the Second Triumvirate with Lepidus?",
+      "correct": "Octavian and Mark Antony",
+      "incorrect": [
+        "Caesar and Pompey",
+        "Brutus and Cassius",
+        "Cicero and Cato"
+      ],
+      "explanation": "They formed it in 43 BC to hunt down Caesar's killers."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which emperor made Christianity the official religion of the Roman Empire in 380?",
+      "correct": "Theodosius I",
+      "incorrect": [
+        "Constantine",
+        "Justinian",
+        "Julian"
+      ],
+      "explanation": "Constantine had made it legal; Theodosius made it the state religion."
+    },
+    {
+      "difficulty": 2,
+      "question": "What did the Romans call the area across the Rhine and Danube where they couldn't conquer?",
+      "correct": "Germania",
+      "incorrect": [
+        "Gaul",
+        "Dacia",
+        "Pannonia"
+      ],
+      "explanation": "After Teutoburg, Rome gave up trying to conquer it."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Greek mathematician of Alexandria was a famous female scholar killed by a mob in 415?",
+      "correct": "Hypatia",
+      "incorrect": [
+        "Sappho",
+        "Aspasia",
+        "Theano"
+      ],
+      "explanation": "She taught mathematics and philosophy."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Greek woman poet from Lesbos was called 'the tenth Muse'?",
+      "correct": "Sappho",
+      "incorrect": [
+        "Hypatia",
+        "Aspasia",
+        "Corinna"
+      ],
+      "explanation": "Only fragments of her poems survive."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Spartan victory in 479 BC ended the Persian invasion of Greece?",
+      "correct": "Plataea",
+      "incorrect": [
+        "Thermopylae",
+        "Salamis",
+        "Marathon"
+      ],
+      "explanation": "It was the largest land battle of the war."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which group of Greek city-states, led by Athens, was formed against Persia in 478 BC?",
+      "correct": "The Delian League",
+      "incorrect": [
+        "The Peloponnesian League",
+        "The Achaean League",
+        "The Hanseatic League"
+      ],
+      "explanation": "Athens turned it into its own empire."
+    }
+  ]
 }

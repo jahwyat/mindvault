@@ -174,7 +174,8 @@ function loadExplanations(dir: string, issues: Issue[]): Map<string, Written> {
       const data = JSON.parse(readFileSync(file, "utf8")) as Record<string, unknown>;
       for (const [id, entry] of Object.entries(data)) {
         const { why: text, wrong = {} } = (typeof entry === "string" ? { why: entry } : (entry ?? {})) as Partial<Written>;
-        if (typeof text === "string" && text.trim().length >= 10) map.set(id, { why: text.trim(), wrong });
+        // An empty string is deliberate: no blurb is better than a bad one.
+        if (typeof text === "string" && (text === "" || text.trim().length >= 10)) map.set(id, { why: text.trim(), wrong });
         else issues.push({ level: "warning", source: rel, message: `explanation for ${id} is missing or too short` });
       }
     } catch (e) {

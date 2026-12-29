@@ -42,6 +42,8 @@ Player data lives in `data/mindvault.db` (SQLite). Delete it to start fresh; que
 
 ## Credits
 
+Many answer explanations are adapted from [Wikipedia](https://en.wikipedia.org) articles, licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); `content/explanations/wiki-*.json` names the article for each one (`src`).
+
 Some questions come from the [Open Trivia Database](https://opentdb.com), licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Refresh them with `npm run content:opentdb` (takes a few minutes; the API is rate-limited).
 
 ## Docs

@@ -981,7 +981,8 @@
     "Toy Story",
     "James and the Giant Peach",
     "The Hunchback of Notre Dame"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "movies",
@@ -2301,7 +2302,8 @@
     "Cylons",
     "Synthetics",
     "Skinjobs"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "movies",
@@ -2730,7 +2732,8 @@
     "Triceratops",
     "Troodon",
     "Brachiosaurus"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "movies",

@@ -1,7 +1,7 @@
 # Getting Mindvault into the App Store
 
 ## In order
-1. **Deploy the server** (`bash deploy/pi/deploy.sh`). The app can't work against the old server.
+1. ~~Deploy the server~~ Done 2026-12-28.
 2. **Enrollment clears.** Your legal name shows as the seller.
 3. In developer.apple.com → Identifiers, register `mindvault.lol` with **Sign in with Apple** checked. This ID is permanent once uploaded.
 4. Keys → create a key with Sign in with Apple. Put the `.p8` on the Pi **outside this folder** (the GitHub copy is public), then run `sudo systemctl edit mindvault`, add these as `Environment=` lines under `[Service]`, and restart:
@@ -24,7 +24,7 @@
 - **Encryption:** only standard HTTPS (already declared in the app).
 
 ## Notes for the reviewer
-Demo account: name `AppReview`, PIN (make one and write it here before submitting).
+Demo account `AppReview` exists. Its PIN is in `mindvault-review-account.txt`, one folder above this project; keep it out of this public folder.
 Sign in with Apple works too. Delete account is under ⚙ Settings. Block/report: tap any player's name.
 
 ## Before submitting

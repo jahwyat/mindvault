@@ -1,1249 +1,1250 @@
 {
- "pack": "stories",
- "category": "history",
- "questions": [
-  {
-   "difficulty": 1,
-   "question": "Which president was a peanut farmer from Plains, Georgia?",
-   "correct": "Jimmy Carter",
-   "incorrect": [
-    "Ronald Reagan",
-    "Lyndon B. Johnson",
-    "Bill Clinton"
-   ],
-   "explanation": "Carter ran his family's peanut business before becoming governor of Georgia."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which president was a Hollywood movie actor before going into politics?",
-   "correct": "Ronald Reagan",
-   "incorrect": [
-    "Gerald Ford",
-    "Richard Nixon",
-    "Dwight D. Eisenhower"
-   ],
-   "explanation": "Reagan made over 50 films and was president of the Screen Actors Guild."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which president famously kept a jar of jelly beans on his desk?",
-   "correct": "Ronald Reagan",
-   "incorrect": [
-    "Bill Clinton",
-    "Jimmy Carter",
-    "George H. W. Bush"
-   ],
-   "explanation": "He started eating them to quit pipe smoking; 3 tons were shipped for his 1981 inauguration."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which president spoke to Americans through radio 'fireside chats'?",
-   "correct": "Franklin D. Roosevelt",
-   "incorrect": [
-    "Herbert Hoover",
-    "Harry S. Truman",
-    "Woodrow Wilson"
-   ],
-   "explanation": "He gave about 30 of them between 1933 and 1944, during the Depression and World War II."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which president was famous for wearing a tall black stovepipe hat?",
-   "correct": "Abraham Lincoln",
-   "incorrect": [
-    "George Washington",
-    "Andrew Jackson",
-    "Ulysses S. Grant"
-   ],
-   "explanation": "He reportedly tucked letters and notes inside it."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which president told Mikhail Gorbachev, \"Tear down this wall!\" in 1987?",
-   "correct": "Ronald Reagan",
-   "incorrect": [
-    "George H. W. Bush",
-    "Jimmy Carter",
-    "Bill Clinton"
-   ],
-   "explanation": "He said it at the Brandenburg Gate in West Berlin; the wall fell two years later."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which president told the nation, \"I am not a crook\"?",
-   "correct": "Richard Nixon",
-   "incorrect": [
-    "Bill Clinton",
-    "Warren G. Harding",
-    "Gerald Ford"
-   ],
-   "explanation": "He said it in 1973 during the Watergate scandal and resigned the next year."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which president hosted the reality show \"The Apprentice\" before taking office?",
-   "correct": "Donald Trump",
-   "incorrect": [
-    "Ronald Reagan",
-    "Barack Obama",
-    "George W. Bush"
-   ],
-   "explanation": "He hosted it from 2004 to 2015, famous for the line \"You're fired!\""
-  },
-  {
-   "difficulty": 1,
-   "question": "Which president has been impeached twice?",
-   "correct": "Donald Trump",
-   "incorrect": [
-    "Bill Clinton",
-    "Andrew Johnson",
-    "Richard Nixon"
-   ],
-   "explanation": "The House impeached him in 2019 and again in 2021; the Senate acquitted him both times."
-  },
-  {
-   "difficulty": 1,
-   "question": "Who became the first woman to serve as vice president, in 2021?",
-   "correct": "Kamala Harris",
-   "incorrect": [
-    "Hillary Clinton",
-    "Nancy Pelosi",
-    "Sarah Palin"
-   ],
-   "explanation": "She served under Joe Biden from 2021 to 2025."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which president's health care law became known as 'Obamacare'?",
-   "correct": "Barack Obama",
-   "incorrect": [
-    "Bill Clinton",
-    "Joe Biden",
-    "George W. Bush"
-   ],
-   "explanation": "The Affordable Care Act was signed in 2010."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which president won the Nobel Peace Prize in 2009, less than a year into his first term?",
-   "correct": "Barack Obama",
-   "incorrect": [
-    "Jimmy Carter",
-    "Bill Clinton",
-    "George W. Bush"
-   ],
-   "explanation": "He said he was surprised; even he felt it came very early."
-  },
-  {
-   "difficulty": 1,
-   "question": "In which Washington theater was Abraham Lincoln shot in 1865?",
-   "correct": "Ford's Theatre",
-   "incorrect": [
-    "The National Theatre",
-    "The Kennedy Center",
-    "Carnegie Hall"
-   ],
-   "explanation": "John Wilkes Booth shot him during the play \"Our American Cousin.\""
-  },
-  {
-   "difficulty": 1,
-   "question": "\"I Like Ike\" was the campaign slogan of which president?",
-   "correct": "Dwight D. Eisenhower",
-   "incorrect": [
-    "Harry S. Truman",
-    "Richard Nixon",
-    "John F. Kennedy"
-   ],
-   "explanation": "Ike was the World War II general's lifelong nickname."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which president's face is on the quarter?",
-   "correct": "George Washington",
-   "incorrect": [
-    "Abraham Lincoln",
-    "Thomas Jefferson",
-    "John Adams"
-   ],
-   "explanation": "Washington has been on the quarter since 1932, the 200th anniversary of his birth."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which president's face is on the $5 bill?",
-   "correct": "Abraham Lincoln",
-   "incorrect": [
-    "Alexander Hamilton",
-    "Ulysses S. Grant",
-    "Andrew Jackson"
-   ],
-   "explanation": "The Lincoln Memorial appears on the back."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which president had been governor of Texas before winning the White House in 2000?",
-   "correct": "George W. Bush",
-   "incorrect": [
-    "Lyndon B. Johnson",
-    "Bill Clinton",
-    "George H. W. Bush"
-   ],
-   "explanation": "He was governor from 1995 to 2000."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which president had been a U.S. senator from Illinois?",
-   "correct": "Barack Obama",
-   "incorrect": [
-    "Abraham Lincoln",
-    "Ronald Reagan",
-    "Joe Biden"
-   ],
-   "explanation": "Obama served in the Senate from 2005 to 2008. Lincoln lost his 1858 Senate race."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which president was in office during the start of the COVID-19 pandemic in 2020?",
-   "correct": "Donald Trump",
-   "incorrect": [
-    "Barack Obama",
-    "Joe Biden",
-    "George W. Bush"
-   ],
-   "explanation": "The first U.S. cases were confirmed in January 2020."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which president lived at Mount Vernon?",
-   "correct": "George Washington",
-   "incorrect": [
-    "Thomas Jefferson",
-    "James Madison",
-    "John Adams"
-   ],
-   "explanation": "His estate sits on the Potomac River in Virginia; he's buried there."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which president's Virginia home is called Monticello?",
-   "correct": "Thomas Jefferson",
-   "incorrect": [
-    "George Washington",
-    "James Madison",
-    "James Monroe"
-   ],
-   "explanation": "He designed it himself; it's on the back of the nickel."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which president's face is on the nickel?",
-   "correct": "Thomas Jefferson",
-   "incorrect": [
-    "George Washington",
-    "Abraham Lincoln",
-    "Franklin D. Roosevelt"
-   ],
-   "explanation": "Monticello, his home, is on the back."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which president's face is on the dime?",
-   "correct": "Franklin D. Roosevelt",
-   "incorrect": [
-    "John F. Kennedy",
-    "Thomas Jefferson",
-    "Dwight D. Eisenhower"
-   ],
-   "explanation": "It was added in 1946, the year after his death; he had helped found the March of Dimes against polio."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which president's face is on the $50 bill?",
-   "correct": "Ulysses S. Grant",
-   "incorrect": [
-    "Andrew Jackson",
-    "Benjamin Franklin",
-    "Abraham Lincoln"
-   ],
-   "explanation": "Grant has been on the $50 since 1913."
-  },
-  {
-   "difficulty": 3,
-   "question": "Which president's face is on the $2 bill?",
-   "correct": "Thomas Jefferson",
-   "incorrect": [
-    "John Adams",
-    "James Madison",
-    "Alexander Hamilton"
-   ],
-   "explanation": "The back shows the signing of the Declaration of Independence, which he wrote."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which president played the saxophone on a late-night TV show during his 1992 campaign?",
-   "correct": "Bill Clinton",
-   "incorrect": [
-    "Barack Obama",
-    "George H. W. Bush",
-    "Al Gore"
-   ],
-   "explanation": "He played \"Heartbreak Hotel\" on The Arsenio Hall Show in sunglasses."
-  },
-  {
-   "difficulty": 2,
-   "question": "What was the name of the Obama family's first Portuguese water dog?",
-   "correct": "Bo",
-   "incorrect": [
-    "Buddy",
-    "Barney",
-    "Millie"
-   ],
-   "explanation": "Bo arrived in 2009; a second dog, Sunny, joined in 2013. Buddy was Clinton's, Barney was George W. Bush's."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which president signed the law creating the interstate highway system in 1956?",
-   "correct": "Dwight D. Eisenhower",
-   "incorrect": [
-    "Franklin D. Roosevelt",
-    "Harry S. Truman",
-    "John F. Kennedy"
-   ],
-   "explanation": "He was impressed by Germany's autobahns during World War II."
-  },
-  {
-   "difficulty": 2,
-   "question": "Who is the youngest person ever to become president, at age 42?",
-   "correct": "Theodore Roosevelt",
-   "incorrect": [
-    "John F. Kennedy",
-    "Bill Clinton",
-    "Barack Obama"
-   ],
-   "explanation": "He took over after McKinley's assassination in 1901. Kennedy, at 43, was the youngest elected."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which president was elected unanimously by the Electoral College, twice?",
-   "correct": "George Washington",
-   "incorrect": [
-    "James Monroe",
-    "Franklin D. Roosevelt",
-    "Thomas Jefferson"
-   ],
-   "explanation": "Monroe came close in 1820, missing by one electoral vote."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which president was never elected as either president or vice president?",
-   "correct": "Gerald Ford",
-   "incorrect": [
-    "Lyndon B. Johnson",
-    "Chester A. Arthur",
-    "Harry S. Truman"
-   ],
-   "explanation": "He was appointed vice president when Spiro Agnew resigned, then took over when Nixon resigned."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which president was shot in 1981, only 69 days into his presidency, and survived?",
-   "correct": "Ronald Reagan",
-   "incorrect": [
-    "Gerald Ford",
-    "Jimmy Carter",
-    "George H. W. Bush"
-   ],
-   "explanation": "A bullet stopped about an inch from his heart; he joked to his surgeons, \"Please tell me you're all Republicans.\""
-  },
-  {
-   "difficulty": 2,
-   "question": "Which president asked Congress to declare war on Germany in 1917?",
-   "correct": "Woodrow Wilson",
-   "incorrect": [
-    "Theodore Roosevelt",
-    "William Howard Taft",
-    "Warren G. Harding"
-   ],
-   "explanation": "He had won reelection in 1916 with the slogan \"He kept us out of war.\""
-  },
-  {
-   "difficulty": 2,
-   "question": "Which president kept a sign on his desk reading \"The buck stops here\"?",
-   "correct": "Harry S. Truman",
-   "incorrect": [
-    "Dwight D. Eisenhower",
-    "Franklin D. Roosevelt",
-    "John F. Kennedy"
-   ],
-   "explanation": "It meant he took final responsibility for decisions instead of passing them on."
-  },
-  {
-   "difficulty": 2,
-   "question": "Who said, \"Read my lips: no new taxes\"?",
-   "correct": "George H. W. Bush",
-   "incorrect": [
-    "Ronald Reagan",
-    "Bob Dole",
-    "George W. Bush"
-   ],
-   "explanation": "He promised it at the 1988 convention, then agreed to tax increases in 1990, which hurt him in 1992."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which president's motto was \"Speak softly and carry a big stick\"?",
-   "correct": "Theodore Roosevelt",
-   "incorrect": [
-    "Andrew Jackson",
-    "Franklin D. Roosevelt",
-    "Ulysses S. Grant"
-   ],
-   "explanation": "It summed up his foreign policy: quiet diplomacy backed by a strong navy."
-  },
-  {
-   "difficulty": 2,
-   "question": "Who said, \"A house divided against itself cannot stand\"?",
-   "correct": "Abraham Lincoln",
-   "incorrect": [
-    "George Washington",
-    "Frederick Douglass",
-    "Andrew Johnson"
-   ],
-   "explanation": "He said it in 1858 about the split between free and slave states."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which president was nicknamed 'Silent Cal'?",
-   "correct": "Calvin Coolidge",
-   "incorrect": [
-    "Chester A. Arthur",
-    "Grover Cleveland",
-    "Herbert Hoover"
-   ],
-   "explanation": "A guest once bet she could get more than two words out of him. He replied, \"You lose.\""
-  },
-  {
-   "difficulty": 2,
-   "question": "Which president was nicknamed 'Old Hickory'?",
-   "correct": "Andrew Jackson",
-   "incorrect": [
-    "Zachary Taylor",
-    "William Henry Harrison",
-    "James K. Polk"
-   ],
-   "explanation": "His soldiers said he was as tough as hickory wood."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which president was nicknamed 'Dubya'?",
-   "correct": "George W. Bush",
-   "incorrect": [
-    "George H. W. Bush",
-    "Bill Clinton",
-    "Woodrow Wilson"
-   ],
-   "explanation": "It comes from the Texas way of saying his middle initial, W."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which president was nicknamed 'Tricky Dick'?",
-   "correct": "Richard Nixon",
-   "incorrect": [
-    "Dick Cheney",
-    "Richard Mentor Johnson",
-    "Lyndon B. Johnson"
-   ],
-   "explanation": "The name came from his bruising 1950 Senate race and stuck through Watergate."
-  },
-  {
-   "difficulty": 2,
-   "question": "Who pardoned Richard Nixon in 1974?",
-   "correct": "Gerald Ford",
-   "incorrect": [
-    "Jimmy Carter",
-    "Spiro Agnew",
-    "Ronald Reagan"
-   ],
-   "explanation": "Ford hoped the pardon would help the country move on from Watergate, but it probably cost him the 1976 election."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which president lived to be 100, the longest-lived president ever?",
-   "correct": "Jimmy Carter",
-   "incorrect": [
-    "George H. W. Bush",
-    "Gerald Ford",
-    "Ronald Reagan"
-   ],
-   "explanation": "Carter turned 100 on October 1, 2024, and died that December."
-  },
-  {
-   "difficulty": 2,
-   "question": "How many U.S. presidents have been assassinated?",
-   "correct": "Four",
-   "incorrect": [
-    "Two",
-    "Three",
-    "Five"
-   ],
-   "explanation": "Lincoln (1865), Garfield (1881), McKinley (1901) and Kennedy (1963)."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which president was in office when astronauts first landed on the Moon in 1969?",
-   "correct": "Richard Nixon",
-   "incorrect": [
-    "John F. Kennedy",
-    "Lyndon B. Johnson",
-    "Gerald Ford"
-   ],
-   "explanation": "Nixon spoke to Armstrong and Aldrin by phone from the Oval Office while they stood on the Moon."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which president made a historic visit to Communist China in 1972?",
-   "correct": "Richard Nixon",
-   "incorrect": [
-    "Gerald Ford",
-    "Jimmy Carter",
-    "Lyndon B. Johnson"
-   ],
-   "explanation": "He met Mao Zedong; 'Nixon goes to China' became a phrase for a surprising political move."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which president signed the Civil Rights Act of 1964?",
-   "correct": "Lyndon B. Johnson",
-   "incorrect": [
-    "John F. Kennedy",
-    "Dwight D. Eisenhower",
-    "Richard Nixon"
-   ],
-   "explanation": "It banned discrimination based on race, color, religion, sex or national origin."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which president was sworn in aboard Air Force One?",
-   "correct": "Lyndon B. Johnson",
-   "incorrect": [
-    "Gerald Ford",
-    "Harry S. Truman",
-    "Calvin Coolidge"
-   ],
-   "explanation": "He took the oath in Dallas hours after Kennedy's assassination, with Jacqueline Kennedy beside him."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which president later became Chief Justice of the United States?",
-   "correct": "William Howard Taft",
-   "incorrect": [
-    "Theodore Roosevelt",
-    "John Quincy Adams",
-    "Woodrow Wilson"
-   ],
-   "explanation": "He said he liked being chief justice far more than being president."
-  },
-  {
-   "difficulty": 2,
-   "question": "Who was the first Catholic elected president?",
-   "correct": "John F. Kennedy",
-   "incorrect": [
-    "Joe Biden",
-    "Herbert Hoover",
-    "Al Smith"
-   ],
-   "explanation": "Joe Biden later became the second Catholic president."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which president was the tallest, at about 6 feet 4 inches?",
-   "correct": "Abraham Lincoln",
-   "incorrect": [
-    "George Washington",
-    "Thomas Jefferson",
-    "Lyndon B. Johnson"
-   ],
-   "explanation": "LBJ was close behind at about 6 feet 3.5 inches."
-  },
-  {
-   "difficulty": 2,
-   "question": "Who shot Ronald Reagan in 1981?",
-   "correct": "John Hinckley Jr.",
-   "incorrect": [
-    "Lee Harvey Oswald",
-    "Mark David Chapman",
-    "Charles Guiteau"
-   ],
-   "explanation": "He said he did it to impress the actress Jodie Foster; a jury found him not guilty by reason of insanity."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which president led the international coalition in the 1991 Gulf War?",
-   "correct": "George H. W. Bush",
-   "incorrect": [
-    "Ronald Reagan",
-    "Bill Clinton",
-    "George W. Bush"
-   ],
-   "explanation": "Operation Desert Storm drove Iraq's army out of Kuwait in about six weeks."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which president pulled the last U.S. troops out of Afghanistan in 2021?",
-   "correct": "Joe Biden",
-   "incorrect": [
-    "Donald Trump",
-    "Barack Obama",
-    "George W. Bush"
-   ],
-   "explanation": "It ended America's longest war, which began in 2001."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which president was governor of California before becoming president?",
-   "correct": "Ronald Reagan",
-   "incorrect": [
-    "Richard Nixon",
-    "Jerry Brown",
-    "Herbert Hoover"
-   ],
-   "explanation": "Reagan was governor from 1967 to 1975. Nixon lost the 1962 governor's race."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which president had been governor of Arkansas?",
-   "correct": "Bill Clinton",
-   "incorrect": [
-    "Jimmy Carter",
-    "Lyndon B. Johnson",
-    "Al Gore"
-   ],
-   "explanation": "He was first elected governor at 32, one of the youngest in U.S. history."
-  },
-  {
-   "difficulty": 2,
-   "question": "Under which president did the U.S. buy Alaska from Russia in 1867?",
-   "correct": "Andrew Johnson",
-   "incorrect": [
-    "Abraham Lincoln",
-    "Ulysses S. Grant",
-    "James Buchanan"
-   ],
-   "explanation": "It cost $7.2 million, about two cents an acre."
-  },
-  {
-   "difficulty": 3,
-   "question": "Critics called the purchase of Alaska the 'folly' of which secretary of state?",
-   "correct": "William Seward",
-   "incorrect": [
-    "Henry Clay",
-    "Daniel Webster",
-    "John Hay"
-   ],
-   "explanation": "'Seward's Folly' turned out to hold gold and oil."
-  },
-  {
-   "difficulty": 3,
-   "question": "Which future president gave the 1952 'Checkers speech,' named after his dog?",
-   "correct": "Richard Nixon",
-   "incorrect": [
-    "Dwight D. Eisenhower",
-    "Lyndon B. Johnson",
-    "Gerald Ford"
-   ],
-   "explanation": "Accused of misusing campaign funds, he said the one gift he'd keep was a cocker spaniel named Checkers."
-  },
-  {
-   "difficulty": 3,
-   "question": "What was the name of Franklin D. Roosevelt's beloved Scottish terrier?",
-   "correct": "Fala",
-   "incorrect": [
-    "Checkers",
-    "Buddy",
-    "Millie"
-   ],
-   "explanation": "Fala went almost everywhere with him and has a statue at the FDR Memorial."
-  },
-  {
-   "difficulty": 3,
-   "question": "Which famous author published Ulysses S. Grant's memoirs?",
-   "correct": "Mark Twain",
-   "incorrect": [
-    "Charles Dickens",
-    "Walt Whitman",
-    "Herman Melville"
-   ],
-   "explanation": "Grant finished them days before he died of throat cancer in 1885; they made his family rich."
-  },
-  {
-   "difficulty": 3,
-   "question": "Which president was a lifelong bachelor?",
-   "correct": "James Buchanan",
-   "incorrect": [
-    "Grover Cleveland",
-    "Millard Fillmore",
-    "Chester A. Arthur"
-   ],
-   "explanation": "His niece, Harriet Lane, acted as White House hostess."
-  },
-  {
-   "difficulty": 3,
-   "question": "Which president was a Union general famous for demanding 'unconditional surrender'?",
-   "correct": "Ulysses S. Grant",
-   "incorrect": [
-    "Rutherford B. Hayes",
-    "James Garfield",
-    "Benjamin Harrison"
-   ],
-   "explanation": "After Fort Donelson in 1862, people joked that U.S. Grant stood for 'Unconditional Surrender.'"
-  },
-  {
-   "difficulty": 3,
-   "question": "Which president founded the University of Virginia?",
-   "correct": "Thomas Jefferson",
-   "incorrect": [
-    "James Madison",
-    "George Washington",
-    "James Monroe"
-   ],
-   "explanation": "His gravestone lists it, along with the Declaration of Independence, but not his presidency."
-  },
-  {
-   "difficulty": 3,
-   "question": "Which president signed the law creating Yellowstone, the first national park, in 1872?",
-   "correct": "Ulysses S. Grant",
-   "incorrect": [
-    "Theodore Roosevelt",
-    "Abraham Lincoln",
-    "Rutherford B. Hayes"
-   ],
-   "explanation": "Theodore Roosevelt later protected far more land, but Grant signed Yellowstone into law."
-  },
-  {
-   "difficulty": 3,
-   "question": "Which president signed the law creating the Peace Corps?",
-   "correct": "John F. Kennedy",
-   "incorrect": [
-    "Lyndon B. Johnson",
-    "Dwight D. Eisenhower",
-    "Jimmy Carter"
-   ],
-   "explanation": "Created in 1961, it sends American volunteers to work in developing countries."
-  },
-  {
-   "difficulty": 3,
-   "question": "Which president called his program of reforms the 'Great Society'?",
-   "correct": "Lyndon B. Johnson",
-   "incorrect": [
-    "Franklin D. Roosevelt",
-    "John F. Kennedy",
-    "Harry S. Truman"
-   ],
-   "explanation": "It included Medicare, Medicaid and the War on Poverty."
-  },
-  {
-   "difficulty": 3,
-   "question": "Which president survived a duel and carried the bullet in his chest for decades?",
-   "correct": "Andrew Jackson",
-   "incorrect": [
-    "Aaron Burr",
-    "Theodore Roosevelt",
-    "Zachary Taylor"
-   ],
-   "explanation": "He killed Charles Dickinson in an 1806 duel; the bullet was too near his heart to remove."
-  },
-  {
-   "difficulty": 3,
-   "question": "Which president played football for the University of Michigan?",
-   "correct": "Gerald Ford",
-   "incorrect": [
-    "Richard Nixon",
-    "Dwight D. Eisenhower",
-    "Ronald Reagan"
-   ],
-   "explanation": "He was a star center and turned down offers from the Detroit Lions and Green Bay Packers."
-  },
-  {
-   "difficulty": 3,
-   "question": "Which president was the first born in the 20th century?",
-   "correct": "John F. Kennedy",
-   "incorrect": [
-    "Richard Nixon",
-    "Lyndon B. Johnson",
-    "Gerald Ford"
-   ],
-   "explanation": "Kennedy was born in 1917; Johnson (1908), Nixon (1913) and Ford (1913) were older but served later."
-  },
-  {
-   "difficulty": 3,
-   "question": "Which president was a tailor before he went into politics?",
-   "correct": "Andrew Johnson",
-   "incorrect": [
-    "Millard Fillmore",
-    "Abraham Lincoln",
-    "Andrew Jackson"
-   ],
-   "explanation": "He never went to school; his wife, Eliza, helped him improve his reading and writing."
-  },
-  {
-   "difficulty": 3,
-   "question": "Which president was the first American to win a Nobel Prize, in 1906?",
-   "correct": "Theodore Roosevelt",
-   "incorrect": [
-    "Woodrow Wilson",
-    "Jimmy Carter",
-    "Abraham Lincoln"
-   ],
-   "explanation": "He won the Peace Prize for helping end the Russo-Japanese War."
-  },
-  {
-   "difficulty": 3,
-   "question": "Which president had been director of the CIA?",
-   "correct": "George H. W. Bush",
-   "incorrect": [
-    "Dwight D. Eisenhower",
-    "Gerald Ford",
-    "Ronald Reagan"
-   ],
-   "explanation": "He ran it in 1976–77. The CIA headquarters is named after him."
-  },
-  {
-   "difficulty": 3,
-   "question": "Which president commanded the torpedo boat PT-109 in World War II?",
-   "correct": "John F. Kennedy",
-   "incorrect": [
-    "Gerald Ford",
-    "George H. W. Bush",
-    "Richard Nixon"
-   ],
-   "explanation": "A Japanese destroyer sliced it in two in 1943; he towed an injured crewman to an island by a life-jacket strap in his teeth."
-  },
-  {
-   "difficulty": 3,
-   "question": "Which president was a Navy pilot shot down over the Pacific in World War II?",
-   "correct": "George H. W. Bush",
-   "incorrect": [
-    "John F. Kennedy",
-    "Jimmy Carter",
-    "Gerald Ford"
-   ],
-   "explanation": "He bailed out near Chichi Jima in 1944 and was rescued by a submarine."
-  },
-  {
-   "difficulty": 3,
-   "question": "Which president is the only one to have earned a PhD?",
-   "correct": "Woodrow Wilson",
-   "incorrect": [
-    "Thomas Jefferson",
-    "Herbert Hoover",
-    "Barack Obama"
-   ],
-   "explanation": "He earned it in political science from Johns Hopkins and later led Princeton University."
-  },
-  {
-   "difficulty": 3,
-   "question": "Which president was a mining engineer who ran food relief for Europe during World War I?",
-   "correct": "Herbert Hoover",
-   "incorrect": [
-    "Calvin Coolidge",
-    "Warren G. Harding",
-    "Woodrow Wilson"
-   ],
-   "explanation": "His relief work fed millions in Belgium and later in Russia."
-  },
-  {
-   "difficulty": 3,
-   "question": "Which president was born on the Fourth of July?",
-   "correct": "Calvin Coolidge",
-   "incorrect": [
-    "John Adams",
-    "Thomas Jefferson",
-    "James Monroe"
-   ],
-   "explanation": "Coolidge was born on July 4, 1872. Adams, Jefferson and Monroe all died on July 4."
-  },
-  {
-   "difficulty": 3,
-   "question": "Which president's administration was hit by the Teapot Dome bribery scandal?",
-   "correct": "Warren G. Harding",
-   "incorrect": [
-    "Ulysses S. Grant",
-    "Calvin Coolidge",
-    "Richard Nixon"
-   ],
-   "explanation": "His interior secretary took bribes to lease government oil fields, then went to prison."
-  },
-  {
-   "difficulty": 3,
-   "question": "Which president led the U.S. through the Mexican-American War, adding California and the Southwest?",
-   "correct": "James K. Polk",
-   "incorrect": [
-    "Zachary Taylor",
-    "Andrew Jackson",
-    "John Tyler"
-   ],
-   "explanation": "Polk promised to serve one term and kept his word."
-  },
-  {
-   "difficulty": 3,
-   "question": "Which president signed the Indian Removal Act, which led to the Trail of Tears?",
-   "correct": "Andrew Jackson",
-   "incorrect": [
-    "Martin Van Buren",
-    "James Monroe",
-    "John Quincy Adams"
-   ],
-   "explanation": "Signed in 1830, it forced Native nations off their lands; most of the Cherokee removal happened under Van Buren."
-  },
-  {
-   "difficulty": 3,
-   "question": "Which president first made Thanksgiving a national holiday, in 1863?",
-   "correct": "Abraham Lincoln",
-   "incorrect": [
-    "George Washington",
-    "Franklin D. Roosevelt",
-    "Ulysses S. Grant"
-   ],
-   "explanation": "Writer Sarah Josepha Hale had pushed for it for 17 years."
-  },
-  {
-   "difficulty": 3,
-   "question": "An 11-year-old girl's letter convinced which president to grow a beard?",
-   "correct": "Abraham Lincoln",
-   "incorrect": [
-    "Ulysses S. Grant",
-    "Rutherford B. Hayes",
-    "James Garfield"
-   ],
-   "explanation": "Grace Bedell wrote in 1860 that his thin face would look better with whiskers."
-  },
-  {
-   "difficulty": 3,
-   "question": "Which president was a former sports announcer for Chicago Cubs games on radio?",
-   "correct": "Ronald Reagan",
-   "incorrect": [
-    "Gerald Ford",
-    "Dwight D. Eisenhower",
-    "George W. Bush"
-   ],
-   "explanation": "He re-created games from telegraph reports at a station in Des Moines, Iowa."
-  },
-  {
-   "difficulty": 3,
-   "question": "Which president negotiated the Camp David Accords between Egypt and Israel in 1978?",
-   "correct": "Jimmy Carter",
-   "incorrect": [
-    "Richard Nixon",
-    "Ronald Reagan",
-    "Gerald Ford"
-   ],
-   "explanation": "He hosted Anwar Sadat and Menachem Begin for 13 days at the presidential retreat."
-  },
-  {
-   "difficulty": 3,
-   "question": "Which president first proposed the League of Nations?",
-   "correct": "Woodrow Wilson",
-   "incorrect": [
-    "Theodore Roosevelt",
-    "Warren G. Harding",
-    "Franklin D. Roosevelt"
-   ],
-   "explanation": "The U.S. Senate refused to let America join."
-  },
-  {
-   "difficulty": 3,
-   "question": "Which president was the first to appear on television, at the 1939 World's Fair?",
-   "correct": "Franklin D. Roosevelt",
-   "incorrect": [
-    "Herbert Hoover",
-    "Harry S. Truman",
-    "Dwight D. Eisenhower"
-   ],
-   "explanation": "Only a few hundred TV sets in New York could pick up the broadcast."
-  },
-  {
-   "difficulty": 3,
-   "question": "Which president served the shortest term, dying after just 31 days?",
-   "correct": "William Henry Harrison",
-   "incorrect": [
-    "James Garfield",
-    "Zachary Taylor",
-    "Warren G. Harding"
-   ],
-   "explanation": "He gave the longest inaugural address ever, nearly two hours, in cold rain in 1841, and died of pneumonia a month later, though doctors now suspect bad water."
-  },
-  {
-   "difficulty": 3,
-   "question": "Which president's Kentucky birth made him the first born outside the original 13 states?",
-   "correct": "Abraham Lincoln",
-   "incorrect": [
-    "Andrew Jackson",
-    "Zachary Taylor",
-    "James K. Polk"
-   ],
-   "explanation": "He was born in a log cabin near Hodgenville, Kentucky, in 1809."
-  },
-  {
-   "difficulty": 4,
-   "question": "Who assassinated President William McKinley in 1901?",
-   "correct": "Leon Czolgosz",
-   "incorrect": [
-    "Charles Guiteau",
-    "Giuseppe Zangara",
-    "John Schrank"
-   ],
-   "explanation": "The anarchist shot him at close range while McKinley greeted visitors."
-  },
-  {
-   "difficulty": 4,
-   "question": "In which city was William McKinley shot in 1901?",
-   "correct": "Buffalo",
-   "incorrect": [
-    "Cleveland",
-    "Chicago",
-    "Philadelphia"
-   ],
-   "explanation": "He was visiting the Pan-American Exposition in Buffalo, New York."
-  },
-  {
-   "difficulty": 4,
-   "question": "Which president had a pet raccoon named Rebecca?",
-   "correct": "Calvin Coolidge",
-   "incorrect": [
-    "Theodore Roosevelt",
-    "Herbert Hoover",
-    "Andrew Jackson"
-   ],
-   "explanation": "She was sent to be eaten for Thanksgiving in 1926, but the Coolidges kept her as a pet instead."
-  },
-  {
-   "difficulty": 4,
-   "question": "Which president had the most children, with 15?",
-   "correct": "John Tyler",
-   "incorrect": [
-    "Theodore Roosevelt",
-    "Thomas Jefferson",
-    "William Henry Harrison"
-   ],
-   "explanation": "Remarkably, two of his grandsons were still alive in the 2020s."
-  },
-  {
-   "difficulty": 4,
-   "question": "Which president survived two assassination attempts within 17 days in 1975, both by women?",
-   "correct": "Gerald Ford",
-   "incorrect": [
-    "Richard Nixon",
-    "Jimmy Carter",
-    "Ronald Reagan"
-   ],
-   "explanation": "Lynette 'Squeaky' Fromme and Sara Jane Moore both tried in California that September."
-  },
-  {
-   "difficulty": 4,
-   "question": "Which president vetoed the most bills, 635 in all?",
-   "correct": "Franklin D. Roosevelt",
-   "incorrect": [
-    "Grover Cleveland",
-    "Harry S. Truman",
-    "Dwight D. Eisenhower"
-   ],
-   "explanation": "He also served the longest, more than 12 years; Grover Cleveland is second with 584."
-  },
-  {
-   "difficulty": 4,
-   "question": "Which president's first language was Dutch, not English?",
-   "correct": "Martin Van Buren",
-   "incorrect": [
-    "Theodore Roosevelt",
-    "Franklin D. Roosevelt",
-    "Dwight D. Eisenhower"
-   ],
-   "explanation": "He grew up in the Dutch-speaking town of Kinderhook, New York."
-  },
-  {
-   "difficulty": 4,
-   "question": "The word 'OK' was popularized by the nickname 'Old Kinderhook' of which president?",
-   "correct": "Martin Van Buren",
-   "incorrect": [
-    "Andrew Jackson",
-    "William Henry Harrison",
-    "John Tyler"
-   ],
-   "explanation": "'OK' already existed as slang; his 1840 campaign's 'O.K. Clubs' made it famous."
-  },
-  {
-   "difficulty": 4,
-   "question": "Which president's wife banned alcohol at the White House, earning the nickname 'Lemonade Lucy'?",
-   "correct": "Rutherford B. Hayes",
-   "incorrect": [
-    "James Garfield",
-    "Benjamin Harrison",
-    "Ulysses S. Grant"
-   ],
-   "explanation": "Lucy Hayes was the first first lady with a college degree."
-  },
-  {
-   "difficulty": 4,
-   "question": "Which president's inauguration party in 1829 got so rowdy that the crowd trashed the White House?",
-   "correct": "Andrew Jackson",
-   "incorrect": [
-    "Thomas Jefferson",
-    "William Henry Harrison",
-    "Martin Van Buren"
-   ],
-   "explanation": "Staff set tubs of punch out on the lawn to lure the crowd outside."
-  },
-  {
-   "difficulty": 4,
-   "question": "Which president was the only one to have served as Speaker of the House?",
-   "correct": "James K. Polk",
-   "incorrect": [
-    "Henry Clay",
-    "John Quincy Adams",
-    "James Madison"
-   ],
-   "explanation": "Polk was Speaker from 1835 to 1839, before becoming governor of Tennessee."
-  },
-  {
-   "difficulty": 4,
-   "question": "Besides Adams and Jefferson, which president also died on the Fourth of July?",
-   "correct": "James Monroe",
-   "incorrect": [
-    "James Madison",
-    "George Washington",
-    "John Quincy Adams"
-   ],
-   "explanation": "Monroe died on July 4, 1831, five years after Adams and Jefferson died on the same day in 1826."
-  },
-  {
-   "difficulty": 4,
-   "question": "Which president first had a telephone installed in the White House?",
-   "correct": "Rutherford B. Hayes",
-   "incorrect": [
-    "Chester A. Arthur",
-    "Grover Cleveland",
-    "Ulysses S. Grant"
-   ],
-   "explanation": "It arrived in the late 1870s; the White House phone number was 1."
-  },
-  {
-   "difficulty": 4,
-   "question": "Which president started the tradition of throwing out the first pitch on baseball's opening day?",
-   "correct": "William Howard Taft",
-   "incorrect": [
-    "Theodore Roosevelt",
-    "Woodrow Wilson",
-    "Calvin Coolidge"
-   ],
-   "explanation": "He threw it at a Washington Senators game in 1910."
-  },
-  {
-   "difficulty": 4,
-   "question": "Only two presidents are buried at Arlington National Cemetery: John F. Kennedy and who?",
-   "correct": "William Howard Taft",
-   "incorrect": [
-    "Dwight D. Eisenhower",
-    "Ulysses S. Grant",
-    "Woodrow Wilson"
-   ],
-   "explanation": "Taft was buried there in 1930. Wilson is buried in Washington National Cathedral."
-  },
-  {
-   "difficulty": 4,
-   "question": "Which president suffered a severe stroke in 1919, while his wife quietly handled much of his work?",
-   "correct": "Woodrow Wilson",
-   "incorrect": [
-    "Warren G. Harding",
-    "Franklin D. Roosevelt",
-    "Dwight D. Eisenhower"
-   ],
-   "explanation": "Edith Wilson decided which matters reached him; some called her the 'secret president.'"
-  },
-  {
-   "difficulty": 4,
-   "question": "Which president was nicknamed 'His Accidency' after taking over when a president died?",
-   "correct": "John Tyler",
-   "incorrect": [
-    "Millard Fillmore",
-    "Andrew Johnson",
-    "Chester A. Arthur"
-   ],
-   "explanation": "In 1841 he was the first vice president to take over that way, and insisted he was fully president."
-  },
-  {
-   "difficulty": 4,
-   "question": "Which president was nicknamed 'Old Rough and Ready'?",
-   "correct": "Zachary Taylor",
-   "incorrect": [
-    "Andrew Jackson",
-    "Ulysses S. Grant",
-    "William Henry Harrison"
-   ],
-   "explanation": "The career soldier fought in the Mexican-American War and died 16 months into his term."
-  },
-  {
-   "difficulty": 4,
-   "question": "Which president signed the Homestead Act of 1862, giving settlers free land out West?",
-   "correct": "Abraham Lincoln",
-   "incorrect": [
-    "James Buchanan",
-    "Andrew Johnson",
-    "Franklin Pierce"
-   ],
-   "explanation": "Settlers could claim 160 acres if they lived on and farmed it for five years."
-  },
-  {
-   "difficulty": 4,
-   "question": "Which president was the first to have electricity in the White House?",
-   "correct": "Benjamin Harrison",
-   "incorrect": [
-    "Grover Cleveland",
-    "William McKinley",
-    "Chester A. Arthur"
-   ],
-   "explanation": "It was installed in 1891; the Harrisons were reportedly afraid to touch the switches."
-  },
-  {
-   "difficulty": 5,
-   "question": "Which president was nicknamed 'Old Man Eloquent' for his speeches in Congress after his presidency?",
-   "correct": "John Quincy Adams",
-   "incorrect": [
-    "John Adams",
-    "Daniel Webster",
-    "James Madison"
-   ],
-   "explanation": "He served 17 years in the House and collapsed there in 1848."
-  },
-  {
-   "difficulty": 5,
-   "question": "Which president made Mother's Day a national holiday, in 1914?",
-   "correct": "Woodrow Wilson",
-   "incorrect": [
-    "Theodore Roosevelt",
-    "William Howard Taft",
-    "Calvin Coolidge"
-   ],
-   "explanation": "Anna Jarvis campaigned for it; she later fought its commercialization."
-  },
-  {
-   "difficulty": 5,
-   "question": "Which president started the White House Easter Egg Roll on the South Lawn, in 1878?",
-   "correct": "Rutherford B. Hayes",
-   "incorrect": [
-    "Ulysses S. Grant",
-    "Chester A. Arthur",
-    "Grover Cleveland"
-   ],
-   "explanation": "Congress had banned egg rolling at the Capitol, so Hayes opened the White House lawn."
-  },
-  {
-   "difficulty": 5,
-   "question": "Which president died in a San Francisco hotel in 1923, during a western tour?",
-   "correct": "Warren G. Harding",
-   "incorrect": [
-    "Calvin Coolidge",
-    "Woodrow Wilson",
-    "Herbert Hoover"
-   ],
-   "explanation": "Coolidge was sworn in by his father, a notary, by lamplight at the family farmhouse in Vermont."
-  }
- ]
+  "pack": "stories",
+  "category": "history",
+  "questions": [
+    {
+      "difficulty": 1,
+      "question": "Which president was a peanut farmer from Plains, Georgia?",
+      "correct": "Jimmy Carter",
+      "incorrect": [
+        "Ronald Reagan",
+        "Lyndon B. Johnson",
+        "Bill Clinton"
+      ],
+      "explanation": "Carter ran his family's peanut business before becoming governor of Georgia."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which president was a Hollywood movie actor before going into politics?",
+      "correct": "Ronald Reagan",
+      "incorrect": [
+        "Gerald Ford",
+        "Richard Nixon",
+        "Dwight D. Eisenhower"
+      ],
+      "explanation": "Reagan made over 50 films and was president of the Screen Actors Guild."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which president famously kept a jar of jelly beans on his desk?",
+      "correct": "Ronald Reagan",
+      "incorrect": [
+        "Bill Clinton",
+        "Jimmy Carter",
+        "George H. W. Bush"
+      ],
+      "explanation": "He started eating them to quit pipe smoking; 3 tons were shipped for his 1981 inauguration."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which president spoke to Americans through radio 'fireside chats'?",
+      "correct": "Franklin D. Roosevelt",
+      "incorrect": [
+        "Herbert Hoover",
+        "Harry S. Truman",
+        "Woodrow Wilson"
+      ],
+      "explanation": "He gave about 30 of them between 1933 and 1944, during the Depression and World War II."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which president was famous for wearing a tall black stovepipe hat?",
+      "correct": "Abraham Lincoln",
+      "incorrect": [
+        "George Washington",
+        "Andrew Jackson",
+        "Ulysses S. Grant"
+      ],
+      "explanation": "He reportedly tucked letters and notes inside it."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which president told Mikhail Gorbachev, \"Tear down this wall!\" in 1987?",
+      "correct": "Ronald Reagan",
+      "incorrect": [
+        "George H. W. Bush",
+        "Jimmy Carter",
+        "Bill Clinton"
+      ],
+      "explanation": "He said it at the Brandenburg Gate in West Berlin; the wall fell two years later."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which president told the nation, \"I am not a crook\"?",
+      "correct": "Richard Nixon",
+      "incorrect": [
+        "Bill Clinton",
+        "Warren G. Harding",
+        "Gerald Ford"
+      ],
+      "explanation": "He said it in 1973 during the Watergate scandal and resigned the next year."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which president hosted the reality show \"The Apprentice\" before taking office?",
+      "correct": "Donald Trump",
+      "incorrect": [
+        "Ronald Reagan",
+        "Barack Obama",
+        "George W. Bush"
+      ],
+      "explanation": "He hosted it from 2004 to 2015, famous for the line \"You're fired!\""
+    },
+    {
+      "difficulty": 1,
+      "question": "Which president has been impeached twice?",
+      "correct": "Donald Trump",
+      "incorrect": [
+        "Bill Clinton",
+        "Andrew Johnson",
+        "Richard Nixon"
+      ],
+      "explanation": "The House impeached him in 2019 and again in 2021; the Senate acquitted him both times."
+    },
+    {
+      "difficulty": 1,
+      "question": "Who became the first woman to serve as vice president, in 2021?",
+      "correct": "Kamala Harris",
+      "incorrect": [
+        "Hillary Clinton",
+        "Nancy Pelosi",
+        "Sarah Palin"
+      ],
+      "explanation": "She served under Joe Biden from 2021 to 2025."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which president's health care law became known as 'Obamacare'?",
+      "correct": "Barack Obama",
+      "incorrect": [
+        "Bill Clinton",
+        "Joe Biden",
+        "George W. Bush"
+      ],
+      "explanation": "The Affordable Care Act was signed in 2010."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which president won the Nobel Peace Prize in 2009, less than a year into his first term?",
+      "correct": "Barack Obama",
+      "incorrect": [
+        "Jimmy Carter",
+        "Bill Clinton",
+        "George W. Bush"
+      ],
+      "explanation": "He said he was surprised; even he felt it came very early."
+    },
+    {
+      "difficulty": 1,
+      "question": "In which Washington theater was Abraham Lincoln shot in 1865?",
+      "correct": "Ford's Theatre",
+      "incorrect": [
+        "The National Theatre",
+        "The Kennedy Center",
+        "Carnegie Hall"
+      ],
+      "explanation": "John Wilkes Booth shot him during the play \"Our American Cousin.\""
+    },
+    {
+      "difficulty": 1,
+      "question": "\"I Like Ike\" was the campaign slogan of which president?",
+      "correct": "Dwight D. Eisenhower",
+      "incorrect": [
+        "Harry S. Truman",
+        "Richard Nixon",
+        "John F. Kennedy"
+      ],
+      "explanation": "Ike was the World War II general's lifelong nickname."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which president's face is on the quarter?",
+      "correct": "George Washington",
+      "incorrect": [
+        "Abraham Lincoln",
+        "Thomas Jefferson",
+        "John Adams"
+      ],
+      "explanation": "Washington has been on the quarter since 1932, the 200th anniversary of his birth.",
+      "status": "retired"
+    },
+    {
+      "difficulty": 1,
+      "question": "Which president's face is on the $5 bill?",
+      "correct": "Abraham Lincoln",
+      "incorrect": [
+        "Alexander Hamilton",
+        "Ulysses S. Grant",
+        "Andrew Jackson"
+      ],
+      "explanation": "The Lincoln Memorial appears on the back."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which president had been governor of Texas before winning the White House in 2000?",
+      "correct": "George W. Bush",
+      "incorrect": [
+        "Lyndon B. Johnson",
+        "Bill Clinton",
+        "George H. W. Bush"
+      ],
+      "explanation": "He was governor from 1995 to 2000."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which president had been a U.S. senator from Illinois?",
+      "correct": "Barack Obama",
+      "incorrect": [
+        "Abraham Lincoln",
+        "Ronald Reagan",
+        "Joe Biden"
+      ],
+      "explanation": "Obama served in the Senate from 2005 to 2008. Lincoln lost his 1858 Senate race."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which president was in office during the start of the COVID-19 pandemic in 2020?",
+      "correct": "Donald Trump",
+      "incorrect": [
+        "Barack Obama",
+        "Joe Biden",
+        "George W. Bush"
+      ],
+      "explanation": "The first U.S. cases were confirmed in January 2020."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which president lived at Mount Vernon?",
+      "correct": "George Washington",
+      "incorrect": [
+        "Thomas Jefferson",
+        "James Madison",
+        "John Adams"
+      ],
+      "explanation": "His estate sits on the Potomac River in Virginia; he's buried there."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which president's Virginia home is called Monticello?",
+      "correct": "Thomas Jefferson",
+      "incorrect": [
+        "George Washington",
+        "James Madison",
+        "James Monroe"
+      ],
+      "explanation": "He designed it himself; it's on the back of the nickel."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which president's face is on the nickel?",
+      "correct": "Thomas Jefferson",
+      "incorrect": [
+        "George Washington",
+        "Abraham Lincoln",
+        "Franklin D. Roosevelt"
+      ],
+      "explanation": "Monticello, his home, is on the back."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which president's face is on the dime?",
+      "correct": "Franklin D. Roosevelt",
+      "incorrect": [
+        "John F. Kennedy",
+        "Thomas Jefferson",
+        "Dwight D. Eisenhower"
+      ],
+      "explanation": "It was added in 1946, the year after his death; he had helped found the March of Dimes against polio."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which president's face is on the $50 bill?",
+      "correct": "Ulysses S. Grant",
+      "incorrect": [
+        "Andrew Jackson",
+        "Benjamin Franklin",
+        "Abraham Lincoln"
+      ],
+      "explanation": "Grant has been on the $50 since 1913."
+    },
+    {
+      "difficulty": 3,
+      "question": "Which president's face is on the $2 bill?",
+      "correct": "Thomas Jefferson",
+      "incorrect": [
+        "John Adams",
+        "James Madison",
+        "Alexander Hamilton"
+      ],
+      "explanation": "The back shows the signing of the Declaration of Independence, which he wrote."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which president played the saxophone on a late-night TV show during his 1992 campaign?",
+      "correct": "Bill Clinton",
+      "incorrect": [
+        "Barack Obama",
+        "George H. W. Bush",
+        "Al Gore"
+      ],
+      "explanation": "He played \"Heartbreak Hotel\" on The Arsenio Hall Show in sunglasses."
+    },
+    {
+      "difficulty": 2,
+      "question": "What was the name of the Obama family's first Portuguese water dog?",
+      "correct": "Bo",
+      "incorrect": [
+        "Buddy",
+        "Barney",
+        "Millie"
+      ],
+      "explanation": "Bo arrived in 2009; a second dog, Sunny, joined in 2013. Buddy was Clinton's, Barney was George W. Bush's."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which president signed the law creating the interstate highway system in 1956?",
+      "correct": "Dwight D. Eisenhower",
+      "incorrect": [
+        "Franklin D. Roosevelt",
+        "Harry S. Truman",
+        "John F. Kennedy"
+      ],
+      "explanation": "He was impressed by Germany's autobahns during World War II."
+    },
+    {
+      "difficulty": 2,
+      "question": "Who is the youngest person ever to become president, at age 42?",
+      "correct": "Theodore Roosevelt",
+      "incorrect": [
+        "John F. Kennedy",
+        "Bill Clinton",
+        "Barack Obama"
+      ],
+      "explanation": "He took over after McKinley's assassination in 1901. Kennedy, at 43, was the youngest elected."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which president was elected unanimously by the Electoral College, twice?",
+      "correct": "George Washington",
+      "incorrect": [
+        "James Monroe",
+        "Franklin D. Roosevelt",
+        "Thomas Jefferson"
+      ],
+      "explanation": "Monroe came close in 1820, missing by one electoral vote."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which president was never elected as either president or vice president?",
+      "correct": "Gerald Ford",
+      "incorrect": [
+        "Lyndon B. Johnson",
+        "Chester A. Arthur",
+        "Harry S. Truman"
+      ],
+      "explanation": "He was appointed vice president when Spiro Agnew resigned, then took over when Nixon resigned."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which president was shot in 1981, only 69 days into his presidency, and survived?",
+      "correct": "Ronald Reagan",
+      "incorrect": [
+        "Gerald Ford",
+        "Jimmy Carter",
+        "George H. W. Bush"
+      ],
+      "explanation": "A bullet stopped about an inch from his heart; he joked to his surgeons, \"Please tell me you're all Republicans.\""
+    },
+    {
+      "difficulty": 2,
+      "question": "Which president asked Congress to declare war on Germany in 1917?",
+      "correct": "Woodrow Wilson",
+      "incorrect": [
+        "Theodore Roosevelt",
+        "William Howard Taft",
+        "Warren G. Harding"
+      ],
+      "explanation": "He had won reelection in 1916 with the slogan \"He kept us out of war.\""
+    },
+    {
+      "difficulty": 2,
+      "question": "Which president kept a sign on his desk reading \"The buck stops here\"?",
+      "correct": "Harry S. Truman",
+      "incorrect": [
+        "Dwight D. Eisenhower",
+        "Franklin D. Roosevelt",
+        "John F. Kennedy"
+      ],
+      "explanation": "It meant he took final responsibility for decisions instead of passing them on."
+    },
+    {
+      "difficulty": 2,
+      "question": "Who said, \"Read my lips: no new taxes\"?",
+      "correct": "George H. W. Bush",
+      "incorrect": [
+        "Ronald Reagan",
+        "Bob Dole",
+        "George W. Bush"
+      ],
+      "explanation": "He promised it at the 1988 convention, then agreed to tax increases in 1990, which hurt him in 1992."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which president's motto was \"Speak softly and carry a big stick\"?",
+      "correct": "Theodore Roosevelt",
+      "incorrect": [
+        "Andrew Jackson",
+        "Franklin D. Roosevelt",
+        "Ulysses S. Grant"
+      ],
+      "explanation": "It summed up his foreign policy: quiet diplomacy backed by a strong navy."
+    },
+    {
+      "difficulty": 2,
+      "question": "Who said, \"A house divided against itself cannot stand\"?",
+      "correct": "Abraham Lincoln",
+      "incorrect": [
+        "George Washington",
+        "Frederick Douglass",
+        "Andrew Johnson"
+      ],
+      "explanation": "He said it in 1858 about the split between free and slave states."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which president was nicknamed 'Silent Cal'?",
+      "correct": "Calvin Coolidge",
+      "incorrect": [
+        "Chester A. Arthur",
+        "Grover Cleveland",
+        "Herbert Hoover"
+      ],
+      "explanation": "A guest once bet she could get more than two words out of him. He replied, \"You lose.\""
+    },
+    {
+      "difficulty": 2,
+      "question": "Which president was nicknamed 'Old Hickory'?",
+      "correct": "Andrew Jackson",
+      "incorrect": [
+        "Zachary Taylor",
+        "William Henry Harrison",
+        "James K. Polk"
+      ],
+      "explanation": "His soldiers said he was as tough as hickory wood."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which president was nicknamed 'Dubya'?",
+      "correct": "George W. Bush",
+      "incorrect": [
+        "George H. W. Bush",
+        "Bill Clinton",
+        "Woodrow Wilson"
+      ],
+      "explanation": "It comes from the Texas way of saying his middle initial, W."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which president was nicknamed 'Tricky Dick'?",
+      "correct": "Richard Nixon",
+      "incorrect": [
+        "Dick Cheney",
+        "Richard Mentor Johnson",
+        "Lyndon B. Johnson"
+      ],
+      "explanation": "The name came from his bruising 1950 Senate race and stuck through Watergate."
+    },
+    {
+      "difficulty": 2,
+      "question": "Who pardoned Richard Nixon in 1974?",
+      "correct": "Gerald Ford",
+      "incorrect": [
+        "Jimmy Carter",
+        "Spiro Agnew",
+        "Ronald Reagan"
+      ],
+      "explanation": "Ford hoped the pardon would help the country move on from Watergate, but it probably cost him the 1976 election."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which president lived to be 100, the longest-lived president ever?",
+      "correct": "Jimmy Carter",
+      "incorrect": [
+        "George H. W. Bush",
+        "Gerald Ford",
+        "Ronald Reagan"
+      ],
+      "explanation": "Carter turned 100 on October 1, 2024, and died that December."
+    },
+    {
+      "difficulty": 2,
+      "question": "How many U.S. presidents have been assassinated?",
+      "correct": "Four",
+      "incorrect": [
+        "Two",
+        "Three",
+        "Five"
+      ],
+      "explanation": "Lincoln (1865), Garfield (1881), McKinley (1901) and Kennedy (1963)."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which president was in office when astronauts first landed on the Moon in 1969?",
+      "correct": "Richard Nixon",
+      "incorrect": [
+        "John F. Kennedy",
+        "Lyndon B. Johnson",
+        "Gerald Ford"
+      ],
+      "explanation": "Nixon spoke to Armstrong and Aldrin by phone from the Oval Office while they stood on the Moon."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which president made a historic visit to Communist China in 1972?",
+      "correct": "Richard Nixon",
+      "incorrect": [
+        "Gerald Ford",
+        "Jimmy Carter",
+        "Lyndon B. Johnson"
+      ],
+      "explanation": "He met Mao Zedong; 'Nixon goes to China' became a phrase for a surprising political move."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which president signed the Civil Rights Act of 1964?",
+      "correct": "Lyndon B. Johnson",
+      "incorrect": [
+        "John F. Kennedy",
+        "Dwight D. Eisenhower",
+        "Richard Nixon"
+      ],
+      "explanation": "It banned discrimination based on race, color, religion, sex or national origin."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which president was sworn in aboard Air Force One?",
+      "correct": "Lyndon B. Johnson",
+      "incorrect": [
+        "Gerald Ford",
+        "Harry S. Truman",
+        "Calvin Coolidge"
+      ],
+      "explanation": "He took the oath in Dallas hours after Kennedy's assassination, with Jacqueline Kennedy beside him."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which president later became Chief Justice of the United States?",
+      "correct": "William Howard Taft",
+      "incorrect": [
+        "Theodore Roosevelt",
+        "John Quincy Adams",
+        "Woodrow Wilson"
+      ],
+      "explanation": "He said he liked being chief justice far more than being president."
+    },
+    {
+      "difficulty": 2,
+      "question": "Who was the first Catholic elected president?",
+      "correct": "John F. Kennedy",
+      "incorrect": [
+        "Joe Biden",
+        "Herbert Hoover",
+        "Al Smith"
+      ],
+      "explanation": "Joe Biden later became the second Catholic president."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which president was the tallest, at about 6 feet 4 inches?",
+      "correct": "Abraham Lincoln",
+      "incorrect": [
+        "George Washington",
+        "Thomas Jefferson",
+        "Lyndon B. Johnson"
+      ],
+      "explanation": "LBJ was close behind at about 6 feet 3.5 inches."
+    },
+    {
+      "difficulty": 2,
+      "question": "Who shot Ronald Reagan in 1981?",
+      "correct": "John Hinckley Jr.",
+      "incorrect": [
+        "Lee Harvey Oswald",
+        "Mark David Chapman",
+        "Charles Guiteau"
+      ],
+      "explanation": "He said he did it to impress the actress Jodie Foster; a jury found him not guilty by reason of insanity."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which president led the international coalition in the 1991 Gulf War?",
+      "correct": "George H. W. Bush",
+      "incorrect": [
+        "Ronald Reagan",
+        "Bill Clinton",
+        "George W. Bush"
+      ],
+      "explanation": "Operation Desert Storm drove Iraq's army out of Kuwait in about six weeks."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which president pulled the last U.S. troops out of Afghanistan in 2021?",
+      "correct": "Joe Biden",
+      "incorrect": [
+        "Donald Trump",
+        "Barack Obama",
+        "George W. Bush"
+      ],
+      "explanation": "It ended America's longest war, which began in 2001."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which president was governor of California before becoming president?",
+      "correct": "Ronald Reagan",
+      "incorrect": [
+        "Richard Nixon",
+        "Jerry Brown",
+        "Herbert Hoover"
+      ],
+      "explanation": "Reagan was governor from 1967 to 1975. Nixon lost the 1962 governor's race."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which president had been governor of Arkansas?",
+      "correct": "Bill Clinton",
+      "incorrect": [
+        "Jimmy Carter",
+        "Lyndon B. Johnson",
+        "Al Gore"
+      ],
+      "explanation": "He was first elected governor at 32, one of the youngest in U.S. history."
+    },
+    {
+      "difficulty": 2,
+      "question": "Under which president did the U.S. buy Alaska from Russia in 1867?",
+      "correct": "Andrew Johnson",
+      "incorrect": [
+        "Abraham Lincoln",
+        "Ulysses S. Grant",
+        "James Buchanan"
+      ],
+      "explanation": "It cost $7.2 million, about two cents an acre."
+    },
+    {
+      "difficulty": 3,
+      "question": "Critics called the purchase of Alaska the 'folly' of which secretary of state?",
+      "correct": "William Seward",
+      "incorrect": [
+        "Henry Clay",
+        "Daniel Webster",
+        "John Hay"
+      ],
+      "explanation": "'Seward's Folly' turned out to hold gold and oil."
+    },
+    {
+      "difficulty": 3,
+      "question": "Which future president gave the 1952 'Checkers speech,' named after his dog?",
+      "correct": "Richard Nixon",
+      "incorrect": [
+        "Dwight D. Eisenhower",
+        "Lyndon B. Johnson",
+        "Gerald Ford"
+      ],
+      "explanation": "Accused of misusing campaign funds, he said the one gift he'd keep was a cocker spaniel named Checkers."
+    },
+    {
+      "difficulty": 3,
+      "question": "What was the name of Franklin D. Roosevelt's beloved Scottish terrier?",
+      "correct": "Fala",
+      "incorrect": [
+        "Checkers",
+        "Buddy",
+        "Millie"
+      ],
+      "explanation": "Fala went almost everywhere with him and has a statue at the FDR Memorial."
+    },
+    {
+      "difficulty": 3,
+      "question": "Which famous author published Ulysses S. Grant's memoirs?",
+      "correct": "Mark Twain",
+      "incorrect": [
+        "Charles Dickens",
+        "Walt Whitman",
+        "Herman Melville"
+      ],
+      "explanation": "Grant finished them days before he died of throat cancer in 1885; they made his family rich."
+    },
+    {
+      "difficulty": 3,
+      "question": "Which president was a lifelong bachelor?",
+      "correct": "James Buchanan",
+      "incorrect": [
+        "Grover Cleveland",
+        "Millard Fillmore",
+        "Chester A. Arthur"
+      ],
+      "explanation": "His niece, Harriet Lane, acted as White House hostess."
+    },
+    {
+      "difficulty": 3,
+      "question": "Which president was a Union general famous for demanding 'unconditional surrender'?",
+      "correct": "Ulysses S. Grant",
+      "incorrect": [
+        "Rutherford B. Hayes",
+        "James Garfield",
+        "Benjamin Harrison"
+      ],
+      "explanation": "After Fort Donelson in 1862, people joked that U.S. Grant stood for 'Unconditional Surrender.'"
+    },
+    {
+      "difficulty": 3,
+      "question": "Which president founded the University of Virginia?",
+      "correct": "Thomas Jefferson",
+      "incorrect": [
+        "James Madison",
+        "George Washington",
+        "James Monroe"
+      ],
+      "explanation": "His gravestone lists it, along with the Declaration of Independence, but not his presidency."
+    },
+    {
+      "difficulty": 3,
+      "question": "Which president signed the law creating Yellowstone, the first national park, in 1872?",
+      "correct": "Ulysses S. Grant",
+      "incorrect": [
+        "Theodore Roosevelt",
+        "Abraham Lincoln",
+        "Rutherford B. Hayes"
+      ],
+      "explanation": "Theodore Roosevelt later protected far more land, but Grant signed Yellowstone into law."
+    },
+    {
+      "difficulty": 3,
+      "question": "Which president signed the law creating the Peace Corps?",
+      "correct": "John F. Kennedy",
+      "incorrect": [
+        "Lyndon B. Johnson",
+        "Dwight D. Eisenhower",
+        "Jimmy Carter"
+      ],
+      "explanation": "Created in 1961, it sends American volunteers to work in developing countries."
+    },
+    {
+      "difficulty": 3,
+      "question": "Which president called his program of reforms the 'Great Society'?",
+      "correct": "Lyndon B. Johnson",
+      "incorrect": [
+        "Franklin D. Roosevelt",
+        "John F. Kennedy",
+        "Harry S. Truman"
+      ],
+      "explanation": "It included Medicare, Medicaid and the War on Poverty."
+    },
+    {
+      "difficulty": 3,
+      "question": "Which president survived a duel and carried the bullet in his chest for decades?",
+      "correct": "Andrew Jackson",
+      "incorrect": [
+        "Aaron Burr",
+        "Theodore Roosevelt",
+        "Zachary Taylor"
+      ],
+      "explanation": "He killed Charles Dickinson in an 1806 duel; the bullet was too near his heart to remove."
+    },
+    {
+      "difficulty": 3,
+      "question": "Which president played football for the University of Michigan?",
+      "correct": "Gerald Ford",
+      "incorrect": [
+        "Richard Nixon",
+        "Dwight D. Eisenhower",
+        "Ronald Reagan"
+      ],
+      "explanation": "He was a star center and turned down offers from the Detroit Lions and Green Bay Packers."
+    },
+    {
+      "difficulty": 3,
+      "question": "Which president was the first born in the 20th century?",
+      "correct": "John F. Kennedy",
+      "incorrect": [
+        "Richard Nixon",
+        "Lyndon B. Johnson",
+        "Gerald Ford"
+      ],
+      "explanation": "Kennedy was born in 1917; Johnson (1908), Nixon (1913) and Ford (1913) were older but served later."
+    },
+    {
+      "difficulty": 3,
+      "question": "Which president was a tailor before he went into politics?",
+      "correct": "Andrew Johnson",
+      "incorrect": [
+        "Millard Fillmore",
+        "Abraham Lincoln",
+        "Andrew Jackson"
+      ],
+      "explanation": "He never went to school; his wife, Eliza, helped him improve his reading and writing."
+    },
+    {
+      "difficulty": 3,
+      "question": "Which president was the first American to win a Nobel Prize, in 1906?",
+      "correct": "Theodore Roosevelt",
+      "incorrect": [
+        "Woodrow Wilson",
+        "Jimmy Carter",
+        "Abraham Lincoln"
+      ],
+      "explanation": "He won the Peace Prize for helping end the Russo-Japanese War."
+    },
+    {
+      "difficulty": 3,
+      "question": "Which president had been director of the CIA?",
+      "correct": "George H. W. Bush",
+      "incorrect": [
+        "Dwight D. Eisenhower",
+        "Gerald Ford",
+        "Ronald Reagan"
+      ],
+      "explanation": "He ran it in 1976–77. The CIA headquarters is named after him."
+    },
+    {
+      "difficulty": 3,
+      "question": "Which president commanded the torpedo boat PT-109 in World War II?",
+      "correct": "John F. Kennedy",
+      "incorrect": [
+        "Gerald Ford",
+        "George H. W. Bush",
+        "Richard Nixon"
+      ],
+      "explanation": "A Japanese destroyer sliced it in two in 1943; he towed an injured crewman to an island by a life-jacket strap in his teeth."
+    },
+    {
+      "difficulty": 3,
+      "question": "Which president was a Navy pilot shot down over the Pacific in World War II?",
+      "correct": "George H. W. Bush",
+      "incorrect": [
+        "John F. Kennedy",
+        "Jimmy Carter",
+        "Gerald Ford"
+      ],
+      "explanation": "He bailed out near Chichi Jima in 1944 and was rescued by a submarine."
+    },
+    {
+      "difficulty": 3,
+      "question": "Which president is the only one to have earned a PhD?",
+      "correct": "Woodrow Wilson",
+      "incorrect": [
+        "Thomas Jefferson",
+        "Herbert Hoover",
+        "Barack Obama"
+      ],
+      "explanation": "He earned it in political science from Johns Hopkins and later led Princeton University."
+    },
+    {
+      "difficulty": 3,
+      "question": "Which president was a mining engineer who ran food relief for Europe during World War I?",
+      "correct": "Herbert Hoover",
+      "incorrect": [
+        "Calvin Coolidge",
+        "Warren G. Harding",
+        "Woodrow Wilson"
+      ],
+      "explanation": "His relief work fed millions in Belgium and later in Russia."
+    },
+    {
+      "difficulty": 3,
+      "question": "Which president was born on the Fourth of July?",
+      "correct": "Calvin Coolidge",
+      "incorrect": [
+        "John Adams",
+        "Thomas Jefferson",
+        "James Monroe"
+      ],
+      "explanation": "Coolidge was born on July 4, 1872. Adams, Jefferson and Monroe all died on July 4."
+    },
+    {
+      "difficulty": 3,
+      "question": "Which president's administration was hit by the Teapot Dome bribery scandal?",
+      "correct": "Warren G. Harding",
+      "incorrect": [
+        "Ulysses S. Grant",
+        "Calvin Coolidge",
+        "Richard Nixon"
+      ],
+      "explanation": "His interior secretary took bribes to lease government oil fields, then went to prison."
+    },
+    {
+      "difficulty": 3,
+      "question": "Which president led the U.S. through the Mexican-American War, adding California and the Southwest?",
+      "correct": "James K. Polk",
+      "incorrect": [
+        "Zachary Taylor",
+        "Andrew Jackson",
+        "John Tyler"
+      ],
+      "explanation": "Polk promised to serve one term and kept his word."
+    },
+    {
+      "difficulty": 3,
+      "question": "Which president signed the Indian Removal Act, which led to the Trail of Tears?",
+      "correct": "Andrew Jackson",
+      "incorrect": [
+        "Martin Van Buren",
+        "James Monroe",
+        "John Quincy Adams"
+      ],
+      "explanation": "Signed in 1830, it forced Native nations off their lands; most of the Cherokee removal happened under Van Buren."
+    },
+    {
+      "difficulty": 3,
+      "question": "Which president first made Thanksgiving a national holiday, in 1863?",
+      "correct": "Abraham Lincoln",
+      "incorrect": [
+        "George Washington",
+        "Franklin D. Roosevelt",
+        "Ulysses S. Grant"
+      ],
+      "explanation": "Writer Sarah Josepha Hale had pushed for it for 17 years."
+    },
+    {
+      "difficulty": 3,
+      "question": "An 11-year-old girl's letter convinced which president to grow a beard?",
+      "correct": "Abraham Lincoln",
+      "incorrect": [
+        "Ulysses S. Grant",
+        "Rutherford B. Hayes",
+        "James Garfield"
+      ],
+      "explanation": "Grace Bedell wrote in 1860 that his thin face would look better with whiskers."
+    },
+    {
+      "difficulty": 3,
+      "question": "Which president was a former sports announcer for Chicago Cubs games on radio?",
+      "correct": "Ronald Reagan",
+      "incorrect": [
+        "Gerald Ford",
+        "Dwight D. Eisenhower",
+        "George W. Bush"
+      ],
+      "explanation": "He re-created games from telegraph reports at a station in Des Moines, Iowa."
+    },
+    {
+      "difficulty": 3,
+      "question": "Which president negotiated the Camp David Accords between Egypt and Israel in 1978?",
+      "correct": "Jimmy Carter",
+      "incorrect": [
+        "Richard Nixon",
+        "Ronald Reagan",
+        "Gerald Ford"
+      ],
+      "explanation": "He hosted Anwar Sadat and Menachem Begin for 13 days at the presidential retreat."
+    },
+    {
+      "difficulty": 3,
+      "question": "Which president first proposed the League of Nations?",
+      "correct": "Woodrow Wilson",
+      "incorrect": [
+        "Theodore Roosevelt",
+        "Warren G. Harding",
+        "Franklin D. Roosevelt"
+      ],
+      "explanation": "The U.S. Senate refused to let America join."
+    },
+    {
+      "difficulty": 3,
+      "question": "Which president was the first to appear on television, at the 1939 World's Fair?",
+      "correct": "Franklin D. Roosevelt",
+      "incorrect": [
+        "Herbert Hoover",
+        "Harry S. Truman",
+        "Dwight D. Eisenhower"
+      ],
+      "explanation": "Only a few hundred TV sets in New York could pick up the broadcast."
+    },
+    {
+      "difficulty": 3,
+      "question": "Which president served the shortest term, dying after just 31 days?",
+      "correct": "William Henry Harrison",
+      "incorrect": [
+        "James Garfield",
+        "Zachary Taylor",
+        "Warren G. Harding"
+      ],
+      "explanation": "He gave the longest inaugural address ever, nearly two hours, in cold rain in 1841, and died of pneumonia a month later, though doctors now suspect bad water."
+    },
+    {
+      "difficulty": 3,
+      "question": "Which president's Kentucky birth made him the first born outside the original 13 states?",
+      "correct": "Abraham Lincoln",
+      "incorrect": [
+        "Andrew Jackson",
+        "Zachary Taylor",
+        "James K. Polk"
+      ],
+      "explanation": "He was born in a log cabin near Hodgenville, Kentucky, in 1809."
+    },
+    {
+      "difficulty": 4,
+      "question": "Who assassinated President William McKinley in 1901?",
+      "correct": "Leon Czolgosz",
+      "incorrect": [
+        "Charles Guiteau",
+        "Giuseppe Zangara",
+        "John Schrank"
+      ],
+      "explanation": "The anarchist shot him at close range while McKinley greeted visitors."
+    },
+    {
+      "difficulty": 4,
+      "question": "In which city was William McKinley shot in 1901?",
+      "correct": "Buffalo",
+      "incorrect": [
+        "Cleveland",
+        "Chicago",
+        "Philadelphia"
+      ],
+      "explanation": "He was visiting the Pan-American Exposition in Buffalo, New York."
+    },
+    {
+      "difficulty": 4,
+      "question": "Which president had a pet raccoon named Rebecca?",
+      "correct": "Calvin Coolidge",
+      "incorrect": [
+        "Theodore Roosevelt",
+        "Herbert Hoover",
+        "Andrew Jackson"
+      ],
+      "explanation": "She was sent to be eaten for Thanksgiving in 1926, but the Coolidges kept her as a pet instead."
+    },
+    {
+      "difficulty": 4,
+      "question": "Which president had the most children, with 15?",
+      "correct": "John Tyler",
+      "incorrect": [
+        "Theodore Roosevelt",
+        "Thomas Jefferson",
+        "William Henry Harrison"
+      ],
+      "explanation": "Remarkably, two of his grandsons were still alive in the 2020s."
+    },
+    {
+      "difficulty": 4,
+      "question": "Which president survived two assassination attempts within 17 days in 1975, both by women?",
+      "correct": "Gerald Ford",
+      "incorrect": [
+        "Richard Nixon",
+        "Jimmy Carter",
+        "Ronald Reagan"
+      ],
+      "explanation": "Lynette 'Squeaky' Fromme and Sara Jane Moore both tried in California that September."
+    },
+    {
+      "difficulty": 4,
+      "question": "Which president vetoed the most bills, 635 in all?",
+      "correct": "Franklin D. Roosevelt",
+      "incorrect": [
+        "Grover Cleveland",
+        "Harry S. Truman",
+        "Dwight D. Eisenhower"
+      ],
+      "explanation": "He also served the longest, more than 12 years; Grover Cleveland is second with 584."
+    },
+    {
+      "difficulty": 4,
+      "question": "Which president's first language was Dutch, not English?",
+      "correct": "Martin Van Buren",
+      "incorrect": [
+        "Theodore Roosevelt",
+        "Franklin D. Roosevelt",
+        "Dwight D. Eisenhower"
+      ],
+      "explanation": "He grew up in the Dutch-speaking town of Kinderhook, New York."
+    },
+    {
+      "difficulty": 4,
+      "question": "The word 'OK' was popularized by the nickname 'Old Kinderhook' of which president?",
+      "correct": "Martin Van Buren",
+      "incorrect": [
+        "Andrew Jackson",
+        "William Henry Harrison",
+        "John Tyler"
+      ],
+      "explanation": "'OK' already existed as slang; his 1840 campaign's 'O.K. Clubs' made it famous."
+    },
+    {
+      "difficulty": 4,
+      "question": "Which president's wife banned alcohol at the White House, earning the nickname 'Lemonade Lucy'?",
+      "correct": "Rutherford B. Hayes",
+      "incorrect": [
+        "James Garfield",
+        "Benjamin Harrison",
+        "Ulysses S. Grant"
+      ],
+      "explanation": "Lucy Hayes was the first first lady with a college degree."
+    },
+    {
+      "difficulty": 4,
+      "question": "Which president's inauguration party in 1829 got so rowdy that the crowd trashed the White House?",
+      "correct": "Andrew Jackson",
+      "incorrect": [
+        "Thomas Jefferson",
+        "William Henry Harrison",
+        "Martin Van Buren"
+      ],
+      "explanation": "Staff set tubs of punch out on the lawn to lure the crowd outside."
+    },
+    {
+      "difficulty": 4,
+      "question": "Which president was the only one to have served as Speaker of the House?",
+      "correct": "James K. Polk",
+      "incorrect": [
+        "Henry Clay",
+        "John Quincy Adams",
+        "James Madison"
+      ],
+      "explanation": "Polk was Speaker from 1835 to 1839, before becoming governor of Tennessee."
+    },
+    {
+      "difficulty": 4,
+      "question": "Besides Adams and Jefferson, which president also died on the Fourth of July?",
+      "correct": "James Monroe",
+      "incorrect": [
+        "James Madison",
+        "George Washington",
+        "John Quincy Adams"
+      ],
+      "explanation": "Monroe died on July 4, 1831, five years after Adams and Jefferson died on the same day in 1826."
+    },
+    {
+      "difficulty": 4,
+      "question": "Which president first had a telephone installed in the White House?",
+      "correct": "Rutherford B. Hayes",
+      "incorrect": [
+        "Chester A. Arthur",
+        "Grover Cleveland",
+        "Ulysses S. Grant"
+      ],
+      "explanation": "It arrived in the late 1870s; the White House phone number was 1."
+    },
+    {
+      "difficulty": 4,
+      "question": "Which president started the tradition of throwing out the first pitch on baseball's opening day?",
+      "correct": "William Howard Taft",
+      "incorrect": [
+        "Theodore Roosevelt",
+        "Woodrow Wilson",
+        "Calvin Coolidge"
+      ],
+      "explanation": "He threw it at a Washington Senators game in 1910."
+    },
+    {
+      "difficulty": 4,
+      "question": "Only two presidents are buried at Arlington National Cemetery: John F. Kennedy and who?",
+      "correct": "William Howard Taft",
+      "incorrect": [
+        "Dwight D. Eisenhower",
+        "Ulysses S. Grant",
+        "Woodrow Wilson"
+      ],
+      "explanation": "Taft was buried there in 1930. Wilson is buried in Washington National Cathedral."
+    },
+    {
+      "difficulty": 4,
+      "question": "Which president suffered a severe stroke in 1919, while his wife quietly handled much of his work?",
+      "correct": "Woodrow Wilson",
+      "incorrect": [
+        "Warren G. Harding",
+        "Franklin D. Roosevelt",
+        "Dwight D. Eisenhower"
+      ],
+      "explanation": "Edith Wilson decided which matters reached him; some called her the 'secret president.'"
+    },
+    {
+      "difficulty": 4,
+      "question": "Which president was nicknamed 'His Accidency' after taking over when a president died?",
+      "correct": "John Tyler",
+      "incorrect": [
+        "Millard Fillmore",
+        "Andrew Johnson",
+        "Chester A. Arthur"
+      ],
+      "explanation": "In 1841 he was the first vice president to take over that way, and insisted he was fully president."
+    },
+    {
+      "difficulty": 4,
+      "question": "Which president was nicknamed 'Old Rough and Ready'?",
+      "correct": "Zachary Taylor",
+      "incorrect": [
+        "Andrew Jackson",
+        "Ulysses S. Grant",
+        "William Henry Harrison"
+      ],
+      "explanation": "The career soldier fought in the Mexican-American War and died 16 months into his term."
+    },
+    {
+      "difficulty": 4,
+      "question": "Which president signed the Homestead Act of 1862, giving settlers free land out West?",
+      "correct": "Abraham Lincoln",
+      "incorrect": [
+        "James Buchanan",
+        "Andrew Johnson",
+        "Franklin Pierce"
+      ],
+      "explanation": "Settlers could claim 160 acres if they lived on and farmed it for five years."
+    },
+    {
+      "difficulty": 4,
+      "question": "Which president was the first to have electricity in the White House?",
+      "correct": "Benjamin Harrison",
+      "incorrect": [
+        "Grover Cleveland",
+        "William McKinley",
+        "Chester A. Arthur"
+      ],
+      "explanation": "It was installed in 1891; the Harrisons were reportedly afraid to touch the switches."
+    },
+    {
+      "difficulty": 5,
+      "question": "Which president was nicknamed 'Old Man Eloquent' for his speeches in Congress after his presidency?",
+      "correct": "John Quincy Adams",
+      "incorrect": [
+        "John Adams",
+        "Daniel Webster",
+        "James Madison"
+      ],
+      "explanation": "He served 17 years in the House and collapsed there in 1848."
+    },
+    {
+      "difficulty": 5,
+      "question": "Which president made Mother's Day a national holiday, in 1914?",
+      "correct": "Woodrow Wilson",
+      "incorrect": [
+        "Theodore Roosevelt",
+        "William Howard Taft",
+        "Calvin Coolidge"
+      ],
+      "explanation": "Anna Jarvis campaigned for it; she later fought its commercialization."
+    },
+    {
+      "difficulty": 5,
+      "question": "Which president started the White House Easter Egg Roll on the South Lawn, in 1878?",
+      "correct": "Rutherford B. Hayes",
+      "incorrect": [
+        "Ulysses S. Grant",
+        "Chester A. Arthur",
+        "Grover Cleveland"
+      ],
+      "explanation": "Congress had banned egg rolling at the Capitol, so Hayes opened the White House lawn."
+    },
+    {
+      "difficulty": 5,
+      "question": "Which president died in a San Francisco hotel in 1923, during a western tour?",
+      "correct": "Warren G. Harding",
+      "incorrect": [
+        "Calvin Coolidge",
+        "Woodrow Wilson",
+        "Herbert Hoover"
+      ],
+      "explanation": "Coolidge was sworn in by his father, a notary, by lamplight at the family farmhouse in Vermont."
+    }
+  ]
 }

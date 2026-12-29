@@ -1,1887 +1,1888 @@
 {
- "pack": "core-easy",
- "category": "music",
- "questions": [
-  {
-   "difficulty": 1,
-   "question": "Who is known as the 'King of Rock and Roll'?",
-   "correct": "Elvis Presley",
-   "incorrect": [
-    "Chuck Berry",
-    "Little Richard",
-    "Johnny Cash"
-   ],
-   "explanation": "Elvis's Graceland is in Memphis."
-  },
-  {
-   "difficulty": 1,
-   "question": "Who is known as the 'King of Pop'?",
-   "correct": "Michael Jackson",
-   "incorrect": [
-    "Prince",
-    "Elvis Presley",
-    "Justin Timberlake"
-   ],
-   "explanation": "'Thriller' is the best-selling album of all time."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Michael Jackson album is the best-selling album of all time?",
-   "correct": "Thriller",
-   "incorrect": [
-    "Bad",
-    "Off the Wall",
-    "Dangerous"
-   ],
-   "explanation": "It came out in 1982."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which dance move is Michael Jackson famous for?",
-   "correct": "The moonwalk",
-   "incorrect": [
-    "The twist",
-    "The floss",
-    "The worm"
-   ],
-   "explanation": "He debuted it on TV in 1983."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which band was made up of John, Paul, George and Ringo?",
-   "correct": "The Beatles",
-   "incorrect": [
-    "The Rolling Stones",
-    "The Who",
-    "The Beach Boys"
-   ],
-   "explanation": "They came from Liverpool, England."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which British band's frontman is Mick Jagger?",
-   "correct": "The Rolling Stones",
-   "incorrect": [
-    "The Beatles",
-    "Queen",
-    "Led Zeppelin"
-   ],
-   "explanation": "They formed in London in 1962."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which band sang 'Bohemian Rhapsody'?",
-   "correct": "Queen",
-   "incorrect": [
-    "The Beatles",
-    "Led Zeppelin",
-    "Pink Floyd"
-   ],
-   "explanation": "Freddie Mercury wrote it."
-  },
-  {
-   "difficulty": 1,
-   "question": "Who was the lead singer of Queen?",
-   "correct": "Freddie Mercury",
-   "incorrect": [
-    "Mick Jagger",
-    "Robert Plant",
-    "Elton John"
-   ],
-   "explanation": "He died in 1991."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which singer is known for the 'Eras Tour'?",
-   "correct": "Taylor Swift",
-   "incorrect": [
-    "Beyoncé",
-    "Adele",
-    "Katy Perry"
-   ],
-   "explanation": "It became the highest-grossing concert tour ever."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which singer's fans are called the 'Beyhive'?",
-   "correct": "Beyoncé",
-   "incorrect": [
-    "Rihanna",
-    "Lady Gaga",
-    "Nicki Minaj"
-   ],
-   "explanation": "She first found fame with Destiny's Child."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which group was Beyoncé in before going solo?",
-   "correct": "Destiny's Child",
-   "incorrect": [
-    "TLC",
-    "The Supremes",
-    "Spice Girls"
-   ],
-   "explanation": "Kelly Rowland and Michelle Williams were also members."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which singer had hits with 'Hello' and 'Rolling in the Deep'?",
-   "correct": "Adele",
-   "incorrect": [
-    "Amy Winehouse",
-    "Sia",
-    "Taylor Swift"
-   ],
-   "explanation": "Adele is from London."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which country singer's hits include '9 to 5' and 'Jolene'?",
-   "correct": "Dolly Parton",
-   "incorrect": [
-    "Reba McEntire",
-    "Loretta Lynn",
-    "Shania Twain"
-   ],
-   "explanation": "Dolly also founded Dollywood."
-  },
-  {
-   "difficulty": 1,
-   "question": "Who was known as 'The Man in Black'?",
-   "correct": "Johnny Cash",
-   "incorrect": [
-    "Elvis Presley",
-    "Willie Nelson",
-    "Hank Williams"
-   ],
-   "explanation": "He wore black onstage for decades."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which city is known as the home of country music?",
-   "correct": "Nashville",
-   "incorrect": [
-    "Memphis",
-    "Austin",
-    "Dallas"
-   ],
-   "explanation": "The Grand Ole Opry is in Nashville."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which city is the birthplace of jazz?",
-   "correct": "New Orleans",
-   "incorrect": [
-    "Chicago",
-    "New York City",
-    "Memphis"
-   ],
-   "explanation": "Jazz grew out of New Orleans in the early 1900s."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Detroit record label had the Supremes and Stevie Wonder?",
-   "correct": "Motown",
-   "incorrect": [
-    "Sun Records",
-    "Def Jam",
-    "Atlantic"
-   ],
-   "explanation": "Motown comes from 'Motor Town'."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which instrument has 88 keys?",
-   "correct": "The piano",
-   "incorrect": [
-    "The organ",
-    "The accordion",
-    "The harp"
-   ],
-   "explanation": "52 white keys and 36 black keys."
-  },
-  {
-   "difficulty": 1,
-   "question": "How many strings does a standard guitar have?",
-   "correct": "Six",
-   "incorrect": [
-    "Four",
-    "Five",
-    "Twelve"
-   ],
-   "explanation": "Bass guitars usually have four."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which instrument do you blow into and has a slide?",
-   "correct": "The trombone",
-   "incorrect": [
-    "The trumpet",
-    "The tuba",
-    "The saxophone"
-   ],
-   "explanation": "The slide changes the pitch."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which instrument is the largest in the string family?",
-   "correct": "The double bass",
-   "incorrect": [
-    "The cello",
-    "The viola",
-    "The violin"
-   ],
-   "explanation": "It's also called the upright bass."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which instrument is played with sticks and has a snare?",
-   "correct": "The drums",
-   "incorrect": [
-    "The piano",
-    "The xylophone",
-    "The harp"
-   ],
-   "explanation": "A drum kit includes a snare, bass drum and cymbals."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which composer kept writing music after going deaf?",
-   "correct": "Ludwig van Beethoven",
-   "incorrect": [
-    "Wolfgang Amadeus Mozart",
-    "Johann Sebastian Bach",
-    "Frédéric Chopin"
-   ],
-   "explanation": "His Ninth Symphony was written when he was nearly totally deaf."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which child prodigy composer wrote 'The Magic Flute'?",
-   "correct": "Wolfgang Amadeus Mozart",
-   "incorrect": [
-    "Ludwig van Beethoven",
-    "Johann Sebastian Bach",
-    "Franz Schubert"
-   ],
-   "explanation": "Mozart was composing by age five."
-  },
-  {
-   "difficulty": 1,
-   "question": "What does a conductor lead?",
-   "correct": "An orchestra",
-   "incorrect": [
-    "A train only",
-    "A choir only",
-    "A marching band only"
-   ],
-   "explanation": "Conductors often use a baton."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which rapper's real name is Marshall Mathers?",
-   "correct": "Eminem",
-   "incorrect": [
-    "Jay-Z",
-    "Drake",
-    "50 Cent"
-   ],
-   "explanation": "His alter ego is Slim Shady."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which rapper is married to Beyoncé?",
-   "correct": "Jay-Z",
-   "incorrect": [
-    "Kanye West",
-    "Drake",
-    "Kendrick Lamar"
-   ],
-   "explanation": "They married in 2008."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Canadian rapper had hits like 'Hotline Bling' and 'God's Plan'?",
-   "correct": "Drake",
-   "incorrect": [
-    "The Weeknd",
-    "Justin Bieber",
-    "Post Malone"
-   ],
-   "explanation": "He's from Toronto."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Canadian singer was discovered on YouTube as a kid and sang 'Baby'?",
-   "correct": "Justin Bieber",
-   "incorrect": [
-    "Shawn Mendes",
-    "Drake",
-    "Harry Styles"
-   ],
-   "explanation": "'Baby' came out in 2010."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which singer had a hit with 'Shake It Off'?",
-   "correct": "Taylor Swift",
-   "incorrect": [
-    "Katy Perry",
-    "Ariana Grande",
-    "Selena Gomez"
-   ],
-   "explanation": "It came out in 2014."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which singer had a hit with 'Bad Romance'?",
-   "correct": "Lady Gaga",
-   "incorrect": [
-    "Madonna",
-    "Katy Perry",
-    "Rihanna"
-   ],
-   "explanation": "It came out in 2009."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which singer had a hit with 'Umbrella'?",
-   "correct": "Rihanna",
-   "incorrect": [
-    "Beyoncé",
-    "Ciara",
-    "Shakira"
-   ],
-   "explanation": "Rihanna is from Barbados."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which singer had a hit with 'Hips Don't Lie'?",
-   "correct": "Shakira",
-   "incorrect": [
-    "Jennifer Lopez",
-    "Rihanna",
-    "Selena Gomez"
-   ],
-   "explanation": "Shakira is from Colombia."
-  },
-  {
-   "difficulty": 1,
-   "question": "Who is known as the 'Queen of Pop'?",
-   "correct": "Madonna",
-   "incorrect": [
-    "Lady Gaga",
-    "Britney Spears",
-    "Whitney Houston"
-   ],
-   "explanation": "Her hits include 'Like a Virgin'."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which singer's first hit was '...Baby One More Time'?",
-   "correct": "Britney Spears",
-   "incorrect": [
-    "Christina Aguilera",
-    "Jessica Simpson",
-    "Mandy Moore"
-   ],
-   "explanation": "It came out in 1998."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which singer sang 'I Will Always Love You' in 'The Bodyguard'?",
-   "correct": "Whitney Houston",
-   "incorrect": [
-    "Mariah Carey",
-    "Celine Dion",
-    "Dolly Parton"
-   ],
-   "explanation": "Dolly Parton wrote the song."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which singer had the huge hit 'My Heart Will Go On' from 'Titanic'?",
-   "correct": "Celine Dion",
-   "incorrect": [
-    "Whitney Houston",
-    "Mariah Carey",
-    "Adele"
-   ],
-   "explanation": "Celine Dion is from Quebec."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which singer's Christmas hit is 'All I Want for Christmas Is You'?",
-   "correct": "Mariah Carey",
-   "incorrect": [
-    "Whitney Houston",
-    "Ariana Grande",
-    "Michael Bublé"
-   ],
-   "explanation": "It returns to the charts every December."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which band sang 'Smells Like Teen Spirit'?",
-   "correct": "Nirvana",
-   "incorrect": [
-    "Pearl Jam",
-    "Soundgarden",
-    "Foo Fighters"
-   ],
-   "explanation": "Kurt Cobain was the singer."
-  },
-  {
-   "difficulty": 1,
-   "question": "Who was the lead singer of Nirvana?",
-   "correct": "Kurt Cobain",
-   "incorrect": [
-    "Dave Grohl",
-    "Eddie Vedder",
-    "Chris Cornell"
-   ],
-   "explanation": "Drummer Dave Grohl later founded the Foo Fighters."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which band's drummer Dave Grohl later founded the Foo Fighters?",
-   "correct": "Nirvana",
-   "incorrect": [
-    "Pearl Jam",
-    "Green Day",
-    "Metallica"
-   ],
-   "explanation": "Grohl started the Foo Fighters in 1994."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which band sang 'Hotel California'?",
-   "correct": "The Eagles",
-   "incorrect": [
-    "Fleetwood Mac",
-    "The Doors",
-    "Lynyrd Skynyrd"
-   ],
-   "explanation": "It came out in 1976."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which band sang 'Sweet Home Alabama'?",
-   "correct": "Lynyrd Skynyrd",
-   "incorrect": [
-    "The Allman Brothers Band",
-    "ZZ Top",
-    "The Eagles"
-   ],
-   "explanation": "The band was from Jacksonville, Florida."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which band sang 'Don't Stop Believin''?",
-   "correct": "Journey",
-   "incorrect": [
-    "Boston",
-    "Foreigner",
-    "Styx"
-   ],
-   "explanation": "It came out in 1981."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which singer is called 'The Boss'?",
-   "correct": "Bruce Springsteen",
-   "incorrect": [
-    "Bon Jovi",
-    "Billy Joel",
-    "Tom Petty"
-   ],
-   "explanation": "His hits include 'Born in the U.S.A.'."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which singer is known as the 'Piano Man'?",
-   "correct": "Billy Joel",
-   "incorrect": [
-    "Elton John",
-    "Ray Charles",
-    "Stevie Wonder"
-   ],
-   "explanation": "'Piano Man' came out in 1973."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which British singer wrote 'Rocket Man' and 'Tiny Dancer'?",
-   "correct": "Elton John",
-   "incorrect": [
-    "David Bowie",
-    "Rod Stewart",
-    "Phil Collins"
-   ],
-   "explanation": "His lyricist is Bernie Taupin."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which blind soul singer had hits like 'Superstition'?",
-   "correct": "Stevie Wonder",
-   "incorrect": [
-    "Ray Charles",
-    "Marvin Gaye",
-    "Otis Redding"
-   ],
-   "explanation": "He signed with Motown at age 11."
-  },
-  {
-   "difficulty": 1,
-   "question": "Who is known as the 'Queen of Soul'?",
-   "correct": "Aretha Franklin",
-   "incorrect": [
-    "Whitney Houston",
-    "Diana Ross",
-    "Tina Turner"
-   ],
-   "explanation": "Her hits include 'Respect'."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which singer was the lead of the Supremes?",
-   "correct": "Diana Ross",
-   "incorrect": [
-    "Aretha Franklin",
-    "Tina Turner",
-    "Gladys Knight"
-   ],
-   "explanation": "The Supremes were Motown's biggest group."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which band was made up of brothers including Michael Jackson?",
-   "correct": "The Jackson 5",
-   "incorrect": [
-    "The Osmonds",
-    "The Temptations",
-    "The Beach Boys"
-   ],
-   "explanation": "They signed with Motown in 1968."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which band sang about 'Good Vibrations' and California surfing?",
-   "correct": "The Beach Boys",
-   "incorrect": [
-    "The Beatles",
-    "The Byrds",
-    "The Monkees"
-   ],
-   "explanation": "Brian Wilson was their main songwriter."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which guitarist is famous for playing the national anthem at Woodstock?",
-   "correct": "Jimi Hendrix",
-   "incorrect": [
-    "Eric Clapton",
-    "Jimmy Page",
-    "Carlos Santana"
-   ],
-   "explanation": "He played it on electric guitar in 1969."
-  },
-  {
-   "difficulty": 1,
-   "question": "What 1969 music festival took place on a farm in New York?",
-   "correct": "Woodstock",
-   "incorrect": [
-    "Coachella",
-    "Lollapalooza",
-    "Live Aid"
-   ],
-   "explanation": "About 400,000 people attended."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which California festival takes place every spring in the desert?",
-   "correct": "Coachella",
-   "incorrect": [
-    "Woodstock",
-    "Lollapalooza",
-    "Bonnaroo"
-   ],
-   "explanation": "It's held in Indio, California."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which organization gives out the Grammys?",
-   "correct": "The Recording Academy",
-   "incorrect": [
-    "The Academy of Motion Picture Arts and Sciences",
-    "MTV",
-    "Billboard"
-   ],
-   "explanation": "The Grammys honor music; the Oscars honor film."
-  },
-  {
-   "difficulty": 1,
-   "question": "What are music's biggest awards in the U.S. called?",
-   "correct": "The Grammys",
-   "incorrect": [
-    "The Oscars",
-    "The Emmys",
-    "The Tonys"
-   ],
-   "explanation": "The first Grammys were held in 1959."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which TV channel, launched in 1981, played music videos?",
-   "correct": "MTV",
-   "incorrect": [
-    "VH1",
-    "BET",
-    "CMT"
-   ],
-   "explanation": "Its first video was 'Video Killed the Radio Star'."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which TV singing show made Kelly Clarkson famous?",
-   "correct": "American Idol",
-   "incorrect": [
-    "The Voice",
-    "America's Got Talent",
-    "The X Factor"
-   ],
-   "explanation": "She won the first season in 2002."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which music style came from the Bronx in the 1970s?",
-   "correct": "Hip-hop",
-   "incorrect": [
-    "Country",
-    "Disco",
-    "Grunge"
-   ],
-   "explanation": "DJ Kool Herc is often credited as a founder."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which music style is Bob Marley famous for?",
-   "correct": "Reggae",
-   "incorrect": [
-    "Calypso",
-    "Ska",
-    "Salsa"
-   ],
-   "explanation": "Bob Marley was from Jamaica."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which singer is famous for the song 'Purple Rain'?",
-   "correct": "Prince",
-   "incorrect": [
-    "Michael Jackson",
-    "Lionel Richie",
-    "Rick James"
-   ],
-   "explanation": "Prince was from Minneapolis."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Paul McCartney ballad is one of the most-covered Beatles songs ever?",
-   "correct": "Yesterday",
-   "incorrect": [
-    "Let It Be",
-    "Hey Jude",
-    "Help!"
-   ],
-   "explanation": "Paul McCartney wrote it."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which song is played at the start of American sports games?",
-   "correct": "The Star-Spangled Banner",
-   "incorrect": [
-    "America the Beautiful",
-    "God Bless America",
-    "My Country, 'Tis of Thee"
-   ],
-   "explanation": "It's the national anthem."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which song do people sing during the seventh-inning stretch?",
-   "correct": "Take Me Out to the Ball Game",
-   "incorrect": [
-    "The Star-Spangled Banner",
-    "Sweet Caroline",
-    "We Will Rock You"
-   ],
-   "explanation": "It was written in 1908."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which Queen song do sports crowds stomp and clap to?",
-   "correct": "We Will Rock You",
-   "incorrect": [
-    "Bohemian Rhapsody",
-    "Somebody to Love",
-    "Under Pressure"
-   ],
-   "explanation": "It's usually followed by 'We Are the Champions'."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which singer is known for 'Sweet Caroline', sung at Red Sox games?",
-   "correct": "Neil Diamond",
-   "incorrect": [
-    "Elvis Presley",
-    "Frank Sinatra",
-    "Billy Joel"
-   ],
-   "explanation": "Fenway Park plays it in the eighth inning."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which crooner sang 'New York, New York' and 'My Way'?",
-   "correct": "Frank Sinatra",
-   "incorrect": [
-    "Dean Martin",
-    "Bing Crosby",
-    "Tony Bennett"
-   ],
-   "explanation": "He was nicknamed 'Ol' Blue Eyes'."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which singer had the famous Christmas hit 'White Christmas'?",
-   "correct": "Bing Crosby",
-   "incorrect": [
-    "Frank Sinatra",
-    "Nat King Cole",
-    "Elvis Presley"
-   ],
-   "explanation": "It's one of the best-selling singles ever."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which song asks Rudolph to guide a sleigh?",
-   "correct": "Rudolph the Red-Nosed Reindeer",
-   "incorrect": [
-    "Jingle Bells",
-    "Frosty the Snowman",
-    "Here Comes Santa Claus"
-   ],
-   "explanation": "Gene Autry's version was a big hit in 1949."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which song's chorus goes 'Jingle all the way'?",
-   "correct": "Jingle Bells",
-   "incorrect": [
-    "Deck the Halls",
-    "Silent Night",
-    "Joy to the World"
-   ],
-   "explanation": "James Lord Pierpont wrote it in the 1850s."
-  },
-  {
-   "difficulty": 1,
-   "question": "What is a group of four singers or players called?",
-   "correct": "A quartet",
-   "incorrect": [
-    "A trio",
-    "A duet",
-    "A quintet"
-   ],
-   "explanation": "A trio is three; a quintet is five."
-  },
-  {
-   "difficulty": 1,
-   "question": "What is a song sung by two people called?",
-   "correct": "A duet",
-   "incorrect": [
-    "A solo",
-    "A trio",
-    "A chorus"
-   ],
-   "explanation": "Duo means two."
-  },
-  {
-   "difficulty": 1,
-   "question": "What do we call the words of a song?",
-   "correct": "Lyrics",
-   "incorrect": [
-    "Notes",
-    "Chords",
-    "Beats"
-   ],
-   "explanation": "Songwriters write lyrics and melodies."
-  },
-  {
-   "difficulty": 1,
-   "question": "What do you call how fast or slow music is played?",
-   "correct": "Tempo",
-   "incorrect": [
-    "Pitch",
-    "Volume",
-    "Harmony"
-   ],
-   "explanation": "Tempo is measured in beats per minute."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which instrument did Jimi Hendrix play?",
-   "correct": "Electric guitar",
-   "incorrect": [
-    "Drums",
-    "Bass",
-    "Keyboard"
-   ],
-   "explanation": "He's often called the greatest rock guitarist."
-  },
-  {
-   "difficulty": 1,
-   "question": "What instrument did Louis Armstrong famously play?",
-   "correct": "The trumpet",
-   "incorrect": [
-    "The saxophone",
-    "The piano",
-    "The clarinet"
-   ],
-   "explanation": "He also sang 'What a Wonderful World'."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which singer had a hit with 'What a Wonderful World'?",
-   "correct": "Louis Armstrong",
-   "incorrect": [
-    "Ray Charles",
-    "Nat King Cole",
-    "Frank Sinatra"
-   ],
-   "explanation": "It came out in 1967."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which singer was nicknamed 'Satchmo'?",
-   "correct": "Louis Armstrong",
-   "incorrect": [
-    "Duke Ellington",
-    "Miles Davis",
-    "Ray Charles"
-   ],
-   "explanation": "He was from New Orleans."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which rapper's album 'DAMN.' won a Pulitzer Prize?",
-   "correct": "Kendrick Lamar",
-   "incorrect": [
-    "Drake",
-    "Jay-Z",
-    "Kanye West"
-   ],
-   "explanation": "It was the first non-classical, non-jazz album to win."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which rapper performed the 2025 Super Bowl halftime show?",
-   "correct": "Kendrick Lamar",
-   "incorrect": [
-    "Drake",
-    "Eminem",
-    "Travis Scott"
-   ],
-   "explanation": "SZA joined him onstage."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which singer had a huge hit with 'Blinding Lights'?",
-   "correct": "The Weeknd",
-   "incorrect": [
-    "Bruno Mars",
-    "Drake",
-    "Post Malone"
-   ],
-   "explanation": "It became one of Billboard's biggest hits ever."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which singer had hits with 'Uptown Funk' and 'Just the Way You Are'?",
-   "correct": "Bruno Mars",
-   "incorrect": [
-    "Justin Timberlake",
-    "Pharrell Williams",
-    "Ed Sheeran"
-   ],
-   "explanation": "'Uptown Funk' was with Mark Ronson."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which singer had a hit with 'Happy' from 'Despicable Me 2'?",
-   "correct": "Pharrell Williams",
-   "incorrect": [
-    "Bruno Mars",
-    "Justin Timberlake",
-    "Will.i.am"
-   ],
-   "explanation": "It came out in 2013."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which British singer had hits with 'Shape of You' and 'Perfect'?",
-   "correct": "Ed Sheeran",
-   "incorrect": [
-    "Harry Styles",
-    "Sam Smith",
-    "Lewis Capaldi"
-   ],
-   "explanation": "He plays guitar and uses loop pedals live."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which boy band was Harry Styles in?",
-   "correct": "One Direction",
-   "incorrect": [
-    "The Wanted",
-    "Backstreet Boys",
-    "Jonas Brothers"
-   ],
-   "explanation": "One Direction formed on 'The X Factor' in 2010."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which boy band was Justin Timberlake in?",
-   "correct": "NSYNC",
-   "incorrect": [
-    "Backstreet Boys",
-    "New Kids on the Block",
-    "98 Degrees"
-   ],
-   "explanation": "Their hits include 'Bye Bye Bye'."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which boy band sang 'I Want It That Way'?",
-   "correct": "Backstreet Boys",
-   "incorrect": [
-    "NSYNC",
-    "One Direction",
-    "Boyz II Men"
-   ],
-   "explanation": "It came out in 1999."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which young singer had a hit with 'drivers license' in 2021?",
-   "correct": "Olivia Rodrigo",
-   "incorrect": [
-    "Billie Eilish",
-    "Sabrina Carpenter",
-    "Selena Gomez"
-   ],
-   "explanation": "She was a Disney actress first."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which singer had a hit with 'Bad Guy' and wrote a James Bond theme?",
-   "correct": "Billie Eilish",
-   "incorrect": [
-    "Olivia Rodrigo",
-    "Lorde",
-    "Ariana Grande"
-   ],
-   "explanation": "She wrote 'No Time to Die' with her brother Finneas."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which singer had a hit with 'Espresso' in 2024?",
-   "correct": "Sabrina Carpenter",
-   "incorrect": [
-    "Olivia Rodrigo",
-    "Dua Lipa",
-    "Chappell Roan"
-   ],
-   "explanation": "It was one of the songs of summer 2024."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which singer had a 2024 country hit with 'Texas Hold 'Em'?",
-   "correct": "Beyoncé",
-   "incorrect": [
-    "Taylor Swift",
-    "Miley Cyrus",
-    "Carrie Underwood"
-   ],
-   "explanation": "Her album 'Cowboy Carter' won the Grammy for Album of the Year."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which country star won 'American Idol' in 2005?",
-   "correct": "Carrie Underwood",
-   "incorrect": [
-    "Kelly Clarkson",
-    "Miranda Lambert",
-    "Faith Hill"
-   ],
-   "explanation": "She won season four."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which singer was Hannah Montana on Disney Channel?",
-   "correct": "Miley Cyrus",
-   "incorrect": [
-    "Selena Gomez",
-    "Demi Lovato",
-    "Hilary Duff"
-   ],
-   "explanation": "Her father is country singer Billy Ray Cyrus."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which singer had a hit with 'Old Town Road' featuring Billy Ray Cyrus?",
-   "correct": "Lil Nas X",
-   "incorrect": [
-    "Post Malone",
-    "Lil Baby",
-    "Travis Scott"
-   ],
-   "explanation": "It spent a then-record 19 weeks at No. 1."
-  },
-  {
-   "difficulty": 1,
-   "question": "Which singer had a hit with 'Thank U, Next'?",
-   "correct": "Ariana Grande",
-   "incorrect": [
-    "Selena Gomez",
-    "Dua Lipa",
-    "Halsey"
-   ],
-   "explanation": "Ariana Grande started on Nickelodeon."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Elvis home is in Memphis?",
-   "correct": "Graceland",
-   "incorrect": [
-    "Neverland",
-    "Paisley Park",
-    "Dollywood"
-   ],
-   "explanation": "It's now a museum."
-  },
-  {
-   "difficulty": 2,
-   "question": "What was Michael Jackson's ranch called?",
-   "correct": "Neverland Ranch",
-   "incorrect": [
-    "Graceland",
-    "Paisley Park",
-    "Xanadu"
-   ],
-   "explanation": "It was named after Peter Pan's island."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Memphis studio recorded Elvis's first hits?",
-   "correct": "Sun Records",
-   "incorrect": [
-    "Motown",
-    "Stax",
-    "Chess Records"
-   ],
-   "explanation": "Sam Phillips founded Sun Records."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which British band had hits with 'Stairway to Heaven'?",
-   "correct": "Led Zeppelin",
-   "incorrect": [
-    "Pink Floyd",
-    "Deep Purple",
-    "Black Sabbath"
-   ],
-   "explanation": "It came out in 1971."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which band's album 'The Dark Side of the Moon' stayed on the charts for years?",
-   "correct": "Pink Floyd",
-   "incorrect": [
-    "Led Zeppelin",
-    "The Who",
-    "Genesis"
-   ],
-   "explanation": "It charted for over 900 weeks in the U.S."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which heavy metal band was fronted by Ozzy Osbourne?",
-   "correct": "Black Sabbath",
-   "incorrect": [
-    "Iron Maiden",
-    "Metallica",
-    "Judas Priest"
-   ],
-   "explanation": "They're often called the first heavy metal band."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which band had the hit 'Enter Sandman'?",
-   "correct": "Metallica",
-   "incorrect": [
-    "Megadeth",
-    "Guns N' Roses",
-    "AC/DC"
-   ],
-   "explanation": "It came out in 1991."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which band had the hit 'Sweet Child o' Mine'?",
-   "correct": "Guns N' Roses",
-   "incorrect": [
-    "Bon Jovi",
-    "Def Leppard",
-    "Mötley Crüe"
-   ],
-   "explanation": "Slash played the famous riff."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which band had the hit 'Livin' on a Prayer'?",
-   "correct": "Bon Jovi",
-   "incorrect": [
-    "Journey",
-    "Def Leppard",
-    "Aerosmith"
-   ],
-   "explanation": "Bon Jovi is from New Jersey."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which band had the hit 'Dream On' and is fronted by Steven Tyler?",
-   "correct": "Aerosmith",
-   "incorrect": [
-    "Kiss",
-    "Van Halen",
-    "Boston"
-   ],
-   "explanation": "Aerosmith is from Boston."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which band wore face paint and had the hit 'Rock and Roll All Nite'?",
-   "correct": "Kiss",
-   "incorrect": [
-    "Alice Cooper",
-    "Twisted Sister",
-    "Mötley Crüe"
-   ],
-   "explanation": "Gene Simmons was 'The Demon'."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Australian band had the hit 'Back in Black'?",
-   "correct": "AC/DC",
-   "incorrect": [
-    "INXS",
-    "Midnight Oil",
-    "Men at Work"
-   ],
-   "explanation": "Angus Young wears a schoolboy uniform onstage."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which band had the hit 'Mr. Brightside'?",
-   "correct": "The Killers",
-   "incorrect": [
-    "The Strokes",
-    "Arctic Monkeys",
-    "Kings of Leon"
-   ],
-   "explanation": "The Killers are from Las Vegas."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which band had the hit 'American Idiot'?",
-   "correct": "Green Day",
-   "incorrect": [
-    "Blink-182",
-    "The Offspring",
-    "Sum 41"
-   ],
-   "explanation": "It came out in 2004."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which band had the hit 'Seven Nation Army'?",
-   "correct": "The White Stripes",
-   "incorrect": [
-    "The Black Keys",
-    "The Strokes",
-    "Arctic Monkeys"
-   ],
-   "explanation": "Crowds chant its riff at stadiums."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which band had the hit 'Wonderwall'?",
-   "correct": "Oasis",
-   "incorrect": [
-    "Blur",
-    "Radiohead",
-    "Coldplay"
-   ],
-   "explanation": "Oasis was led by brothers Liam and Noel Gallagher."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which band had the hits 'Yellow' and 'Viva la Vida'?",
-   "correct": "Coldplay",
-   "incorrect": [
-    "Radiohead",
-    "Keane",
-    "U2"
-   ],
-   "explanation": "Chris Martin is the singer."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Irish band is fronted by Bono?",
-   "correct": "U2",
-   "incorrect": [
-    "The Cranberries",
-    "Thin Lizzy",
-    "Coldplay"
-   ],
-   "explanation": "They formed in Dublin in 1976."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which band had the hit 'Creep'?",
-   "correct": "Radiohead",
-   "incorrect": [
-    "Coldplay",
-    "Muse",
-    "Oasis"
-   ],
-   "explanation": "It came out in 1992."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which band had the hit 'Under the Bridge'?",
-   "correct": "Red Hot Chili Peppers",
-   "incorrect": [
-    "Pearl Jam",
-    "Foo Fighters",
-    "Incubus"
-   ],
-   "explanation": "The band formed in Los Angeles."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which boy band was Ricky Martin in as a teen?",
-   "correct": "Menudo",
-   "incorrect": [
-    "Boyz II Men",
-    "NSYNC",
-    "New Edition"
-   ],
-   "explanation": "Ricky Martin was in the Puerto Rican boy band as a teen."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which group had the hits 'Wannabe' and 'Spice Up Your Life'?",
-   "correct": "The Spice Girls",
-   "incorrect": [
-    "TLC",
-    "Destiny's Child",
-    "All Saints"
-   ],
-   "explanation": "The members had nicknames like Posh and Scary."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which girl group had the hits 'Waterfalls' and 'No Scrubs'?",
-   "correct": "TLC",
-   "incorrect": [
-    "Destiny's Child",
-    "En Vogue",
-    "Salt-N-Pepa"
-   ],
-   "explanation": "TLC is from Atlanta."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which hip-hop group had the hit 'Hey Ya!'?",
-   "correct": "Outkast",
-   "incorrect": [
-    "Run-DMC",
-    "The Roots",
-    "A Tribe Called Quest"
-   ],
-   "explanation": "André 3000 wrote and sang it."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which group had the hit 'Walk This Way' with Aerosmith?",
-   "correct": "Run-DMC",
-   "incorrect": [
-    "Beastie Boys",
-    "Public Enemy",
-    "N.W.A"
-   ],
-   "explanation": "The 1986 remake helped bring rap to rock radio."
-  },
-  {
-   "difficulty": 2,
-   "question": "What was the real name of The Notorious B.I.G.?",
-   "correct": "Christopher Wallace",
-   "incorrect": [
-    "Tupac Shakur",
-    "Sean Combs",
-    "Nas"
-   ],
-   "explanation": "He was from Brooklyn."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which West Coast rapper had hits like 'California Love'?",
-   "correct": "Tupac Shakur",
-   "incorrect": [
-    "Snoop Dogg",
-    "Ice Cube",
-    "Dr. Dre"
-   ],
-   "explanation": "Tupac was killed in Las Vegas in 1996."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which rapper and producer co-founded Beats headphones?",
-   "correct": "Dr. Dre",
-   "incorrect": [
-    "Jay-Z",
-    "Diddy",
-    "Kanye West"
-   ],
-   "explanation": "Apple bought Beats in 2014."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which rapper had the hit 'Gin and Juice' and hosts cooking shows with Martha Stewart?",
-   "correct": "Snoop Dogg",
-   "incorrect": [
-    "Ice Cube",
-    "Dr. Dre",
-    "Nate Dogg"
-   ],
-   "explanation": "He's from Long Beach, California."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which rapper had a hit with 'In da Club'?",
-   "correct": "50 Cent",
-   "incorrect": [
-    "Eminem",
-    "Ja Rule",
-    "Nelly"
-   ],
-   "explanation": "It came out in 2003."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which movie starred Eminem in a story like his own life?",
-   "correct": "8 Mile",
-   "incorrect": [
-    "Hustle & Flow",
-    "Get Rich or Die Tryin'",
-    "Straight Outta Compton"
-   ],
-   "explanation": "'Lose Yourself' won the Oscar for Best Original Song."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Eminem song won an Oscar?",
-   "correct": "Lose Yourself",
-   "incorrect": [
-    "Without Me",
-    "The Real Slim Shady",
-    "Stan"
-   ],
-   "explanation": "It was the first rap song to win Best Original Song."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Broadway musical about a Founding Father uses hip-hop?",
-   "correct": "Hamilton",
-   "incorrect": [
-    "Les Misérables",
-    "Rent",
-    "Wicked"
-   ],
-   "explanation": "Lin-Manuel Miranda wrote it."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which musical is about the witches of Oz?",
-   "correct": "Wicked",
-   "incorrect": [
-    "The Wiz",
-    "Cats",
-    "Into the Woods"
-   ],
-   "explanation": "It tells the Wicked Witch's side of the story."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Andrew Lloyd Webber musical has a masked man under a Paris opera house?",
-   "correct": "The Phantom of the Opera",
-   "incorrect": [
-    "Les Misérables",
-    "Cats",
-    "Evita"
-   ],
-   "explanation": "It's Broadway's longest-running show."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which singer was 'The Material Girl'?",
-   "correct": "Madonna",
-   "incorrect": [
-    "Cyndi Lauper",
-    "Whitney Houston",
-    "Janet Jackson"
-   ],
-   "explanation": "'Material Girl' came out in 1984."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which singer had a hit with 'Girls Just Want to Have Fun'?",
-   "correct": "Cyndi Lauper",
-   "incorrect": [
-    "Madonna",
-    "Pat Benatar",
-    "Debbie Harry"
-   ],
-   "explanation": "It came out in 1983."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which band was Debbie Harry the singer of?",
-   "correct": "Blondie",
-   "incorrect": [
-    "The Go-Go's",
-    "The Pretenders",
-    "Heart"
-   ],
-   "explanation": "Their hits include 'Call Me'."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which singer had a hit with 'Like a Rolling Stone'?",
-   "correct": "Bob Dylan",
-   "incorrect": [
-    "Bruce Springsteen",
-    "Neil Young",
-    "Mick Jagger"
-   ],
-   "explanation": "Dylan won the Nobel Prize in Literature in 2016."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which songwriter won the Nobel Prize in Literature in 2016?",
-   "correct": "Bob Dylan",
-   "incorrect": [
-    "Leonard Cohen",
-    "Paul Simon",
-    "Bruce Springsteen"
-   ],
-   "explanation": "He was honored for 'new poetic expressions' in American song."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which duo sang 'The Sound of Silence'?",
-   "correct": "Simon & Garfunkel",
-   "incorrect": [
-    "The Everly Brothers",
-    "Hall & Oates",
-    "The Righteous Brothers"
-   ],
-   "explanation": "It was in the film 'The Graduate'."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which band was Stevie Nicks the singer of?",
-   "correct": "Fleetwood Mac",
-   "incorrect": [
-    "Heart",
-    "The Eagles",
-    "Jefferson Airplane"
-   ],
-   "explanation": "Their album 'Rumours' came out in 1977."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which singer was known as 'The Godfather of Soul'?",
-   "correct": "James Brown",
-   "incorrect": [
-    "Ray Charles",
-    "Otis Redding",
-    "Sam Cooke"
-   ],
-   "explanation": "His hits include 'I Got You (I Feel Good)'."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which singer had the hit 'What's Going On'?",
-   "correct": "Marvin Gaye",
-   "incorrect": [
-    "Stevie Wonder",
-    "Smokey Robinson",
-    "Al Green"
-   ],
-   "explanation": "It came out in 1971."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which singer had the hit 'Respect' in 1967?",
-   "correct": "Aretha Franklin",
-   "incorrect": [
-    "Diana Ross",
-    "Etta James",
-    "Tina Turner"
-   ],
-   "explanation": "Otis Redding wrote and first recorded it."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which singer had the hit 'What's Love Got to Do with It'?",
-   "correct": "Tina Turner",
-   "incorrect": [
-    "Diana Ross",
-    "Whitney Houston",
-    "Gladys Knight"
-   ],
-   "explanation": "It came out in 1984."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which jazz trumpeter recorded 'Kind of Blue'?",
-   "correct": "Miles Davis",
-   "incorrect": [
-    "Louis Armstrong",
-    "Dizzy Gillespie",
-    "Chet Baker"
-   ],
-   "explanation": "It's the best-selling jazz album ever."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which bandleader's orchestra made 'Take the \"A\" Train' its theme song?",
-   "correct": "Duke Ellington",
-   "incorrect": [
-    "Count Basie",
-    "Benny Goodman",
-    "Glenn Miller"
-   ],
-   "explanation": "Billy Strayhorn wrote the song for Ellington's band."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which jazz singer was known as 'Lady Day'?",
-   "correct": "Billie Holiday",
-   "incorrect": [
-    "Ella Fitzgerald",
-    "Sarah Vaughan",
-    "Nina Simone"
-   ],
-   "explanation": "Her songs include 'Strange Fruit'."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which singer was known as the 'First Lady of Song'?",
-   "correct": "Ella Fitzgerald",
-   "incorrect": [
-    "Billie Holiday",
-    "Aretha Franklin",
-    "Diana Ross"
-   ],
-   "explanation": "She won more than a dozen Grammys."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which composer wrote 'Rhapsody in Blue'?",
-   "correct": "George Gershwin",
-   "incorrect": [
-    "Leonard Bernstein",
-    "Aaron Copland",
-    "Irving Berlin"
-   ],
-   "explanation": "It premiered in 1924."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which composer wrote the music for 'West Side Story'?",
-   "correct": "Leonard Bernstein",
-   "incorrect": [
-    "George Gershwin",
-    "Stephen Sondheim",
-    "Richard Rodgers"
-   ],
-   "explanation": "Sondheim wrote the lyrics."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which composer wrote the 'Star Wars' and 'Jaws' scores?",
-   "correct": "John Williams",
-   "incorrect": [
-    "Hans Zimmer",
-    "Danny Elfman",
-    "James Horner"
-   ],
-   "explanation": "He has more Oscar nominations than any other living person."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which composer wrote the 'Four Seasons'?",
-   "correct": "Antonio Vivaldi",
-   "incorrect": [
-    "Johann Sebastian Bach",
-    "George Frideric Handel",
-    "Joseph Haydn"
-   ],
-   "explanation": "It's four violin concertos."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which composer wrote 'The Nutcracker' ballet?",
-   "correct": "Pyotr Ilyich Tchaikovsky",
-   "incorrect": [
-    "Igor Stravinsky",
-    "Sergei Rachmaninoff",
-    "Johann Strauss"
-   ],
-   "explanation": "He also wrote 'Swan Lake'."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which German composer wrote the 'Brandenburg Concertos'?",
-   "correct": "Johann Sebastian Bach",
-   "incorrect": [
-    "Ludwig van Beethoven",
-    "Johannes Brahms",
-    "Richard Wagner"
-   ],
-   "explanation": "Bach worked in Leipzig for decades."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Beethoven symphony includes 'Ode to Joy'?",
-   "correct": "The Ninth",
-   "incorrect": [
-    "The Fifth",
-    "The Third",
-    "The Seventh"
-   ],
-   "explanation": "It's the anthem of the European Union."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Beethoven symphony opens with 'da-da-da-DUM'?",
-   "correct": "The Fifth",
-   "incorrect": [
-    "The Ninth",
-    "The Sixth",
-    "The First"
-   ],
-   "explanation": "It's one of the most famous openings in music."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which family of instruments includes the flute, clarinet and oboe?",
-   "correct": "Woodwinds",
-   "incorrect": [
-    "Brass",
-    "Strings",
-    "Percussion"
-   ],
-   "explanation": "The flute counts even though it's usually metal."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which family of instruments includes the trumpet, trombone and tuba?",
-   "correct": "Brass",
-   "incorrect": [
-    "Woodwinds",
-    "Strings",
-    "Percussion"
-   ],
-   "explanation": "Players buzz their lips into the mouthpiece."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which instrument is the saxophone classified as?",
-   "correct": "A woodwind",
-   "incorrect": [
-    "A brass instrument",
-    "A string instrument",
-    "Percussion"
-   ],
-   "explanation": "It uses a reed, even though it's made of brass."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is the highest female singing voice?",
-   "correct": "Soprano",
-   "incorrect": [
-    "Alto",
-    "Tenor",
-    "Bass"
-   ],
-   "explanation": "Alto is the lower female voice."
-  },
-  {
-   "difficulty": 2,
-   "question": "What is the lowest male singing voice?",
-   "correct": "Bass",
-   "incorrect": [
-    "Tenor",
-    "Baritone",
-    "Alto"
-   ],
-   "explanation": "Tenor is the highest common male voice."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Italian tenor was one of 'The Three Tenors'?",
-   "correct": "Luciano Pavarotti",
-   "incorrect": [
-    "Andrea Bocelli",
-    "Enrico Caruso",
-    "Frank Sinatra"
-   ],
-   "explanation": "Plácido Domingo and José Carreras were the other two."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which Elvis song asks you not to step on his shoes?",
-   "correct": "Blue Suede Shoes",
-   "incorrect": [
-    "Hound Dog",
-    "Jailhouse Rock",
-    "All Shook Up"
-   ],
-   "explanation": "Carl Perkins wrote and first recorded it."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which song was 1985's all-star charity single for Africa?",
-   "correct": "We Are the World",
-   "incorrect": [
-    "Do They Know It's Christmas?",
-    "Hands Across America",
-    "Heal the World"
-   ],
-   "explanation": "Michael Jackson and Lionel Richie wrote it."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which 1985 concert raised money for famine in Ethiopia?",
-   "correct": "Live Aid",
-   "incorrect": [
-    "Woodstock",
-    "Farm Aid",
-    "Lollapalooza"
-   ],
-   "explanation": "Queen's set is often called the greatest live performance ever."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which music streaming service has a green logo and is from Sweden?",
-   "correct": "Spotify",
-   "incorrect": [
-    "Pandora",
-    "Apple Music",
-    "Tidal"
-   ],
-   "explanation": "Spotify launched in 2008."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which chart ranks the top songs in the United States each week?",
-   "correct": "The Billboard Hot 100",
-   "incorrect": [
-    "The Top 40 Countdown",
-    "The Rolling Stone 500",
-    "The Grammy List"
-   ],
-   "explanation": "It started in 1958."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which singer's album '1989' is named after her birth year?",
-   "correct": "Taylor Swift",
-   "incorrect": [
-    "Katy Perry",
-    "Lady Gaga",
-    "Lorde"
-   ],
-   "explanation": "'1989' is named after her birth year."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which singer had a hit with 'Roar' and 'Firework'?",
-   "correct": "Katy Perry",
-   "incorrect": [
-    "Lady Gaga",
-    "Kesha",
-    "Taylor Swift"
-   ],
-   "explanation": "Katy Perry was an 'American Idol' judge."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which country singer had hits with 'Friends in Low Places'?",
-   "correct": "Garth Brooks",
-   "incorrect": [
-    "George Strait",
-    "Kenny Chesney",
-    "Alan Jackson"
-   ],
-   "explanation": "Garth Brooks is one of the best-selling U.S. artists ever."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which country singer is called the 'King of Country'?",
-   "correct": "George Strait",
-   "incorrect": [
-    "Garth Brooks",
-    "Johnny Cash",
-    "Willie Nelson"
-   ],
-   "explanation": "He has a record 60 No. 1 country hits."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which country singer had the 2023 hit 'Last Night'?",
-   "correct": "Morgan Wallen",
-   "incorrect": [
-    "Luke Combs",
-    "Chris Stapleton",
-    "Zach Bryan"
-   ],
-   "explanation": "It was the top song of 2023 on the Billboard year-end chart."
-  },
-  {
-   "difficulty": 2,
-   "question": "Which country singer covered 'Fast Car' in 2023?",
-   "correct": "Luke Combs",
-   "incorrect": [
-    "Morgan Wallen",
-    "Kane Brown",
-    "Chris Stapleton"
-   ],
-   "explanation": "Tracy Chapman wrote and first recorded it."
-  }
- ]
+  "pack": "core-easy",
+  "category": "music",
+  "questions": [
+    {
+      "difficulty": 1,
+      "question": "Who is known as the 'King of Rock and Roll'?",
+      "correct": "Elvis Presley",
+      "incorrect": [
+        "Chuck Berry",
+        "Little Richard",
+        "Johnny Cash"
+      ],
+      "explanation": "Elvis's Graceland is in Memphis."
+    },
+    {
+      "difficulty": 1,
+      "question": "Who is known as the 'King of Pop'?",
+      "correct": "Michael Jackson",
+      "incorrect": [
+        "Prince",
+        "Elvis Presley",
+        "Justin Timberlake"
+      ],
+      "explanation": "'Thriller' is the best-selling album of all time."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Michael Jackson album is the best-selling album of all time?",
+      "correct": "Thriller",
+      "incorrect": [
+        "Bad",
+        "Off the Wall",
+        "Dangerous"
+      ],
+      "explanation": "It came out in 1982."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which dance move is Michael Jackson famous for?",
+      "correct": "The moonwalk",
+      "incorrect": [
+        "The twist",
+        "The floss",
+        "The worm"
+      ],
+      "explanation": "He debuted it on TV in 1983."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which band was made up of John, Paul, George and Ringo?",
+      "correct": "The Beatles",
+      "incorrect": [
+        "The Rolling Stones",
+        "The Who",
+        "The Beach Boys"
+      ],
+      "explanation": "They came from Liverpool, England."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which British band's frontman is Mick Jagger?",
+      "correct": "The Rolling Stones",
+      "incorrect": [
+        "The Beatles",
+        "Queen",
+        "Led Zeppelin"
+      ],
+      "explanation": "They formed in London in 1962."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which band sang 'Bohemian Rhapsody'?",
+      "correct": "Queen",
+      "incorrect": [
+        "The Beatles",
+        "Led Zeppelin",
+        "Pink Floyd"
+      ],
+      "explanation": "Freddie Mercury wrote it."
+    },
+    {
+      "difficulty": 1,
+      "question": "Who was the lead singer of Queen?",
+      "correct": "Freddie Mercury",
+      "incorrect": [
+        "Mick Jagger",
+        "Robert Plant",
+        "Elton John"
+      ],
+      "explanation": "He died in 1991."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which singer is known for the 'Eras Tour'?",
+      "correct": "Taylor Swift",
+      "incorrect": [
+        "Beyoncé",
+        "Adele",
+        "Katy Perry"
+      ],
+      "explanation": "It became the highest-grossing concert tour ever."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which singer's fans are called the 'Beyhive'?",
+      "correct": "Beyoncé",
+      "incorrect": [
+        "Rihanna",
+        "Lady Gaga",
+        "Nicki Minaj"
+      ],
+      "explanation": "She first found fame with Destiny's Child."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which group was Beyoncé in before going solo?",
+      "correct": "Destiny's Child",
+      "incorrect": [
+        "TLC",
+        "The Supremes",
+        "Spice Girls"
+      ],
+      "explanation": "Kelly Rowland and Michelle Williams were also members."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which singer had hits with 'Hello' and 'Rolling in the Deep'?",
+      "correct": "Adele",
+      "incorrect": [
+        "Amy Winehouse",
+        "Sia",
+        "Taylor Swift"
+      ],
+      "explanation": "Adele is from London."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which country singer's hits include '9 to 5' and 'Jolene'?",
+      "correct": "Dolly Parton",
+      "incorrect": [
+        "Reba McEntire",
+        "Loretta Lynn",
+        "Shania Twain"
+      ],
+      "explanation": "Dolly also founded Dollywood."
+    },
+    {
+      "difficulty": 1,
+      "question": "Who was known as 'The Man in Black'?",
+      "correct": "Johnny Cash",
+      "incorrect": [
+        "Elvis Presley",
+        "Willie Nelson",
+        "Hank Williams"
+      ],
+      "explanation": "He wore black onstage for decades."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which city is known as the home of country music?",
+      "correct": "Nashville",
+      "incorrect": [
+        "Memphis",
+        "Austin",
+        "Dallas"
+      ],
+      "explanation": "The Grand Ole Opry is in Nashville."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which city is the birthplace of jazz?",
+      "correct": "New Orleans",
+      "incorrect": [
+        "Chicago",
+        "New York City",
+        "Memphis"
+      ],
+      "explanation": "Jazz grew out of New Orleans in the early 1900s."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Detroit record label had the Supremes and Stevie Wonder?",
+      "correct": "Motown",
+      "incorrect": [
+        "Sun Records",
+        "Def Jam",
+        "Atlantic"
+      ],
+      "explanation": "Motown comes from 'Motor Town'."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which instrument has 88 keys?",
+      "correct": "The piano",
+      "incorrect": [
+        "The organ",
+        "The accordion",
+        "The harp"
+      ],
+      "explanation": "52 white keys and 36 black keys."
+    },
+    {
+      "difficulty": 1,
+      "question": "How many strings does a standard guitar have?",
+      "correct": "Six",
+      "incorrect": [
+        "Four",
+        "Five",
+        "Twelve"
+      ],
+      "explanation": "Bass guitars usually have four."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which instrument do you blow into and has a slide?",
+      "correct": "The trombone",
+      "incorrect": [
+        "The trumpet",
+        "The tuba",
+        "The saxophone"
+      ],
+      "explanation": "The slide changes the pitch."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which instrument is the largest in the string family?",
+      "correct": "The double bass",
+      "incorrect": [
+        "The cello",
+        "The viola",
+        "The violin"
+      ],
+      "explanation": "It's also called the upright bass."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which instrument is played with sticks and has a snare?",
+      "correct": "The drums",
+      "incorrect": [
+        "The piano",
+        "The xylophone",
+        "The harp"
+      ],
+      "explanation": "A drum kit includes a snare, bass drum and cymbals."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which composer kept writing music after going deaf?",
+      "correct": "Ludwig van Beethoven",
+      "incorrect": [
+        "Wolfgang Amadeus Mozart",
+        "Johann Sebastian Bach",
+        "Frédéric Chopin"
+      ],
+      "explanation": "His Ninth Symphony was written when he was nearly totally deaf."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which child prodigy composer wrote 'The Magic Flute'?",
+      "correct": "Wolfgang Amadeus Mozart",
+      "incorrect": [
+        "Ludwig van Beethoven",
+        "Johann Sebastian Bach",
+        "Franz Schubert"
+      ],
+      "explanation": "Mozart was composing by age five."
+    },
+    {
+      "difficulty": 1,
+      "question": "What does a conductor lead?",
+      "correct": "An orchestra",
+      "incorrect": [
+        "A train only",
+        "A choir only",
+        "A marching band only"
+      ],
+      "explanation": "Conductors often use a baton."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which rapper's real name is Marshall Mathers?",
+      "correct": "Eminem",
+      "incorrect": [
+        "Jay-Z",
+        "Drake",
+        "50 Cent"
+      ],
+      "explanation": "His alter ego is Slim Shady."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which rapper is married to Beyoncé?",
+      "correct": "Jay-Z",
+      "incorrect": [
+        "Kanye West",
+        "Drake",
+        "Kendrick Lamar"
+      ],
+      "explanation": "They married in 2008."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Canadian rapper had hits like 'Hotline Bling' and 'God's Plan'?",
+      "correct": "Drake",
+      "incorrect": [
+        "The Weeknd",
+        "Justin Bieber",
+        "Post Malone"
+      ],
+      "explanation": "He's from Toronto."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Canadian singer was discovered on YouTube as a kid and sang 'Baby'?",
+      "correct": "Justin Bieber",
+      "incorrect": [
+        "Shawn Mendes",
+        "Drake",
+        "Harry Styles"
+      ],
+      "explanation": "'Baby' came out in 2010."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which singer had a hit with 'Shake It Off'?",
+      "correct": "Taylor Swift",
+      "incorrect": [
+        "Katy Perry",
+        "Ariana Grande",
+        "Selena Gomez"
+      ],
+      "explanation": "It came out in 2014."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which singer had a hit with 'Bad Romance'?",
+      "correct": "Lady Gaga",
+      "incorrect": [
+        "Madonna",
+        "Katy Perry",
+        "Rihanna"
+      ],
+      "explanation": "It came out in 2009."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which singer had a hit with 'Umbrella'?",
+      "correct": "Rihanna",
+      "incorrect": [
+        "Beyoncé",
+        "Ciara",
+        "Shakira"
+      ],
+      "explanation": "Rihanna is from Barbados."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which singer had a hit with 'Hips Don't Lie'?",
+      "correct": "Shakira",
+      "incorrect": [
+        "Jennifer Lopez",
+        "Rihanna",
+        "Selena Gomez"
+      ],
+      "explanation": "Shakira is from Colombia."
+    },
+    {
+      "difficulty": 1,
+      "question": "Who is known as the 'Queen of Pop'?",
+      "correct": "Madonna",
+      "incorrect": [
+        "Lady Gaga",
+        "Britney Spears",
+        "Whitney Houston"
+      ],
+      "explanation": "Her hits include 'Like a Virgin'."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which singer's first hit was '...Baby One More Time'?",
+      "correct": "Britney Spears",
+      "incorrect": [
+        "Christina Aguilera",
+        "Jessica Simpson",
+        "Mandy Moore"
+      ],
+      "explanation": "It came out in 1998."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which singer sang 'I Will Always Love You' in 'The Bodyguard'?",
+      "correct": "Whitney Houston",
+      "incorrect": [
+        "Mariah Carey",
+        "Celine Dion",
+        "Dolly Parton"
+      ],
+      "explanation": "Dolly Parton wrote the song."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which singer had the huge hit 'My Heart Will Go On' from 'Titanic'?",
+      "correct": "Celine Dion",
+      "incorrect": [
+        "Whitney Houston",
+        "Mariah Carey",
+        "Adele"
+      ],
+      "explanation": "Celine Dion is from Quebec."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which singer's Christmas hit is 'All I Want for Christmas Is You'?",
+      "correct": "Mariah Carey",
+      "incorrect": [
+        "Whitney Houston",
+        "Ariana Grande",
+        "Michael Bublé"
+      ],
+      "explanation": "It returns to the charts every December."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which band sang 'Smells Like Teen Spirit'?",
+      "correct": "Nirvana",
+      "incorrect": [
+        "Pearl Jam",
+        "Soundgarden",
+        "Foo Fighters"
+      ],
+      "explanation": "Kurt Cobain was the singer."
+    },
+    {
+      "difficulty": 1,
+      "question": "Who was the lead singer of Nirvana?",
+      "correct": "Kurt Cobain",
+      "incorrect": [
+        "Dave Grohl",
+        "Eddie Vedder",
+        "Chris Cornell"
+      ],
+      "explanation": "Drummer Dave Grohl later founded the Foo Fighters."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which band's drummer Dave Grohl later founded the Foo Fighters?",
+      "correct": "Nirvana",
+      "incorrect": [
+        "Pearl Jam",
+        "Green Day",
+        "Metallica"
+      ],
+      "explanation": "Grohl started the Foo Fighters in 1994."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which band sang 'Hotel California'?",
+      "correct": "The Eagles",
+      "incorrect": [
+        "Fleetwood Mac",
+        "The Doors",
+        "Lynyrd Skynyrd"
+      ],
+      "explanation": "It came out in 1976."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which band sang 'Sweet Home Alabama'?",
+      "correct": "Lynyrd Skynyrd",
+      "incorrect": [
+        "The Allman Brothers Band",
+        "ZZ Top",
+        "The Eagles"
+      ],
+      "explanation": "The band was from Jacksonville, Florida."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which band sang 'Don't Stop Believin''?",
+      "correct": "Journey",
+      "incorrect": [
+        "Boston",
+        "Foreigner",
+        "Styx"
+      ],
+      "explanation": "It came out in 1981."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which singer is called 'The Boss'?",
+      "correct": "Bruce Springsteen",
+      "incorrect": [
+        "Bon Jovi",
+        "Billy Joel",
+        "Tom Petty"
+      ],
+      "explanation": "His hits include 'Born in the U.S.A.'."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which singer is known as the 'Piano Man'?",
+      "correct": "Billy Joel",
+      "incorrect": [
+        "Elton John",
+        "Ray Charles",
+        "Stevie Wonder"
+      ],
+      "explanation": "'Piano Man' came out in 1973."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which British singer wrote 'Rocket Man' and 'Tiny Dancer'?",
+      "correct": "Elton John",
+      "incorrect": [
+        "David Bowie",
+        "Rod Stewart",
+        "Phil Collins"
+      ],
+      "explanation": "His lyricist is Bernie Taupin."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which blind soul singer had hits like 'Superstition'?",
+      "correct": "Stevie Wonder",
+      "incorrect": [
+        "Ray Charles",
+        "Marvin Gaye",
+        "Otis Redding"
+      ],
+      "explanation": "He signed with Motown at age 11."
+    },
+    {
+      "difficulty": 1,
+      "question": "Who is known as the 'Queen of Soul'?",
+      "correct": "Aretha Franklin",
+      "incorrect": [
+        "Whitney Houston",
+        "Diana Ross",
+        "Tina Turner"
+      ],
+      "explanation": "Her hits include 'Respect'."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which singer was the lead of the Supremes?",
+      "correct": "Diana Ross",
+      "incorrect": [
+        "Aretha Franklin",
+        "Tina Turner",
+        "Gladys Knight"
+      ],
+      "explanation": "The Supremes were Motown's biggest group."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which band was made up of brothers including Michael Jackson?",
+      "correct": "The Jackson 5",
+      "incorrect": [
+        "The Osmonds",
+        "The Temptations",
+        "The Beach Boys"
+      ],
+      "explanation": "They signed with Motown in 1968."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which band sang about 'Good Vibrations' and California surfing?",
+      "correct": "The Beach Boys",
+      "incorrect": [
+        "The Beatles",
+        "The Byrds",
+        "The Monkees"
+      ],
+      "explanation": "Brian Wilson was their main songwriter."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which guitarist is famous for playing the national anthem at Woodstock?",
+      "correct": "Jimi Hendrix",
+      "incorrect": [
+        "Eric Clapton",
+        "Jimmy Page",
+        "Carlos Santana"
+      ],
+      "explanation": "He played it on electric guitar in 1969."
+    },
+    {
+      "difficulty": 1,
+      "question": "What 1969 music festival took place on a farm in New York?",
+      "correct": "Woodstock",
+      "incorrect": [
+        "Coachella",
+        "Lollapalooza",
+        "Live Aid"
+      ],
+      "explanation": "About 400,000 people attended."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which California festival takes place every spring in the desert?",
+      "correct": "Coachella",
+      "incorrect": [
+        "Woodstock",
+        "Lollapalooza",
+        "Bonnaroo"
+      ],
+      "explanation": "It's held in Indio, California."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which organization gives out the Grammys?",
+      "correct": "The Recording Academy",
+      "incorrect": [
+        "The Academy of Motion Picture Arts and Sciences",
+        "MTV",
+        "Billboard"
+      ],
+      "explanation": "The Grammys honor music; the Oscars honor film."
+    },
+    {
+      "difficulty": 1,
+      "question": "What are music's biggest awards in the U.S. called?",
+      "correct": "The Grammys",
+      "incorrect": [
+        "The Oscars",
+        "The Emmys",
+        "The Tonys"
+      ],
+      "explanation": "The first Grammys were held in 1959."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which TV channel, launched in 1981, played music videos?",
+      "correct": "MTV",
+      "incorrect": [
+        "VH1",
+        "BET",
+        "CMT"
+      ],
+      "explanation": "Its first video was 'Video Killed the Radio Star'."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which TV singing show made Kelly Clarkson famous?",
+      "correct": "American Idol",
+      "incorrect": [
+        "The Voice",
+        "America's Got Talent",
+        "The X Factor"
+      ],
+      "explanation": "She won the first season in 2002."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which music style came from the Bronx in the 1970s?",
+      "correct": "Hip-hop",
+      "incorrect": [
+        "Country",
+        "Disco",
+        "Grunge"
+      ],
+      "explanation": "DJ Kool Herc is often credited as a founder."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which music style is Bob Marley famous for?",
+      "correct": "Reggae",
+      "incorrect": [
+        "Calypso",
+        "Ska",
+        "Salsa"
+      ],
+      "explanation": "Bob Marley was from Jamaica."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which singer is famous for the song 'Purple Rain'?",
+      "correct": "Prince",
+      "incorrect": [
+        "Michael Jackson",
+        "Lionel Richie",
+        "Rick James"
+      ],
+      "explanation": "Prince was from Minneapolis."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Paul McCartney ballad is one of the most-covered Beatles songs ever?",
+      "correct": "Yesterday",
+      "incorrect": [
+        "Let It Be",
+        "Hey Jude",
+        "Help!"
+      ],
+      "explanation": "Paul McCartney wrote it."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which song is played at the start of American sports games?",
+      "correct": "The Star-Spangled Banner",
+      "incorrect": [
+        "America the Beautiful",
+        "God Bless America",
+        "My Country, 'Tis of Thee"
+      ],
+      "explanation": "It's the national anthem."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which song do people sing during the seventh-inning stretch?",
+      "correct": "Take Me Out to the Ball Game",
+      "incorrect": [
+        "The Star-Spangled Banner",
+        "Sweet Caroline",
+        "We Will Rock You"
+      ],
+      "explanation": "It was written in 1908."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which Queen song do sports crowds stomp and clap to?",
+      "correct": "We Will Rock You",
+      "incorrect": [
+        "Bohemian Rhapsody",
+        "Somebody to Love",
+        "Under Pressure"
+      ],
+      "explanation": "It's usually followed by 'We Are the Champions'."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which singer is known for 'Sweet Caroline', sung at Red Sox games?",
+      "correct": "Neil Diamond",
+      "incorrect": [
+        "Elvis Presley",
+        "Frank Sinatra",
+        "Billy Joel"
+      ],
+      "explanation": "Fenway Park plays it in the eighth inning."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which crooner sang 'New York, New York' and 'My Way'?",
+      "correct": "Frank Sinatra",
+      "incorrect": [
+        "Dean Martin",
+        "Bing Crosby",
+        "Tony Bennett"
+      ],
+      "explanation": "He was nicknamed 'Ol' Blue Eyes'."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which singer had the famous Christmas hit 'White Christmas'?",
+      "correct": "Bing Crosby",
+      "incorrect": [
+        "Frank Sinatra",
+        "Nat King Cole",
+        "Elvis Presley"
+      ],
+      "explanation": "It's one of the best-selling singles ever."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which song asks Rudolph to guide a sleigh?",
+      "correct": "Rudolph the Red-Nosed Reindeer",
+      "incorrect": [
+        "Jingle Bells",
+        "Frosty the Snowman",
+        "Here Comes Santa Claus"
+      ],
+      "explanation": "Gene Autry's version was a big hit in 1949."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which song's chorus goes 'Jingle all the way'?",
+      "correct": "Jingle Bells",
+      "incorrect": [
+        "Deck the Halls",
+        "Silent Night",
+        "Joy to the World"
+      ],
+      "explanation": "James Lord Pierpont wrote it in the 1850s."
+    },
+    {
+      "difficulty": 1,
+      "question": "What is a group of four singers or players called?",
+      "correct": "A quartet",
+      "incorrect": [
+        "A trio",
+        "A duet",
+        "A quintet"
+      ],
+      "explanation": "A trio is three; a quintet is five."
+    },
+    {
+      "difficulty": 1,
+      "question": "What is a song sung by two people called?",
+      "correct": "A duet",
+      "incorrect": [
+        "A solo",
+        "A trio",
+        "A chorus"
+      ],
+      "explanation": "Duo means two."
+    },
+    {
+      "difficulty": 1,
+      "question": "What do we call the words of a song?",
+      "correct": "Lyrics",
+      "incorrect": [
+        "Notes",
+        "Chords",
+        "Beats"
+      ],
+      "explanation": "Songwriters write lyrics and melodies."
+    },
+    {
+      "difficulty": 1,
+      "question": "What do you call how fast or slow music is played?",
+      "correct": "Tempo",
+      "incorrect": [
+        "Pitch",
+        "Volume",
+        "Harmony"
+      ],
+      "explanation": "Tempo is measured in beats per minute."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which instrument did Jimi Hendrix play?",
+      "correct": "Electric guitar",
+      "incorrect": [
+        "Drums",
+        "Bass",
+        "Keyboard"
+      ],
+      "explanation": "He's often called the greatest rock guitarist."
+    },
+    {
+      "difficulty": 1,
+      "question": "What instrument did Louis Armstrong famously play?",
+      "correct": "The trumpet",
+      "incorrect": [
+        "The saxophone",
+        "The piano",
+        "The clarinet"
+      ],
+      "explanation": "He also sang 'What a Wonderful World'."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which singer had a hit with 'What a Wonderful World'?",
+      "correct": "Louis Armstrong",
+      "incorrect": [
+        "Ray Charles",
+        "Nat King Cole",
+        "Frank Sinatra"
+      ],
+      "explanation": "It came out in 1967."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which singer was nicknamed 'Satchmo'?",
+      "correct": "Louis Armstrong",
+      "incorrect": [
+        "Duke Ellington",
+        "Miles Davis",
+        "Ray Charles"
+      ],
+      "explanation": "He was from New Orleans."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which rapper's album 'DAMN.' won a Pulitzer Prize?",
+      "correct": "Kendrick Lamar",
+      "incorrect": [
+        "Drake",
+        "Jay-Z",
+        "Kanye West"
+      ],
+      "explanation": "It was the first non-classical, non-jazz album to win."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which rapper performed the 2025 Super Bowl halftime show?",
+      "correct": "Kendrick Lamar",
+      "incorrect": [
+        "Drake",
+        "Eminem",
+        "Travis Scott"
+      ],
+      "explanation": "SZA joined him onstage."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which singer had a huge hit with 'Blinding Lights'?",
+      "correct": "The Weeknd",
+      "incorrect": [
+        "Bruno Mars",
+        "Drake",
+        "Post Malone"
+      ],
+      "explanation": "It became one of Billboard's biggest hits ever."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which singer had hits with 'Uptown Funk' and 'Just the Way You Are'?",
+      "correct": "Bruno Mars",
+      "incorrect": [
+        "Justin Timberlake",
+        "Pharrell Williams",
+        "Ed Sheeran"
+      ],
+      "explanation": "'Uptown Funk' was with Mark Ronson."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which singer had a hit with 'Happy' from 'Despicable Me 2'?",
+      "correct": "Pharrell Williams",
+      "incorrect": [
+        "Bruno Mars",
+        "Justin Timberlake",
+        "Will.i.am"
+      ],
+      "explanation": "It came out in 2013."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which British singer had hits with 'Shape of You' and 'Perfect'?",
+      "correct": "Ed Sheeran",
+      "incorrect": [
+        "Harry Styles",
+        "Sam Smith",
+        "Lewis Capaldi"
+      ],
+      "explanation": "He plays guitar and uses loop pedals live."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which boy band was Harry Styles in?",
+      "correct": "One Direction",
+      "incorrect": [
+        "The Wanted",
+        "Backstreet Boys",
+        "Jonas Brothers"
+      ],
+      "explanation": "One Direction formed on 'The X Factor' in 2010."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which boy band was Justin Timberlake in?",
+      "correct": "NSYNC",
+      "incorrect": [
+        "Backstreet Boys",
+        "New Kids on the Block",
+        "98 Degrees"
+      ],
+      "explanation": "Their hits include 'Bye Bye Bye'."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which boy band sang 'I Want It That Way'?",
+      "correct": "Backstreet Boys",
+      "incorrect": [
+        "NSYNC",
+        "One Direction",
+        "Boyz II Men"
+      ],
+      "explanation": "It came out in 1999."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which young singer had a hit with 'drivers license' in 2021?",
+      "correct": "Olivia Rodrigo",
+      "incorrect": [
+        "Billie Eilish",
+        "Sabrina Carpenter",
+        "Selena Gomez"
+      ],
+      "explanation": "She was a Disney actress first."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which singer had a hit with 'Bad Guy' and wrote a James Bond theme?",
+      "correct": "Billie Eilish",
+      "incorrect": [
+        "Olivia Rodrigo",
+        "Lorde",
+        "Ariana Grande"
+      ],
+      "explanation": "She wrote 'No Time to Die' with her brother Finneas."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which singer had a hit with 'Espresso' in 2024?",
+      "correct": "Sabrina Carpenter",
+      "incorrect": [
+        "Olivia Rodrigo",
+        "Dua Lipa",
+        "Chappell Roan"
+      ],
+      "explanation": "It was one of the songs of summer 2024."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which singer had a 2024 country hit with 'Texas Hold 'Em'?",
+      "correct": "Beyoncé",
+      "incorrect": [
+        "Taylor Swift",
+        "Miley Cyrus",
+        "Carrie Underwood"
+      ],
+      "explanation": "Her album 'Cowboy Carter' won the Grammy for Album of the Year."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which country star won 'American Idol' in 2005?",
+      "correct": "Carrie Underwood",
+      "incorrect": [
+        "Kelly Clarkson",
+        "Miranda Lambert",
+        "Faith Hill"
+      ],
+      "explanation": "She won season four."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which singer was Hannah Montana on Disney Channel?",
+      "correct": "Miley Cyrus",
+      "incorrect": [
+        "Selena Gomez",
+        "Demi Lovato",
+        "Hilary Duff"
+      ],
+      "explanation": "Her father is country singer Billy Ray Cyrus."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which singer had a hit with 'Old Town Road' featuring Billy Ray Cyrus?",
+      "correct": "Lil Nas X",
+      "incorrect": [
+        "Post Malone",
+        "Lil Baby",
+        "Travis Scott"
+      ],
+      "explanation": "It spent a then-record 19 weeks at No. 1."
+    },
+    {
+      "difficulty": 1,
+      "question": "Which singer had a hit with 'Thank U, Next'?",
+      "correct": "Ariana Grande",
+      "incorrect": [
+        "Selena Gomez",
+        "Dua Lipa",
+        "Halsey"
+      ],
+      "explanation": "Ariana Grande started on Nickelodeon."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Elvis home is in Memphis?",
+      "correct": "Graceland",
+      "incorrect": [
+        "Neverland",
+        "Paisley Park",
+        "Dollywood"
+      ],
+      "explanation": "It's now a museum."
+    },
+    {
+      "difficulty": 2,
+      "question": "What was Michael Jackson's ranch called?",
+      "correct": "Neverland Ranch",
+      "incorrect": [
+        "Graceland",
+        "Paisley Park",
+        "Xanadu"
+      ],
+      "explanation": "It was named after Peter Pan's island."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Memphis studio recorded Elvis's first hits?",
+      "correct": "Sun Records",
+      "incorrect": [
+        "Motown",
+        "Stax",
+        "Chess Records"
+      ],
+      "explanation": "Sam Phillips founded Sun Records."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which British band had hits with 'Stairway to Heaven'?",
+      "correct": "Led Zeppelin",
+      "incorrect": [
+        "Pink Floyd",
+        "Deep Purple",
+        "Black Sabbath"
+      ],
+      "explanation": "It came out in 1971."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which band's album 'The Dark Side of the Moon' stayed on the charts for years?",
+      "correct": "Pink Floyd",
+      "incorrect": [
+        "Led Zeppelin",
+        "The Who",
+        "Genesis"
+      ],
+      "explanation": "It charted for over 900 weeks in the U.S."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which heavy metal band was fronted by Ozzy Osbourne?",
+      "correct": "Black Sabbath",
+      "incorrect": [
+        "Iron Maiden",
+        "Metallica",
+        "Judas Priest"
+      ],
+      "explanation": "They're often called the first heavy metal band."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which band had the hit 'Enter Sandman'?",
+      "correct": "Metallica",
+      "incorrect": [
+        "Megadeth",
+        "Guns N' Roses",
+        "AC/DC"
+      ],
+      "explanation": "It came out in 1991."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which band had the hit 'Sweet Child o' Mine'?",
+      "correct": "Guns N' Roses",
+      "incorrect": [
+        "Bon Jovi",
+        "Def Leppard",
+        "Mötley Crüe"
+      ],
+      "explanation": "Slash played the famous riff."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which band had the hit 'Livin' on a Prayer'?",
+      "correct": "Bon Jovi",
+      "incorrect": [
+        "Journey",
+        "Def Leppard",
+        "Aerosmith"
+      ],
+      "explanation": "Bon Jovi is from New Jersey."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which band had the hit 'Dream On' and is fronted by Steven Tyler?",
+      "correct": "Aerosmith",
+      "incorrect": [
+        "Kiss",
+        "Van Halen",
+        "Boston"
+      ],
+      "explanation": "Aerosmith is from Boston."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which band wore face paint and had the hit 'Rock and Roll All Nite'?",
+      "correct": "Kiss",
+      "incorrect": [
+        "Alice Cooper",
+        "Twisted Sister",
+        "Mötley Crüe"
+      ],
+      "explanation": "Gene Simmons was 'The Demon'."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Australian band had the hit 'Back in Black'?",
+      "correct": "AC/DC",
+      "incorrect": [
+        "INXS",
+        "Midnight Oil",
+        "Men at Work"
+      ],
+      "explanation": "Angus Young wears a schoolboy uniform onstage."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which band had the hit 'Mr. Brightside'?",
+      "correct": "The Killers",
+      "incorrect": [
+        "The Strokes",
+        "Arctic Monkeys",
+        "Kings of Leon"
+      ],
+      "explanation": "The Killers are from Las Vegas."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which band had the hit 'American Idiot'?",
+      "correct": "Green Day",
+      "incorrect": [
+        "Blink-182",
+        "The Offspring",
+        "Sum 41"
+      ],
+      "explanation": "It came out in 2004."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which band had the hit 'Seven Nation Army'?",
+      "correct": "The White Stripes",
+      "incorrect": [
+        "The Black Keys",
+        "The Strokes",
+        "Arctic Monkeys"
+      ],
+      "explanation": "Crowds chant its riff at stadiums."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which band had the hit 'Wonderwall'?",
+      "correct": "Oasis",
+      "incorrect": [
+        "Blur",
+        "Radiohead",
+        "Coldplay"
+      ],
+      "explanation": "Oasis was led by brothers Liam and Noel Gallagher."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which band had the hits 'Yellow' and 'Viva la Vida'?",
+      "correct": "Coldplay",
+      "incorrect": [
+        "Radiohead",
+        "Keane",
+        "U2"
+      ],
+      "explanation": "Chris Martin is the singer."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Irish band is fronted by Bono?",
+      "correct": "U2",
+      "incorrect": [
+        "The Cranberries",
+        "Thin Lizzy",
+        "Coldplay"
+      ],
+      "explanation": "They formed in Dublin in 1976."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which band had the hit 'Creep'?",
+      "correct": "Radiohead",
+      "incorrect": [
+        "Coldplay",
+        "Muse",
+        "Oasis"
+      ],
+      "explanation": "It came out in 1992."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which band had the hit 'Under the Bridge'?",
+      "correct": "Red Hot Chili Peppers",
+      "incorrect": [
+        "Pearl Jam",
+        "Foo Fighters",
+        "Incubus"
+      ],
+      "explanation": "The band formed in Los Angeles."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which boy band was Ricky Martin in as a teen?",
+      "correct": "Menudo",
+      "incorrect": [
+        "Boyz II Men",
+        "NSYNC",
+        "New Edition"
+      ],
+      "explanation": "Ricky Martin was in the Puerto Rican boy band as a teen."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which group had the hits 'Wannabe' and 'Spice Up Your Life'?",
+      "correct": "The Spice Girls",
+      "incorrect": [
+        "TLC",
+        "Destiny's Child",
+        "All Saints"
+      ],
+      "explanation": "The members had nicknames like Posh and Scary."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which girl group had the hits 'Waterfalls' and 'No Scrubs'?",
+      "correct": "TLC",
+      "incorrect": [
+        "Destiny's Child",
+        "En Vogue",
+        "Salt-N-Pepa"
+      ],
+      "explanation": "TLC is from Atlanta."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which hip-hop group had the hit 'Hey Ya!'?",
+      "correct": "Outkast",
+      "incorrect": [
+        "Run-DMC",
+        "The Roots",
+        "A Tribe Called Quest"
+      ],
+      "explanation": "André 3000 wrote and sang it."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which group had the hit 'Walk This Way' with Aerosmith?",
+      "correct": "Run-DMC",
+      "incorrect": [
+        "Beastie Boys",
+        "Public Enemy",
+        "N.W.A"
+      ],
+      "explanation": "The 1986 remake helped bring rap to rock radio."
+    },
+    {
+      "difficulty": 2,
+      "question": "What was the real name of The Notorious B.I.G.?",
+      "correct": "Christopher Wallace",
+      "incorrect": [
+        "Tupac Shakur",
+        "Sean Combs",
+        "Nas"
+      ],
+      "explanation": "He was from Brooklyn."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which West Coast rapper had hits like 'California Love'?",
+      "correct": "Tupac Shakur",
+      "incorrect": [
+        "Snoop Dogg",
+        "Ice Cube",
+        "Dr. Dre"
+      ],
+      "explanation": "Tupac was killed in Las Vegas in 1996.",
+      "status": "retired"
+    },
+    {
+      "difficulty": 2,
+      "question": "Which rapper and producer co-founded Beats headphones?",
+      "correct": "Dr. Dre",
+      "incorrect": [
+        "Jay-Z",
+        "Diddy",
+        "Kanye West"
+      ],
+      "explanation": "Apple bought Beats in 2014."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which rapper had the hit 'Gin and Juice' and hosts cooking shows with Martha Stewart?",
+      "correct": "Snoop Dogg",
+      "incorrect": [
+        "Ice Cube",
+        "Dr. Dre",
+        "Nate Dogg"
+      ],
+      "explanation": "He's from Long Beach, California."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which rapper had a hit with 'In da Club'?",
+      "correct": "50 Cent",
+      "incorrect": [
+        "Eminem",
+        "Ja Rule",
+        "Nelly"
+      ],
+      "explanation": "It came out in 2003."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which movie starred Eminem in a story like his own life?",
+      "correct": "8 Mile",
+      "incorrect": [
+        "Hustle & Flow",
+        "Get Rich or Die Tryin'",
+        "Straight Outta Compton"
+      ],
+      "explanation": "'Lose Yourself' won the Oscar for Best Original Song."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Eminem song won an Oscar?",
+      "correct": "Lose Yourself",
+      "incorrect": [
+        "Without Me",
+        "The Real Slim Shady",
+        "Stan"
+      ],
+      "explanation": "It was the first rap song to win Best Original Song."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Broadway musical about a Founding Father uses hip-hop?",
+      "correct": "Hamilton",
+      "incorrect": [
+        "Les Misérables",
+        "Rent",
+        "Wicked"
+      ],
+      "explanation": "Lin-Manuel Miranda wrote it."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which musical is about the witches of Oz?",
+      "correct": "Wicked",
+      "incorrect": [
+        "The Wiz",
+        "Cats",
+        "Into the Woods"
+      ],
+      "explanation": "It tells the Wicked Witch's side of the story."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Andrew Lloyd Webber musical has a masked man under a Paris opera house?",
+      "correct": "The Phantom of the Opera",
+      "incorrect": [
+        "Les Misérables",
+        "Cats",
+        "Evita"
+      ],
+      "explanation": "It's Broadway's longest-running show."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which singer was 'The Material Girl'?",
+      "correct": "Madonna",
+      "incorrect": [
+        "Cyndi Lauper",
+        "Whitney Houston",
+        "Janet Jackson"
+      ],
+      "explanation": "'Material Girl' came out in 1984."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which singer had a hit with 'Girls Just Want to Have Fun'?",
+      "correct": "Cyndi Lauper",
+      "incorrect": [
+        "Madonna",
+        "Pat Benatar",
+        "Debbie Harry"
+      ],
+      "explanation": "It came out in 1983."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which band was Debbie Harry the singer of?",
+      "correct": "Blondie",
+      "incorrect": [
+        "The Go-Go's",
+        "The Pretenders",
+        "Heart"
+      ],
+      "explanation": "Their hits include 'Call Me'."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which singer had a hit with 'Like a Rolling Stone'?",
+      "correct": "Bob Dylan",
+      "incorrect": [
+        "Bruce Springsteen",
+        "Neil Young",
+        "Mick Jagger"
+      ],
+      "explanation": "Dylan won the Nobel Prize in Literature in 2016."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which songwriter won the Nobel Prize in Literature in 2016?",
+      "correct": "Bob Dylan",
+      "incorrect": [
+        "Leonard Cohen",
+        "Paul Simon",
+        "Bruce Springsteen"
+      ],
+      "explanation": "He was honored for 'new poetic expressions' in American song."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which duo sang 'The Sound of Silence'?",
+      "correct": "Simon & Garfunkel",
+      "incorrect": [
+        "The Everly Brothers",
+        "Hall & Oates",
+        "The Righteous Brothers"
+      ],
+      "explanation": "It was in the film 'The Graduate'."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which band was Stevie Nicks the singer of?",
+      "correct": "Fleetwood Mac",
+      "incorrect": [
+        "Heart",
+        "The Eagles",
+        "Jefferson Airplane"
+      ],
+      "explanation": "Their album 'Rumours' came out in 1977."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which singer was known as 'The Godfather of Soul'?",
+      "correct": "James Brown",
+      "incorrect": [
+        "Ray Charles",
+        "Otis Redding",
+        "Sam Cooke"
+      ],
+      "explanation": "His hits include 'I Got You (I Feel Good)'."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which singer had the hit 'What's Going On'?",
+      "correct": "Marvin Gaye",
+      "incorrect": [
+        "Stevie Wonder",
+        "Smokey Robinson",
+        "Al Green"
+      ],
+      "explanation": "It came out in 1971."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which singer had the hit 'Respect' in 1967?",
+      "correct": "Aretha Franklin",
+      "incorrect": [
+        "Diana Ross",
+        "Etta James",
+        "Tina Turner"
+      ],
+      "explanation": "Otis Redding wrote and first recorded it."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which singer had the hit 'What's Love Got to Do with It'?",
+      "correct": "Tina Turner",
+      "incorrect": [
+        "Diana Ross",
+        "Whitney Houston",
+        "Gladys Knight"
+      ],
+      "explanation": "It came out in 1984."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which jazz trumpeter recorded 'Kind of Blue'?",
+      "correct": "Miles Davis",
+      "incorrect": [
+        "Louis Armstrong",
+        "Dizzy Gillespie",
+        "Chet Baker"
+      ],
+      "explanation": "It's the best-selling jazz album ever."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which bandleader's orchestra made 'Take the \"A\" Train' its theme song?",
+      "correct": "Duke Ellington",
+      "incorrect": [
+        "Count Basie",
+        "Benny Goodman",
+        "Glenn Miller"
+      ],
+      "explanation": "Billy Strayhorn wrote the song for Ellington's band."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which jazz singer was known as 'Lady Day'?",
+      "correct": "Billie Holiday",
+      "incorrect": [
+        "Ella Fitzgerald",
+        "Sarah Vaughan",
+        "Nina Simone"
+      ],
+      "explanation": "Her songs include 'Strange Fruit'."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which singer was known as the 'First Lady of Song'?",
+      "correct": "Ella Fitzgerald",
+      "incorrect": [
+        "Billie Holiday",
+        "Aretha Franklin",
+        "Diana Ross"
+      ],
+      "explanation": "She won more than a dozen Grammys."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which composer wrote 'Rhapsody in Blue'?",
+      "correct": "George Gershwin",
+      "incorrect": [
+        "Leonard Bernstein",
+        "Aaron Copland",
+        "Irving Berlin"
+      ],
+      "explanation": "It premiered in 1924."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which composer wrote the music for 'West Side Story'?",
+      "correct": "Leonard Bernstein",
+      "incorrect": [
+        "George Gershwin",
+        "Stephen Sondheim",
+        "Richard Rodgers"
+      ],
+      "explanation": "Sondheim wrote the lyrics."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which composer wrote the 'Star Wars' and 'Jaws' scores?",
+      "correct": "John Williams",
+      "incorrect": [
+        "Hans Zimmer",
+        "Danny Elfman",
+        "James Horner"
+      ],
+      "explanation": "He has more Oscar nominations than any other living person."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which composer wrote the 'Four Seasons'?",
+      "correct": "Antonio Vivaldi",
+      "incorrect": [
+        "Johann Sebastian Bach",
+        "George Frideric Handel",
+        "Joseph Haydn"
+      ],
+      "explanation": "It's four violin concertos."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which composer wrote 'The Nutcracker' ballet?",
+      "correct": "Pyotr Ilyich Tchaikovsky",
+      "incorrect": [
+        "Igor Stravinsky",
+        "Sergei Rachmaninoff",
+        "Johann Strauss"
+      ],
+      "explanation": "He also wrote 'Swan Lake'."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which German composer wrote the 'Brandenburg Concertos'?",
+      "correct": "Johann Sebastian Bach",
+      "incorrect": [
+        "Ludwig van Beethoven",
+        "Johannes Brahms",
+        "Richard Wagner"
+      ],
+      "explanation": "Bach worked in Leipzig for decades."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Beethoven symphony includes 'Ode to Joy'?",
+      "correct": "The Ninth",
+      "incorrect": [
+        "The Fifth",
+        "The Third",
+        "The Seventh"
+      ],
+      "explanation": "It's the anthem of the European Union."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Beethoven symphony opens with 'da-da-da-DUM'?",
+      "correct": "The Fifth",
+      "incorrect": [
+        "The Ninth",
+        "The Sixth",
+        "The First"
+      ],
+      "explanation": "It's one of the most famous openings in music."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which family of instruments includes the flute, clarinet and oboe?",
+      "correct": "Woodwinds",
+      "incorrect": [
+        "Brass",
+        "Strings",
+        "Percussion"
+      ],
+      "explanation": "The flute counts even though it's usually metal."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which family of instruments includes the trumpet, trombone and tuba?",
+      "correct": "Brass",
+      "incorrect": [
+        "Woodwinds",
+        "Strings",
+        "Percussion"
+      ],
+      "explanation": "Players buzz their lips into the mouthpiece."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which instrument is the saxophone classified as?",
+      "correct": "A woodwind",
+      "incorrect": [
+        "A brass instrument",
+        "A string instrument",
+        "Percussion"
+      ],
+      "explanation": "It uses a reed, even though it's made of brass."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is the highest female singing voice?",
+      "correct": "Soprano",
+      "incorrect": [
+        "Alto",
+        "Tenor",
+        "Bass"
+      ],
+      "explanation": "Alto is the lower female voice."
+    },
+    {
+      "difficulty": 2,
+      "question": "What is the lowest male singing voice?",
+      "correct": "Bass",
+      "incorrect": [
+        "Tenor",
+        "Baritone",
+        "Alto"
+      ],
+      "explanation": "Tenor is the highest common male voice."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Italian tenor was one of 'The Three Tenors'?",
+      "correct": "Luciano Pavarotti",
+      "incorrect": [
+        "Andrea Bocelli",
+        "Enrico Caruso",
+        "Frank Sinatra"
+      ],
+      "explanation": "Plácido Domingo and José Carreras were the other two."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which Elvis song asks you not to step on his shoes?",
+      "correct": "Blue Suede Shoes",
+      "incorrect": [
+        "Hound Dog",
+        "Jailhouse Rock",
+        "All Shook Up"
+      ],
+      "explanation": "Carl Perkins wrote and first recorded it."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which song was 1985's all-star charity single for Africa?",
+      "correct": "We Are the World",
+      "incorrect": [
+        "Do They Know It's Christmas?",
+        "Hands Across America",
+        "Heal the World"
+      ],
+      "explanation": "Michael Jackson and Lionel Richie wrote it."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which 1985 concert raised money for famine in Ethiopia?",
+      "correct": "Live Aid",
+      "incorrect": [
+        "Woodstock",
+        "Farm Aid",
+        "Lollapalooza"
+      ],
+      "explanation": "Queen's set is often called the greatest live performance ever."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which music streaming service has a green logo and is from Sweden?",
+      "correct": "Spotify",
+      "incorrect": [
+        "Pandora",
+        "Apple Music",
+        "Tidal"
+      ],
+      "explanation": "Spotify launched in 2008."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which chart ranks the top songs in the United States each week?",
+      "correct": "The Billboard Hot 100",
+      "incorrect": [
+        "The Top 40 Countdown",
+        "The Rolling Stone 500",
+        "The Grammy List"
+      ],
+      "explanation": "It started in 1958."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which singer's album '1989' is named after her birth year?",
+      "correct": "Taylor Swift",
+      "incorrect": [
+        "Katy Perry",
+        "Lady Gaga",
+        "Lorde"
+      ],
+      "explanation": "'1989' is named after her birth year."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which singer had a hit with 'Roar' and 'Firework'?",
+      "correct": "Katy Perry",
+      "incorrect": [
+        "Lady Gaga",
+        "Kesha",
+        "Taylor Swift"
+      ],
+      "explanation": "Katy Perry was an 'American Idol' judge."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which country singer had hits with 'Friends in Low Places'?",
+      "correct": "Garth Brooks",
+      "incorrect": [
+        "George Strait",
+        "Kenny Chesney",
+        "Alan Jackson"
+      ],
+      "explanation": "Garth Brooks is one of the best-selling U.S. artists ever."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which country singer is called the 'King of Country'?",
+      "correct": "George Strait",
+      "incorrect": [
+        "Garth Brooks",
+        "Johnny Cash",
+        "Willie Nelson"
+      ],
+      "explanation": "He has a record 60 No. 1 country hits."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which country singer had the 2023 hit 'Last Night'?",
+      "correct": "Morgan Wallen",
+      "incorrect": [
+        "Luke Combs",
+        "Chris Stapleton",
+        "Zach Bryan"
+      ],
+      "explanation": "It was the top song of 2023 on the Billboard year-end chart."
+    },
+    {
+      "difficulty": 2,
+      "question": "Which country singer covered 'Fast Car' in 2023?",
+      "correct": "Luke Combs",
+      "incorrect": [
+        "Morgan Wallen",
+        "Kane Brown",
+        "Chris Stapleton"
+      ],
+      "explanation": "Tracy Chapman wrote and first recorded it."
+    }
+  ]
 }

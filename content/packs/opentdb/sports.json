@@ -1190,7 +1190,8 @@
     "Chicago Cubs",
     "Cincinnati Reds",
     "St. Louis Cardinals"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "sports",
@@ -1399,7 +1400,8 @@
     "Melbourne Storm",
     "Sydney Roosters",
     "North Queensland Cowboys"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "sports",

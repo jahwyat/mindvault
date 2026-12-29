@@ -255,7 +255,8 @@
     "Australia",
     "South America",
     "Arctica"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "science",
@@ -321,7 +322,8 @@
     "tonsils",
     "uvula",
     "pineal gland"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "science",
@@ -1454,7 +1456,8 @@
     "Kiwi",
     "Pear",
     "Lemon"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "science",
@@ -2400,7 +2403,8 @@
     "Thales",
     "Archimedes",
     "Van Nostrand"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "science",
@@ -3775,7 +3779,8 @@
     "Water molecules",
     "Carbohydrates",
     "Lipids"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "science",
@@ -4039,7 +4044,8 @@
     "1 %",
     "2 %",
     "10 %"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "science",
@@ -4633,7 +4639,8 @@
     "Fahrenheit",
     "Celsius",
     "Santorio Santorio"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "science",
@@ -4655,7 +4662,8 @@
     "Bavarian Electrical Supplies, GmbH",
     "Krups",
     "BMW"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "science",
@@ -6525,7 +6533,8 @@
     "vas deferens",
     "cowpers gland",
     "penis"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "science",
@@ -7273,7 +7282,8 @@
     "Body Dysmorphic Disorder",
     "Somatization Disorder",
     "Panic Disorder"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "science",
@@ -7317,7 +7327,8 @@
     "Hip",
     "Head",
     "Arm"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "science",
@@ -8208,7 +8219,8 @@
     "Euclid",
     "Ernest Rutherford",
     "Rene Descartes"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "science",
@@ -8318,7 +8330,8 @@
     "Pentagon",
     "Statue of Liberty",
     "Golden Gate Bridge"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "science",
@@ -9198,7 +9211,8 @@
     "1601",
     "1636",
     "1886"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "science",
@@ -11002,7 +11016,8 @@
     "Truth",
     "Lust",
     "Beauty"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "science",
@@ -11189,7 +11204,8 @@
     "KLM",
     "Delta Airlines",
     "Pan American Airlines"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "science",
@@ -11277,7 +11293,8 @@
     "White Dwarf",
     "Black hole",
     "Questars"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "science",
@@ -11288,7 +11305,8 @@
     "Convex",
     "Flat",
     "Concave-Convex"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "science",
@@ -12014,7 +12032,8 @@
     "Rodents",
     "Tigers",
     "Armadillos"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "science",
@@ -12025,7 +12044,8 @@
     "potato chips",
     "breadsticks",
     "cereals"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "science",
@@ -12333,7 +12353,8 @@
     "Points",
     "Lines",
     "Ellipses"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "science",
@@ -12498,7 +12519,8 @@
     "Nitrogen",
     "Helium",
     "Boron"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "science",
@@ -12960,7 +12982,8 @@
     "glass",
     "lamp",
     "gas"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "science",
@@ -12971,7 +12994,8 @@
     "Neptune",
     "Apollo",
     "Hera"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "science",
@@ -13334,7 +13358,8 @@
     "The density",
     "The volume",
     "The frequency"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "science",
@@ -13411,7 +13436,8 @@
     "An atom without electrons",
     "A black hole",
     "An atom without protons"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "science",
@@ -13686,7 +13712,8 @@
     "Magnesium",
     "Copper",
     "Potassium"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "science",
@@ -13994,7 +14021,8 @@
     "35 million years ago",
     "65 million years ago",
     "200 million years ago"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "science",
@@ -14126,7 +14154,8 @@
     "Stomach",
     "Colon",
     "Small intestine"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "science",
@@ -14214,7 +14243,8 @@
     "Ketchup",
     "Cheese",
     "Creme"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "science",
@@ -15039,7 +15069,8 @@
     "Deep frying",
     "Braising",
     "Sauteing"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "science",
@@ -15314,7 +15345,8 @@
     "Amerigo Vespucci",
     "Fernando Magelan",
     "Marco Polo"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "science",
@@ -16348,7 +16380,8 @@
     "51 years",
     "101 years",
     "1 year"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "science",
@@ -16711,7 +16744,8 @@
     "Kidneys",
     "Liver",
     "Lungs"
-   ]
+   ],
+   "status": "retired"
   },
   {
    "category": "science",

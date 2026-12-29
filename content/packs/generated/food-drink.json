@@ -2626,7 +2626,8 @@
     "Japan",
     "India"
    ],
-   "explanation": "Nihari is from Pakistan: a slow-cooked spiced meat stew eaten for breakfast. Nihari, from Pakistan, is a slow-cooked spiced meat stew eaten for breakfast."
+   "explanation": "Nihari is from Pakistan: a slow-cooked spiced meat stew eaten for breakfast. Nihari, from Pakistan, is a slow-cooked spiced meat stew eaten for breakfast.",
+   "status": "retired"
   },
   {
    "id": "gen-dish-country-plov-uzbekistan",
@@ -7176,7 +7177,8 @@
     "Russia",
     "Japan"
    ],
-   "explanation": "Skyy Vodka is from United States. Skyy Vodka: brand of vodka."
+   "explanation": "Skyy Vodka is from United States. Skyy Vodka: brand of vodka.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-drinks-food-drink-country-imperial-costa-rica",
@@ -7579,7 +7581,8 @@
     "Korea",
     "Spain"
    ],
-   "explanation": "Gorbatschow is from Berlin. Gorbatschow: German vodka brand. Gorbatschow is made by Henkell & Co. Sektkellerei."
+   "explanation": "Gorbatschow is from Berlin. Gorbatschow: German vodka brand. Gorbatschow is made by Henkell & Co. Sektkellerei.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-drinks-food-drink-country-zlaty-bazant-slovakia",
@@ -8034,7 +8037,8 @@
     "Croatia",
     "New Orleans"
    ],
-   "explanation": "Southern Comfort is from United States. Southern Comfort: American liqueur made from neutral spirits with fruit, spice and whiskey flavorings.."
+   "explanation": "Southern Comfort is from United States. Southern Comfort: American liqueur made from neutral spirits with fruit, spice and whiskey flavorings..",
+   "status": "retired"
   },
   {
    "id": "gen-wd-drinks-food-drink-country-barbaresco-docg-italy",
@@ -8658,7 +8662,8 @@
     "Scotland",
     "Ukraine"
    ],
-   "explanation": "Krambambuli is from Germany. Krambambuli: Type of cocktail."
+   "explanation": "Krambambuli is from Germany. Krambambuli: Type of cocktail.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-drinks-food-drink-country-sovetskoye-shampanskoye-soviet-union",
@@ -8879,7 +8884,8 @@
     "Denmark",
     "Soviet Union"
    ],
-   "explanation": "Sorghum beer is from Burkina Faso. sorghum beer: beer originating in sub-Sahara Africa."
+   "explanation": "Sorghum beer is from Burkina Faso. sorghum beer: beer originating in sub-Sahara Africa.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-drinks-food-drink-country-patron-mexico",
@@ -9529,7 +9535,8 @@
     "Sweden",
     "Czech Republic"
    ],
-   "explanation": "Ramos Gin Fizz is from New Orleans. Ramos Gin Fizz: cocktail."
+   "explanation": "Ramos Gin Fizz is from New Orleans. Ramos Gin Fizz: cocktail.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-drinks-food-drink-country-porn-star-martini-united-kingdom",
@@ -9750,7 +9757,8 @@
     "India",
     "United States"
    ],
-   "explanation": "Bols is from Netherlands. Bols: Dutch brand of alcohol."
+   "explanation": "Bols is from Netherlands. Bols: Dutch brand of alcohol.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-drinks-food-drink-maker-ballantine-s-pernod-ricard",
@@ -9958,7 +9966,8 @@
     "Kizlyar Brandy Factory",
     "Pabst Brewing Company"
    ],
-   "explanation": "Finlandia Vodka is made by Brown-Forman. Finlandia Vodka: Finnish brand of vodka. Finlandia Vodka is from Finland."
+   "explanation": "Finlandia Vodka is made by Brown-Forman. Finlandia Vodka: Finnish brand of vodka. Finlandia Vodka is from Finland.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-drinks-food-drink-maker-captain-morgan-diageo",
@@ -10023,7 +10032,8 @@
     "Grupo Modelo",
     "Blue Moon Brewing Company"
    ],
-   "explanation": "Minttu is made by Pernod Ricard. Minttu: Finnish peppermint distilled beverage."
+   "explanation": "Minttu is made by Pernod Ricard. Minttu: Finnish peppermint distilled beverage.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-drinks-food-drink-maker-somersby-carlsberg-group",
@@ -10062,7 +10072,8 @@
     "Boston Beer Company",
     "Royal Unibrew"
    ],
-   "explanation": "Brunello di Montalcino DOCG is made by Banfi Vintners. Brunello di Montalcino DOCG: Italian controlled and guaranteed designation of origin wine from Tuscany. Brunello di Montalcino DOCG is from Italy."
+   "explanation": "Brunello di Montalcino DOCG is made by Banfi Vintners. Brunello di Montalcino DOCG: Italian controlled and guaranteed designation of origin wine from Tuscany. Brunello di Montalcino DOCG is from Italy.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-drinks-food-drink-maker-lapin-kulta-hartwall",
@@ -10153,7 +10164,8 @@
     "Huyghe Brewery",
     "Brau Union"
    ],
-   "explanation": "Wódka Żołądkowa Gorzka is made by Polmos Białystok. Wódka Żołądkowa Gorzka: Polish vodka."
+   "explanation": "Wódka Żołądkowa Gorzka is made by Polmos Białystok. Wódka Żołądkowa Gorzka: Polish vodka.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-drinks-food-drink-maker-kasteel-donker-van-honsebrouck-brewery",
@@ -10218,7 +10230,8 @@
     "Rémy Cointreau",
     "Luxco"
    ],
-   "explanation": "Imperial is made by Florida Ice & Farm Co.. Imperial: Costa Rican beer brand. Imperial is from Costa Rica."
+   "explanation": "Imperial is made by Florida Ice & Farm Co.. Imperial: Costa Rican beer brand. Imperial is from Costa Rica.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-drinks-food-drink-maker-tiger-beer-asia-pacific-breweries",
@@ -10504,7 +10517,8 @@
     "Rochefort Abbey",
     "Engelszell Abbey"
    ],
-   "explanation": "Passoã is made by Rémy Cointreau. Passoã: French liquor. Passoã is from France."
+   "explanation": "Passoã is made by Rémy Cointreau. Passoã: French liquor. Passoã is from France.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-drinks-food-drink-maker-zagorka-heineken-international",
@@ -10673,7 +10687,8 @@
     "Liviko",
     "Boston Beer Company"
    ],
-   "explanation": "Desperados is made by Fischer Brewery. Desperados: lager produced by Fischer Brewery."
+   "explanation": "Desperados is made by Fischer Brewery. Desperados: lager produced by Fischer Brewery.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-drinks-food-drink-maker-la-chouffe-brasserie-d-achouffe",
@@ -10712,7 +10727,8 @@
     "William Grant & Sons",
     "Diageo"
    ],
-   "explanation": "Zlatý Bažant is made by Heineken Slovenia. Zlatý Bažant: Slovak beer brand. Zlatý Bažant is from Slovakia."
+   "explanation": "Zlatý Bažant is made by Heineken Slovenia. Zlatý Bažant: Slovak beer brand. Zlatý Bažant is from Slovakia.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-drinks-food-drink-maker-cutty-sark-the-edrington-group",
@@ -10725,7 +10741,8 @@
     "Sapporo Breweries",
     "Heineken International"
    ],
-   "explanation": "Cutty Sark is made by The Edrington Group. Cutty Sark: whisky. Cutty Sark is from Scotland."
+   "explanation": "Cutty Sark is made by The Edrington Group. Cutty Sark: whisky. Cutty Sark is from Scotland.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-drinks-food-drink-maker-everclear-luxco",
@@ -10764,7 +10781,8 @@
     "Heineken International",
     "C.W. Baland & Langebartels Peter Weidmann Erben GmbH"
    ],
-   "explanation": "Dos Equis is made by HEINEKEN Mexico. Dos Equis: Mexican beer."
+   "explanation": "Dos Equis is made by HEINEKEN Mexico. Dos Equis: Mexican beer.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-drinks-food-drink-maker-viru-valge-liviko",
@@ -10881,7 +10899,8 @@
     "William Sanderson & Son Limited",
     "Florida Ice & Farm Co."
    ],
-   "explanation": "Bintang Beer is made by Heineken International. Bintang Beer: Indonesia beer brand."
+   "explanation": "Bintang Beer is made by Heineken International. Bintang Beer: Indonesia beer brand.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-drinks-food-drink-maker-carling-molson-coors-brewing-company",
@@ -10998,7 +11017,8 @@
     "Hijos de Rivera",
     "Asahi Breweries"
    ],
-   "explanation": "Tusker is made by Diageo. Tusker: Kenyan beer brand owned by East African Breweries."
+   "explanation": "Tusker is made by Diageo. Tusker: Kenyan beer brand owned by East African Breweries.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-drinks-food-drink-maker-woodford-reserve-brown-forman",
@@ -11453,7 +11473,8 @@
     "Moët & Chandon",
     "Brown-Forman"
    ],
-   "explanation": "Tropicana Products belongs to PepsiCo. Tropicana Products: American fruit juice beverages producer."
+   "explanation": "Tropicana Products belongs to PepsiCo. Tropicana Products: American fruit juice beverages producer.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-food-brands-food-drink-owner-nestea-nestle",
@@ -11895,7 +11916,8 @@
     "Bangladesh",
     "Arabian Peninsula"
    ],
-   "explanation": "Sugarcane juice comes from People's Republic of China. sugarcane juice: liquid extracted from sugarcane. Sugarcane juice is made with sugarcane."
+   "explanation": "Sugarcane juice comes from People's Republic of China. sugarcane juice: liquid extracted from sugarcane. Sugarcane juice is made with sugarcane.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-foods-food-drink-country-toad-in-the-hole-united-kingdom",
@@ -12259,7 +12281,8 @@
     "Balkans",
     "Hawaii"
    ],
-   "explanation": "Yong tau foo comes from People's Republic of China. yong tau foo: Hakka dish of tofu filled with ground meat or fish. Yong tau foo is made with tofu."
+   "explanation": "Yong tau foo comes from People's Republic of China. yong tau foo: Hakka dish of tofu filled with ground meat or fish. Yong tau foo is made with tofu.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-foods-food-drink-country-japchae-korea",
@@ -13871,7 +13894,8 @@
     "Eastern Europe",
     "Palestine"
    ],
-   "explanation": "Chebakia comes from Ottoman Empire. Chebakia: North African pastry. Chebakia is made with egg as food."
+   "explanation": "Chebakia comes from Ottoman Empire. Chebakia: North African pastry. Chebakia is made with egg as food.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-foods-food-drink-country-hallaca-venezuela",
@@ -14287,7 +14311,8 @@
     "Malaysia",
     "Ancient Greece"
    ],
-   "explanation": "Jin deui comes from Indonesia. Jin deui: Chinese fried pastry. Jin deui is made with glutinous rice."
+   "explanation": "Jin deui comes from Indonesia. Jin deui: Chinese fried pastry. Jin deui is made with glutinous rice.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-foods-food-drink-country-cachupa-cape-verde",
@@ -15574,7 +15599,8 @@
     "Korea",
     "Hawaii"
    ],
-   "explanation": "Mandu comes from Goryeo. mandu: Korean dumplings. Mandu is made with dough."
+   "explanation": "Mandu comes from Goryeo. mandu: Korean dumplings. Mandu is made with dough.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-foods-food-drink-country-rumford-s-soup-bavaria",
@@ -17381,7 +17407,8 @@
     "Estonia",
     "China"
    ],
-   "explanation": "Mimosa salad comes from Soviet Union. mimosa salad: Eastern European layered cold composed salad of cheese, eggs, canned fish, onion, and mayonnaise. Mimosa salad is made with cheese."
+   "explanation": "Mimosa salad comes from Soviet Union. mimosa salad: Eastern European layered cold composed salad of cheese, eggs, canned fish, onion, and mayonnaise. Mimosa salad is made with cheese.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-foods-food-drink-country-chicken-tabaka-georgia",
@@ -18317,7 +18344,8 @@
     "Bosnia and Herzegovina",
     "Thailand"
    ],
-   "explanation": "Sorghum beer comes from Burkina Faso. sorghum beer: beer originating in sub-Sahara Africa."
+   "explanation": "Sorghum beer comes from Burkina Faso. sorghum beer: beer originating in sub-Sahara Africa.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-foods-food-drink-country-horilka-ukraine",
@@ -19968,7 +19996,8 @@
     "fava bean",
     "noodle"
    ],
-   "explanation": "Lontong is made with water. lontong: Indonesian traditional rice cake originally from Java island. Lontong comes from Indonesia."
+   "explanation": "Lontong is made with water. lontong: Indonesian traditional rice cake originally from Java island. Lontong comes from Indonesia.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-foods-food-drink-ing-lemang-glutinous-rice",
@@ -20046,7 +20075,8 @@
     "bulgur",
     "Allium sativum"
    ],
-   "explanation": "Freekeh is made with broth. freekeh: cereal food made from green durum wheat. Freekeh comes from Palestine."
+   "explanation": "Freekeh is made with broth. freekeh: cereal food made from green durum wheat. Freekeh comes from Palestine.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-foods-food-drink-ing-taleggio-pdo-cow-s-milk",
@@ -20059,7 +20089,8 @@
     "vegetable fat",
     "sashimi"
    ],
-   "explanation": "Taleggio PDO is made with cow's milk. Taleggio PDO: Italian PDO cheese. Taleggio PDO comes from Italy."
+   "explanation": "Taleggio PDO is made with cow's milk. Taleggio PDO: Italian PDO cheese. Taleggio PDO comes from Italy.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-foods-food-drink-ing-valtellina-casera-pdo-cow-s-milk",
@@ -20397,7 +20428,8 @@
     "granulated sugar",
     "nori"
    ],
-   "explanation": "Salame turco PAT is made with butter. Salame turco PAT: traditional Italian bakery product (PAT)."
+   "explanation": "Salame turco PAT is made with butter. Salame turco PAT: traditional Italian bakery product (PAT).",
+   "status": "retired"
   },
   {
    "id": "gen-wd-foods-food-drink-ing-satay-fish",
@@ -20735,7 +20767,8 @@
     "spread",
     "kurt"
    ],
-   "explanation": "Idiyappam is made with water. Idiyappam: Indian rice noodle dish. Idiyappam comes from India."
+   "explanation": "Idiyappam is made with water. Idiyappam: Indian rice noodle dish. Idiyappam comes from India.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-foods-food-drink-ing-sayur-asem-water",
@@ -21333,7 +21366,8 @@
     "beet",
     "rennet"
    ],
-   "explanation": "Bra PDO is made with cow's milk. Bra PDO: Italian PDO cheese. Bra PDO comes from Italy."
+   "explanation": "Bra PDO is made with cow's milk. Bra PDO: Italian PDO cheese. Bra PDO comes from Italy.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-foods-food-drink-ing-orange-flower-water-orange-blossom",
@@ -22958,7 +22992,8 @@
     "custard",
     "goat meat"
    ],
-   "explanation": "Chawanmushi is made with egg as food. chawanmushi: Japanese egg custard dish. Chawanmushi comes from Japan."
+   "explanation": "Chawanmushi is made with egg as food. chawanmushi: Japanese egg custard dish. Chawanmushi comes from Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-foods-food-drink-ing-fried-rice-fish",
@@ -23322,7 +23357,8 @@
     "Tauco",
     "spice"
    ],
-   "explanation": "Savoiarde PAT is made with sponge cake. Savoiarde PAT: traditional Italian bakery product (PAT)."
+   "explanation": "Savoiarde PAT is made with sponge cake. Savoiarde PAT: traditional Italian bakery product (PAT).",
+   "status": "retired"
   },
   {
    "id": "gen-wd-foods-food-drink-ing-basundi-milk",
@@ -23478,7 +23514,8 @@
     "Tilia leaf",
     "condensed milk"
    ],
-   "explanation": "Sarma is made with Capsicum annuum. sarma: cabbage, vine leaf, or other leaf roll."
+   "explanation": "Sarma is made with Capsicum annuum. sarma: cabbage, vine leaf, or other leaf roll.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-foods-food-drink-ing-ampo-snack-soil",
@@ -23920,7 +23957,8 @@
     "rice flour",
     "rice cake"
    ],
-   "explanation": "Cooked rice is made with rice cooker. cooked rice: rice that has been cooked either by steaming or boiling."
+   "explanation": "Cooked rice is made with rice cooker. cooked rice: rice that has been cooked either by steaming or boiling.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-foods-food-drink-ing-coronation-chicken-spice",
@@ -24479,7 +24517,8 @@
     "liqueur",
     "patty"
    ],
-   "explanation": "Rice lengko is made with omelette. rice lengko: a typical rice dish from Cirebon, West Java. Rice lengko comes from Indonesia."
+   "explanation": "Rice lengko is made with omelette. rice lengko: a typical rice dish from Cirebon, West Java. Rice lengko comes from Indonesia.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-foods-food-drink-ing-lupis-water",
@@ -24544,7 +24583,8 @@
     "oil",
     "Cymbopogon citratus"
    ],
-   "explanation": "Bakwan is made with carrot. bakwan: vegetable fritter. Bakwan comes from Indonesia."
+   "explanation": "Bakwan is made with carrot. bakwan: vegetable fritter. Bakwan comes from Indonesia.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-foods-food-drink-ing-seffa-sugar",
@@ -24778,7 +24818,8 @@
     "Pisum sativum",
     "stock"
    ],
-   "explanation": "Onde-onde is made with rice cake. Onde-onde: Southeast Asia sweet green snack balls, coated in shredded coconut. Onde-onde comes from Indonesia."
+   "explanation": "Onde-onde is made with rice cake. Onde-onde: Southeast Asia sweet green snack balls, coated in shredded coconut. Onde-onde comes from Indonesia.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-foods-food-drink-ing-ham-salad-mayonnaise",
@@ -24882,7 +24923,8 @@
     "cassava flour",
     "cassava"
    ],
-   "explanation": "Cassava chips is made with cassava root. cassava chips: thin wafer of deep fried cassava root."
+   "explanation": "Cassava chips is made with cassava root. cassava chips: thin wafer of deep fried cassava root.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-foods-food-drink-ing-seblak-table-salt",
@@ -25298,7 +25340,8 @@
     "matzah",
     "Sweet potato"
    ],
-   "explanation": "Torikatsu is made with chicken as food. torikatsu: Japanese fried chicken dish. Torikatsu comes from Japan."
+   "explanation": "Torikatsu is made with chicken as food. torikatsu: Japanese fried chicken dish. Torikatsu comes from Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-foods-food-drink-ing-kalburabast-flour",
@@ -26533,7 +26576,8 @@
     "Brazil",
     "Philippines"
    ],
-   "explanation": "LITTLE SHEEP comes from People's Republic of China. LITTLE SHEEP: hot pot restaurant. LITTLE SHEEP was founded in 1999."
+   "explanation": "LITTLE SHEEP comes from People's Republic of China. LITTLE SHEEP: hot pot restaurant. LITTLE SHEEP was founded in 1999.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-restaurant-chains-food-drink-country-ichibanya-japan",
@@ -26611,7 +26655,8 @@
     "United Kingdom",
     "Russia"
    ],
-   "explanation": "Lee's Sandwiches comes from United States. Lee's Sandwiches: Vietnamese-American fast food restaurant chain. Lee's Sandwiches was founded in 1983."
+   "explanation": "Lee's Sandwiches comes from United States. Lee's Sandwiches: Vietnamese-American fast food restaurant chain. Lee's Sandwiches was founded in 1983.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-restaurant-chains-food-drink-country-manchu-wok-canada",
@@ -27001,7 +27046,8 @@
     "Denmark",
     "Turkey"
    ],
-   "explanation": "Smashburger comes from United States. Smashburger: American fast-food chain. Smashburger was founded in 2007."
+   "explanation": "Smashburger comes from United States. Smashburger: American fast-food chain. Smashburger was founded in 2007.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-restaurant-chains-food-drink-country-sweetgreen-united-states",
@@ -27703,7 +27749,8 @@
     "Sweden",
     "United Kingdom"
    ],
-   "explanation": "Juici Patties comes from United States. Juici Patties: chicken restaurant chain. Juici Patties was founded by George W. Church, Sr.. Juici Patties was founded in 1952."
+   "explanation": "Juici Patties comes from United States. Juici Patties: chicken restaurant chain. Juici Patties was founded by George W. Church, Sr.. Juici Patties was founded in 1952.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-restaurant-chains-food-drink-country-five-guys-united-states",
@@ -28119,7 +28166,8 @@
     "Belgium",
     "Jordan"
    ],
-   "explanation": "Pret a Manger comes from United Kingdom. Pret a Manger: international sandwich shop chain based in the United Kingdom. Pret a Manger was founded in 2002."
+   "explanation": "Pret a Manger comes from United Kingdom. Pret a Manger: international sandwich shop chain based in the United Kingdom. Pret a Manger was founded in 2002.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-restaurant-chains-food-drink-country-randy-s-donuts-united-states",
@@ -28665,7 +28713,8 @@
     "Steven Schussler",
     "MrBeast"
    ],
-   "explanation": "Tim Hortons was founded by Ron Joyce. Tim Hortons: Canadian multinational quick-service restaurant chain. Tim Hortons comes from Canada. Tim Hortons was founded in 1964."
+   "explanation": "Tim Hortons was founded by Ron Joyce. Tim Hortons: Canadian multinational quick-service restaurant chain. Tim Hortons comes from Canada. Tim Hortons was founded in 1964.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-restaurant-chains-food-drink-founder-burger-king-david-edgerton",
@@ -28886,7 +28935,8 @@
     "Marian Ilitch",
     "Tim Gannon"
    ],
-   "explanation": "Bojangles' Famous Chicken 'n Biscuits was founded by Arthur Randall. Bojangles' Famous Chicken 'n Biscuits: American regional fast food chain. Bojangles' Famous Chicken 'n Biscuits comes from United States. Bojangles' Famous Chicken 'n Biscuits was founded in 1977."
+   "explanation": "Bojangles' Famous Chicken 'n Biscuits was founded by Arthur Randall. Bojangles' Famous Chicken 'n Biscuits: American regional fast food chain. Bojangles' Famous Chicken 'n Biscuits comes from United States. Bojangles' Famous Chicken 'n Biscuits was founded in 1977.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-restaurant-chains-food-drink-founder-hard-rock-cafe-peter-morton",
@@ -28990,7 +29040,8 @@
     "Rostislav Ordovsky-Tanaevsky Blanco",
     "Fred DeLuca"
    ],
-   "explanation": "Juici Patties was founded by George W. Church, Sr.. Juici Patties: chicken restaurant chain. Juici Patties comes from United States. Juici Patties was founded in 1952."
+   "explanation": "Juici Patties was founded by George W. Church, Sr.. Juici Patties: chicken restaurant chain. Juici Patties comes from United States. Juici Patties was founded in 1952.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-restaurant-chains-food-drink-founder-denny-s-harold-butler",
@@ -29172,7 +29223,8 @@
     "Sam Alper",
     "Robert Oscar Peterson"
    ],
-   "explanation": "TGI Fridays was founded by Daniel R. Scoggin. TGI Fridays: American restaurant chain. TGI Fridays was founded in 1965."
+   "explanation": "TGI Fridays was founded by Daniel R. Scoggin. TGI Fridays: American restaurant chain. TGI Fridays was founded in 1965.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-restaurant-chains-food-drink-founder-jack-in-the-box-robert-oscar-peterson",
@@ -29692,7 +29744,8 @@
     "1971",
     "1972"
    ],
-   "explanation": "Genki Global Dining Concepts was founded in 1979. Genki Global Dining Concepts: Japanese sushi restaurant chain. Genki Global Dining Concepts comes from Japan."
+   "explanation": "Genki Global Dining Concepts was founded in 1979. Genki Global Dining Concepts: Japanese sushi restaurant chain. Genki Global Dining Concepts comes from Japan.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-restaurant-chains-food-drink-year-gong-cha-2006",
@@ -29731,7 +29784,8 @@
     "1990",
     "1995"
    ],
-   "explanation": "Highlands Coffee was founded in 1998. Highlands Coffee: Vietnamese coffee shop chain and producer and distributor of coffee products. Highlands Coffee comes from Vietnam."
+   "explanation": "Highlands Coffee was founded in 1998. Highlands Coffee: Vietnamese coffee shop chain and producer and distributor of coffee products. Highlands Coffee comes from Vietnam.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-restaurant-chains-food-drink-year-foster-s-hollywood-1971",
@@ -29887,7 +29941,8 @@
     "2002",
     "2006"
    ],
-   "explanation": "Noodles & Company was founded in 2005. Noodles & Company: Colorado-based fast-casual restaurant chain featuring noodle dishes. Noodles & Company comes from United States."
+   "explanation": "Noodles & Company was founded in 2005. Noodles & Company: Colorado-based fast-casual restaurant chain featuring noodle dishes. Noodles & Company comes from United States.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-restaurant-chains-food-drink-year-panera-bread-1987",
@@ -30303,7 +30358,8 @@
     "2000",
     "2009"
    ],
-   "explanation": "Sweetgreen was founded in 2007. Sweetgreen: eco-chic salad chain. Sweetgreen comes from United States. Sweetgreen was founded by Nicolas Jammet."
+   "explanation": "Sweetgreen was founded in 2007. Sweetgreen: eco-chic salad chain. Sweetgreen comes from United States. Sweetgreen was founded by Nicolas Jammet.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-restaurant-chains-food-drink-year-guzman-y-gomez-2006",
@@ -30485,7 +30541,8 @@
     "1958",
     "1953"
    ],
-   "explanation": "Burger King was founded in 1954. Burger King: global chain of hamburger fast food restaurants headquartered in Florida, United States. Burger King comes from United States. Burger King was founded by David Edgerton."
+   "explanation": "Burger King was founded in 1954. Burger King: global chain of hamburger fast food restaurants headquartered in Florida, United States. Burger King comes from United States. Burger King was founded by David Edgerton.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-restaurant-chains-food-drink-year-pizza-hut-1958",
@@ -30719,7 +30776,8 @@
     "1932",
     "1937"
    ],
-   "explanation": "KFC was founded in 1930. KFC: American fast food restaurant chain specializing in fried chicken. KFC comes from United States. KFC was founded by Harland Sanders."
+   "explanation": "KFC was founded in 1930. KFC: American fast food restaurant chain specializing in fried chicken. KFC comes from United States. KFC was founded by Harland Sanders.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-restaurant-chains-food-drink-year-wendy-s-1969",
@@ -31070,7 +31128,8 @@
     "1955",
     "1951"
    ],
-   "explanation": "Juici Patties was founded in 1952. Juici Patties: chicken restaurant chain. Juici Patties comes from United States. Juici Patties was founded by George W. Church, Sr.."
+   "explanation": "Juici Patties was founded in 1952. Juici Patties: chicken restaurant chain. Juici Patties comes from United States. Juici Patties was founded by George W. Church, Sr..",
+   "status": "retired"
   },
   {
    "id": "gen-wd-restaurant-chains-food-drink-year-cinnabon-1985",
@@ -31369,7 +31428,8 @@
     "1977",
     "1972"
    ],
-   "explanation": "Jollibee was founded in 1975. Jollibee: Filipino multinational chain of fast food restaurants. Jollibee comes from Philippines. Jollibee was founded by Tony Tan Caktiong."
+   "explanation": "Jollibee was founded in 1975. Jollibee: Filipino multinational chain of fast food restaurants. Jollibee comes from Philippines. Jollibee was founded by Tony Tan Caktiong.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-restaurant-chains-food-drink-year-mcdonald-s-1940",
@@ -31551,7 +31611,8 @@
     "2009",
     "2003"
    ],
-   "explanation": "Pret a Manger was founded in 2002. Pret a Manger: international sandwich shop chain based in the United Kingdom. Pret a Manger comes from United Kingdom."
+   "explanation": "Pret a Manger was founded in 2002. Pret a Manger: international sandwich shop chain based in the United Kingdom. Pret a Manger comes from United Kingdom.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-restaurant-chains-food-drink-year-randy-s-donuts-1953",
@@ -31707,7 +31768,8 @@
     "1936",
     "1934"
    ],
-   "explanation": "Wimpy was founded in 1930. Wimpy: fast food chain."
+   "explanation": "Wimpy was founded in 1930. Wimpy: fast food chain.",
+   "status": "retired"
   },
   {
    "id": "gen-wd-restaurant-chains-food-drink-year-a-w-1956",

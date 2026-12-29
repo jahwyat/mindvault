@@ -25,7 +25,7 @@ const LL = /^(travel|cancel|model|label|signal|fuel|channel|tunnel|marshal|couns
 
 function word(w: string): string {
   if (w !== w.toLowerCase()) return w;
-  if (WORDS[w]) return WORDS[w];
+  if (Object.hasOwn(WORDS, w)) return WORDS[w];
   let m: RegExpMatchArray | null;
   if ((m = w.match(OUR)) && m[1].endsWith("our")) return m[1].slice(0, -2) + "r" + w.slice(m[1].length);
   if ((m = w.match(RE))) return m[1] + "er" + (m[2] === "d" ? "ed" : m[2] ?? "");

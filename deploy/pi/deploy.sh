@@ -11,7 +11,7 @@ REMOTE=/home/jahwyat/mindvault
 cd "$(dirname "$0")/../.."
 
 echo "▸ Packing source…"
-tar --exclude=node_modules --exclude=dist --exclude=ios --exclude=data --exclude=inbox --exclude=.git -czf /tmp/mindvault.tgz .
+tar --exclude=node_modules --exclude=dist --exclude=ios --exclude=data --exclude=inbox --exclude=.content-cache.json --exclude=.git -czf /tmp/mindvault.tgz .
 
 echo "▸ Uploading to $PI…"
 ssh "$PI" "mkdir -p $REMOTE/data $REMOTE/releases"
@@ -26,7 +26,8 @@ tar -xzf releases/incoming.tgz -C releases/new
 cd releases/new
 npm ci --no-audit --no-fund --loglevel=error
 npm run build --silent
-npx tsx server/scripts/content.ts check >/dev/null 2>&1 || true
+# Check the questions now, while the old version is still serving, so the restart only takes seconds.
+npx tsx -e "import('./server/content.ts').then((m) => m.loadContentCached())"
 cd $REMOTE
 rm -rf releases/previous
 [ -d app ] && mv app releases/previous
@@ -39,7 +40,7 @@ sudo systemctl start mindvault-backup.service
 sudo systemctl enable --quiet mindvault
 sudo systemctl restart mindvault
 # 127.0.0.1, not localhost: the server listens on IPv4 and localhost can resolve to ::1.
-# Startup imports every question pack first (about 40s on a Pi 4 with ~160k questions).
+# Startup reads the saved question cache, then syncs the database.
 for i in \$(seq 1 180); do
   curl -fsS 127.0.0.1:3001/api/categories >/dev/null 2>&1 && { echo "▸ Mindvault is running on :3001"; exit 0; }
   sleep 1

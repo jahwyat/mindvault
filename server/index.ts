@@ -9,7 +9,7 @@ import { isLocal } from "./net.ts";
 import { blockPlayer, blockedList, deleteAccount, nameAllowed, reportPlayer, unblockPlayer, isAdmin, openReports, resolveReport } from "./safety.ts";
 import { initPasskeys, listPasskeys, loginFinish, loginOptions, registerFinish, registerOptions, removePasskey, rpFrom } from "./passkeys.ts";
 import type { AuthenticationResponseJSON, RegistrationResponseJSON } from "@simplewebauthn/server";
-import { importContent, loadContent } from "./content.ts";
+import { importContent, loadContentCached } from "./content.ts";
 import { GameError } from "./engine.ts";
 import { authenticate, canRate, cleanName, cleanPin, createProfile, forgetDevice, getAvatar, getProfile, loginWithPin, lookupPlayer, playerCard, recentRuns, removeAvatar, renameProfile, setAvatar, setPin, signOutOthers, confirmPin } from "./profiles.ts";
 import { RoomManager } from "./coop.ts";
@@ -41,7 +41,7 @@ const MIN_APP = 1;
 const APP_ORIGINS = new Set(["capacitor://localhost", process.env.TEST_ORIGIN]);
 
 // Content packs on disk are the source of truth; sync them into the DB on every boot.
-const content = loadContent();
+const content = loadContentCached();
 const errors = content.issues.filter((i) => i.level === "error");
 const report = importContent(db, content);
 console.log(

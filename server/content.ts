@@ -1,6 +1,6 @@
 // Question pack loading, quality control, duplicate detection and import.
 import { createHash } from "node:crypto";
-import { readFileSync, readdirSync, existsSync } from "node:fs";
+import { readFileSync, readdirSync, existsSync, renameSync, writeFileSync } from "node:fs";
 import { join, relative, resolve } from "node:path";
 import { z } from "zod";
 import { tx, type DB } from "./db.ts";
@@ -266,6 +266,42 @@ export function loadContent(dir = CONTENT_DIR): LoadedContent {
   const deduped = dropNearDuplicates(questions);
   issues.push(...deduped.issues);
   return { categories, questions: deduped.kept, issues };
+}
+
+/** Changes whenever a content file or any server source does. Paths are relative, so a moved release still matches. */
+function contentKey(dir: string): string {
+  const hash = createHash("sha1");
+  for (const root of [dir, import.meta.dirname]) {
+    for (const e of readdirSync(root, { withFileTypes: true, recursive: true })
+      .filter((e) => e.isFile())
+      .map((e) => join(e.parentPath, e.name))
+      .sort()) {
+      hash.update(relative(root, e).replaceAll("\\", "/")).update("\0").update(readFileSync(e));
+    }
+  }
+  return hash.digest("hex");
+}
+
+/**
+ * loadContent takes most of two minutes on the Pi, so its result is kept in a file and reused until the
+ * content or the code changes. The deploy script builds the file before restarting the game.
+ */
+export function loadContentCached(dir = CONTENT_DIR, file = resolve(".content-cache.json")): LoadedContent {
+  const key = contentKey(dir);
+  try {
+    const saved = readFileSync(file, "utf8");
+    if (saved.startsWith(key + "\n")) return JSON.parse(saved.slice(key.length + 1)) as LoadedContent;
+  } catch {
+    // no cache yet, or a half-written one: build it again
+  }
+  const content = loadContent(dir);
+  try {
+    writeFileSync(file + ".tmp", key + "\n" + JSON.stringify(content));
+    renameSync(file + ".tmp", file);
+  } catch (e) {
+    console.warn(`[content] couldn't save the cache: ${(e as Error).message}`);
+  }
+  return content;
 }
 
 /** Near-duplicates: same answer and similar wording, or very similar wording anywhere in a category. */

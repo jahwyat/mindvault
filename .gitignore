@@ -4,3 +4,4 @@ data/*.db*
 .cache
 inbox
 ios/App/CapApp-SPM/symlinks/
+.content-cache.json

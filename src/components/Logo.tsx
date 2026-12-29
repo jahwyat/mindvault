@@ -1,6 +1,6 @@
 import { useId } from "react";
 
-/** The M's solid shape (100×100 box), shared by the logo, the intro and the app icons. */
+/** The M's solid shape (100×100 box), shared by the logo and the intro. */
 export const M_PATH = "M14 86V16h8l28 34 28-34h8v70h-14V42L56 64h-12L28 42v44z";
 /** Engraved inner line that makes the M read like a vault door. */
 const M_ENGRAVE = "M20 80V24l30 36 30-36v56";

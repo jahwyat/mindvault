@@ -24,4 +24,4 @@ workflows:
       - xcode-project build-ipa --project ios/App/App.xcodeproj --scheme App
     artifacts: [build/ios/ipa/*.ipa]
     publishing:
-      app_store_connect: { auth: integration, submit_to_testflight: true }
+      app_store_connect: { auth: integration }   # uploading is enough for our own phones; review for outside testers needs test info in App Store Connect

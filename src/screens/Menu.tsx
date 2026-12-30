@@ -68,7 +68,10 @@ export function Menu({ profile, categories, onJoinRoom, onPlay, onShop, onLocker
               {profile.cosmetics.title && <Title id={profile.cosmetics.title} />}
             </span>
           </button>
-          <RankBadge lifetime={profile.lifetimeEarnings} ladder={false} />
+          <div className="me-rank">
+            <RankBadge lifetime={profile.lifetimeEarnings} ladder={false} />
+            {profile.millionaires > 0 && <div className="millionaire-badge">💎 {profile.millionaires}× Millionaire</div>}
+          </div>
           <div className="me-money">
             <div>
               <span className="lifetime-label">Lifetime earnings</span>
@@ -79,7 +82,6 @@ export function Menu({ profile, categories, onJoinRoom, onPlay, onShop, onLocker
               <span className="me-balance money">{formatMoney(profile.balance)}</span>
             </div>
           </div>
-          {profile.millionaires > 0 && <div className="millionaire-badge">💎 {profile.millionaires}× Millionaire</div>}
           <div className="me-buttons">
             <button className="me-btn" onClick={(e) => (e.stopPropagation(), sfx.select(), onShop())}>
               <span aria-hidden>🛍</span> Shop
@@ -94,12 +96,12 @@ export function Menu({ profile, categories, onJoinRoom, onPlay, onShop, onLocker
         <section className="menu-panel menu-play" aria-label="Play">
           <button className="btn play" onClick={play}>PLAY</button>
           {profile.inbox.vs > 0 && <p className="menu-notice">⚔️ {profile.inbox.vs} friend challenge{profile.inbox.vs === 1 ? "" : "s"} waiting</p>}
-          {!profile.mysteryDone && <p className="menu-notice">🕵️ Today's Daily Mystery is ready</p>}
+          {!profile.mysteryDone && <p className="menu-notice">🕵️ Daily Mystery ready</p>}
           {!profile.trailDone &&
             (profile.roadStreak > 0 ? (
               <p className="menu-notice urgent">🔥 Your {profile.roadStreak}-day road streak ends at midnight. Drive today's leg!</p>
             ) : (
-              <p className="menu-notice">🚗 Today's leg of the Mystery Road Trip is waiting</p>
+              <p className="menu-notice">🚗 Road Trip leg waiting</p>
             ))}
         </section>
       </aside>

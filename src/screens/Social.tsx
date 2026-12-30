@@ -3,6 +3,7 @@ import { createPortal } from "react-dom";
 import { LADDER, formatMoney, formatMoneyShort } from "../../shared/ladder.ts";
 import type { CompareStats, Friend, FriendsState, PlayerCard, VsMatch } from "../../shared/social.ts";
 import type { Profile } from "../../shared/types.ts";
+import { cardTrigger } from "../components/PlayerCard.tsx";
 import { api } from "../lib/api.ts";
 import { sfx } from "../lib/audio.ts";
 import { burst } from "../lib/confetti.ts";
@@ -133,7 +134,7 @@ export function Social({ profile, selected, onEnterRoom, tab, onTab, onPlay, onB
 
 function Who({ p, sub }: { p: PlayerCard; sub?: React.ReactNode }) {
   return (
-    <div className="who">
+    <div className="who clickable" {...cardTrigger(p.id)}>
       <span className="who-pic">
         <Avatar player={p} size={40} />
         <span className={`dot ${p.online ? "on" : ""}`} title={p.online ? "Online now" : "Offline"} />

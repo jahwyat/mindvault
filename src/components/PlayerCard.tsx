@@ -50,7 +50,7 @@ export function cardTrigger(id: string | undefined) {
   if (!id) return {};
   return {
     onPointerEnter: (e: React.PointerEvent) => {
-      if (e.pointerType !== "mouse") return;
+      if (e.pointerType !== "mouse" || !matchMedia("(hover: hover)").matches) return;
       const el = e.currentTarget;
       cancelClose();
       window.clearTimeout(openTimer);
@@ -60,7 +60,7 @@ export function cardTrigger(id: string | undefined) {
       if (e.pointerType === "mouse") scheduleClose();
     },
     onClick: (e: React.MouseEvent) => {
-      if ((e.nativeEvent as PointerEvent).pointerType === "mouse") return;
+      if (matchMedia("(hover: hover)").matches && (e.nativeEvent as PointerEvent).pointerType === "mouse") return;
       if (e.currentTarget.parentElement?.closest("button, a, .clickable")) return; // taps there keep their own job
       e.stopPropagation();
       show(id, e.currentTarget);
@@ -104,7 +104,7 @@ export function PlayerCardHost({ me }: { me: string | null }) {
         cache.set(c.id, { at: Date.now(), card: c });
         if (live) setCard(c);
       })
-      .catch(() => live && setOpen(null));
+      .catch(() => live && setError("Couldn't load this player. Check your connection."));
     return () => {
       live = false;
     };
@@ -124,10 +124,12 @@ export function PlayerCardHost({ me }: { me: string | null }) {
   // Scrolling, Escape, or tapping elsewhere closes it.
   useEffect(() => {
     if (!open) return;
-    const close = () => setOpen(null);
+    const close = (e?: Event) => !(e?.target instanceof Node && ref.current?.contains(e.target)) && setOpen(null);
     const key = (e: KeyboardEvent) => e.key === "Escape" && close();
-    const down = (e: PointerEvent) => !ref.current?.contains(e.target as Node) && close();
-    window.addEventListener("scroll", close, true);
+    // The dimmed backdrop closes on its own tap, so the tap can't fall through to what is underneath.
+    const down = (e: PointerEvent) => !(e.target as HTMLElement).classList.contains("pcard-scrim") && close(e);
+    // On touch a backdrop covers the page, and leftover scroll momentum must not shut the card.
+    if (!matchMedia("(pointer: coarse)").matches) window.addEventListener("scroll", close, true);
     window.addEventListener("keydown", key);
     window.addEventListener("pointerdown", down);
     return () => {
@@ -166,21 +168,25 @@ export function PlayerCardHost({ me }: { me: string | null }) {
     }
   };
 
+  const touch = matchMedia("(pointer: coarse)").matches;
   const actions = card && card.relation !== "self" ? (actionsFor?.(card.id) ?? []) : [];
   const accuracy = card?.questionsAnswered ? Math.round((100 * card.questionsCorrect) / card.questionsAnswered) : null;
 
   return createPortal(
+    <>
+    {touch && <div className="pcard-scrim" onClick={() => setOpen(null)} />}
     <div
       ref={ref}
-      className="pcard"
-      style={pos ? { left: pos.left, top: pos.top } : { visibility: "hidden", left: 0, top: 0 }}
+      className={`pcard ${touch ? "sheet" : ""}`}
+      style={touch ? undefined : pos ? { left: pos.left, top: pos.top } : { visibility: "hidden", left: 0, top: 0 }}
       onPointerEnter={cancelClose}
       onPointerLeave={(e) => e.pointerType === "mouse" && scheduleClose()}
       role="dialog"
       aria-label={card ? `${card.name}'s card` : "Player card"}
     >
+      {touch && <button className="btn ghost panel-x pcard-x" data-close onClick={() => setOpen(null)} aria-label="Close">✕</button>}
       {!card ? (
-        <div className="pcard-loading">Loading…</div>
+        <div className="pcard-loading">{error ?? "Loading…"}</div>
       ) : (
         <>
           <div className="pcard-head">
@@ -226,7 +232,10 @@ export function PlayerCardHost({ me }: { me: string | null }) {
           ))}
           {card.relation !== "self" &&
             (safety === "closed" ? (
-              <button className="pcard-action" onClick={() => setSafety("open")}>Report or block</button>
+              <div className="pcard-safety">
+                <button className="pcard-action" onClick={() => setSafety("open")}>⚑ Report</button>
+                <button className="pcard-action danger" onClick={() => (sure ? void safely(() => api.block(card.id), "blocked") : setSure(true))}>{sure ? "Tap again to block" : "🚫 Block"}</button>
+              </div>
             ) : safety === "blocked" ? (
               <p className="pcard-since">Blocked. Unblock them any time in Settings ⚙.</p>
             ) : (
@@ -246,7 +255,8 @@ export function PlayerCardHost({ me }: { me: string | null }) {
           {error && <p className="pcard-error">{error}</p>}
         </>
       )}
-    </div>,
+    </div>
+    </>,
     document.body,
   );
 }

@@ -1,8 +1,8 @@
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import type { Category, Profile, RunSummary, StartRunResponse } from "../shared/types.ts";
 import { ApiError, api, clearCreds, hasCreds } from "./lib/api.ts";
 import { sfx } from "./lib/audio.ts";
-import { APP_VERSION, isApp, setReminder, syncReminders } from "./lib/native.ts";
+import { APP_VERSION, isApp, keep, setReminder, syncReminders } from "./lib/native.ts";
 import { listenForPush, registerPush } from "./lib/push.ts";
 import { load, save } from "./lib/storage.ts";
 import { useSwipeBack } from "./lib/swipeBack.ts";
@@ -24,6 +24,7 @@ import { VsGame } from "./screens/VsGame.tsx";
 import { CreatePinPrompt, SettingsButton } from "./components/Settings.tsx";
 import { BrainBackdrop } from "./components/BrainBackdrop.tsx";
 import { Intro, shouldShowIntro } from "./components/Intro.tsx";
+import { NotifyPrompt } from "./components/NotifyPrompt.tsx";
 import { PlayerCardHost } from "./components/PlayerCard.tsx";
 
 type Screen =
@@ -166,6 +167,8 @@ export function App() {
     return () => clearInterval(t);
   }, [screen.name, refreshProfile]);
 
+  const latest = useRef(profile);
+  latest.current = profile;
   // iPhone notifications: keep reminders matched to today's progress, and open invites when tapped.
   const [tapped, setTapped] = useState<string | null>(null);
   useEffect(() => listenForPush(setTapped), []);
@@ -177,15 +180,16 @@ export function App() {
   useEffect(() => {
     if (profile) void syncReminders(profile);
   }, [profile?.id, profile?.mysteryDone, profile?.trailDone, profile?.roadStreak]);
-  // The permission prompt waits until co-op or friends, where its reason is obvious.
-  const social = screen.name === "room" || screen.name === "friends";
   useEffect(() => {
-    if (profile) void registerPush(social);
-  }, [profile?.id, social]);
+    if (profile) void registerPush(false);
+  }, [profile?.id]);
   useEffect(() => {
     if (!isApp) return;
+    // Leaving re-plans too (from what's already known, iOS may pause us), so a reminder counts from the last visit.
     const back = () => {
-      if (document.visibilityState === "visible" && hasCreds()) void api.me().then((p) => (setProfile(p), syncReminders(p)), () => {});
+      if (document.visibilityState !== "visible") {
+        if (latest.current) void syncReminders(latest.current);
+      } else if (hasCreds()) void api.me().then((p) => (setProfile(p), syncReminders(p)), () => {});
     };
     document.addEventListener("visibilitychange", back);
     return () => document.removeEventListener("visibilitychange", back);
@@ -205,7 +209,10 @@ export function App() {
   };
 
   const signedOut = () => {
-    if (isApp) void setReminder(false);
+    if (isApp) {
+      void setReminder(false);
+      keep("notify", null); // whoever signs in next is asked for themselves
+    }
     setProfile(null);
     setPath("/");
     setScreen({ name: "welcome" });
@@ -420,6 +427,7 @@ export function App() {
       </ShopContext.Provider>
       {toast && <div className="toast" role="status">{toast}</div>}
       {profile && <PlayerCardHost me={profile.id} />}
+      {isApp && profile && screen.name === "menu" && <NotifyPrompt profile={profile} />}
       {friendsOpen && profile && (
         <FriendsDrawer
           profile={profile}

@@ -2,7 +2,7 @@
 import { Capacitor } from "@capacitor/core";
 import { PushNotifications } from "@capacitor/push-notifications";
 import { api } from "./api.ts";
-import { keep } from "./native.ts";
+import { keep, kept } from "./native.ts";
 
 const native = () => Capacitor.isNativePlatform();
 
@@ -23,6 +23,8 @@ export function listenForPush(onRoom: (code: string) => void) {
 /** Tells the server where to reach this phone. `ask` shows Apple's permission prompt if it hasn't been answered. */
 export async function registerPush(ask: boolean) {
   if (!native()) return;
+  // Said no at first launch: also stop delivery on phones that had notifications on before.
+  if ((await kept("notify")) === "no") return void PushNotifications.unregister().catch(() => {});
   try {
     let { receive } = await PushNotifications.checkPermissions();
     if (ask && receive === "prompt") ({ receive } = await PushNotifications.requestPermissions());

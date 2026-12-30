@@ -62,25 +62,30 @@ export const tick = () => {
   if (Capacitor.isNativePlatform()) void Haptics.impact({ style: ImpactStyle.Light }).catch(() => {});
 };
 
-const IDS = Array.from({ length: REMINDER_DAYS }, (_, i) => ({ id: i + 1 }));
+const IDS = Array.from({ length: REMINDER_DAYS + 1 }, (_, i) => ({ id: i + 1 }));
 export async function reminderOn() {
   const choice = await kept("reminder");
   if (choice) return choice === "1";
   // Installs from before the choice was saved had one repeating reminder.
   return (await LocalNotifications.getPending().catch(() => ({ notifications: [] }))).notifications.some((n) => n.id === 1);
 }
-const schedule = (dailies: Dailies) => LocalNotifications.schedule({ notifications: reminderPlan(dailies).map(({ at, ...n }) => ({ ...n, schedule: { at } })) });
+/** Schedules first (same id replaces), then drops the leftovers, so being suspended halfway can't empty the plan. */
+async function schedule(dailies: Dailies) {
+  const plan = reminderPlan(dailies);
+  await LocalNotifications.schedule({ notifications: plan.map(({ at, ...n }) => ({ ...n, schedule: { at } })) });
+  await LocalNotifications.cancel({ notifications: IDS.filter((x) => !plan.some((n) => n.id === x.id)) }).catch(() => {});
+}
 /** Re-plans the week from today's progress. Does nothing unless the player opted in. */
 export async function syncReminders(dailies: Dailies) {
   if (!isApp || !(await reminderOn())) return;
-  await LocalNotifications.cancel({ notifications: IDS }).catch(() => {});
   await schedule(dailies).catch(() => {});
 }
-/** An opt-in nudge at 6pm, worded around what's left to do. */
+/** An opt-in daily nudge, worded around what's left to do. */
 export async function setReminder(on: boolean, dailies?: Dailies): Promise<boolean> {
-  if (on && (await LocalNotifications.requestPermissions()).display !== "granted") throw new Error("Allow notifications for Mindvault in the iPhone's Settings first.");
+  // Saved before asking, so allowing it later in iPhone Settings brings reminders back too.
   keep("reminder", on ? "1" : "0");
-  await LocalNotifications.cancel({ notifications: IDS }).catch(() => {});
-  if (on && dailies) await schedule(dailies);
+  if (!on) await LocalNotifications.cancel({ notifications: IDS }).catch(() => {});
+  else if ((await LocalNotifications.requestPermissions()).display !== "granted") throw new Error("Allow notifications for Mindvault in the iPhone's Settings first.");
+  else if (dailies) await schedule(dailies);
   return on;
 }

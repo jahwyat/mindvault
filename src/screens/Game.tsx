@@ -253,10 +253,10 @@ export function Game({ start, onFinish, onPlayAgain, onExit, onError, onGift, ca
         };
       });
       skipClimb.current = null;
-      setClimb(false);
       if (run.cleared === FINAL) {
         // Make the last question an event. The server clock only starts when we fetch it.
         setIntro(true);
+        setClimb(false);
         sfx.droneOff();
         sfx.finalIntro();
         await wait(FINAL_INTRO_MS);
@@ -264,7 +264,9 @@ export function Game({ start, onFinish, onPlayAgain, onExit, onError, onGift, ca
       const next = await api.next(run.id);
       setIntro(false);
       showQuestion(next);
+      setClimb(false);
     } catch (e) {
+      setClimb(false);
       fail(e);
     } finally {
       busy.current = false;

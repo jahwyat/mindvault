@@ -8,7 +8,7 @@ import { api } from "../lib/api.ts";
 import { sfx } from "../lib/audio.ts";
 import { PinInput, PinSetup } from "./Pin.tsx";
 import { PASSKEY_NAME, devicePasskey, enrollPasskey, passkeysHere } from "../lib/passkey.ts";
-import { askApple, isApp, page, reminderOn, setReminder } from "../lib/native.ts";
+import { askApple, isApp, page } from "../lib/native.ts";
 
 interface Props {
   profile: Profile | null;
@@ -72,7 +72,7 @@ function VolumeSlider({ muted, onMuted }: { muted: boolean; onMuted: (m: boolean
 }
 
 function SettingsPanel({ profile, muted, onMuted, onProfile, onSignedOut, onClose }: Props & { onClose: () => void }) {
-  const [view, setView] = useState<"main" | "pin" | "signout" | "delete" | "others" | "apple">("main");
+  const [view, setView] = useState<"main" | "pin" | "signout" | "delete" | "others" | "apple" | "players">("main");
   const [done, setDone] = useState<string | null>(null);
   const [current, setCurrent] = useState<string | null>(null);
   const [appleReady, setAppleReady] = useState(false);
@@ -91,9 +91,16 @@ function SettingsPanel({ profile, muted, onMuted, onProfile, onSignedOut, onClos
       <div className="modal" role="dialog" aria-label="Settings" onClick={(e) => e.stopPropagation()}>
         <header className="modal-head">
           {view !== "main" ? <button className="btn ghost small" onClick={() => setView("main")}>← Back</button> : <span />}
-          <h3>{view === "pin" ? "Change PIN" : view === "signout" ? "Sign out" : view === "delete" ? "Delete account" : view === "others" ? "Sign out other devices" : view === "apple" ? "Link Apple" : "Settings"}</h3>
+          <h3>{view === "pin" ? "Change PIN" : view === "signout" ? "Sign out" : view === "delete" ? "Delete account" : view === "others" ? "Sign out other devices" : view === "apple" ? "Link Apple" : view === "players" ? "Players" : "Settings"}</h3>
           <button className="btn ghost small panel-x" data-close onClick={onClose} aria-label="Close">✕</button>
         </header>
+
+        {view === "players" && (
+          <>
+            {profile?.reports !== undefined && <Reports />}
+            <Blocked />
+          </>
+        )}
 
         {view === "main" && (
           <>
@@ -102,8 +109,6 @@ function SettingsPanel({ profile, muted, onMuted, onProfile, onSignedOut, onClos
               <p className="muted small">Sound effects and tension music</p>
               <VolumeSlider muted={muted} onMuted={onMuted} />
             </section>
-
-            {profile?.reports !== undefined && <Reports />}
 
             {profile && (
               <section className="setting-group">
@@ -124,7 +129,6 @@ function SettingsPanel({ profile, muted, onMuted, onProfile, onSignedOut, onClos
                     <span><AppleLogo />Sign in with Apple next time</span>
                   </button>
                 )}
-                {isApp && profile && <Reminder dailies={profile} />}
                 <button className="setting-action" onClick={() => { setDone(null); setView("others"); }}>
                   <span>🛡 Sign out all other devices</span>
                   <span className="muted small">If someone else got in. Change your PIN too.</span>
@@ -135,7 +139,14 @@ function SettingsPanel({ profile, muted, onMuted, onProfile, onSignedOut, onClos
               </section>
             )}
 
-            {profile && <Blocked />}
+            {profile && (
+              <button className="setting-action" onClick={() => setView("players")}>
+                <span>
+                  🚫 {profile.reports === undefined ? "Blocked players" : "Blocked and reported players"}
+                  {(profile.reports ?? 0) > 0 && ` (${profile.reports} waiting)`}
+                </span>
+              </button>
+            )}
 
             <section className="setting-group about">
               <h4>About</h4>
@@ -305,23 +316,6 @@ function Reports() {
         </div>
       ))}
     </section>
-  );
-}
-
-function Reminder({ dailies }: { dailies: Profile }) {
-  const [on, setOn] = useState(false);
-  const [error, setError] = useState<string | null>(null);
-  useEffect(() => {
-    void reminderOn().then(setOn);
-  }, []);
-  return (
-    <>
-      <label className="setting-action setting-toggle">
-        <span>🔔 Daily and streak reminders (6pm)</span>
-        <input type="checkbox" checked={on} onChange={() => setReminder(!on, dailies).then(setOn, (e: Error) => setError(e.message))} />
-      </label>
-      {error && <p className="error small">{error}</p>}
-    </>
   );
 }
 

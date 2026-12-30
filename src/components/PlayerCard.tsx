@@ -7,6 +7,7 @@ import { formatMoney, formatMoneyShort, LADDER } from "../../shared/ladder.ts";
 import type { PlayerCard as Card } from "../../shared/types.ts";
 import { api } from "../lib/api.ts";
 import { Avatar, Name, Title } from "./Cosmetics.tsx";
+import { GiftPicker } from "./Gifts.tsx";
 import { RankBadge } from "./RankBadge.tsx";
 
 type Open = { id: string; anchor: DOMRect } | null;
@@ -70,7 +71,8 @@ export function cardTrigger(id: string | undefined) {
 
 const cache = new Map<string, { at: number; card: Card }>();
 
-export function PlayerCardHost({ me }: { me: string | null }) {
+export function PlayerCardHost({ me, owner }: { me: string | null; owner?: boolean }) {
+  const [giftTo, setGiftTo] = useState<{ id: string; name: string } | null>(null);
   const [open, setOpen] = useState<Open>(null);
   const [card, setCard] = useState<Card | null>(null);
   const [busy, setBusy] = useState(false);
@@ -139,7 +141,8 @@ export function PlayerCardHost({ me }: { me: string | null }) {
     };
   }, [open]);
 
-  if (!open) return null;
+  const picker = giftTo && <GiftPicker to={giftTo} onClose={() => setGiftTo(null)} />;
+  if (!open) return picker;
 
   const addFriend = async () => {
     if (!card) return;
@@ -216,6 +219,17 @@ export function PlayerCardHost({ me }: { me: string | null }) {
           {card.relation !== "self" && (
             <button className={`pcard-friend ${card.relation}`} disabled={busy || card.relation === "friend" || card.relation === "sent"} onClick={addFriend}>
               {card.relation === "friend" ? "✓ Friends" : card.relation === "sent" ? "Request sent" : card.relation === "received" ? "✓ Accept friend request" : "➕ Add friend"}
+            </button>
+          )}
+          {owner && card.relation !== "self" && (
+            <button
+              className="pcard-action"
+              onClick={() => {
+                setGiftTo({ id: card.id, name: card.name });
+                setOpen(null);
+              }}
+            >
+              🎁 Gift
             </button>
           )}
           {actions.map((a) => (

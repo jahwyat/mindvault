@@ -52,6 +52,8 @@ export interface Profile {
   reports?: number;
   /** May set question star ratings by hand. */
   canRate: boolean;
+  /** Gifts from the owner not yet shown to this player. */
+  gifts: { id: number; item: string }[];
   /** Spendable money for the shop. Lifetime earnings is the score and never goes down. */
   balance: number;
   cosmetics: Equipped;

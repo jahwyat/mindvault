@@ -13,7 +13,7 @@ import { importContent, loadContentCached } from "./content.ts";
 import { GameError } from "./engine.ts";
 import { authenticate, canRate, cleanName, cleanPin, createProfile, forgetDevice, getAvatar, getProfile, loginWithPin, lookupPlayer, playerCard, recentRuns, removeAvatar, renameProfile, setAvatar, setPin, signOutOthers, confirmPin } from "./profiles.ts";
 import { RoomManager } from "./coop.ts";
-import { buyLifelines, equip, openCase, shopState } from "./shop.ts";
+import { giftItem, markGiftsSeen, buyLifelines, equip, openCase, shopState } from "./shop.ts";
 import { mysteryDay, mysteryGuess } from "./mystery.ts";
 import { answerTrail, joinTrail, scratchTrail, setOut, towTrail, trailView } from "./trail.ts";
 import { mySubmissions, submitQuestion } from "./submissions.ts";
@@ -494,6 +494,16 @@ app.post<{ Params: { id: string }; Body: { action?: ReportAction } }>("/api/admi
   owner(req);
   resolveReport(db, req.params.id, req.body?.action as ReportAction);
   return openReports(db);
+});
+
+app.post<{ Params: { id: string }; Body: { item?: string } }>("/api/admin/gift/:id", async (req) => {
+  owner(req);
+  giftItem(db, req.params.id, String(req.body?.item ?? ""));
+  return { ok: true };
+});
+app.post<{ Body: { ids?: number[] } }>("/api/gifts/seen", async (req) => {
+  markGiftsSeen(db, auth(req), Array.isArray(req.body?.ids) ? req.body.ids : []);
+  return { ok: true };
 });
 
 // ---- safety: block, report, delete account ----

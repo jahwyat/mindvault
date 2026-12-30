@@ -1,6 +1,6 @@
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
-import { CASES, COSMETIC_BY_ID, RARITIES, caseItems, type CaseResult, type Cosmetic, type Rarity, type ShopState, type Slot } from "../../shared/cosmetics.ts";
+import { ADMIN_CLASS, byRarity, CASES, COSMETIC_BY_ID, RARITIES, caseItems, type CaseResult, type Cosmetic, type Rarity, type ShopState, type Slot } from "../../shared/cosmetics.ts";
 import { formatMoney, formatMoneyShort } from "../../shared/ladder.ts";
 import type { Profile } from "../../shared/types.ts";
 import type { Equipped } from "../../shared/cosmetics.ts";
@@ -288,7 +288,7 @@ function CasesTab({ shop, me, busy, onOpen, onInspect, viewing, setViewing }: { 
 
 function Locker({ shop, me, name, busy, onEquip, onShop, onInspect }: { shop: ShopState; me: Me; name: string; onInspect: (i: Cosmetic) => void; busy: boolean; onEquip: (i: Cosmetic, on: boolean) => void; onShop: () => void }) {
   const [expanded, setExpanded] = useState<Slot | null>(null);
-  const owned = shop.owned.map((id) => COSMETIC_BY_ID.get(id)).filter((c): c is Cosmetic => !!c);
+  const owned = shop.owned.map((id) => COSMETIC_BY_ID.get(id)).filter((c): c is Cosmetic => !!c).sort(byRarity);
   const anything = owned.length || Object.values(shop.freeCases).some((n) => n > 0) || Object.values(shop.lifelines).some((n) => (n ?? 0) > 0);
   if (!anything)
     return (
@@ -324,7 +324,7 @@ function Locker({ shop, me, name, busy, onEquip, onShop, onInspect }: { shop: Sh
                 return (
                   <div
                     key={item.id}
-                    className={`shop-card locker-card ${on ? "is-on" : ""} ${item.rarity ? `r-${item.rarity}` : ""}`}
+                    className={`shop-card locker-card ${on ? "is-on" : ""} ${item.rarity ? `r-${item.rarity}` : item.exclusive ? "r-admin" : ""}`}
                     style={item.rarity ? ({ "--r": RARITY[item.rarity].color } as React.CSSProperties) : undefined}
                   >
                     <button className="shop-preview inspectable" onClick={() => onInspect(item)} title="Inspect">
@@ -332,7 +332,7 @@ function Locker({ shop, me, name, busy, onEquip, onShop, onInspect }: { shop: Sh
                       <span className="inspect-hint" aria-hidden>🔍</span>
                     </button>
                     <div className="shop-card-foot">
-                      <span className="shop-item-label">{item.label}<span className="content-kind">{kindOf(item)}</span></span>
+                      <span className="shop-item-label">{item.label}<span className="content-kind">{item.exclusive ? `${ADMIN_CLASS} · ` : ""}{kindOf(item)}</span></span>
                       <button className={`btn small ${on ? "equipped" : ""}`} disabled={busy} onClick={() => onEquip(item, !on)}>{on ? "✓ Equipped" : "Equip"}</button>
                     </div>
                   </div>
@@ -513,7 +513,7 @@ export function Inspect({ item, me, owned, equipped, onEquip, onClose }: { item:
             <ItemPreview item={item} name={item.slot === "name" ? me.name : item.label} player={me} size={180} />
           </div>
         </div>
-        <div className="inspect-rarity">{r ? `${r.label}${r.id === "gold" ? " ★ Exceedingly rare" : ""}` : item.exclusive ? "✦ One of a kind" : item.rankTier !== undefined ? "Rank title" : "Shop item"}</div>
+        <div className="inspect-rarity">{r ? `${r.label}${r.id === "gold" ? " ★ Exceedingly rare" : ""}` : item.exclusive ? `✦ ${ADMIN_CLASS}` : item.rankTier !== undefined ? "Rank title" : "Shop item"}</div>
         <h3 className="inspect-name">{item.label}</h3>
         <div className="content-kind">{kindOf(item)}</div>
         <p className="muted small">{SLOT_BLURB[item.slot]}{item.rarity ? ` · ${caseName(item)}` : item.exclusive ? " · Exclusive, not in any case or shop" : item.rankTier !== undefined ? " · Earned by reaching this rank" : ""}</p>

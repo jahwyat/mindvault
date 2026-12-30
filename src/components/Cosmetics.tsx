@@ -36,7 +36,7 @@ export function Avatar({ player, size = 28 }: { player: Who; size?: number }) {
 export function Name({ name, style, id, children }: { name: string; style?: string | null; id?: string; children?: React.ReactNode }) {
   return (
     <span className={`nm ${style ?? ""} ${id ? "has-card" : ""}`} data-text={name} {...cardTrigger(id)}>
-      {children ?? name}
+      {style === "name-gilded" ? <i>{children ?? name}</i> : (children ?? name)}
     </span>
   );
 }

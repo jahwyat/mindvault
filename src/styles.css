@@ -1806,7 +1806,7 @@ button.play-mode:hover { transform: translateY(-2px); background: var(--mode-hov
 /* ---------- player card (hover a name or picture) ---------- */
 .nm.has-card { cursor: pointer; }
 .avatar { cursor: default; }
-.pcard { position: fixed; z-index: 900; width: min(320px, calc(100vw - 16px)); display: flex; flex-direction: column; gap: 10px; padding: 16px;
+.pcard { max-height: calc(100dvh - 16px); overflow-y: auto; position: fixed; z-index: 900; width: min(320px, calc(100vw - 16px)); display: flex; flex-direction: column; gap: 10px; padding: 16px;
   border-radius: 20px; background: rgba(14, 12, 30, 0.97); border: 1px solid rgba(255, 209, 102, 0.35);
   box-shadow: 0 24px 60px -16px rgba(0, 0, 0, 0.85), 0 0 0 1px rgba(255, 255, 255, 0.04) inset; animation: pcardIn 0.16s var(--ease); }
 @keyframes pcardIn { from { opacity: 0; transform: translateY(4px) scale(0.98); } }

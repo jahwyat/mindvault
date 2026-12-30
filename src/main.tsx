@@ -2,6 +2,7 @@ import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import "@fontsource-variable/outfit";
 import "./styles.css";
+import "./custom.css";
 import { App } from "./App.tsx";
 import { loadKeptCreds } from "./lib/api.ts";
 import { hideKeyboardBar, isApp } from "./lib/native.ts";

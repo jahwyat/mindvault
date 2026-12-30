@@ -24,6 +24,8 @@ export interface Cosmetic {
   grant?: { lifelines?: LifelineCounts; cash?: number };
   /** One-of-a-kind: not sold and not in any case; given out by hand (npm run admin -- give). */
   exclusive?: boolean;
+  /** The owner's own set: the owner can gift these to players from their profile card. */
+  custom?: boolean;
   /** Earned by reaching this rank (index into RANKS). */
   rankTier?: number;
   /** Answer effect (slot "answer"): goes off when you click an answer, and much bigger if it was right. */
@@ -195,6 +197,29 @@ RANKS.forEach((r, i) => COSMETICS.push({ id: rankTitleId(r), slot: "title", labe
 
 // ================================================================ Exclusives (hand-given, one owner)
 COSMETICS.push({ id: "title-primary-source", slot: "title", label: "Primary Source", value: "Primary Source", exclusive: true });
+/** "Admin" is the class only the owner has: their custom set and one-off items. */
+export const ADMIN_CLASS = "Admin";
+/** Best first: Admin, then gold down to blue, then rank titles from the top, then the rest. */
+export function byRarity(a: Cosmetic, b: Cosmetic): number {
+  const order = (c: Cosmetic) =>
+    c.exclusive ? 0 : c.rarity ? 5 - ["blue", "purple", "pink", "red", "gold"].indexOf(c.rarity) : c.rankTier !== undefined ? 7 - c.rankTier / 100 : 8;
+  return order(a) - order(b) || a.label.localeCompare(b.label);
+}
+
+export const CUSTOM_ITEMS: Cosmetic[] = (
+  [
+    ["name-gilded", "name", "Gilded Rainbow"],
+    ["name-imperator", "name", "Imperator"],
+    ["name-nebula", "name", "Nebula"],
+    ["name-dragonfire", "name", "Dragonfire"],
+    ["frame-archivist", "frame", "The Archivist"],
+    ["frame-illuminated", "frame", "Illuminated"],
+    ["frame-imperator", "frame", "Imperator Laurel"],
+    ["frame-horizon", "frame", "Event Horizon"],
+    ["frame-dragonfire", "frame", "Dragonfire"],
+  ] as const
+).map(([id, slot, label]) => ({ id, slot, label, exclusive: true, custom: true }));
+COSMETICS.push(...CUSTOM_ITEMS);
 
 /** Emoji each win effect throws on a correct answer. */
 export const FX_EMOJI: Record<string, string[]> = {

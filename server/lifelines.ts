@@ -216,3 +216,11 @@ export function crowdPoll(difficulty: number, correctIndex: number, removed: Set
   for (const i of order) if (left-- > 0) out[i]++;
   return out;
 }
+
+/** Lifelines handed out rather than bought (the owner's gifts). */
+export function addLifelines(db: DB, profileId: string, kind: string, n: number) {
+  db.prepare(
+    `INSERT INTO lifelines (profile_id, kind, count) VALUES (?, ?, ?)
+     ON CONFLICT(profile_id, kind) DO UPDATE SET count = count + excluded.count`,
+  ).run(profileId, kind, n);
+}

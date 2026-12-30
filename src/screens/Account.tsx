@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { COSMETIC_BY_ID, RUNS_PER_RANDOM_CASE, WINS_PER_FREE_CASE, type Cosmetic } from "../../shared/cosmetics.ts";
+import { byRarity, COSMETIC_BY_ID, RUNS_PER_RANDOM_CASE, WINS_PER_FREE_CASE, type Cosmetic } from "../../shared/cosmetics.ts";
 import { LADDER, formatMoney, formatMoneyShort } from "../../shared/ladder.ts";
 import type { Category, Profile, RecentRun } from "../../shared/types.ts";
 import { api } from "../lib/api.ts";
@@ -48,10 +48,8 @@ export function Account({ profile, categories, onProfile, onShop, onBack }: Prop
     api.recentRuns().then(setRuns, () => setRuns([]));
     api.shop().then((s) => setOwned(s.owned), () => {});
   }, []);
-  // Case and special titles first, then rank titles from your highest rank down.
-  const titles = (owned.map((id) => COSMETIC_BY_ID.get(id)).filter((c) => c?.slot === "title") as Cosmetic[]).sort((a, b) =>
-    a.rankTier === undefined ? -1 : b.rankTier === undefined ? 1 : b.rankTier - a.rankTier,
-  );
+  // Best first: Admin, case rarities, then rank titles from your highest rank down.
+  const titles = (owned.map((id) => COSMETIC_BY_ID.get(id)).filter((c) => c?.slot === "title") as Cosmetic[]).sort(byRarity);
   const pickTitle = (id: string | null) => act(async () => (await api.equip("title", id), api.me()));
   useKeys((k) => {
     if (k === "escape" && !editing) return onBack(), true;

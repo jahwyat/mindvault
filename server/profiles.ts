@@ -243,6 +243,7 @@ export function getProfile(db: DB, id: string): Profile | null {
     hasApple: !!db.prepare("SELECT 1 FROM apple_ids WHERE profile_id = ?").get(id),
     reports: r.is_admin ? (db.prepare("SELECT COUNT(DISTINCT reported) n FROM player_reports").get() as { n: number }).n : undefined,
     canRate: canRate(r.name as string),
+    gifts: db.prepare("SELECT id, item_id AS item FROM gifts WHERE profile_id = ? AND seen = 0 ORDER BY id").all(id) as unknown as { id: number; item: string }[],
     balance: r.balance as number,
     cosmetics: {
       name: r.equip_name as string | null,

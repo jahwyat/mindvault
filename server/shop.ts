@@ -3,7 +3,7 @@ import { randomInt } from "node:crypto";
 import { CASES, COSMETIC_BY_ID, NO_COSMETICS, RARITIES, caseItems, type CaseResult, type Equipped, type Rarity, type ShopState, type Slot } from "../shared/cosmetics.ts";
 import { tx, type DB } from "./db.ts";
 import { GameError } from "./engine.ts";
-import { MAX_STACK, buyLifeline, lifelineCounts } from "./lifelines.ts";
+import { MAX_STACK, addLifelines, buyLifeline, lifelineCounts } from "./lifelines.ts";
 import { isLifeline } from "../shared/lifelines.ts";
 
 export function buyLifelines(db: DB, profileId: string, kind: unknown, qty: unknown): ShopState {
@@ -49,6 +49,32 @@ export function equip(db: DB, profileId: string, slot: Slot, itemId: string | nu
   }
   db.prepare(`UPDATE profiles SET ${column} = ? WHERE id = ?`).run(itemId, profileId);
   return shopState(db, profileId);
+}
+
+/**
+ * The owner hands a player any item ("case:<id>" for a free case). Cosmetics land in the locker unequipped,
+ * packs are used on the spot, and the player is told next time they're on the menu.
+ */
+export function giftItem(db: DB, profileId: string, itemId: string) {
+  if (!db.prepare("SELECT 1 FROM profiles WHERE id = ?").get(profileId)) throw new GameError("No such player.", 404);
+  const caseId = itemId.startsWith("case:") ? itemId.slice(5) : null;
+  const item = COSMETIC_BY_ID.get(itemId);
+  if (caseId ? !CASES.some((c) => c.id === caseId) : !item) throw new GameError("No such item.");
+  if (item && item.slot !== "drop" && owns(db, profileId, itemId)) throw new GameError("They already have that.");
+  tx(db, () => {
+    if (caseId) grantFreeCase(db, profileId, caseId);
+    else if (item!.slot !== "drop") db.prepare("INSERT INTO inventory (profile_id, item_id, acquired_at, source) VALUES (?, ?, ?, 'gift')").run(profileId, itemId, Date.now());
+    else {
+      if (item!.grant?.cash) db.prepare("UPDATE profiles SET balance = balance + ? WHERE id = ?").run(item!.grant.cash, profileId);
+      for (const [kind, n] of Object.entries(item!.grant?.lifelines ?? {})) addLifelines(db, profileId, kind, n as number);
+    }
+    db.prepare("INSERT INTO gifts (profile_id, item_id, created_at) VALUES (?, ?, ?)").run(profileId, itemId, Date.now());
+  });
+}
+
+export function markGiftsSeen(db: DB, profileId: string, ids: number[]) {
+  const mark = db.prepare("UPDATE gifts SET seen = 1 WHERE id = ? AND profile_id = ?");
+  for (const id of ids.slice(0, 100)) mark.run(Number(id), profileId);
 }
 
 /** Roll a rarity with the published odds, using basis points and a crypto RNG. */

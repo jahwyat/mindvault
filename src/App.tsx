@@ -24,6 +24,7 @@ import { VsGame } from "./screens/VsGame.tsx";
 import { CreatePinPrompt, SettingsButton } from "./components/Settings.tsx";
 import { BrainBackdrop } from "./components/BrainBackdrop.tsx";
 import { Intro, shouldShowIntro } from "./components/Intro.tsx";
+import { GiftPopup } from "./components/Gifts.tsx";
 import { NotifyPrompt } from "./components/NotifyPrompt.tsx";
 import { PlayerCardHost } from "./components/PlayerCard.tsx";
 
@@ -426,8 +427,9 @@ export function App() {
       </main>
       </ShopContext.Provider>
       {toast && <div className="toast" role="status">{toast}</div>}
-      {profile && <PlayerCardHost me={profile.id} />}
+      {profile && <PlayerCardHost me={profile.id} owner={profile.reports !== undefined} />}
       {isApp && profile && screen.name === "menu" && <NotifyPrompt profile={profile} />}
+      {profile && screen.name === "menu" && <GiftPopup profile={profile} onDone={refreshProfile} />}
       {friendsOpen && profile && (
         <FriendsDrawer
           profile={profile}

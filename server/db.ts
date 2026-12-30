@@ -423,6 +423,16 @@ const MIGRATIONS: string[] = [
     updated_at INTEGER NOT NULL
   );
   `,
+  // Things the owner gave a player, so their app can tell them.
+  `
+  CREATE TABLE gifts (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    profile_id TEXT NOT NULL REFERENCES profiles(id) ON DELETE CASCADE,
+    item_id TEXT NOT NULL,
+    created_at INTEGER NOT NULL,
+    seen INTEGER NOT NULL DEFAULT 0
+  );
+  `,
 ];
 
 export function openDb(file = process.env.MINDVAULT_DB ?? resolve("data/mindvault.db")): DB {

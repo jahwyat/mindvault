@@ -1,5 +1,6 @@
 // "Write a question" box in the corner of the main menu: collapsed to a small button, expands into a form.
 import { useEffect, useState } from "react";
+import { createPortal } from "react-dom";
 import type { Category } from "../../shared/types.ts";
 import type { MySubmission } from "../../shared/submissions.ts";
 import { api } from "../lib/api.ts";
@@ -44,15 +45,17 @@ export function QuestionBox({ categories }: { categories: Category[] }) {
     }
   };
 
+  // Portaled to the body so it's placed against the screen, level with the top-right icons on phones.
   if (!open)
-    return (
-      <button className="qbox-toggle" onClick={() => { sfx.click(); setOpen(true); setSent(false); }} title="Write your own question">
+    return createPortal(
+      <button className="qbox-toggle" onClick={() => { sfx.click(); setOpen(true); setSent(false); }} title="Write your own question" aria-label="Write a question">
         ✍️ <span>Write a question</span>
-      </button>
+      </button>,
+      document.body,
     );
 
   const catName = (id: string) => categories.find((c) => c.id === id)?.name ?? id;
-  return (
+  return createPortal(
     <div className="qbox" role="dialog" aria-label="Write a question">
       <header className="qbox-head">
         <b>✍️ Write a question</b>
@@ -104,6 +107,7 @@ export function QuestionBox({ categories }: { categories: Category[] }) {
           ))}
         </div>
       )}
-    </div>
+    </div>,
+    document.body,
   );
 }

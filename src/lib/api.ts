@@ -120,7 +120,11 @@ export const api = {
   },
   signOutOthers: (pin: string) => req<unknown>("POST", "/api/devices/signout-others", { pin, passkey: load<string | null>("passkey", null) }),
   setPin: (pin: string, current?: string) => req<Profile>("PUT", "/api/profiles/me/pin", { pin, current }),
+  pushRegister: (token: string) => req("POST", "/api/push", { token }),
   async logout() {
+    // This phone stops getting invites for the account it is leaving.
+    const push = await kept("push");
+    if (push) await req("DELETE", "/api/push", { token: push }).catch(() => {});
     await req("POST", "/api/logout").catch(() => {});
     clearCreds();
   },

@@ -1,3 +1,4 @@
+import { haptic } from "./native.ts";
 // Screen-level juice: flying coins, shakes, haptics. All DOM/WAAPI, no assets.
 const reduced = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
 
@@ -68,6 +69,7 @@ export function pulse(el: Element | null) {
 }
 
 export function vibrate(pattern: number | number[]) {
+  if (haptic(pattern)) return;
   try {
     navigator.vibrate?.(pattern);
   } catch {

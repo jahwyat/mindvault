@@ -120,7 +120,7 @@ export function deleteAccount(db: DB, id: string) {
       if (q) db.prepare("UPDATE questions SET status = 'retired', explanation = ? WHERE id = ?").run(q.explanation.replace(/\s*\(Written by .*\)\s*$/, ""), `community-${s.id}`);
     }
     db.prepare("DELETE FROM run_answers WHERE run_id IN (SELECT id FROM runs WHERE profile_id = ?)").run(id);
-    for (const table of ["runs", "category_stats", "seen_questions", "question_reports", "profile_tokens", "inventory", "case_openings", "case_tokens", "avatars", "lifelines", "mystery_plays", "question_submissions", "trail_runs", "trail_stamps", "trail_streaks", "passkeys", "apple_ids"])
+    for (const table of ["runs", "category_stats", "seen_questions", "question_reports", "profile_tokens", "inventory", "case_openings", "case_tokens", "avatars", "lifelines", "mystery_plays", "question_submissions", "trail_runs", "trail_stamps", "trail_streaks", "passkeys", "apple_ids", "push_tokens"])
       db.prepare(`DELETE FROM ${table} WHERE profile_id = ?`).run(id);
     db.prepare("DELETE FROM friends WHERE requester = ? OR addressee = ?").run(id, id);
     db.prepare("DELETE FROM blocks WHERE blocker = ? OR blocked = ?").run(id, id);

@@ -3,5 +3,6 @@
   "appName": "Mindvault",
   "webDir": "dist",
   "backgroundColor": "#000000",
-  "ios": { "contentInset": "never", "preferredContentMode": "mobile" }
+  "ios": { "contentInset": "never", "preferredContentMode": "mobile" },
+  "plugins": { "Keyboard": { "resize": "native", "style": "DARK" }, "PushNotifications": { "presentationOptions": ["banner", "list", "sound"] } }
 }

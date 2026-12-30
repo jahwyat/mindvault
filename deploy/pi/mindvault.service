@@ -14,6 +14,7 @@ Environment=PUBLIC_URL=https://mindvault.lol
 Environment=MINDVAULT_DB=/home/jahwyat/mindvault/data/mindvault.db
 # Written by deploy/pi/set-mail.sh; the leading "-" means it is fine if it isn't there.
 EnvironmentFile=-/home/jahwyat/mindvault/data/mail.env
+EnvironmentFile=-/home/jahwyat/mindvault/data/push.env
 ExecStart=/usr/bin/node --import tsx server/index.ts
 Restart=always
 RestartSec=3

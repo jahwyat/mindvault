@@ -115,19 +115,23 @@ export class SqliteQuestionSource implements QuestionSource {
     const all = FALLBACK_ORDER(difficulty);
     const near = all.filter((d) => Math.abs(d - difficulty) <= 1);
     const stmts = new Map(order.map((k) => [k, query(k)]));
-    const tryKinds = (diffs: number[], ok: (r: Record<string, string | number>) => boolean) => {
-      for (const kind of order) {
+    const tryKinds = (diffs: number[], ok: (r: Record<string, string | number>) => boolean, kinds = order) => {
+      for (const kind of kinds) {
         const r = this.pickKind(stmts.get(kind)!, ids, categories, diffs, ex, avoidCategory);
         if (r && ok(r)) return toStored(r);
       }
       return null;
     };
+    // 0. Something new at exactly the rung's difficulty, so the stars climb with the ladder (user, 2026-12-29).
     // 1. Something new at about the right difficulty, of any kind.
     // 2. Else an old question at about the right difficulty that nobody here has seen for a couple of days.
     //    The player asked for this (2026-12-12): an easy repeat now and then beats ★4s on the first rungs.
     // 3. Else something new at any difficulty, and failing that the stalest repeat of all.
     const staleBefore = Date.now() - REPEAT_AFTER_MS;
-    return tryKinds(near, (r) => (r.seen as number) === 0)
+    // Rulers only take part here on their own roll, so this doesn't raise their share.
+    const exactKinds = order.filter((k) => k !== "rulers" || order[0] === "rulers");
+    return tryKinds([difficulty], (r) => (r.seen as number) === 0, exactKinds)
+      ?? tryKinds(near, (r) => (r.seen as number) === 0)
       ?? tryKinds(near, (r) => (r.seen as number) < staleBefore)
       ?? tryKinds(all, (r) => (r.seen as number) === 0)
       ?? tryKinds(all, () => true)

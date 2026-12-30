@@ -44,7 +44,23 @@ function Clip({ kind }: { kind: "tall" | "wide" }) {
     play();
     const events = ["visibilitychange", "pageshow", "touchend", "click"];
     for (const e of events) window.addEventListener(e, play, true);
+    // On PC the picture can stick after a window goes fullscreen, while the video still says it's playing.
+    // If no new frame arrives for two checks in a row, load the clip again.
+    let frames = -1;
+    let stuck = 0;
+    const watch = setInterval(() => {
+      if (document.hidden || video.paused) return void (stuck = 0);
+      const now = video.getVideoPlaybackQuality?.().totalVideoFrames;
+      if (now === undefined) return;
+      stuck = now === frames ? stuck + 1 : 0;
+      frames = now;
+      if (stuck < 2) return;
+      stuck = 0;
+      video.load();
+      play();
+    }, 2000);
     return () => {
+      clearInterval(watch);
       for (const e of events) window.removeEventListener(e, play, true);
     };
   }, [video]);

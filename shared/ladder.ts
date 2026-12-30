@@ -13,7 +13,7 @@ export const LADDER: readonly Rung[] = [
   { prize: 5_000, difficulty: 2, timeLimitMs: 15_000 },
   { prize: 10_000, difficulty: 2, timeLimitMs: 20_000 },
   { prize: 25_000, difficulty: 2, timeLimitMs: 20_000 },
-  { prize: 50_000, difficulty: 2, timeLimitMs: 20_000 },
+  { prize: 50_000, difficulty: 3, timeLimitMs: 20_000 },
   { prize: 100_000, difficulty: 3, timeLimitMs: 20_000 },
   { prize: 250_000, difficulty: 4, timeLimitMs: 20_000 },
   { prize: 500_000, difficulty: 4, timeLimitMs: 25_000 },

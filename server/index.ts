@@ -22,8 +22,9 @@ import { answer, cancel, challenge, getMatch, listMatches, nextQuestion, respond
 import type { QuestionDraft } from "../shared/submissions.ts";
 import { isLifeline } from "../shared/lifelines.ts";
 import type { Slot } from "../shared/cosmetics.ts";
-import { gmailSender, reportMailer } from "./mail.ts";
+import { gmailSender, reportMailer, submissionMailer } from "./mail.ts";
 import { SqliteQuestionSource, rateQuestion, relearnDifficulty } from "./questions.ts";
+import { apnsDeliver, pushTo, removePushToken, savePushToken } from "./push.ts";
 import { RunManager } from "./runs.ts";
 import type { Category, ReportAction, ServerConfig } from "../shared/types.ts";
 
@@ -55,6 +56,8 @@ console.log(`[content] difficulty learned from play for ${relearnDifficulty(db)}
 setInterval(() => relearnDifficulty(db), 60 * 60_000).unref();
 
 const mailReport = reportMailer(db, gmailSender());
+const mailSubmission = submissionMailer(db, gmailSender());
+const deliver = apnsDeliver();
 const source = new SqliteQuestionSource(db);
 const runs = new RunManager(db, source);
 const rooms = new RoomManager(db, source);
@@ -257,6 +260,19 @@ app.post<{ Body: { passkey?: string | null; pin?: string } }>("/api/devices/sign
   limit(req, "login", 20);
   confirmPin(db, id, req.body?.pin, req.ip);
   signOutOthers(db, id, callerToken(req)!, req.body?.passkey ?? null);
+  // Signed-out phones stop getting invites; this one re-registers when the app next opens.
+  db.prepare("DELETE FROM push_tokens WHERE profile_id = ?").run(id);
+  return { ok: true };
+});
+
+app.post<{ Body: { token?: string } }>("/api/push", async (req) => {
+  const id = auth(req);
+  limit(req, "push", 100);
+  savePushToken(db, id, req.body?.token);
+  return { ok: true };
+});
+app.delete<{ Body: { token?: string } }>("/api/push", async (req) => {
+  removePushToken(db, auth(req), req.body?.token);
   return { ok: true };
 });
 
@@ -335,7 +351,9 @@ app.get("/api/questions/mine", async (req) => mySubmissions(db, auth(req)));
 app.post<{ Body: QuestionDraft }>("/api/questions/submit", async (req) => {
   const id = auth(req);
   limit(req, "submit-question", 40);
-  return submitQuestion(db, id, req.body ?? ({} as QuestionDraft));
+  const mine = submitQuestion(db, id, req.body ?? ({} as QuestionDraft));
+  void mailSubmission(id); // not awaited, like report emails
+  return mine;
 });
 
 // ---- daily mystery ----
@@ -406,7 +424,10 @@ app.get("/api/invites", async (req) => rooms.invitesFor(auth(req)));
 app.post<{ Params: { code: string }; Body: { friendId?: string } }>("/api/rooms/:code/invite", async (req) => {
   const id = auth(req);
   limit(req, "room-invite", 100);
-  rooms.invite(req.params.code, id, String(req.body?.friendId ?? ""));
+  const friendId = String(req.body?.friendId ?? "");
+  const from = rooms.invite(req.params.code, id, friendId);
+  // Not awaited: the host shouldn't wait on Apple.
+  if (from) void pushTo(db, deliver, friendId, { title: "Co-op invite", body: `${from} invited you to play Mindvault`, room: req.params.code.toUpperCase() });
   return { ok: true };
 });
 app.delete<{ Params: { code: string } }>("/api/invites/:code", async (req) => {

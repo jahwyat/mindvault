@@ -1,3 +1,4 @@
+import { createPortal } from "react-dom";
 // Top-right ⚙ panel: sound, account (change PIN, sign out), about/credits.
 import { AppleLogo } from "./AppleLogo.tsx";
 import { useEffect, useState } from "react";
@@ -32,7 +33,7 @@ export function SettingsButton(props: Props) {
         )}
         <button className="icon-btn" onClick={() => { sfx.click(); setOpen(true); }} aria-label="Settings" title="Settings">⚙{(props.profile?.reports ?? 0) > 0 && <span className="icon-badge">{props.profile!.reports}</span>}</button>
       </div>
-      {open && <SettingsPanel {...props} onClose={() => setOpen(false)} />}
+      {open && createPortal(<SettingsPanel {...props} onClose={() => setOpen(false)} />, document.body)}
     </>
   );
 }
@@ -91,7 +92,7 @@ function SettingsPanel({ profile, muted, onMuted, onProfile, onSignedOut, onClos
         <header className="modal-head">
           {view !== "main" ? <button className="btn ghost small" onClick={() => setView("main")}>← Back</button> : <span />}
           <h3>{view === "pin" ? "Change PIN" : view === "signout" ? "Sign out" : view === "delete" ? "Delete account" : view === "others" ? "Sign out other devices" : view === "apple" ? "Link Apple" : "Settings"}</h3>
-          <button className="btn ghost small" onClick={onClose} aria-label="Close">✕</button>
+          <button className="btn ghost small panel-x" data-close onClick={onClose} aria-label="Close">✕</button>
         </header>
 
         {view === "main" && (
@@ -123,7 +124,7 @@ function SettingsPanel({ profile, muted, onMuted, onProfile, onSignedOut, onClos
                     <span><AppleLogo />Sign in with Apple next time</span>
                   </button>
                 )}
-                {isApp && <Reminder />}
+                {isApp && profile && <Reminder dailies={profile} />}
                 <button className="setting-action" onClick={() => { setDone(null); setView("others"); }}>
                   <span>🛡 Sign out all other devices</span>
                   <span className="muted small">If someone else got in. Change your PIN too.</span>
@@ -307,7 +308,7 @@ function Reports() {
   );
 }
 
-function Reminder() {
+function Reminder({ dailies }: { dailies: Profile }) {
   const [on, setOn] = useState(false);
   const [error, setError] = useState<string | null>(null);
   useEffect(() => {
@@ -316,8 +317,8 @@ function Reminder() {
   return (
     <>
       <label className="setting-action setting-toggle">
-        <span>🔔 Daily reminder at 6pm</span>
-        <input type="checkbox" checked={on} onChange={() => setReminder(!on).then(setOn, (e: Error) => setError(e.message))} />
+        <span>🔔 Daily and streak reminders (6pm)</span>
+        <input type="checkbox" checked={on} onChange={() => setReminder(!on, dailies).then(setOn, (e: Error) => setError(e.message))} />
       </label>
       {error && <p className="error small">{error}</p>}
     </>

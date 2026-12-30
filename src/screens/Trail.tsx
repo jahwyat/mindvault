@@ -1,5 +1,6 @@
 // Mystery Road Trip: a weekly drive across countries. Five questions a day keep the gas and snacks coming,
 // and the daily hooks (road streak, passport stamps, scratch cards) make every day worth showing up for.
+import { isApp } from "../lib/native.ts";
 import { useEffect, useRef, useState } from "react";
 import { formatMoney } from "../../shared/ladder.ts";
 import type { TrailAnswerResult, TrailDayLog, TrailQuestion, TrailView } from "../../shared/trail.ts";
@@ -83,6 +84,12 @@ export function Trail({ profile, onBack, onGift }: Props) {
     else if (shown.view.run?.status === "dead") shake(document.body, 0.6);
   };
 
+  // On the road with a question up: phones show only what you need to answer it.
+  const driving = !!view?.run && (!!shown || (view.run.today === "playing" && !!view.run.question));
+  useEffect(() => {
+    if (driving) scrollTo(0, 0);
+  }, [driving]);
+
   if (!view)
     return (
       <div className="screen center">
@@ -94,9 +101,9 @@ export function Trail({ profile, onBack, onGift }: Props) {
   const v = shown ? { ...view, run: view.run && { ...view.run, food: shown.view.run!.food, fuel: shown.view.run!.fuel } } : view;
 
   return (
-    <div className="screen trail">
+    <div className={`screen trail ${driving ? "driving" : ""}`}>
       <header className="trail-head">
-        <button className="btn ghost" data-back onClick={onBack}>← Back</button>
+        <button className="btn ghost" data-back onClick={onBack} aria-label="Back">← Back</button>
         <div className="trail-title">
           <h2>🚗 Mystery Road Trip</h2>
           <div className="trail-sub">
@@ -129,7 +136,7 @@ export function Trail({ profile, onBack, onGift }: Props) {
           <p className="muted">
             Today's leg burns {view.rules.dayCost} ⛽ and {view.rules.dayCost} 🍔. Then five timed questions about where you are fill the car back up.
           </p>
-          <button className="btn play" disabled={busy} onClick={() => (sfx.select(), act(api.trailSetOut))} autoFocus>
+          <button className="btn play" disabled={busy} onClick={() => (sfx.select(), act(api.trailSetOut))} autoFocus={!isApp}>
             <span>HIT THE ROAD</span>
           </button>
         </section>
@@ -401,7 +408,7 @@ function AnswerReveal({ r, question, onNext }: { r: TrailAnswerResult; question:
         <b>{r.correct ? "✓ Right!" : r.timedOut ? "⏱ Too slow" : "✗ Not quite"}</b> {r.explain}
         {r.cash > 0 && <span className="trail-gain">{gain}{gain && " · "}+{formatMoney(r.cash)}</span>}
       </div>
-      <button className="btn primary" onClick={onNext} autoFocus>
+      <button className="btn primary" onClick={onNext} autoFocus={!isApp}>
         {nextLabel} <kbd>Enter</kbd>
       </button>
     </section>
@@ -425,7 +432,7 @@ function JoinCard({ view, busy, onJoin }: { view: TrailView; busy: boolean; onJo
         <li>Reach {view.end} by Sunday for {formatMoney(view.rules.arrivalBonus)}+ and a <b>free case</b>.</li>
       </ul>
       {late && <p className="muted small">The convoy left on Monday. Join now and you pick up the road in {view.known[view.known.length - 1]}.</p>}
-      <button className="btn play" disabled={busy} onClick={onJoin} autoFocus>
+      <button className="btn play" disabled={busy} onClick={onJoin} autoFocus={!isApp}>
         <span>JOIN THE ROAD TRIP</span>
       </button>
     </section>

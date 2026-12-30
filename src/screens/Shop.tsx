@@ -32,9 +32,12 @@ interface Props {
 const RARITY = Object.fromEntries(RARITIES.map((r, i) => [r.id, { ...r, tier: i }])) as Record<Rarity, (typeof RARITIES)[number] & { tier: number }>;
 const SLOT_LABEL: Record<Slot, string> = { name: "Name styles", title: "Titles", frame: "Picture outlines", icon: "Icons", fx: "Win effects", answer: "Answer effects", drop: "Packs" };
 
+/** The last shop seen, per player: shown at once while the fresh one loads. */
+const lastShop = new Map<string, ShopState>();
+
 export function Shop({ profile, onBack, initialTab = "cases", mode = "shop", onShop, overlay = false }: Props) {
   const [tab, setTab] = useState<Tab>(mode === "locker" ? "locker" : initialTab);
-  const [shop, setShop] = useState<ShopState | null>(null);
+  const [shop, setShop] = useState<ShopState | null>(() => lastShop.get(profile.id) ?? null);
   const [error, setError] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
   const [opening, setOpening] = useState<CaseResult | null>(null);
@@ -44,6 +47,9 @@ export function Shop({ profile, onBack, initialTab = "cases", mode = "shop", onS
   useEffect(() => {
     api.shop().then(setShop, (e) => setError((e as Error).message));
   }, []);
+  useEffect(() => {
+    if (shop) lastShop.set(profile.id, shop);
+  }, [shop, profile.id]);
   useKeys((k) => {
     if (k !== "escape" || opening || inspecting) return;
     if (viewingCase) return setViewingCase(null), true; // step out of a case first

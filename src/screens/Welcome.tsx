@@ -127,7 +127,7 @@ export function Welcome({ onSignedIn }: Props) {
           <form onSubmit={submitName} className="welcome-form">
             {apple && <button type="button" className="btn apple big" disabled={busy} onClick={useApple}><AppleLogo />Sign in with Apple</button>}
             <label htmlFor="name">What's your name?</label>
-            <input id="name" autoFocus autoComplete="username" maxLength={20} placeholder="Your name" value={name} onChange={(e) => setName(e.target.value)} />
+            <input id="name" autoFocus={!isApp} autoComplete="username" maxLength={20} placeholder="Your name" value={name} onChange={(e) => setName(e.target.value)} />
             <button className="btn primary big" disabled={!name.trim() || busy}>{busy ? "…" : "Continue"}</button>
             {passkeys && <button type="button" className="btn" disabled={busy} onClick={usePasskey}>Sign in with {PASSKEY_NAME}</button>}
             {error && <p className="error">{error}</p>}
@@ -234,7 +234,7 @@ function NewName({ ticket, onSignedIn }: { ticket: string; onSignedIn: (p: Profi
       }}
     >
       <label htmlFor="newname">Pick your player name</label>
-      <input id="newname" autoFocus maxLength={20} placeholder="Your name" value={name} onChange={(e) => setName(e.target.value)} />
+      <input id="newname" autoFocus={!isApp} maxLength={20} placeholder="Your name" value={name} onChange={(e) => setName(e.target.value)} />
       <button className="btn primary big" disabled={!name.trim()}>Start playing</button>
       {error && <p className="error">{error}</p>}
     </form>
@@ -248,7 +248,7 @@ function LinkExisting({ ticket, onSignedIn }: { ticket: string; onSignedIn: (p: 
   return (
     <div className="welcome-form">
       <label htmlFor="oldname">Your player name, then your PIN</label>
-      <input id="oldname" autoFocus maxLength={20} placeholder="Your name" value={name} onChange={(e) => setName(e.target.value)} />
+      <input id="oldname" autoFocus={!isApp} maxLength={20} placeholder="Your name" value={name} onChange={(e) => setName(e.target.value)} />
       <PinInput
         errorKey={errorKey}
         disabled={!name.trim()}

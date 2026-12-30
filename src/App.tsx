@@ -2,7 +2,8 @@ import { useCallback, useEffect, useState } from "react";
 import type { Category, Profile, RunSummary, StartRunResponse } from "../shared/types.ts";
 import { ApiError, api, clearCreds, hasCreds } from "./lib/api.ts";
 import { sfx } from "./lib/audio.ts";
-import { APP_VERSION, isApp } from "./lib/native.ts";
+import { APP_VERSION, isApp, setReminder, syncReminders } from "./lib/native.ts";
+import { listenForPush, registerPush } from "./lib/push.ts";
 import { load, save } from "./lib/storage.ts";
 import { useSwipeBack } from "./lib/swipeBack.ts";
 import { Welcome } from "./screens/Welcome.tsx";
@@ -165,6 +166,34 @@ export function App() {
     return () => clearInterval(t);
   }, [screen.name, refreshProfile]);
 
+  // iPhone notifications: keep reminders matched to today's progress, and open invites when tapped.
+  const [tapped, setTapped] = useState<string | null>(null);
+  useEffect(() => listenForPush(setTapped), []);
+  useEffect(() => {
+    if (!tapped || !profile || screen.name === "loading") return;
+    setTapped(null);
+    home(tapped);
+  }, [tapped, profile, screen.name, home]);
+  useEffect(() => {
+    if (profile) void syncReminders(profile);
+  }, [profile?.id, profile?.mysteryDone, profile?.trailDone, profile?.roadStreak]);
+  // The permission prompt waits until co-op or friends, where its reason is obvious.
+  const social = screen.name === "room" || screen.name === "friends";
+  useEffect(() => {
+    if (profile) void registerPush(social);
+  }, [profile?.id, social]);
+  useEffect(() => {
+    if (!isApp) return;
+    const back = () => {
+      if (document.visibilityState === "visible" && hasCreds()) void api.me().then((p) => (setProfile(p), syncReminders(p)), () => {});
+    };
+    document.addEventListener("visibilitychange", back);
+    return () => document.removeEventListener("visibilitychange", back);
+  }, []);
+  useEffect(() => {
+    if (screen.name === "menu") refreshProfile();
+  }, [screen.name, refreshProfile]);
+
   const updateSelected = (ids: string[]) => {
     setSelected(ids);
     save("categories", ids);
@@ -176,6 +205,7 @@ export function App() {
   };
 
   const signedOut = () => {
+    if (isApp) void setReminder(false);
     setProfile(null);
     setPath("/");
     setScreen({ name: "welcome" });

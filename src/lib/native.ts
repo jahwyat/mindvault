@@ -1,8 +1,10 @@
 // The few things that differ inside the iPhone app. On the website every one of these is a no-op.
 import { Capacitor, registerPlugin } from "@capacitor/core";
-import { Haptics, NotificationType } from "@capacitor/haptics";
+import { Haptics, ImpactStyle, NotificationType } from "@capacitor/haptics";
+import { Keyboard } from "@capacitor/keyboard";
 import { LocalNotifications } from "@capacitor/local-notifications";
 import { Preferences } from "@capacitor/preferences";
+import { REMINDER_DAYS, reminderPlan, type Dailies } from "./reminders.ts";
 
 /** Sent to the server so it can ask old installs to update. Raise with each App Store release that needs it. */
 export const APP_VERSION = 1;
@@ -42,15 +44,43 @@ export const buzz = (ok: boolean) => {
   if (Capacitor.isNativePlatform()) void Haptics.notification({ type: ok ? NotificationType.Success : NotificationType.Error }).catch(() => {});
 };
 
-const REMINDER = 1;
-export const reminderOn = async () => (await LocalNotifications.getPending().catch(() => ({ notifications: [] }))).notifications.some((n) => n.id === REMINDER);
-/** An opt-in nudge at 6pm each day. */
-export async function setReminder(on: boolean): Promise<boolean> {
-  await LocalNotifications.cancel({ notifications: [{ id: REMINDER }] }).catch(() => {});
-  if (!on) return false;
-  if ((await LocalNotifications.requestPermissions()).display !== "granted") throw new Error("Allow notifications for Mindvault in the iPhone's Settings first.");
-  await LocalNotifications.schedule({
-    notifications: [{ id: REMINDER, title: "Today's Daily Mystery is waiting", body: "And your Road Trip could use a few miles.", schedule: { on: { hour: 18, minute: 0 } } }],
-  });
+/** Safari's grey bar of arrows and a checkmark above the keyboard makes the app feel like a web page. */
+export const hideKeyboardBar = () => {
+  if (Capacitor.isNativePlatform()) void Keyboard.setAccessoryBarVisible({ isVisible: false }).catch(() => {});
+};
+
+/** The iPhone has no web vibration: a list of pulses becomes the "that's wrong" buzz, a single one a tap. */
+export const haptic = (pattern: number | number[]) => {
+  if (!Capacitor.isNativePlatform()) return false;
+  if (Array.isArray(pattern)) buzz(false);
+  else void Haptics.impact({ style: pattern >= 30 ? ImpactStyle.Medium : ImpactStyle.Light }).catch(() => {});
   return true;
+};
+
+/** A light tap, for "let go now and it happens". */
+export const tick = () => {
+  if (Capacitor.isNativePlatform()) void Haptics.impact({ style: ImpactStyle.Light }).catch(() => {});
+};
+
+const IDS = Array.from({ length: REMINDER_DAYS }, (_, i) => ({ id: i + 1 }));
+export async function reminderOn() {
+  const choice = await kept("reminder");
+  if (choice) return choice === "1";
+  // Installs from before the choice was saved had one repeating reminder.
+  return (await LocalNotifications.getPending().catch(() => ({ notifications: [] }))).notifications.some((n) => n.id === 1);
+}
+const schedule = (dailies: Dailies) => LocalNotifications.schedule({ notifications: reminderPlan(dailies).map(({ at, ...n }) => ({ ...n, schedule: { at } })) });
+/** Re-plans the week from today's progress. Does nothing unless the player opted in. */
+export async function syncReminders(dailies: Dailies) {
+  if (!isApp || !(await reminderOn())) return;
+  await LocalNotifications.cancel({ notifications: IDS }).catch(() => {});
+  await schedule(dailies).catch(() => {});
+}
+/** An opt-in nudge at 6pm, worded around what's left to do. */
+export async function setReminder(on: boolean, dailies?: Dailies): Promise<boolean> {
+  if (on && (await LocalNotifications.requestPermissions()).display !== "granted") throw new Error("Allow notifications for Mindvault in the iPhone's Settings first.");
+  keep("reminder", on ? "1" : "0");
+  await LocalNotifications.cancel({ notifications: IDS }).catch(() => {});
+  if (on && dailies) await schedule(dailies);
+  return on;
 }

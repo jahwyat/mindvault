@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { openDb } from "./db.ts";
-import { reportMailer } from "./mail.ts";
+import { reportMailer, submissionMailer } from "./mail.ts";
 
 function setup() {
   const db = openDb(":memory:");
@@ -48,5 +48,23 @@ describe("report email", () => {
 
   it("does nothing when mail isn't set up", async () => {
     await reportMailer(openDb(":memory:"), null)("q1", "Typo");
+  });
+});
+
+describe("new question email", () => {
+  it("sends the newest submission with its author", async () => {
+    const db = openDb(":memory:");
+    db.exec("PRAGMA foreign_keys = OFF");
+    db.prepare(
+      "INSERT INTO question_submissions (profile_id, category_id, text, correct, incorrect, explanation, difficulty, status, created_at) VALUES ('p1', 'music', 'Who wrote it?', 'Ann', ?, '', 3, 'pending', 0)",
+    ).run(JSON.stringify(["Bo", "Cy", "Di"]));
+    const mails: string[] = [];
+    const mail = submissionMailer(db, async (s, t) => void mails.push(`${s}\n${t}`));
+    await mail("p1");
+    await mail("nobody");
+    expect(mails).toHaveLength(1);
+    expect(mails[0]).toContain("Who wrote it?");
+    expect(mails[0]).toContain("✔ Ann");
+    expect(mails[0]).toContain("approve 1");
   });
 });

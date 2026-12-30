@@ -6,6 +6,7 @@ import { sfx } from "../lib/audio.ts";
 import { burst } from "../lib/confetti.ts";
 import { shake } from "../lib/fx.ts";
 import { useKeys } from "../lib/hooks.ts";
+import { isApp } from "../lib/native.ts";
 import { Avatar, Name } from "../components/Cosmetics.tsx";
 
 interface Props {
@@ -45,7 +46,7 @@ export function Mystery({ onBack, onGift }: Props) {
   return (
     <div className="screen mystery">
       <header className="mystery-head">
-        <button className="btn ghost" data-back onClick={onBack}>← Back</button>
+        <button className="btn ghost" data-back onClick={onBack} aria-label="Back">← Back</button>
         <div className="mystery-title">
           <h2>🕵️ Daily Mystery <span className="muted">#{day.number}</span></h2>
           <div className="mystery-sub">
@@ -55,17 +56,18 @@ export function Mystery({ onBack, onGift }: Props) {
         </div>
       </header>
 
+      {day.status !== "playing" && <Finished day={day} />}
       <Clues day={day} />
-      {day.status === "playing" ? (
+      {day.status === "playing" && (
         <GuessBox
           day={day}
           onResult={(next, freeCases) => {
             setDay(next);
+            // The result is at the top; the guess box it was typed in may be further down.
+            if (next.status !== "playing") scrollTo({ top: 0, behavior: "smooth" });
             if (freeCases.length) setTimeout(() => onGift(freeCases), 1600);
           }}
         />
-      ) : (
-        <Finished day={day} />
       )}
       <Guesses day={day} />
       <Archive day={day} onPick={(d) => setWhich(d === day.archive[0]?.day ? undefined : d)} />
@@ -76,15 +78,20 @@ export function Mystery({ onBack, onGift }: Props) {
 function Clues({ day }: { day: MysteryDay }) {
   return (
     <ol className="clues">
-      {Array.from({ length: day.totalClues }, (_, i) => {
-        const text = day.clues[i];
-        return (
-          <li key={i} className={`clue ${text ? "open" : "locked"}`} style={{ animationDelay: `${i * 40}ms` }}>
-            <span className="clue-n">{i + 1}</span>
-            <span className="clue-text">{text ?? "Locked. Each wrong guess reveals the next clue."}</span>
-          </li>
-        );
-      })}
+      {day.clues.map((text, i) => (
+        <li key={i} className="clue open" style={{ animationDelay: `${i * 40}ms` }}>
+          <span className="clue-n">{i + 1}</span>
+          <span className="clue-text">{text}</span>
+        </li>
+      ))}
+      {day.totalClues > day.clues.length && (
+        <li className="clue locked">
+          <span className="clue-n">🔒</span>
+          <span className="clue-text">
+            {day.totalClues - day.clues.length} more {day.totalClues - day.clues.length === 1 ? "clue" : "clues"}. Each wrong guess reveals one.
+          </span>
+        </li>
+      )}
     </ol>
   );
 }
@@ -102,12 +109,14 @@ function GuessBox({ day, onResult }: { day: MysteryDay; onResult: (d: MysteryDay
     const left = day.options.filter((o) => !tried.has(o));
     const starts = left.filter((o) => o.toLowerCase().startsWith(q) || o.toLowerCase().split(" ").some((w) => w.startsWith(q)));
     const inside = left.filter((o) => !starts.includes(o) && o.toLowerCase().includes(q));
-    return [...starts, ...inside].slice(0, 6);
+    return [...starts, ...inside].slice(0, matchMedia("(max-width: 560px)").matches ? 4 : 6);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [text, day.guesses.length, day.options]);
 
   const guess = async (name: string) => {
     if (busy) return;
+    // A tapped suggestion is a sent answer: put the keyboard away so the result shows.
+    if (isApp) (document.activeElement as HTMLElement | null)?.blur();
     setBusy(true);
     setError(null);
     try {
@@ -135,7 +144,11 @@ function GuessBox({ day, onResult }: { day: MysteryDay; onResult: (d: MysteryDay
     <div className="guess-box" ref={boxRef}>
       <div className="guess-row">
         <input
-          autoFocus
+          autoFocus={!isApp}
+          autoComplete="off"
+          autoCorrect="off"
+          spellCheck={false}
+          enterKeyHint="go"
           value={text}
           onChange={(e) => (setText(e.target.value), setHi(0))}
           onKeyDown={(e) => {

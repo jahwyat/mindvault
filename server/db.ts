@@ -415,6 +415,14 @@ const MIGRATIONS: string[] = [
   -- So unblocking can give back the friendship that blocking removed.
   ALTER TABLE blocks ADD COLUMN was_friends INTEGER NOT NULL DEFAULT 0;
   `,
+  // iPhones to notify about co-op invites.
+  `
+  CREATE TABLE push_tokens (
+    token TEXT PRIMARY KEY,
+    profile_id TEXT NOT NULL REFERENCES profiles(id) ON DELETE CASCADE,
+    updated_at INTEGER NOT NULL
+  );
+  `,
 ];
 
 export function openDb(file = process.env.MINDVAULT_DB ?? resolve("data/mindvault.db")): DB {

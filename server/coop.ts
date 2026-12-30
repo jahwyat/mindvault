@@ -577,8 +577,12 @@ export class RoomManager {
     if (!r.isHost(hostId)) throw new GameError("Only the host can send invites.");
     if (!isFriend(this.db, hostId, friendId)) throw new GameError("You can only invite friends.");
     const to = this.invites.get(friendId) ?? new Map();
+    // Tapping Invite again shouldn't buzz their phone again.
+    const earlier = to.get(r.code);
+    const fresh = !earlier || Date.now() - earlier.at > INVITE_TTL_MS;
     to.set(r.code, { fromId: hostId, fromName: getProfile(this.db, hostId)?.name ?? "A friend", at: Date.now() });
     this.invites.set(friendId, to);
+    return fresh ? (getProfile(this.db, hostId)?.name ?? "A friend") : null;
   }
 
   invitesFor(me: string): RoomInvite[] {

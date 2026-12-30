@@ -1,6 +1,7 @@
 // 4-digit PIN entry and PIN creation (enter + confirm).
 import { useEffect, useRef, useState } from "react";
 import { sfx } from "../lib/audio.ts";
+import { isApp } from "../lib/native.ts";
 import { vibrate } from "../lib/fx.ts";
 
 interface PinInputProps {
@@ -9,10 +10,11 @@ interface PinInputProps {
   errorKey?: number;
   disabled?: boolean;
   label?: string;
+  keepOpen?: boolean;
 }
 
 /** Four boxes backed by one numeric input, so phones show the number pad and paste just works. */
-export function PinInput({ onComplete, errorKey = 0, disabled, label = "4-digit PIN" }: PinInputProps) {
+export function PinInput({ onComplete, errorKey = 0, disabled, label = "4-digit PIN", keepOpen }: PinInputProps) {
   const [value, setValue] = useState("");
   const [focused, setFocused] = useState(false);
   const ref = useRef<HTMLInputElement>(null);
@@ -20,7 +22,7 @@ export function PinInput({ onComplete, errorKey = 0, disabled, label = "4-digit 
   useEffect(() => {
     setValue("");
     if (errorKey) vibrate([60, 40, 60]);
-    ref.current?.focus();
+    if (errorKey) ref.current?.focus();
   }, [errorKey]);
 
   const change = (raw: string) => {
@@ -45,7 +47,8 @@ export function PinInput({ onComplete, errorKey = 0, disabled, label = "4-digit 
         maxLength={4}
         disabled={disabled}
         aria-label={label}
-        autoFocus
+        // In the app the number pad waits for a tap, except when typing carries on into the confirm step.
+        autoFocus={!isApp || keepOpen}
       />
       {[0, 1, 2, 3].map((i) => (
         <span key={i} className={`pin-cell ${i < value.length ? "filled" : ""} ${focused && i === Math.min(value.length, 3) && value.length < 4 ? "active" : ""}`}>
@@ -101,7 +104,7 @@ export function PinSetup({ onDone, createTitle = "Create a 4-digit PIN", createH
       </div>
       <label className="pin-title">{first === null ? createTitle : "Type it once more"}</label>
       <p className="muted small pin-hint">{first === null ? createHint : "Just to make sure."}</p>
-      <PinInput key={first === null ? "create" : "confirm"} onComplete={complete} errorKey={errorKey} disabled={busy} />
+      <PinInput key={first === null ? "create" : "confirm"} onComplete={complete} errorKey={errorKey} disabled={busy} keepOpen={first !== null} />
       <p className={`pin-message ${message ? "show" : ""}`} role="alert">{message ?? " "}</p>
       {first !== null && !busy && (
         <button type="button" className="linklike" onClick={() => setFirst(null)}>Start over</button>

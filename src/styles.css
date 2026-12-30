@@ -1292,7 +1292,12 @@ button.content-card:hover { transform: translateY(-2px); }
 .qbox-mine-s { white-space: nowrap; font-weight: 700; }
 .qbox-mine-row.approved .qbox-mine-s { color: #8ff0b4; }
 .qbox-mine-row.rejected .qbox-mine-s { color: var(--faint); }
-@media (max-width: 560px) { .qbox-toggle span { display: none; } }
+/* Phones: the button sits beside Friends and Settings, so the menu ends at the player card. */
+@media (max-width: 560px) {
+  .qbox-toggle { top: calc(10px + env(safe-area-inset-top, 0px)); bottom: auto; right: calc(max(10px, env(safe-area-inset-right, 0px)) + 84px); width: 36px; height: 36px; padding: 0; justify-content: center; border-radius: 12px; font-size: 16px; }
+  .qbox-toggle:hover { transform: none; }
+  .qbox-toggle span { display: none; }
+}
 
 /* ================================================================ Friends & VS */
 .btn.friends-pair { background: rgba(139, 92, 246, 0.12); border-color: rgba(155, 109, 255, 0.45); }
@@ -1841,8 +1846,6 @@ button.play-mode:hover { transform: translateY(-2px); background: var(--mode-hov
 .tab { position: relative; }
 
 /* Swipe right to go back (phones): the arrow that fills in as you drag. */
-.swipe-back-hint { position: fixed; left: 14px; top: 50%; z-index: 300; width: 52px; height: 52px; border-radius: 50%; display: grid; place-items: center; font-size: 26px; font-weight: 900; color: var(--text); background: rgba(27, 23, 53, 0.92); border: 1px solid var(--border); box-shadow: 0 10px 30px -8px rgba(0, 0, 0, 0.8); opacity: 0; transform: translateY(-50%) scale(0.6); pointer-events: none; transition: background 0.15s, color 0.15s; }
-.swipe-back-hint.ready { color: #2b1600; background: var(--gold-grad); border-color: transparent; }
 
 /* Climb scene on short laptop screens: keep the whole thing on screen */
 @media (min-width: 821px) and (max-height: 900px) {
@@ -1857,3 +1860,231 @@ button.play-mode:hover { transform: translateY(-2px); background: var(--mode-hov
 .btn.apple { background: #fff; color: #000; font-weight: 600; }
 .report-row { display: grid; gap: 4px; justify-items: start; padding: 8px 0; }
 .report-actions { display: flex; flex-wrap: wrap; gap: 6px; }
+
+/* ---------- iPhone app: feel less like a web page ---------- */
+/* No rubber-band bounce, and nothing moves underneath a full-screen overlay. Long screens still scroll. */
+html.app, html.app body { overscroll-behavior: none; }
+html.app:has(.climb-overlay, .final-intro, .modal-backdrop), html.app:has(.climb-overlay, .final-intro, .modal-backdrop) body { overflow: hidden; }
+html.app .climb-overlay, html.app .final-intro { touch-action: none; }
+
+/* Phones: the menu fits one screen. The brain window takes whatever height is left, so the page ends at the
+   player card. */
+@media (max-width: 560px) {
+  .screen.menu-v2:not(.welcome) { padding-bottom: 0; grid-template-rows: auto minmax(24px, 1fr) auto; align-content: stretch;
+    min-height: calc(100dvh - 44px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px)); }
+  .screen.menu-v2:not(.welcome)::before { height: auto; }
+  .menu-v2 .me-money { flex-direction: row; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; }
+}
+
+/* Phones: after answering, Next stays on screen while a long explanation scrolls behind it. */
+@media (max-width: 820px) {
+  .game-bottom .reveal-actions { position: sticky; bottom: calc(8px + env(safe-area-inset-bottom, 0px)); z-index: 5; margin: 0 -10px; padding: 10px; border-radius: 14px; background: #100d24; box-shadow: 0 -10px 24px -12px rgba(0, 0, 0, 0.9); }
+}
+
+/* Swiping back: the page is moved by hand, so the arriving screen skips its usual pop-in. */
+.swiped-back .screen { animation: none; }
+/* The app only moves up and down; sideways drags are for swiping back. Sideways lists still scroll. */
+html.app { overflow-x: hidden; }
+/* clip, not hidden: hidden would make body its own scroller and unpin the sticky buttons. */
+html.app body { overflow-x: clip; }
+html.app, html.app body { touch-action: pan-y; }
+html.app .tabs { overscroll-behavior-x: contain; }
+
+/* ---------- Road Trip on phones: one screen, with the thing to tap in reach ---------- */
+@media (max-width: 560px) {
+  .trail { gap: 10px; }
+  .trail-head { gap: 10px; padding-right: 92px; }
+  .trail-head .btn { flex: none; width: 36px; height: 36px; min-width: 0; padding: 0; font-size: 0; }
+  .trail-head .btn::before { content: "←"; font-size: 20px; }
+  .trail-title h2 { font-size: 18px; white-space: nowrap; }
+  .trail-sub { font-size: 12px; }
+  .trail .road-streak { padding: 6px 12px; gap: 10px; }
+  .trail .road-streak-flame { font-size: 20px; }
+  .trail .road-streak:not(.at-risk) .road-streak-text span { display: none; }
+  .trail .supplies { grid-template-columns: 1fr 1fr; gap: 6px 14px; }
+  .trail .supply-n { min-width: 36px; font-size: 13px; }
+  .trail .day-strip { gap: 4px; }
+  .trail .day-chip { padding: 3px 0; }
+  .trail .trail-panel { padding: 14px; gap: 8px; }
+  .trail .trail-panel h3 { font-size: 18px; }
+  .trail .trail-panel p { font-size: 14px; }
+  .trail .trail-rules-short { display: none; }
+  .trail .btn.play { padding: 15px 12px; font-size: 19px; letter-spacing: 0.06em; }
+  .trail.driving > :is(.road-streak, .trail-map, .day-strip, .passport, .wagon-train, .trail-rules) { display: none; }
+  .trail.driving .trail-answers { grid-template-columns: 1fr; }
+}
+
+/* ---------- iPhone app: nothing under the clock ---------- */
+html.app::after { content: ""; opacity: 0; transition: opacity 0.2s; position: fixed; z-index: 55; top: 0; left: 0; right: 0; height: env(safe-area-inset-top, 0px); background: var(--bg); pointer-events: none; }
+html.app:has(.shop-overlay, .drawer-scrim), html.app:has(.shop-overlay, .drawer-scrim) body { overflow: hidden; }
+html.app .modal-backdrop { padding: calc(8px + env(safe-area-inset-top, 0px)) 10px calc(8px + env(safe-area-inset-bottom, 0px)); }
+html.app .modal { max-height: calc(100dvh - 16px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px)); }
+
+/* ---------- Phones: shorter screens, nothing wider than the glass ---------- */
+@media (max-width: 560px) {
+  /* The friends and settings buttons scroll away with the page instead of covering it. */
+  .top-right, .qbox-toggle { position: absolute; }
+
+  .modal-head { position: sticky; top: -18px; z-index: 2; margin-top: -18px; padding: 14px 0 6px; background: #151230; }
+  .drawer-head { position: sticky; top: calc(-16px - env(safe-area-inset-top, 0px)); z-index: 2; margin-top: calc(-16px - env(safe-area-inset-top, 0px)); padding: calc(16px + env(safe-area-inset-top, 0px)) 0 8px; background: #15122b; }
+  .drawer-head .btn { min-width: 40px; min-height: 40px; font-size: 20px; }
+
+  /* Shop and Locker */
+  .shop { gap: 10px; }
+  .shop-head { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; padding-right: 0; }
+  .shop-head > .btn { justify-self: start; }
+  .shop-me { min-width: 0; gap: 10px; }
+  .shop-me > div { min-width: 0; }
+  .shop-me-name { font-size: 18px; column-gap: 6px; row-gap: 0; }
+  .shop-me-name .title-pill { max-width: 100%; }
+  .shop-head .balance { flex-direction: row; align-items: baseline; gap: 10px; }
+  .shop-head .balance .money { font-size: 22px; }
+  .shop-overlay .shop-head { grid-template-columns: minmax(0, 1fr) auto; }
+  .shop-overlay .shop-head > .btn { grid-column: 2; grid-row: 1; }
+  .shop-overlay .shop-me { grid-column: 1; grid-row: 1; }
+  .shop-overlay .balance { grid-column: 1 / -1; }
+  /* A fixed height, so it doesn't open as a small box and jump when the shop arrives. */
+  .shop-overlay .shop-pop { height: 100%; }
+  .tab { padding: 9px 12px; }
+
+  /* How do you want to play? */
+  .play-page { gap: 10px; }
+  .play-page .screen-head { display: flex; align-items: center; gap: 8px; min-height: 36px; }
+  .play-page .screen-head h2 { font-size: 17px; white-space: nowrap; }
+  .play-page .screen-head > span { display: none; }
+  .play-page .play-modes { gap: 6px; }
+  .play-page .play-mode { gap: 10px; padding: 8px 14px; border-radius: 14px; }
+  .play-page .play-mode-icon { font-size: 22px; }
+  .play-page .play-mode-text { gap: 0; }
+  .play-page .play-mode-text b { font-size: 15px; }
+  .play-page .play-mode-text small { font-size: 12px; }
+  .play-page .play-mode-go { font-size: 22px; }
+  .play-page .solo-setup { gap: 8px; padding: 12px; }
+  .play-page .solo-head { flex-direction: row; align-items: center; justify-content: space-between; }
+  .play-page .solo-head h3 { margin: 0; font-size: 16px; }
+  .play-page .solo-head p { display: none; }
+  .play-page .solo-head .btn { padding: 4px 14px; border: 1px solid var(--border-2); border-radius: 999px; }
+  .play-page .cat-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+  .play-page .cat { align-items: center; justify-content: center; gap: 2px; padding: 7px 2px; min-height: 56px; text-align: center; border-radius: 12px; }
+  .play-page .cat-icon { font-size: 18px; }
+  .play-page .cat-name { font-size: 11px; line-height: 1.15; }
+  .play-page .cat-check { top: 4px; right: 4px; width: 14px; height: 14px; font-size: 8px; }
+  .play-page .cat-footer { gap: 4px; margin: 0 -12px -12px; padding: 8px 12px 10px; }
+  .play-page .cat-footer .btn.play { padding: 12px; font-size: 18px; }
+  .play-page .cat-footer p { font-size: 11px; }
+
+  /* Daily Mystery */
+  .mystery { gap: 10px; }
+  .mystery-head { gap: 10px; padding-right: 92px; }
+  .mystery-head .btn { flex: none; width: 36px; height: 36px; min-width: 0; padding: 0; font-size: 0; }
+  .mystery-head .btn::before { content: "←"; font-size: 20px; }
+  .mystery-title h2 { font-size: 17px; white-space: nowrap; }
+  .mystery-sub { font-size: 12px; }
+  .mystery .clues { gap: 6px; }
+  .mystery .clue { padding: 9px 12px; }
+  .mystery .clue-text { font-size: 15px; }
+
+  .menu-v2 .player-name-text .title-pill { max-width: 100%; }
+}
+
+/* WKWebView can take seconds to paint a panel over a full-screen blur; dim instead. */
+html.app .modal-backdrop, html.app .shop-overlay { backdrop-filter: none; -webkit-backdrop-filter: none; background: rgba(4, 3, 12, 0.82); }
+
+/* Close buttons on panels: a full-size thumb target. */
+.btn.panel-x { min-width: 44px; min-height: 44px; padding: 0; font-size: 18px; }
+
+/* Locker counts sit inside their button, after the word: hung off the corner they got clipped or looked crooked. */
+.tab .badge, .shop-btns .badge, .me-btn .badge { position: static; display: inline-block; margin-left: 6px; min-width: 20px; padding: 1px 6px; line-height: 16px; text-align: center; vertical-align: middle; animation: none; }
+@media (max-width: 560px) { .menu-v2 .player-name .title-pill.title-primary-source { font-size: 16px; } }
+html.app.scrolled::after { opacity: 1; }
+@media (max-width: 560px) {
+  /* Fits the whole Play page on one screen. */
+  .play-page .play-mode { padding: 6px 14px; }
+  .play-page .cat-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 5px; }
+  .play-page .cat { min-height: 52px; padding: 5px 1px; }
+  .play-page .cat-name { font-size: 10px; }
+  .play-page .cat-footer > p { display: none; }
+  .play-page .shop-btns { margin-top: 0; }
+  .play-page .shop-btns .btn { padding: 5px 14px; }
+
+  .case-shelf { grid-template-columns: 1fr 1fr; gap: 8px; }
+  .case-tile { gap: 4px; padding: 14px 6px 12px; border-radius: 14px; text-align: center; }
+  .case-tile-art { font-size: 44px; }
+  .case-tile-name { font-size: 14px; }
+
+}
+
+/* ---------- Behaves like an app, not a page ---------- */
+/* Holding a finger down doesn't select text or pop up Safari's menus. */
+html.app body { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+html.app :is(input, textarea, .share-grid) { -webkit-user-select: text; user-select: text; }
+html.app :is(img, a) { -webkit-user-drag: none; }
+/* Under 16px, iOS zooms the screen in when a field is tapped. */
+html.app :is(input:not([type="range"], [type="radio"], [type="checkbox"]), select, textarea) { font-size: max(16px, 1em); }
+/* A finger has no hover: without this a tapped card stays lifted. */
+@media (hover: none) {
+  :is(.btn, .cat, .answer, .shop-card, .content-card, .lifeline, .free-case, .case-tile, .rate-star, .menu-tile, .me-btn, .play-mode, .qbox-toggle):hover:not(:active) { transform: none; }
+  .case-tile:hover .case-tile-art { transform: none; }
+}
+
+/* ---------- Short phones (SE, mini): tighten so the main screens still fit ---------- */
+@media (max-width: 560px) and (max-height: 750px) {
+  .play-page { gap: 6px; }
+  .play-page .play-modes { grid-template-columns: 1fr 1fr; }
+  .play-page .play-mode { padding: 6px 8px; gap: 6px; }
+  .play-page .play-mode-text b { font-size: 13px; }
+  .play-page .play-mode-text small, .play-page .play-mode-go { display: none; }
+  .play-page .cat { min-height: 44px; padding: 3px 1px; }
+  .play-page .cat-icon { font-size: 15px; }
+  .play-page .cat-footer .btn.play { padding: 9px; font-size: 16px; }
+  .screen.menu-v2:not(.welcome) { gap: 8px; font-size: 15px; }
+  .screen.menu-v2:not(.welcome) .btn.play { padding-top: 14px; padding-bottom: 14px; }
+}
+
+/* ---------- Phones: Play with friends and the co-op lobby ---------- */
+@media (max-width: 560px) {
+  .social-v2 .social-title { font-size: 20px; margin: 0; }
+  .social-v2 .social-split { gap: 10px; }
+  .social-v2 .social-card { padding: 12px; gap: 8px; }
+  .social-v2 .social-card-head p, .social-v2 .coop-note { display: none; }
+  .social-v2 .social-card .btn.play { padding: 12px; font-size: 17px; }
+
+  .room-lobby { gap: 10px; }
+  .room-lobby .invite { gap: 4px; padding: 10px; }
+  .room-lobby .room-code { font-size: 34px; }
+  .room-lobby .invite-link code, .room-lobby .lobby-rules { display: none; }
+  .room-lobby h4 { margin: 0 0 4px; }
+  .room-lobby .cat-grid.compact { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 5px; }
+  .room-lobby .cat-grid.compact .cat { flex-direction: column; justify-content: center; min-height: 48px; padding: 4px 1px; gap: 1px; text-align: center; }
+  .room-lobby .cat-grid.compact .cat-name { font-size: 10px; }
+  .room-lobby .cat-grid.compact .cat-icon { font-size: 16px; }
+  .room-lobby .cat-grid.compact .cat-check { top: 3px; right: 3px; width: 12px; height: 12px; font-size: 7px; transform: none; }
+  .room-lobby .cat-footer { position: sticky; bottom: 0; z-index: 5; margin: 0; padding: 8px 0 calc(8px + env(safe-area-inset-bottom, 0px)); background: linear-gradient(180deg, transparent, var(--bg) 30%); }
+  .room-lobby .cat-footer .btn.play { padding: 12px; font-size: 18px; }
+  .room-lobby kbd, html.app .btn kbd { display: none; }
+  .game.coop .game-top { font-size: 13px; }
+}
+
+/* Panels never scroll sideways (a long title in a friend's row did, which also blocked swipe-to-close). */
+.drawer, .modal, .shop-pop { overflow-x: hidden; }
+.drawer .social-row, .drawer .social-row > * { min-width: 0; }
+.drawer .title-pill { max-width: 100%; white-space: normal; }
+@media (max-width: 560px) {
+  .drawer .title-pill.title-primary-source { font-size: 14px; }
+}
+@media (max-width: 560px) and (max-height: 830px) {
+  .play-page .play-mode { padding-top: 4px; padding-bottom: 4px; }
+  .play-page .cat { min-height: 44px; }
+}
+@media (max-width: 560px) and (max-height: 750px) {
+  .screen.menu-v2:not(.welcome) { gap: 4px; }
+  .screen.menu-v2:not(.welcome) .btn.play { padding-top: 11px; padding-bottom: 11px; }
+}
+@media (max-width: 560px) and (max-height: 870px) {
+  .play-page { gap: 6px; }
+  .play-page .play-modes { gap: 5px; }
+  .play-page .solo-setup { padding-top: 8px; }
+  .play-page .cat-grid { gap: 4px; }
+}
+/* Narrow phones: the Play heading stays clear of the Friends and Settings buttons. */
+@media (max-width: 390px) { .play-page .screen-head h2 { font-size: 14px; } .play-page .screen-head .btn { padding-left: 4px; padding-right: 4px; } }

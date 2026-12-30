@@ -487,7 +487,7 @@ export function FriendsDrawer({ profile, onClose, onPlay }: { profile: Profile; 
       <aside className="drawer" role="dialog" aria-label="Friends">
         <header className="drawer-head">
           <h2>👥 Friends</h2>
-          <button className="btn ghost small" onClick={onClose} aria-label="Close">✕</button>
+          <button className="btn ghost small panel-x" data-close onClick={onClose} aria-label="Close">✕</button>
         </header>
         {error && <p className="error small">{error}</p>}
         <FriendsTab

@@ -103,24 +103,26 @@ export function Shop({ profile, onBack, initialTab = "cases", mode = "shop", onS
 
   return (
     <div className="screen shop">
-      <header className="shop-head">
+      <header className={`shop-head ${tab === "locker" ? "locker-head" : ""}`}>
         <button className={`btn ghost ${overlay ? "small shop-close" : ""}`} data-back onClick={onBack} aria-label={overlay ? "Close" : undefined}>{overlay ? "✕" : "← Back"}</button>
-        <div className="shop-me">
-          <Avatar player={me} size={40} />
-          <div>
-            <div className="shop-me-name"><Name name={profile.name} style={me.cosmetics.name} /> <Title id={me.cosmetics.title} /></div>
-            <div className="muted small">How everyone sees you</div>
+        {tab === "locker" ? (
+          <div className="shop-me">{mode === "locker" && <h2 className="locker-title">🎒 Locker</h2>}</div>
+        ) : (
+          <div className="shop-me">
+            <Avatar player={me} size={40} />
+            <div>
+              <div className="shop-me-name"><Name name={profile.name} style={me.cosmetics.name} /> <Title id={me.cosmetics.title} /></div>
+              <div className="muted small">How everyone sees you</div>
+            </div>
           </div>
-        </div>
+        )}
         <div className="balance" title="Spendable balance. Lifetime earnings never go down when you spend.">
           <span className="balance-label">Balance</span>
           <span className="money">{shop ? formatMoney(shop.balance) : "…"}</span>
         </div>
       </header>
 
-      {mode === "locker" ? (
-        <h2 className="locker-title">🎒 Locker</h2>
-      ) : (
+      {mode !== "locker" && (
         <nav className="tabs" role="tablist">
           {(overlay ? ["cases", "lifelines", "locker"] : ["cases", "lifelines"] as Tab[]).map((t) => (
             <button key={t} role="tab" aria-selected={tab === t} className={`tab ${tab === t ? "on" : ""}`} onClick={() => { sfx.click(); setTab(t as Tab); }}>
@@ -152,9 +154,7 @@ export function Shop({ profile, onBack, initialTab = "cases", mode = "shop", onS
         <CasesTab shop={shop} me={me} busy={busy} onOpen={openCase} onInspect={setInspecting} viewing={viewingCase} setViewing={setViewingCase} />
       ) : (
         <>
-          <FreeCases shop={shop} busy={busy} onOpen={(id) => void openCase(id, true)} />
-          <OwnedLifelines shop={shop} />
-          <Locker onInspect={setInspecting} shop={shop} me={me} name={profile.name} busy={busy} onEquip={equip} onShop={onShop ?? (() => setTab("cases"))} />
+          <Locker onInspect={setInspecting} shop={shop} me={me} name={profile.name} busy={busy} onEquip={equip} onOpenFree={(id) => void openCase(id, true)} onShop={onShop ?? (() => setTab("cases"))} />
         </>
       )}
 
@@ -296,9 +296,8 @@ function CasesTab({ shop, me, busy, onOpen, onInspect, viewing, setViewing }: { 
   );
 }
 
-function Locker({ shop, me, name, busy, onEquip, onShop, onInspect }: { shop: ShopState; me: Me; name: string; onInspect: (i: Cosmetic) => void; busy: boolean; onEquip: (i: Cosmetic, on: boolean) => void; onShop: () => void }) {
+function Locker({ shop, me, name, busy, onEquip, onShop, onInspect, onOpenFree }: { shop: ShopState; me: Me; name: string; onInspect: (i: Cosmetic) => void; busy: boolean; onEquip: (i: Cosmetic, on: boolean) => void; onShop: () => void; onOpenFree: (caseId: string) => void }) {
   const [picked, setPicked] = useState<Slot>(lockerSlot);
-  const [only, setOnly] = useState<string | null>(null);
   const owned = shop.owned.map((id) => COSMETIC_BY_ID.get(id)).filter((c): c is Cosmetic => !!c).sort(byRarity);
   const anything = owned.length || Object.values(shop.freeCases).some((n) => n > 0) || Object.values(shop.lifelines).some((n) => (n ?? 0) > 0);
   if (!anything)
@@ -312,56 +311,90 @@ function Locker({ shop, me, name, busy, onEquip, onShop, onInspect }: { shop: Sh
         </div>
       </div>
     );
-  if (!owned.length) return <p className="muted small">No cosmetics yet. Cases have them.</p>;
+  if (!owned.length)
+    return (
+      <div className="shop-body">
+        <FreeCases shop={shop} busy={busy} onOpen={onOpenFree} />
+        <OwnedLifelines shop={shop} />
+        <p className="muted small">No cosmetics yet. Cases have them.</p>
+      </div>
+    );
 
   const slots = LOCKER_SLOTS.filter(([s]) => owned.some((c) => c.slot === s));
   const slot = slots.some(([s]) => s === picked) ? picked : slots[0][0];
-  const all = owned.filter((c) => c.slot === slot);
-  const classes = [...new Map(all.map((c) => classOf(c)).filter((k) => !!k).map((k) => [k.id, k])).values()];
-  const list = only && classes.some((k) => k.id === only) ? all.filter((c) => classOf(c)?.id === only) : all;
-  const worn = all.find((c) => shop.equipped[slot] === c.id);
+  const banner = slots.find(([s]) => s === slot)!;
+  const list = owned.filter((c) => c.slot === slot);
+  const equippedIn = (s: Slot) => owned.find((c) => c.slot === s && shop.equipped[s] === c.id);
+  const worn = equippedIn(slot);
+  const gift = CASES.find((c) => (shop.freeCases[c.id] ?? 0) > 0);
+  const gifts = Object.values(shop.freeCases).reduce((sum, n) => sum + (n ?? 0), 0);
   const open = (s: Slot) => {
     sfx.click();
     lockerSlot = s;
     setPicked(s);
-    setOnly(null);
   };
 
   return (
     <div className="shop-body locker">
-      <div className="locker-tabs" role="tablist">
-        {slots.map(([s, icon, label]) => (
-          <button key={s} role="tab" aria-selected={s === slot} className={`locker-tab ${s === slot ? "on" : ""}`} onClick={() => open(s)}>
-            <span aria-hidden>{icon}</span>
-            {label}
-            <small>{owned.filter((c) => c.slot === s).length}</small>
-          </button>
-        ))}
-      </div>
-      <p className="locker-wearing muted small">
-        {worn ? (
-          <>Wearing <b>{worn.label}</b>. Tap it to take it off.</>
-        ) : (
-          <>Nothing on. Tap one to wear it.</>
-        )}
-      </p>
-      {classes.length > 1 && (
-        <div className="locker-filter">
-          <button className={`chip ${!only ? "on" : ""}`} onClick={() => setOnly(null)}>All</button>
-          {classes.map((k) => (
-            <button key={k.id} className={`chip ${only === k.id ? "on" : ""}`} style={{ "--r": k.color } as React.CSSProperties} onClick={() => setOnly(only === k.id ? null : k.id)}>
-              <i aria-hidden />
-              {k.label}
+      <section className="look" aria-label="What you're wearing">
+        <div className="look-me">
+          <Avatar player={me} size={78} />
+          <div className="look-id">
+            <span className="look-kicker">Your look</span>
+            <span className={`look-name ${name.length > 14 ? "xlong" : name.length > 7 ? "long" : ""}`}><Name name={name} style={me.cosmetics.name} /></span>
+            <Title id={me.cosmetics.title} />
+          </div>
+          {gift && (
+            <button className="look-gift" disabled={busy} onClick={() => onOpenFree(gift.id)} aria-label={`Open a free ${gift.label}, ${gifts} waiting`}>
+              <span aria-hidden>{gift.art}</span>
+              <b>Open</b>
+              <i>{gifts}</i>
             </button>
-          ))}
+          )}
         </div>
-      )}
+        {LIFELINES.some((l) => (shop.lifelines[l.id] ?? 0) > 0) && (
+          <ul className="look-lifelines" aria-label="Your lifelines">
+            {LIFELINES.map((l) => (
+              <li key={l.id} className={shop.lifelines[l.id] ? "" : "none"} title={`${l.label}: ${l.blurb}`} aria-label={`${l.label}: ${shop.lifelines[l.id] ?? 0}`}>
+                <span aria-hidden>{l.icon}</span>
+                {shop.lifelines[l.id] ?? 0}
+              </li>
+            ))}
+          </ul>
+        )}
+        <div className="look-slots" role="tablist" style={{ "--n": slots.length } as React.CSSProperties}>
+          {slots.map(([s, icon, label]) => {
+            const item = equippedIn(s);
+            const k = item && classOf(item);
+            return (
+              <button key={s} role="tab" aria-selected={s === slot} aria-label={`${label}: ${item?.label ?? "nothing"}`} className={`look-slot ${s === slot ? "on" : ""}`} style={{ "--r": k?.color ?? "#6b6890" } as React.CSSProperties} onClick={() => open(s)}>
+                <span className="look-slot-art">
+                  {!item ? <i aria-hidden>{icon}</i> : s === "name" ? <Name name="Aa" style={item.id} /> : s === "title" ? <i aria-hidden>{icon}</i> : <ItemPreview item={item} name={name} player={me} size={34} />}
+                </span>
+                <span className="look-slot-label">{label}</span>
+              </button>
+            );
+          })}
+        </div>
+      </section>
+
+      <header className={`locker-banner ${worn && classOf(worn)?.id === "admin" ? "admin" : ""}`} style={{ "--r": (worn && classOf(worn)?.color) ?? "#8b5cf6" } as React.CSSProperties}>
+        <div className="locker-banner-text">
+          <h3>{banner[2]}</h3>
+          <p>{worn ? <>Active: <b>{worn.label}</b></> : "Active: none. Tap one to wear it."}</p>
+        </div>
+        {worn && (slot === "fx" || slot === "answer") && (
+          <button className="btn small" onClick={() => playWinEffect(worn.id, null, 1.2)} aria-label={`Play ${worn.label}`}>▶ Play</button>
+        )}
+        <span className="locker-banner-count">{list.length}<small>owned</small></span>
+      </header>
+
       <div className={`locker-grid slot-${slot}`}>
         {list.map((item) => {
           const on = worn?.id === item.id;
           const k = classOf(item);
           return (
-            <div key={item.id} className={`locker-tile ${on ? "is-on" : ""} ${k ? `r-${k.id}` : ""}`} style={{ "--r": k?.color } as React.CSSProperties}>
+            <div key={item.id} className={`locker-tile ${on ? "is-on" : ""} ${k ? `r-${k.id}` : ""}`} style={{ "--r": k?.color ?? "#6b6890" } as React.CSSProperties}>
               <button className="locker-wear" disabled={busy} aria-pressed={on} aria-label={`${on ? "Take off" : "Wear"} ${item.label}`} onClick={() => onEquip(item, !on)}>
                 <span className="locker-art">
                   <ItemPreview item={item} name={name} player={me} />

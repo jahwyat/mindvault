@@ -148,6 +148,21 @@ describe("mystery road trip", () => {
     expect(last!.view.passport.stamps).toHaveLength(new Set(routeFor(0)).size);
   });
 
+  it("joining after Monday arrives without the arrival bonus or its case", () => {
+    vi.useFakeTimers();
+    const { db, id } = setup();
+    let last;
+    for (let d = 13; d <= 18; d++) {
+      at(d);
+      if (d === 13) joinTrail(db, id);
+      last = playDay(db, id, 5);
+    }
+    expect(last!.arrived).toBe(true);
+    expect(last!.freeCases).toHaveLength(0);
+    const streakBonus = 2_000 * (1 + 2 + 3 + 4 + 5 + 6);
+    expect(getProfile(db, id)!.balance).toBeLessThan(6 * 35_000 + streakBonus + 6 * 10_000 + 100_000);
+  });
+
   it("the streak carries into next week, and each finished leg gets one scratch card", () => {
     vi.useFakeTimers();
     const { db, id } = setup();

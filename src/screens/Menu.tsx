@@ -1,5 +1,6 @@
 // Main menu, laid out around the brain-scan video: on wide screens "Play" sits to the left of the brain and
 // "You" (stats, shop, locker) to the right; on phones the brain sits up top and everything stacks below it.
+import { useBrainFit } from "../components/BrainBackdrop.tsx";
 import { formatMoney } from "../../shared/ladder.ts";
 import type { Category, Profile } from "../../shared/types.ts";
 import { QuestionBox } from "../components/QuestionBox.tsx";
@@ -51,8 +52,10 @@ export function Menu({ profile, categories, onJoinRoom, onPlay, onShop, onLocker
     onAccount();
   };
 
+  const screen = useBrainFit();
+
   return (
-    <div className="screen menu-v2">
+    <div ref={screen} className="screen menu-v2">
       <header className="menu-brand">
         <Logo big />
       </header>

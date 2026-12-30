@@ -82,8 +82,8 @@ export function Ladder({ cleared, active, lost, climbers, onLit, avatarSize = 30
       {climber && beam && <li className="climb-beam" style={{ top: beam.top, height: beam.height }} aria-hidden />}
       {climber && climbTop != null && (
         <>
-          <li className={`ladder-rail left ${lit ? "lit" : ""}`} style={{ top: climbTop }} aria-hidden />
-          <li className={`ladder-rail right ${lit ? "lit" : ""}`} style={{ top: climbTop }} aria-hidden />
+          <li className={`ladder-rail left ${lit ? "lit" : ""}`} style={{ "--y": `${climbTop - 12}px` } as React.CSSProperties} aria-hidden />
+          <li className={`ladder-rail right ${lit ? "lit" : ""}`} style={{ "--y": `${climbTop - 12}px` } as React.CSSProperties} aria-hidden />
         </>
       )}
       {LADDER.map((r, i) => ({ r, i }))
@@ -110,7 +110,7 @@ export function Ladder({ cleared, active, lost, climbers, onLit, avatarSize = 30
           );
         })}
       {climber && climbTop != null && (
-        <li className={`climber ${landed ? "landed" : ""}`} style={{ top: climbTop }} aria-hidden>
+        <li className={`climber ${landed ? "landed" : ""}`} style={{ transform: `translateY(calc(${climbTop}px - 50%))` }} aria-hidden>
           {climber.map((p, i) => (
             <span key={p.id} style={{ animationDelay: `${i * 60}ms` }}>
               <Avatar player={p} size={avatarSize} />

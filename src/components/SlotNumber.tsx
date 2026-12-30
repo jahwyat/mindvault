@@ -16,6 +16,7 @@ export function SlotNumber({ from, to, delay = 0, className = "" }: { from: numb
     let settled = 0;
     let raf = 0;
     let t0 = 0;
+    let drawn = 0;
     const SPIN = 500;
     const STEP = 110;
     const timer = setTimeout(() => {
@@ -27,11 +28,15 @@ export function SlotNumber({ from, to, delay = 0, className = "" }: { from: numb
           settled = shouldSettle;
           sfx.coin();
         }
-        const chars = [...final];
-        digitIdx.forEach((pos, k) => {
-          if (k >= settled) chars[pos] = String(Math.floor(Math.random() * 10));
-        });
-        setText(chars.join(""));
+        // Big gradient digits are costly to repaint, so the reels tick 20 times a second, not every frame.
+        if (now - drawn >= 50 || settled === digitIdx.length) {
+          drawn = now;
+          const chars = [...final];
+          digitIdx.forEach((pos, k) => {
+            if (k >= settled) chars[pos] = String(Math.floor(Math.random() * 10));
+          });
+          setText(chars.join(""));
+        }
         if (settled < digitIdx.length) raf = requestAnimationFrame(frame);
       };
       raf = requestAnimationFrame(frame);

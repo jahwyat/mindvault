@@ -22,6 +22,8 @@ export interface RunRecord {
   bestLightningStreak: number;
   mode: "solo" | "coop";
   room?: string;
+  /** Joined too late to be paid: nothing is written, the summary shows zero. */
+  late?: boolean;
 }
 
 export function recordRun(db: DB, r: RunRecord): RunSummary {
@@ -29,12 +31,12 @@ export function recordRun(db: DB, r: RunRecord): RunSummary {
   const prev = db
     .prepare("SELECT best_run, fastest_ms, best_lightning_streak FROM profiles WHERE id = ?")
     .get(r.profileId) as { best_run: number; fastest_ms: number | null; best_lightning_streak: number };
-  const payout = r.ladderWinnings + r.speedBonus;
+  const payout = r.late ? 0 : r.ladderWinnings + r.speedBonus;
   const freeCases: string[] = [];
   const correct = r.answers.filter((a) => a.correct);
   const fastestMs = correct.length ? Math.min(...correct.map((a) => a.elapsedMs)) : null;
 
-  tx(db, () => {
+  if (!r.late) tx(db, () => {
     db.prepare(
       `INSERT INTO runs (id, profile_id, categories, started_at, ended_at, outcome, cleared, ladder_winnings, speed_bonus, payout, mode, room)
        VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
@@ -85,8 +87,9 @@ export function recordRun(db: DB, r: RunRecord): RunSummary {
     runId: r.runId,
     outcome: r.outcome,
     cleared: r.cleared,
-    ladderWinnings: r.ladderWinnings,
-    speedBonusTotal: r.speedBonus,
+    ladderWinnings: r.late ? 0 : r.ladderWinnings,
+    speedBonusTotal: r.late ? 0 : r.speedBonus,
+    late: r.late || undefined,
     payout,
     correctCount: correct.length,
     fastestMs,

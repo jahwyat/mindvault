@@ -187,7 +187,7 @@ kbd {
 .game.solo { grid-template-columns: minmax(0, 1fr); max-width: 860px; margin: 0 auto; }
 
 /* Between questions: the ladder takes the screen, powers up, and your picture rides a beam up a rung */
-.climb-overlay { position: fixed; inset: 0; z-index: 60; display: grid; grid-template-columns: minmax(0, 1fr); place-items: safe center; padding: 16px; background: radial-gradient(ellipse at 50% 40%, rgba(40, 22, 90, 0.86), rgba(5, 4, 16, 0.95) 70%); backdrop-filter: blur(6px); animation: fadeIn 0.25s ease-out both; cursor: pointer; overflow-y: auto; }
+.climb-overlay { position: fixed; inset: 0; z-index: 60; display: grid; grid-template-columns: minmax(0, 1fr); place-items: safe center; padding: 16px; background: radial-gradient(ellipse at 50% 40%, rgba(40, 22, 90, 0.97), rgba(5, 4, 16, 0.99) 70%); animation: fadeIn 0.25s ease-out both; cursor: pointer; overflow-y: auto; }
 .climb-skip { font-size: 12px; color: var(--faint); text-align: center; }
 
 .payday { width: min(560px, 100%); display: flex; flex-direction: column; align-items: stretch; gap: 16px; }
@@ -195,7 +195,7 @@ kbd {
 .payday-head { display: flex; flex-direction: column; align-items: center; gap: 2px; text-align: center; }
 .payday-kicker { font-size: 13px; font-weight: 800; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); text-shadow: 0 0 18px rgba(255, 209, 102, 0.5); }
 .payday-label { margin-top: 8px; font-size: 11px; font-weight: 800; letter-spacing: 0.2em; text-transform: uppercase; color: var(--muted); }
-.slot.payday-bank { font-size: clamp(56px, 14vw, 92px); font-weight: 900; line-height: 1.05; font-variant-numeric: tabular-nums; filter: drop-shadow(0 0 24px rgba(255, 209, 102, 0.45)); }
+.slot.payday-bank { font-size: clamp(56px, 14vw, 92px); font-weight: 900; line-height: 1.05; font-variant-numeric: tabular-nums; }
 .payday.landed .payday-bank { animation: bankPunch 0.55s var(--spring); }
 .payday-bank-wrap { position: relative; display: grid; place-items: center; isolation: isolate; }
 /* Light rays turning behind the money: brighter the higher you are */
@@ -203,14 +203,14 @@ kbd {
   position: absolute; left: 50%; top: 50%; width: 460px; height: 460px; margin: -230px 0 0 -230px; z-index: -1; pointer-events: none; border-radius: 50%;
   background: repeating-conic-gradient(from 0deg, rgba(255, 209, 102, calc(0.1 + var(--stakes, 0) * 0.14)) 0deg 6deg, transparent 6deg 18deg);
   -webkit-mask: radial-gradient(circle, #000 0 18%, transparent 64%); mask: radial-gradient(circle, #000 0 18%, transparent 64%);
-  animation: raysSpin 16s linear infinite;
+  animation: raysSpin 16s linear infinite; will-change: transform;
 }
 @keyframes raysSpin { to { transform: rotate(360deg); } }
 /* Sparks drifting up the background */
 .payday-sparks { position: fixed; inset: 0; pointer-events: none; overflow: hidden; z-index: -1; }
 .payday-sparks span { position: absolute; bottom: -10px; border-radius: 50%; background: #ffd166; box-shadow: 0 0 8px 2px rgba(255, 209, 102, 0.7); opacity: 0; animation: sparkRise linear infinite; }
 @keyframes sparkRise { 0% { transform: translateY(0); opacity: 0; } 12% { opacity: 0.9; } 100% { transform: translateY(-105vh); opacity: 0; } }
-@keyframes bankPunch { 0% { transform: scale(1.14); filter: drop-shadow(0 0 44px rgba(255, 209, 102, 0.95)); } }
+@keyframes bankPunch { 0% { transform: scale(1.14); } }
 
 .payday-next { display: flex; flex-wrap: wrap; justify-content: center; align-items: baseline; gap: 4px 10px; opacity: 0; transform: translateY(8px); transition: opacity 0.4s, transform 0.4s var(--ease); }
 .payday.landed .payday-next { opacity: 1; transform: none; }
@@ -227,20 +227,23 @@ kbd {
 .ladder.climb::before, .ladder.climb::after { content: ""; position: absolute; top: 12px; bottom: 12px; width: 3px; border-radius: 3px; background: rgba(255, 255, 255, 0.07); }
 .ladder.climb::before { left: 4px; }
 .ladder.climb::after { right: 4px; }
-.ladder-rail { position: absolute; bottom: 12px; width: 3px; list-style: none; border-radius: 3px; z-index: 1; pointer-events: none; opacity: 0; background: linear-gradient(0deg, #f5a524, #fff1b8); box-shadow: 0 0 12px rgba(255, 209, 102, 0.85); transition: top 0.9s cubic-bezier(0.6, 0, 0.2, 1.15), opacity 0.3s; }
+.ladder-rail { position: absolute; top: 12px; bottom: 12px; width: 13px; margin: 0 -5px; overflow: hidden; list-style: none; z-index: 1; pointer-events: none; opacity: 0; transition: opacity 0.3s; }
 .ladder-rail.lit { opacity: 1; }
 .ladder-rail.left { left: 4px; }
 .ladder-rail.right { right: 4px; }
-.ladder-rail::after { content: ""; position: absolute; top: -4px; left: 50%; width: 9px; height: 9px; margin-left: -4.5px; border-radius: 50%; background: #fff6d8; box-shadow: 0 0 14px 4px rgba(255, 209, 102, 0.9); }
+/* The bar and its bead slide down the clipped strip by transform alone */
+.ladder-rail::before, .ladder-rail::after { content: ""; position: absolute; left: 5px; transform: translateY(var(--y, 0px)); transition: transform 0.9s cubic-bezier(0.6, 0, 0.2, 1.15); }
+.ladder-rail::before { top: 0; width: 3px; height: 100%; border-radius: 3px; background: linear-gradient(0deg, #f5a524, #fff1b8); }
+.ladder-rail::after { top: -6px; left: 0; width: 13px; height: 13px; border-radius: 50%; background: radial-gradient(circle, #fff6d8 0 34%, rgba(255, 209, 102, 0.75) 45%, transparent 72%); }
 .ladder.climb .rung:not(.done):not(.next):not(.top) { opacity: 0.5; }
 .ladder.climb .rung.top:not(.next) { color: var(--gold); text-shadow: 0 0 14px rgba(255, 209, 102, 0.6); }
 /* Power-up: the rungs already won light up one after another, bottom to top */
 .ladder.climb .rung.done:not(.latest) { animation: rungPower 0.45s calc(150ms + var(--i, 0) * 55ms) var(--ease) both; }
-@keyframes rungPower { 0% { background: transparent; color: var(--faint); } 45% { background: rgba(255, 209, 102, 0.4); color: #fff6d8; box-shadow: 0 0 26px -4px rgba(255, 209, 102, 0.85); } }
+@keyframes rungPower { 0% { background: transparent; color: var(--faint); } 45% { background: rgba(255, 209, 102, 0.4); color: #fff6d8; } }
 /* The rung just won slams in */
 .ladder .rung.just { background: linear-gradient(90deg, #fff1b8, #ffd166 40%, #f5a524); color: #2b1600; transform: scale(1.06); box-shadow: 0 0 0 1px rgba(255, 241, 184, 0.6), 0 8px 30px -6px rgba(255, 209, 102, 1); z-index: 2; }
 .ladder .rung.just.latest { animation: rungSlam 0.55s var(--spring); }
-@keyframes rungSlam { 0% { transform: scale(1.16); filter: brightness(1.6); } 100% { transform: scale(1.06); } }
+@keyframes rungSlam { 0% { transform: scale(1.16); } 100% { transform: scale(1.06); } }
 /* The rung you're playing for next: a shimmering gold-violet frame and the jump in money */
 .ladder.climb .rung.next {
   color: #f3eeff; border: 2px solid transparent; z-index: 2;
@@ -248,16 +251,20 @@ kbd {
   background-size: 100% 100%, 300% 100%; animation: nextShimmer 2.4s linear infinite; box-shadow: 0 0 30px -8px rgba(155, 109, 255, 0.8);
 }
 .ladder.climb.landed .rung.next { transform: scale(1.08); box-shadow: 0 0 46px -6px rgba(255, 209, 102, 0.75); }
+/* Nothing else repaints while the climbers are riding, or behind the ladder */
+.ladder.rising:not(.landed) .rung.next { animation-play-state: paused; }
+.game:has(.climb-overlay) > :not(.climb-overlay), .game:has(.climb-overlay) > :not(.climb-overlay) * { animation-play-state: paused !important; }
 @keyframes nextShimmer { to { background-position: 0 0, 300% 0; } }
 .ladder.climb .rung.next .rung-prize { flex: 0 0 auto; }
 .rung-gain { font-size: 14px; font-weight: 900; padding: 2px 8px; border-radius: 999px; color: #2b1600; background: var(--gold-grad); opacity: 0; transform: scale(0.4) rotate(-8deg); transition: opacity 0.2s, transform 0.45s var(--spring); }
 .ladder.climb.landed .rung-gain { opacity: 1; transform: none; }
 /* The beam the climbers ride up */
-.climb-beam { position: absolute; left: 10px; right: 10px; list-style: none; pointer-events: none; border-radius: 10px; z-index: 0; filter: blur(3px); background: linear-gradient(0deg, rgba(255, 209, 102, 0), rgba(255, 209, 102, 0.45) 55%, rgba(255, 241, 184, 0.8)); transform-origin: bottom; animation: beamUp 0.9s cubic-bezier(0.5, 0, 0.2, 1) both, beamFade 1.2s 0.9s ease-out forwards; }
+.climb-beam { position: absolute; left: 10px; right: 10px; list-style: none; pointer-events: none; border-radius: 10px; z-index: 0; background: linear-gradient(0deg, rgba(255, 209, 102, 0), rgba(255, 209, 102, 0.45) 55%, rgba(255, 241, 184, 0.8)); transform-origin: bottom; animation: beamUp 0.9s cubic-bezier(0.5, 0, 0.2, 1) both, beamFade 1.2s 0.9s ease-out forwards; }
 @keyframes beamUp { from { transform: scaleY(0); } }
 @keyframes beamFade { to { opacity: 0; } }
-.climber { position: absolute; right: 18px; list-style: none; transform: translateY(-50%); transition: top 0.9s cubic-bezier(0.6, 0, 0.2, 1.15), filter 0.4s; z-index: 3; display: flex; filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.5)); }
-.ladder.rising .climber:not(.landed) { filter: drop-shadow(0 0 14px rgba(255, 209, 102, 0.95)); }
+.climber { position: absolute; right: 18px; list-style: none; top: 0; transition: transform 0.9s cubic-bezier(0.6, 0, 0.2, 1.15); z-index: 3; display: flex; will-change: transform; }
+/* The ride is a plain slide; a frame's own spin and glow pick up again when it lands. */
+.ladder.rising:not(.landed) .climber .avatar::before, .ladder.rising:not(.landed) .climber .avatar::after { animation-play-state: paused; }
 .climber > span { display: flex; margin-left: -10px; }
 .climber > span:first-child { margin-left: 0; }
 .climber.landed > span { animation: climberHop 0.4s var(--spring) both; }
@@ -1441,6 +1448,11 @@ body:has(.brain-bg) { background: #000; }
 .brain-bg.tall .brain-shade { background:
   linear-gradient(180deg, rgba(0, 0, 0, 0.35) 0, transparent calc(var(--brain-top) + 40px), transparent calc(var(--brain-top) + var(--brain-h) * 0.72), rgba(0, 0, 0, 0.92) calc(var(--brain-top) + var(--brain-h)), #000 100%); }
 
+body.brain-fit .brain-bg.tall { --brain-top: var(--fit-top); --brain-h: var(--fit-h); }
+body.brain-fit .brain-bg.tall :is(video, img) { left: 50%; width: calc(var(--brain-h) * 720 / 798); transform: translateX(-50%); }
+/* The scan stops in a flat edge at 92% of the frame; the last bit of neck fades out instead. */
+body.brain-fit .brain-bg.tall .brain-shade { background: linear-gradient(180deg, transparent calc(var(--brain-top) + var(--brain-h) * 0.865), #000 calc(var(--brain-top) + var(--brain-h) * 0.923)); }
+
 /* Wordmark: the gold M glyph is the first letter of MINDVAULT. */
 .logo-text { font-weight: 800; letter-spacing: 0.18em; white-space: nowrap; }
 .logo-m { display: inline-block; width: 1em; height: 1em; vertical-align: -0.14em; margin: 0 0.04em 0 -0.1em; }
@@ -2165,29 +2177,63 @@ html.app:has(.brain-bg)::after { background: linear-gradient(180deg, #000 0, rgb
 .passport .stamps { flex-direction: row; justify-content: center; }
 
 /* ---------- Locker: one kind of item at a time, in a compact grid ---------- */
-.locker { gap: 10px; }
-.locker-tabs { position: sticky; top: 0; z-index: 8; display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 4px; padding: 6px; border-radius: 16px; background: #171336; border: 1px solid var(--border); }
-html.app .locker-tabs { top: env(safe-area-inset-top, 0px); }
-.locker-tab { display: flex; flex-direction: column; align-items: center; gap: 1px; min-width: 0; padding: 6px 0; border: 0; border-radius: 11px; background: none; color: var(--muted); font: inherit; font-size: 11px; font-weight: 800; cursor: pointer; }
-.locker-tab > span { font-size: 18px; line-height: 1.2; }
-.locker-tab small { font-size: 10px; opacity: 0.65; }
-.locker-tab.on { background: rgba(255, 209, 102, 0.16); color: var(--gold); }
-.locker-wearing { margin: 0; }
-.locker-filter { display: flex; flex-wrap: wrap; gap: 6px; }
-.locker-filter .chip { display: inline-flex; align-items: center; gap: 5px; text-transform: capitalize; font-size: 12px; padding: 4px 10px; }
-.locker-filter .chip i { width: 8px; height: 8px; border-radius: 50%; background: var(--r); }
+.locker { gap: 8px; }
+/* What you're wearing, first. The five pieces are also the way into each category. */
+.look { display: flex; flex-direction: column; gap: 12px; padding: 14px 12px 12px; border-radius: 22px; border: 1px solid rgba(255, 224, 138, 0.35);
+  background: radial-gradient(120% 90% at 0% 0%, rgba(255, 209, 102, 0.2), transparent 55%), radial-gradient(120% 100% at 100% 0%, rgba(139, 92, 246, 0.3), transparent 60%), #141030; }
+.look-me { display: flex; align-items: center; gap: 16px; min-width: 0; padding: 2px 6px; }
+.look-id { display: flex; flex-direction: column; align-items: flex-start; gap: 3px; min-width: 0; }
+.look-kicker { font-size: 10px; font-weight: 900; letter-spacing: 0.22em; text-transform: uppercase; color: var(--muted); }
+.look-name { max-width: 100%; font-size: 26px; font-weight: 900; line-height: 1.2; overflow-wrap: anywhere; }
+.look-name.long { font-size: 20px; }
+.look-name.xlong { font-size: 15px; }
+.look-id .title-pill { max-width: 100%; white-space: normal; }
+.look .look-id .title-pill.title-primary-source { font-size: 15px; letter-spacing: 0; white-space: nowrap; }
+/* Free cases: a small button in the corner of your box */
+.look-gift { position: relative; flex: none; align-self: flex-start; display: flex; flex-direction: column; align-items: center; gap: 0; margin-left: auto; padding: 5px 9px 4px; border-radius: 14px; border: 1px solid rgba(255, 209, 102, 0.7); background: linear-gradient(160deg, rgba(255, 209, 102, 0.28), rgba(139, 92, 246, 0.2)); color: var(--gold); font: inherit; cursor: pointer; }
+.look-gift span { font-size: 22px; line-height: 1.15; animation: caseBob 3s ease-in-out infinite; }
+.look-gift b { font-size: 10px; font-weight: 900; letter-spacing: 0.1em; text-transform: uppercase; }
+.look-gift i { position: absolute; top: -6px; right: -6px; min-width: 19px; height: 19px; padding: 0 5px; border-radius: 999px; background: #ff4d67; color: #fff; font-size: 11px; font-style: normal; font-weight: 900; line-height: 19px; text-align: center; }
+.look-lifelines { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; margin: 0; padding: 4px 2px; list-style: none; border-radius: 12px; background: rgba(0, 0, 0, 0.28); }
+.look-lifelines li { display: flex; align-items: center; justify-content: center; gap: 3px; font-size: 11px; font-weight: 800; font-variant-numeric: tabular-nums; }
+.look-lifelines li > span { font-size: 13px; }
+.look-lifelines li.none { opacity: 0.35; }
+.look-slots { display: grid; grid-template-columns: repeat(var(--n, 5), minmax(0, 1fr)); gap: 6px; }
+.look-slot { display: flex; flex-direction: column; align-items: center; gap: 3px; min-width: 0; padding: 6px 2px 5px; border-radius: 14px; border: 1px solid var(--border); border-bottom: 3px solid var(--r); background: rgba(0, 0, 0, 0.32); color: var(--muted); font: inherit; cursor: pointer; }
+.look-slot.on { border-color: var(--r); color: var(--text); background: linear-gradient(180deg, color-mix(in srgb, var(--r) 30%, transparent), rgba(0, 0, 0, 0.3)); transform: translateY(-2px); }
+.look-slot-art { display: grid; place-items: center; width: 100%; height: 40px; overflow: hidden; font-size: 14px; }
+.look-slot-art i { font-style: normal; font-size: 22px; }
+.look-slot-art .nm { font-size: 20px; font-weight: 900; }
+.look-slot-art .preview-fx { font-size: 16px; }
+.look-slot-art .preview-fx span:nth-child(n + 3) { display: none; }
+.look-slot-label { font-size: 10px; font-weight: 900; letter-spacing: 0.08em; text-transform: uppercase; }
+/* Category banner, tinted by what's on */
+.locker-banner { position: relative; display: flex; align-items: center; gap: 10px; padding: 6px 12px; border-radius: 16px; border: 1px solid color-mix(in srgb, var(--r) 55%, transparent); background: linear-gradient(100deg, color-mix(in srgb, var(--r) 34%, #141030), #141030 70%); }
+.locker-banner.admin { border: 2px solid transparent; background: linear-gradient(100deg, #3a2a12, #141030 70%) padding-box, linear-gradient(120deg, #ff3b5c, #ff9f1c, #ffe23f, #3ddc84, #22d3ee, #3b82f6, #a855f7) border-box; }
+/* A bar of the worn item's colour down the left edge (the whole rainbow for Admin) */
+.locker-banner::before { content: ""; align-self: stretch; width: 4px; flex: none; border-radius: 4px; background: var(--r); }
+.locker-banner.admin::before { background: linear-gradient(#ff3b5c, #ff9f1c, #ffe23f, #3ddc84, #22d3ee, #3b82f6, #a855f7); }
+.locker-banner-text { flex: 1; min-width: 0; }
+.locker-banner h3 { margin: 0; font-size: 17px; font-weight: 900; letter-spacing: 0.14em; text-transform: uppercase; }
+.locker-banner p { margin: 0; font-size: 12px; color: var(--muted); overflow-wrap: anywhere; }
+.locker-banner p b { color: var(--r); }
+.locker-banner.admin p b { color: #ffe08a; }
+.locker-banner-count { display: flex; flex-direction: column; align-items: center; font-size: 22px; font-weight: 900; line-height: 1; color: var(--r); }
+.locker-banner-count small { font-size: 9px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
 .locker-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 8px; }
 .locker-grid.slot-title, .locker-grid.slot-name { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
-.locker-tile { position: relative; min-width: 0; border-radius: 14px; background: var(--panel); border: 1px solid var(--border); border-top: 3px solid var(--r, var(--border)); }
+.locker-tile { position: relative; min-width: 0; border-radius: 16px; border: 1px solid color-mix(in srgb, var(--r) 45%, transparent); background: radial-gradient(90% 70% at 50% 0%, color-mix(in srgb, var(--r) 30%, transparent), transparent 75%), #17123a; }
 .locker-tile.is-on { border-color: #22c55e; box-shadow: 0 0 0 1px #22c55e inset; }
-.locker-tile.r-admin { border: 2px solid transparent; background: linear-gradient(#171336, #171336) padding-box, linear-gradient(120deg, #ff3b5c, #ff9f1c, #ffe23f, #3ddc84, #22d3ee, #3b82f6, #a855f7) border-box; }
+.locker-tile.r-admin { border: 2px solid transparent; background: radial-gradient(90% 70% at 50% 0%, rgba(255, 224, 138, 0.28), transparent 75%) padding-box, linear-gradient(#171336, #171336) padding-box, linear-gradient(120deg, #ff3b5c, #ff9f1c, #ffe23f, #3ddc84, #22d3ee, #3b82f6, #a855f7) border-box; }
 .locker-tile.r-admin.is-on { box-shadow: 0 0 0 2px #22c55e inset; }
 .locker-wear { display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%; height: 100%; padding: 8px 4px; border: 0; background: none; color: var(--text); font: inherit; cursor: pointer; }
 .locker-art { display: grid; place-items: center; width: 100%; height: 66px; overflow: hidden; font-size: 17px; }
 .locker-art .preview-icon { font-size: 34px; }
 .locker-art .preview-fx { font-size: 24px; }
 .locker-label { max-width: 100%; font-size: 12px; font-weight: 800; line-height: 1.2; text-align: center; overflow-wrap: anywhere; }
-.locker-class { margin-top: auto; font-size: 10px; font-weight: 900; letter-spacing: 0.12em; text-transform: uppercase; color: var(--r); }
+/* The rarity is a solid band across the foot of the box, in its own colour */
+.locker-class { align-self: stretch; margin-top: auto; padding: 3px 0; border-radius: 8px; font-size: 10px; font-weight: 900; letter-spacing: 0.14em; text-align: center; text-transform: uppercase; color: #120c24; background: var(--r); }
+.locker-tile.r-admin .locker-class { background: linear-gradient(90deg, #ff7a8a, #ffb454, #ffe23f, #6ee7a0, #5ee4f5, #7fb0ff, #c99bff); }
 .locker-look { position: absolute; top: 2px; right: 2px; width: 28px; height: 28px; padding: 0; border: 0; border-radius: 8px; background: rgba(0, 0, 0, 0.35); font-size: 12px; cursor: pointer; }
 .locker-on { position: absolute; top: 4px; left: 5px; color: #4ade80; font-weight: 900; font-size: 15px; }
 
@@ -2207,10 +2253,18 @@ html.app .locker-tabs { top: env(safe-area-inset-top, 0px); }
 
 /* Phones: more of the head shows. The brain sits a little higher, and Play and the player card a little lower. */
 @media (max-width: 560px) {
-  body:has(.menu-v2:not(.welcome)) .brain-bg.tall { --brain-top: calc(env(safe-area-inset-top, 0px) + 40px); --brain-h: min(calc(100vw * 798 / 720 * 1.2), 61dvh); }
-  body:has(.menu-v2:not(.welcome)) .brain-bg.tall :is(video, img) { object-fit: cover; }
   .screen.menu-v2:not(.welcome) { margin-bottom: -18px; min-height: calc(100dvh - 26px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px)); }
 }
 
 /* Tiles off screen aren't drawn or animated, so a locker of hundreds costs the same as a screenful. */
 .locker-tile, .gift-item { content-visibility: auto; contain-intrinsic-size: auto 132px; }
+/* Locker header on phones: Back on top, then the heading with the balance beside it */
+@media (max-width: 560px) {
+  .shop .shop-head.locker-head { grid-template-columns: minmax(0, 1fr) auto; align-items: center; }
+  .shop .shop-head.locker-head > .btn { grid-column: 1; grid-row: 1; }
+  .shop .shop-head.locker-head > .shop-me { grid-column: 1; grid-row: 2; }
+  .shop .shop-head.locker-head > .balance { grid-column: 2; grid-row: 2; }
+  .shop-overlay .shop .shop-head.locker-head > .btn { grid-column: 2; }
+  .shop-overlay .shop .shop-head.locker-head > .shop-me { grid-row: 1; }
+  .shop-overlay .shop .shop-head.locker-head > .balance { grid-column: 1; }
+}

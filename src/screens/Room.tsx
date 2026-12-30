@@ -577,7 +577,7 @@ function Play({ state, categories, conn, onLeave, onProfileChanged, canRate }: {
                 />
               )}
               <span className="key-hint">
-                {lock ? `${byMe ? "You" : lock.name} locked it in…` : !me.inRun ? "Watching: you'll join next run" : "First click answers for the whole team · Keys 1–4"}
+                {lock ? `${byMe ? "You" : lock.name} locked it in…` : !me.inRun ? "Watching: you'll join next run" : me.late ? "Joined after $10,000: play along, no payout this run" : "First click answers for the whole team · Keys 1–4"}
               </span>
             </div>
           )}
@@ -593,7 +593,8 @@ function RoomResults({ state, categories, conn, onLeave }: { state: RoomState; c
   const won = state.outcome === "won";
   const lostAt = LADDER[state.cleared]?.prize;
   const runners = state.players.filter((p) => p.inRun);
-  const takeHome = (won ? LADDER[FINAL].prize : 0) + state.teamBonus;
+  const late = !!state.summary?.late;
+  const takeHome = late ? 0 : (won ? LADDER[FINAL].prize : 0) + state.teamBonus;
   const setCats = (ids: string[]) => conn.send({ type: "categories", categories: ids });
   const again = () => {
     if (!state.categories.length) return;
@@ -613,7 +614,7 @@ function RoomResults({ state, categories, conn, onLeave }: { state: RoomState; c
             ? "The whole team takes home $1,000,000."
             : `The team fell on the ${formatMoney(lostAt)} question. Everyone keeps the ${formatMoney(state.teamBonus)} speed bonus.`}
         </p>
-        <p className="team-takehome">Everyone takes home <b className="money">{formatMoney(takeHome)}</b></p>
+        <p className="team-takehome">{late ? "You joined after the $10,000 question, so this run pays you" : "Everyone takes home"} <b className="money">{formatMoney(takeHome)}</b></p>
       </div>
 
       <table className="team-table">

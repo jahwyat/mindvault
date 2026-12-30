@@ -43,6 +43,8 @@ export interface RoomPlayer {
   /** Answers this player locked in for the team this run, and how many were right. */
   locks: number;
   correctLocks: number;
+  /** Joined after the $10,000 question: not paid for this run. */
+  late?: boolean;
   cosmetics: Equipped;
 }
 

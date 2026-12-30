@@ -35,6 +35,8 @@ const REQUEST_TTL_MS = 3 * 60_000;
 import type { Equipped } from "../shared/cosmetics.ts";
 
 const ROOM_ALPHABET = "ABCDEFGHJKMNPQRSTUVWXYZ";
+/** Rungs cleared once the $10,000 question is done; anyone first in after that isn't paid for the run. */
+const NO_PAY_AFTER = LADDER.findIndex((r) => r.prize === 10_000) + 1;
 const letters = (n: number) => Array.from({ length: n }, () => ROOM_ALPHABET[randomInt(ROOM_ALPHABET.length)]).join("");
 /** Phones, tabs and a reconnect or two. More than this from one player is someone making trouble. */
 const MAX_SOCKETS = 4;
@@ -52,6 +54,8 @@ interface Member {
   /** Questions this player answered for the team this run (feeds their accuracy stats). */
   answers: AnswerLog[];
   summary: RunSummary | null;
+  /** Came in after the team had already cleared the $10,000 question: plays along, gets no payout. */
+  late: boolean;
 }
 
 interface Current {
@@ -72,7 +76,7 @@ interface Current {
   log: { kind: LifelineId; by: string }[];
 }
 
-class Room {
+export class Room {
   status: RoomStatus = "lobby";
   hostId: string;
   members = new Map<string, Member>();
@@ -125,7 +129,7 @@ class Room {
       if (this.members.size >= MAX_PLAYERS) throw new GameError(`room is full (${MAX_PLAYERS} players max)`);
       const profile = getProfile(this.db, profileId);
       if (!profile) throw new GameError("unknown profile", 401);
-      m = { id: profileId, name: profile.name, cosmetics: equippedFor(this.db, profileId), sockets: new Set(), joinedAt: Date.now(), inRun: this.status !== "finished", lifelinesUsed: 0, answers: [], summary: null };
+      m = { id: profileId, name: profile.name, cosmetics: equippedFor(this.db, profileId), sockets: new Set(), joinedAt: Date.now(), inRun: this.status !== "finished", lifelinesUsed: 0, answers: [], summary: null, late: (this.status === "question" || this.status === "locked" || this.status === "reveal") && this.cleared >= NO_PAY_AFTER };
       this.members.set(profileId, m);
     } else {
       // Rejoining (e.g. after a visit to the shop) picks up their latest name and cosmetics.
@@ -312,7 +316,7 @@ class Room {
         this.members.delete(id);
         continue;
       }
-      Object.assign(m, { inRun: true, lifelinesUsed: 0, answers: [], summary: null });
+      Object.assign(m, { inRun: true, lifelinesUsed: 0, answers: [], summary: null, late: false });
     }
     this.serve();
   }
@@ -471,6 +475,7 @@ class Room {
         bestLightningStreak: 0, // lightning-streak records are a solo achievement
         mode: "coop",
         room: this.code,
+        late: m.late,
       });
     }
   }
@@ -515,6 +520,7 @@ class Room {
           connected: m.sockets.size > 0,
           host: m.id === this.hostId,
           inRun: m.inRun,
+          late: m.late,
           cosmetics: m.cosmetics,
           locks: m.answers.length,
           correctLocks: m.answers.filter((a) => a.correct).length,

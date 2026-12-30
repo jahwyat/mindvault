@@ -660,8 +660,9 @@ export function answerTrail(db: DB, id: string, choice: number | null, now = new
         cash += NEW_STAMP_BONUS;
       }
       entry.prize = rollPrize(id, week, cur.day);
-      if ((run.status as RunRow["status"]) === "arrived") {
-        stamp(db, id, route[DAYS]);
+      if ((run.status as RunRow["status"]) === "arrived") stamp(db, id, route[DAYS]);
+      // The arrival bundle is for people who drove the whole week.
+      if ((run.status as RunRow["status"]) === "arrived" && run.joined_day === 0) {
         cash += ARRIVAL_BONUS + PAY_PER_SUPPLY_LEFT * (run.food + run.fuel);
         freeCases.push(grantFreeCase(db, id));
       }

@@ -165,6 +165,8 @@ export interface RunSummary {
   /** Free cases this run earned (every 10th million-dollar win, every 10th run past $10K). */
   freeCases?: string[];
   profile: Profile;
+  /** Co-op: joined after the $10,000 question, so this run paid nothing. */
+  late?: boolean;
 }
 
 export interface ApiError {

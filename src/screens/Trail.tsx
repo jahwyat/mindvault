@@ -430,9 +430,9 @@ function JoinCard({ view, busy, onJoin }: { view: TrailView; busy: boolean; onJo
         <li>Each day's drive burns {view.rules.dayCost} ⛽ gas and {view.rules.dayCost} 🍔 snacks. Your car holds {view.rules.maxSupply} of each.</li>
         <li>Answer 5 questions a day about the country you're in (capitals, food, famous people born there) to fill back up.</li>
         <li>Every day you play grows your 🔥 road streak, stamps your passport, and gets you a scratch card.</li>
-        <li>Reach {view.end} by Sunday for {formatMoney(view.rules.arrivalBonus)}+ and a <b>free case</b>.</li>
+        {!late && <li>Reach {view.end} by Sunday for {formatMoney(view.rules.arrivalBonus)}+ and a <b>free case</b>.</li>}
       </ul>
-      {late && <p className="muted small">The convoy left on Monday. Join now and you pick up the road in {view.known[view.known.length - 1]}.</p>}
+      {late && <p className="muted small">The convoy left on Monday. Join now and you pick up the road in {view.known[view.known.length - 1]}, without the arrival bonus.</p>}
       <button className="btn play" disabled={busy} onClick={onJoin} autoFocus={!isApp}>
         <span>JOIN THE ROAD TRIP</span>
       </button>
@@ -521,7 +521,7 @@ function Arrived({ view }: { view: TrailView }) {
     <section className="trail-panel arrived">
       <h3>🏁 You made it to {view.end}!</h3>
       <p>
-        {run.correct} questions right this week · <b className="money">{formatMoney(run.earned)}</b> earned, plus a free case.
+        {run.correct} questions right this week · <b className="money">{formatMoney(run.earned)}</b> earned{run.joinedDay === 0 ? ", plus a free case" : ""}.
         {run.streak > 1 && <> 🏆 {run.streak} trips finished in a row!</>}
       </p>
       <TodayExtras view={view} />
@@ -717,7 +717,7 @@ function Rules({ view }: { view: TrailView }) {
         <li>🔥 Road streak: each day in a row you finish a leg pays {formatMoney(r.streakStep)} more than the day before (up to {formatMoney(r.streakStep * r.streakCap)} a day), and every 7th day in a row gives a free case. Miss a day and it starts over.</li>
         <li>🛂 Every country you drive through gets stamped in your passport. First-time stamps pay {formatMoney(r.newStampBonus)}.</li>
         <li>⛽ Every finished leg comes with a scratch card: cash, supplies, or a free case.</li>
-        <li>Reach the destination for {formatMoney(r.arrivalBonus)}, plus {formatMoney(r.payPerSupplyLeft)} for every supply point left, and a free case.</li>
+        <li>Reach the destination for {formatMoney(r.arrivalBonus)}, plus {formatMoney(r.payPerSupplyLeft)} for every supply point left, and a free case (only if you joined on Monday).</li>
       </ul>
     </details>
   );

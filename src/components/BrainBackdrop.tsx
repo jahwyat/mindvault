@@ -1,7 +1,7 @@
 // Full-screen looping brain-scan video behind the menu and sign-in screens. Wide screens get the full 16:9 clip;
 // phones get a center crop sized so the whole head fits above the buttons. The clip's background is pure black,
 // so it blends into the page with no visible edges.
-import { useCallback, useEffect, useState, useSyncExternalStore } from "react";
+import { useCallback, useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore } from "react";
 
 function useMedia(query: string): boolean {
   const subscribe = useCallback(
@@ -13,6 +13,44 @@ function useMedia(query: string): boolean {
     [query],
   );
   return useSyncExternalStore(subscribe, () => matchMedia(query).matches);
+}
+
+// The head fills this much of a tall clip's frame, from the top of the skull to the bottom of the neck.
+const HEAD_TOP = 0.137;
+const HEAD_BOTTOM = 0.925;
+const CLIP_RATIO = 798 / 720;
+
+// Where an element rests in the page. Unlike its bounding box, this ignores any entrance animation still moving it.
+const restingTop = (e: HTMLElement | null): number => (e ? e.offsetTop + restingTop(e.offsetParent as HTMLElement | null) : 0);
+
+/** On the phone menu, sizes the clip so the whole head sits between the title and the Play button. */
+export function useBrainFit() {
+  const screen = useRef<HTMLDivElement>(null);
+  useLayoutEffect(() => {
+    const el = screen.current;
+    if (!el) return;
+    const fit = () => {
+      const title = el.querySelector<HTMLElement>(".menu-brand");
+      const play = el.querySelector<HTMLElement>(".menu-play");
+      if (!title || !play) return;
+      const top = restingTop(title) + title.offsetHeight + 4;
+      const room = restingTop(play) - top - 6;
+      if (room <= 0) return;
+      const height = Math.min(room / (HEAD_BOTTOM - HEAD_TOP), window.innerWidth * CLIP_RATIO * 1.15);
+      const spare = room - height * (HEAD_BOTTOM - HEAD_TOP);
+      document.body.style.setProperty("--fit-h", `${Math.round(height)}px`);
+      document.body.style.setProperty("--fit-top", `${Math.round(top + spare / 2 - height * HEAD_TOP)}px`);
+      document.body.classList.add("brain-fit");
+    };
+    fit();
+    const watch = new ResizeObserver(fit);
+    for (const child of [el, ...el.children]) watch.observe(child);
+    return () => {
+      watch.disconnect();
+      document.body.classList.remove("brain-fit");
+    };
+  }, []);
+  return screen;
 }
 
 export function BrainBackdrop() {

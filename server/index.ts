@@ -124,6 +124,11 @@ function auth(req: FastifyRequest): string {
   return fromCookie;
 }
 
+// {"name":{"toString":1}} turns any String(value) into a crash, so no body may carry those keys.
+app.addHook("preValidation", async (req) => {
+  if (req.body && /"(toString|valueOf)":/.test(JSON.stringify(req.body))) throw new GameError("Bad request.");
+});
+
 // PIN attempts are capped per IP as well as per account, so PINs can't be brute-forced.
 const attempts = new Map<string, { n: number; resetAt: number }>();
 setInterval(() => {
@@ -539,10 +544,12 @@ app.post<{ Body: { pin?: string; token?: string; code?: string } }>("/api/profil
 });
 
 // ---- quality control ----
+let relearnedAt = 0;
 app.post<{ Params: { id: string }; Body: { reason?: string } }>("/api/questions/:id/report", async (req) => {
   const profileId = auth(req);
   limit(req, "question-report", 60);
   const reason = String(req.body?.reason ?? "").slice(0, 200) || "unspecified";
+  if (!db.prepare("SELECT 1 FROM questions WHERE id = ?").get(req.params.id)) throw new GameError("No such question.", 404);
   // One difficulty vote per player per question (a later vote replaces the earlier one).
   if (reason === "Too easy" || reason === "Too hard")
     db.prepare("DELETE FROM question_reports WHERE question_id = ? AND profile_id = ? AND reason IN ('Too easy', 'Too hard')").run(req.params.id, profileId);
@@ -552,7 +559,8 @@ app.post<{ Params: { id: string }; Body: { reason?: string } }>("/api/questions/
     reason,
     Date.now(),
   );
-  if (reason === "Too easy" || reason === "Too hard") relearnDifficulty(db);
+  // Re-rating reads every answer ever given, so a burst of votes only does it once a minute.
+  if ((reason === "Too easy" || reason === "Too hard") && Date.now() - relearnedAt > 60_000) (relearnedAt = Date.now()), relearnDifficulty(db);
   void mailReport(req.params.id, reason); // not awaited: the player shouldn't wait on the mail server
   return { ok: true };
 });

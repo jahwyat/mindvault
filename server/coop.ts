@@ -35,6 +35,9 @@ const REQUEST_TTL_MS = 3 * 60_000;
 import type { Equipped } from "../shared/cosmetics.ts";
 
 const ROOM_ALPHABET = "ABCDEFGHJKMNPQRSTUVWXYZ";
+const letters = (n: number) => Array.from({ length: n }, () => ROOM_ALPHABET[randomInt(ROOM_ALPHABET.length)]).join("");
+/** Phones, tabs and a reconnect or two. More than this from one player is someone making trouble. */
+const MAX_SOCKETS = 4;
 const EMPTY_ROOM_TTL_MS = 10 * 60_000;
 
 interface Member {
@@ -83,7 +86,11 @@ class Room {
   lock: RoomLock | null = null;
   reveal: RoomReveal | null = null;
   teamBonus = 0;
-  emptySince: number | null = null;
+  /** A room nobody ever connects to must still expire. */
+  emptySince: number | null = Date.now();
+  /** Stands in for the code on the open-rooms list: good for asking to join, useless for walking in. */
+  readonly listId = letters(12);
+  private admitted = new Set<string>();
   private requests = new Map<string, JoinRequest & { at: number }>();
   /** Kicked by the host: can't come back to this room by any route. */
   private banned = new Set<string>();
@@ -107,6 +114,9 @@ class Room {
   /** Someone in here and this player have blocked one or the other. */
   private blockedFrom = (id: string) => !this.members.has(id) && [...this.members.keys()].some((m) => isBlocked(this.db, id, m));
 
+  /** May this player come in by the list handle (rather than the code someone gave them)? */
+  letIn = (id: string) => id === this.hostId || this.members.has(id) || this.admitted.has(id);
+
   join(profileId: string, socket: WebSocket) {
     if (this.blockedFrom(profileId)) throw new GameError("You can't join that room.", 403);
     if (this.banned.has(profileId)) throw new GameError("The host removed you from this room.", 403);
@@ -123,6 +133,11 @@ class Room {
       m.name = getProfile(this.db, profileId)?.name ?? m.name;
     }
     m.sockets.add(socket);
+    while (m.sockets.size > MAX_SOCKETS) {
+      const [oldest] = m.sockets;
+      m.sockets.delete(oldest);
+      oldest.close();
+    }
     this.emptySince = null;
     if (!this.connected(this.hostId)) this.hostId = profileId;
     this.broadcast();
@@ -152,7 +167,7 @@ class Room {
     const host = this.members.get(this.hostId) ?? live[0];
     const who = (m: Member) => ({ id: m.id, name: m.name, cosmetics: m.cosmetics });
     return {
-      code: this.code,
+      code: this.members.has(viewerId) ? this.code : this.listId,
       host: who(host),
       players: live.map(who),
       max: MAX_PLAYERS,
@@ -208,6 +223,7 @@ class Room {
   private admit(profileId: string, id: unknown, allow: unknown) {
     if (!this.members.has(profileId) || typeof id !== "string" || !this.requests.has(id)) return;
     this.requests.delete(id);
+    if (allow) this.admitted.add(id);
     this.decided.set(id, { status: allow ? "accepted" : "denied", at: Date.now() });
     this.broadcast();
   }
@@ -218,6 +234,7 @@ class Room {
     if (typeof id !== "string" || id === profileId) return;
     const m = this.members.get(id);
     this.banned.add(id);
+    this.admitted.delete(id);
     this.requests.delete(id);
     if (m) {
       const bye = JSON.stringify({ type: "error", message: "The host removed you from this room.", fatal: true } satisfies ServerMessage);
@@ -561,14 +578,20 @@ export class RoomManager {
   create(hostId: string, categories: string[]): string {
     let code = "";
     do {
-      code = Array.from({ length: 4 }, () => ROOM_ALPHABET[randomInt(ROOM_ALPHABET.length)]).join("");
+      code = letters(4);
     } while (this.rooms.has(code));
     this.rooms.set(code, new Room(code, hostId, categories, this.db, this.source));
     return code;
   }
 
   exists(code: string) {
-    return this.rooms.has(code.toUpperCase());
+    return !!this.find(code);
+  }
+
+  /** By room code, or by the handle from the open-rooms list. */
+  private find(key: string) {
+    const k = key.toUpperCase();
+    return this.rooms.get(k) ?? [...this.rooms.values()].find((r) => r.listId === k);
   }
 
   /** The host invites a friend; it shows up on the friend's main menu. */
@@ -619,13 +642,13 @@ export class RoomManager {
   }
 
   private room(code: string) {
-    const r = this.rooms.get(code.toUpperCase());
+    const r = this.find(code);
     if (!r) throw new GameError("That room has closed.", 404);
     return r;
   }
   requestJoin = (code: string, profileId: string) => this.room(code).requestJoin(profileId);
-  requestStatus = (code: string, profileId: string) => this.rooms.get(code.toUpperCase())?.requestStatus(profileId) ?? "gone";
-  cancelRequest = (code: string, profileId: string) => this.rooms.get(code.toUpperCase())?.cancelRequest(profileId);
+  requestStatus = (code: string, profileId: string) => this.find(code)?.requestStatus(profileId) ?? "gone";
+  cancelRequest = (code: string, profileId: string) => this.find(code)?.cancelRequest(profileId);
 
   /** Wire up one WebSocket: the first message must be a hello with credentials and room code. */
   attach(socket: WebSocket) {
@@ -655,8 +678,9 @@ export class RoomManager {
           profileId = authenticate(this.db, msg.id, msg.token);
           if (!profileId) return send({ type: "error", message: "unknown profile", fatal: true }), socket.close();
           const code = String(msg.room ?? "").toUpperCase();
-          const found = this.rooms.get(code);
+          const found = this.find(code);
           if (!found) return send({ type: "error", message: `room ${code || "?"} doesn't exist (it may have closed)`, fatal: true }), socket.close();
+          if (code === found.listId && !found.letIn(profileId)) return send({ type: "error", message: "Ask to join that room first.", fatal: true }), socket.close();
           found.join(profileId, socket);
           room = found;
           return;

@@ -164,7 +164,8 @@ const H = 340;
 function TrailMap({ view, me }: { view: TrailView; me: Profile }) {
   const b = view.bounds;
   const px = (lon: number) => ((lon - b.minLon) / (b.maxLon - b.minLon)) * W;
-  const py = (lat: number) => ((b.maxLat - lat) / (b.maxLat - b.minLat)) * H;
+  // Headroom above the northernmost stop for the car and pictures, and room below the southernmost for its name.
+  const py = (lat: number) => 52 + ((b.maxLat - lat) / (b.maxLat - b.minLat)) * (H - 84);
   const pos = new Map(view.map.map((s) => [s.name, s]));
   const pts = view.known.map((n) => pos.get(n)!).filter(Boolean);
   const here = pts[pts.length - 1];

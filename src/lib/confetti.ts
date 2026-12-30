@@ -9,6 +9,7 @@ const GOLD = ["#fff1b8", "#ffd166", "#f5a524", "#ffe08a", "#ffffff"];
 type Actor = (ctx: CanvasRenderingContext2D) => boolean;
 
 let canvas: HTMLCanvasElement | null = null;
+const MAX_ACTORS = 500;
 let actors: Actor[] = [];
 let raf = 0;
 /** Actors step 60 times a second whatever the screen's refresh rate (a 144Hz monitor would otherwise run them 2.4x fast). */
@@ -38,12 +39,27 @@ const pick = <T,>(xs: T[]) => xs[Math.floor(Math.random() * xs.length)];
 /** Effects are fast-moving, so 1.5x resolution looks the same as 2x for about half the pixels. */
 const DPR = () => Math.min(window.devicePixelRatio || 1, 1.5);
 
+/** Stop every effect and take the canvas away (before a full-screen scene, which shouldn't have one drawing over it). */
+export function clearEffects() {
+  cancelAnimationFrame(raf);
+  raf = 0;
+  actors = [];
+  hideCanvas();
+}
+
+function hideCanvas() {
+  if (!canvas) return;
+  canvas.getContext("2d")!.clearRect(0, 0, canvas.width, canvas.height);
+  canvas.style.display = "none";
+}
+
 function ensureCanvas() {
   if (!canvas) {
     canvas = document.createElement("canvas");
     canvas.className = "confetti";
     document.body.appendChild(canvas);
   }
+  canvas.style.display = "";
   // Resizing a canvas wipes and reallocates it, so only do it when the window actually changed.
   const w = Math.round(innerWidth * DPR());
   const h = Math.round(innerHeight * DPR());
@@ -101,6 +117,8 @@ function add(...a: Actor[]) {
   if (reduced()) return;
   ensureCanvas();
   actors.push(...a);
+  // A ceiling on work per frame, however many effects pile up: the oldest go first.
+  if (actors.length > MAX_ACTORS) actors.splice(0, actors.length - MAX_ACTORS);
   if (!raf) {
     lastTick = performance.now() - TICK;
     raf = requestAnimationFrame(frame);
@@ -121,15 +139,20 @@ function frame(now: number) {
   ctx.clearRect(0, 0, innerWidth, innerHeight);
   actors = actors.filter((a) => {
     ctx.save();
-    const alive = a(ctx);
+    // One broken actor is dropped, not allowed to stop the loop (which would leave its last picture on screen).
+    let alive = false;
+    try {
+      alive = a(ctx);
+    } catch {
+      /* drop it */
+    }
     ctx.restore();
     return alive;
   });
   if (actors.length) raf = requestAnimationFrame(frame);
   else {
     raf = 0;
-    canvas?.remove();
-    canvas = null;
+    hideCanvas();
   }
 }
 
@@ -586,8 +609,6 @@ function glint(x: number, y: number, o: { size?: number; delay?: number; color?:
     ctx.translate(x, y);
     ctx.rotate(t * 1.2);
     ctx.fillStyle = o.color ?? "#ffffff";
-    ctx.shadowColor = "#bae6fd";
-    ctx.shadowBlur = 8;
     ctx.beginPath();
     ctx.moveTo(0, -s);
     ctx.quadraticCurveTo(0, 0, s, 0);
@@ -858,6 +879,360 @@ function prismRays(x: number, y: number, frames = 90): Actor {
   };
 }
 
+// ---------------------------------------------------------------- the Primary Source set
+
+const RAINBOW = ["#ff4d6d", "#ff9f1c", "#ffe66d", "#5cff9d", "#4cc9f0", "#b388ff"];
+
+/** An offscreen drawing, made once and then copied every frame. */
+const sheets = new Map<string, HTMLCanvasElement>();
+function sheet(key: string, w: number, h: number, draw: (g: CanvasRenderingContext2D) => void) {
+  const id = `${key}|${Math.round(w)}x${Math.round(h)}|${DPR()}`;
+  const made = sheets.get(id);
+  if (made) return made;
+  const dpr = DPR();
+  const c = document.createElement("canvas");
+  c.width = Math.ceil(w * dpr);
+  c.height = Math.ceil(h * dpr);
+  const g = c.getContext("2d")!;
+  g.scale(dpr, dpr);
+  draw(g);
+  if (sheets.size > 24) sheets.clear();
+  sheets.set(id, c);
+  return c;
+}
+
+/** A gold wax seal with a ragged edge, pressed with a quill. */
+function sealImage(r: number) {
+  const box = r * 2.8;
+  return sheet("seal", box, box, (g) => {
+    g.translate(box / 2, box / 2);
+    g.shadowColor = "rgba(0,0,0,0.55)";
+    g.shadowBlur = r * 0.3;
+    g.shadowOffsetY = r * 0.12;
+    const wax = g.createRadialGradient(-r * 0.35, -r * 0.4, r * 0.1, 0, 0, r * 1.15);
+    wax.addColorStop(0, "#fff3b8");
+    wax.addColorStop(0.45, "#e0a526");
+    wax.addColorStop(1, "#7a4a08");
+    g.fillStyle = wax;
+    g.beginPath();
+    for (let i = 0; i <= 64; i++) {
+      const a = (i / 64) * Math.PI * 2;
+      const k = r * (1 + Math.sin(a * 11) * 0.045 + Math.sin(a * 5 + 1) * 0.035);
+      if (i) g.lineTo(Math.cos(a) * k, Math.sin(a) * k);
+      else g.moveTo(k, 0);
+    }
+    g.fill();
+    g.shadowColor = "transparent";
+    g.strokeStyle = "rgba(90,50,0,0.65)";
+    g.lineWidth = r * 0.06;
+    g.beginPath();
+    g.arc(0, 0, r * 0.74, 0, Math.PI * 2);
+    g.stroke();
+    g.strokeStyle = "rgba(255,240,180,0.8)";
+    g.lineWidth = r * 0.025;
+    g.beginPath();
+    g.arc(0, 0, r * 0.68, 0, Math.PI * 2);
+    g.stroke();
+    for (let i = 0; i < 24; i++) {
+      const a = (i / 24) * Math.PI * 2;
+      g.fillStyle = "rgba(110,62,0,0.75)";
+      g.beginPath();
+      g.arc(Math.cos(a) * r * 0.86, Math.sin(a) * r * 0.86, r * 0.035, 0, Math.PI * 2);
+      g.fill();
+    }
+    g.font = `${r * 0.85}px serif`;
+    g.textAlign = "center";
+    g.textBaseline = "middle";
+    g.fillText("🖋️", 0, r * 0.04);
+  });
+}
+
+/** The seal drops in from above, lands with a thud, holds, and fades. */
+function stampSeal(x: number, y: number, o: { size?: number; frames?: number; drop?: number } = {}): Actor {
+  let life = 0;
+  const dt = PACE;
+  const r = o.size ?? 44;
+  const frames = o.frames ?? 70;
+  const drop = o.drop ?? 3.2; // how much bigger it starts
+  const img = sealImage(r);
+  const w = img.width / DPR();
+  return (ctx) => {
+    life += dt;
+    const fall = Math.min(1, life / 9);
+    const scale = life < 9 ? drop - (drop - 1) * fall * fall : 1 + Math.max(0, 1 - (life - 9) / 8) * 0.12 * Math.sin((life - 9) * 1.2);
+    ctx.translate(x, y);
+    ctx.rotate(-0.18);
+    ctx.globalAlpha = Math.max(0, Math.min(1, life / 5, (frames - life) / 14));
+    ctx.drawImage(img, (-w * scale) / 2, (-w * scale) / 2, w * scale, w * scale);
+    return life < frames;
+  };
+}
+
+/** The room goes dim and warm, as if one candle lights the page. */
+function candlelight(cx: number, cy: number, frames: number): Actor {
+  let life = 0;
+  const dt = PACE;
+  const w = innerWidth;
+  const h = innerHeight;
+  const img = sheet(`candle${Math.round(cx)},${Math.round(cy)}`, w, h, (g) => {
+    const light = g.createRadialGradient(cx, cy, 40, cx, cy, Math.max(w, h) * 0.75);
+    light.addColorStop(0, "rgba(90,58,12,0.35)");
+    light.addColorStop(0.45, "rgba(24,14,4,0.82)");
+    light.addColorStop(1, "rgba(6,3,0,0.94)");
+    g.fillStyle = light;
+    g.fillRect(0, 0, w, h);
+  });
+  return (ctx) => {
+    life += dt;
+    ctx.globalAlpha = Math.max(0, Math.min(1, life / 16, (frames - life) / 36)) * (0.95 + Math.sin(life * 0.35) * 0.05);
+    ctx.drawImage(img, 0, 0, w, h);
+    return life < frames;
+  };
+}
+
+/** A parchment that unrolls between two rods, then writes itself in ink. */
+function scroll(cx: number, cy: number, frames: number): Actor {
+  let life = 0;
+  const dt = PACE;
+  const w = Math.min(340, innerWidth * 0.86);
+  const h = Math.min(300, innerHeight * 0.36);
+  const paperImg = sheet("paper", w, h, (g) => {
+    const tan = g.createLinearGradient(0, 0, w, 0);
+    tan.addColorStop(0, "#b8955a");
+    tan.addColorStop(0.12, "#ead6a6");
+    tan.addColorStop(0.5, "#f7ebc6");
+    tan.addColorStop(0.88, "#e6d09c");
+    tan.addColorStop(1, "#a9854b");
+    g.fillStyle = tan;
+    g.fillRect(0, 0, w, h);
+    for (let i = 0; i < 260; i++) {
+      g.fillStyle = `rgba(120,85,30,${rand(0.05, 0.2)})`;
+      g.beginPath();
+      g.arc(rand(0, w), rand(0, h), rand(0.5, 2.4), 0, Math.PI * 2);
+      g.fill();
+    }
+    g.strokeStyle = "rgba(150,105,30,0.7)";
+    g.lineWidth = 2;
+    g.strokeRect(14, 12, w - 28, h - 24);
+    g.lineWidth = 1;
+    g.strokeRect(19, 17, w - 38, h - 34);
+  });
+  const words = sheet("words", w, h, (g) => {
+    g.textAlign = "center";
+    g.textBaseline = "middle";
+    g.fillStyle = "#3a2408";
+    const size = Math.min(34, w * 0.105);
+    g.font = `italic 900 ${size}px Georgia, "Times New Roman", serif`;
+    g.fillText("Primary Source", w / 2, h * 0.24);
+    g.strokeStyle = "rgba(58,36,8,0.55)";
+    g.lineWidth = 1.6;
+    // "handwriting": ragged ink lines
+    for (let i = 0; i < 5; i++) {
+      const yy = h * 0.4 + i * h * 0.075;
+      g.beginPath();
+      for (let xx = 34; xx < w - 34 - (i === 4 ? w * 0.3 : 0); xx += 4) g.lineTo(xx, yy + Math.sin(xx * 0.9 + i * 7) * 2.2 + rand(-1.2, 1.2));
+      g.stroke();
+    }
+  });
+  const rod = (ctx: CanvasRenderingContext2D, y: number) => {
+    const wood = ctx.createLinearGradient(0, y - 11, 0, y + 11);
+    wood.addColorStop(0, "#f3cf7a");
+    wood.addColorStop(0.5, "#8a5a17");
+    wood.addColorStop(1, "#3f2606");
+    ctx.fillStyle = wood;
+    ctx.fillRect(cx - w / 2 - 16, y - 11, w + 32, 22);
+    ctx.fillStyle = "#ffd166";
+    for (const x of [cx - w / 2 - 20, cx + w / 2 + 20]) {
+      ctx.beginPath();
+      ctx.arc(x, y, 13, 0, Math.PI * 2);
+      ctx.fill();
+    }
+  };
+  return (ctx) => {
+    life += dt;
+    const open = 1 - (1 - Math.min(1, life / 40)) ** 3;
+    const shown = Math.max(6, h * open);
+    const written = Math.max(0, Math.min(1, (life - 40) / 70));
+    const shake = life > 127 && life < 142 ? rand(-5, 5) : 0;
+    ctx.globalAlpha = Math.max(0, Math.min(1, life / 8, (frames - life) / 30));
+    ctx.translate(shake, shake);
+    const top = cy - shown / 2;
+    ctx.drawImage(paperImg, 0, ((h - shown) / 2) * DPR(), paperImg.width, shown * DPR(), cx - w / 2, top, w, shown);
+    if (written > 0) {
+      ctx.save();
+      ctx.beginPath();
+      ctx.rect(cx - w / 2, cy - h / 2, w, h * 0.33 + h * 0.67 * written);
+      ctx.clip();
+      ctx.globalAlpha *= Math.min(1, written * 3);
+      ctx.drawImage(words, cx - w / 2, cy - h / 2, w, h);
+      ctx.restore();
+    }
+    rod(ctx, top);
+    rod(ctx, top + shown);
+    return life < frames;
+  };
+}
+
+/** A fleck of gold dust drifting up through the candlelight. */
+function mote(): Actor {
+  let life = -rand(0, 90);
+  const dt = PACE;
+  let x = rand(0, innerWidth);
+  let y = rand(innerHeight * 0.3, innerHeight);
+  const r = rand(1, 2.8);
+  return (ctx) => {
+    life += dt;
+    if (life < 0) return true;
+    y -= 0.7 * dt;
+    x += Math.sin(life * 0.05) * 0.5 * dt;
+    ctx.globalAlpha = Math.max(0, Math.sin((Math.PI * life) / 190));
+    ctx.fillStyle = "#ffe29a";
+    ctx.beginPath();
+    ctx.arc(x, y, r, 0, Math.PI * 2);
+    ctx.fill();
+    return life < 190;
+  };
+}
+
+/** Where the answer is on screen (or a box of that size around the point, when there's no element). */
+function boxOf(el: Element | null | undefined, o: { x: number; y: number }) {
+  const r = el?.getBoundingClientRect();
+  return r && r.width ? { x: r.left, y: r.top, w: r.width, h: r.height } : { x: o.x - 160, y: o.y - 28, w: 320, h: 56 };
+}
+
+/** A point of light that runs round a box, leaving a gold edge that stays glowing until the end. */
+function tracer(b: { x: number; y: number; w: number; h: number }, lap: number, frames: number): Actor {
+  let life = 0;
+  const dt = PACE;
+  const total = 2 * (b.w + b.h);
+  const at = (d: number): [number, number] => {
+    d = ((d % total) + total) % total;
+    if (d < b.w) return [b.x + d, b.y];
+    if ((d -= b.w) < b.h) return [b.x + b.w, b.y + d];
+    if ((d -= b.h) < b.w) return [b.x + b.w - d, b.y + b.h];
+    return [b.x, b.y + b.h - (d - b.w)];
+  };
+  return (ctx) => {
+    life += dt;
+    const done = Math.min(1, life / lap) * total;
+    ctx.globalAlpha = Math.max(0, Math.min(1, (frames - life) / 16));
+    ctx.lineCap = "round";
+    ctx.beginPath();
+    ctx.moveTo(...at(0));
+    for (let d = 8; d < done; d += 8) ctx.lineTo(...at(d));
+    ctx.lineTo(...at(done - 0.01));
+    for (const [w, c] of [[14, "rgba(255,190,40,0.18)"], [6, "rgba(255,209,102,0.55)"], [2, "#fff6cf"]] as const) {
+      ctx.lineWidth = w;
+      ctx.strokeStyle = c;
+      ctx.stroke();
+    }
+    if (life < lap) {
+      const [x, y] = at(done - 0.01);
+      ctx.fillStyle = "#fff";
+      ctx.globalAlpha = 0.35;
+      ctx.beginPath();
+      ctx.arc(x, y, 14, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.globalAlpha = 1;
+      ctx.beginPath();
+      ctx.arc(x, y, 6, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.translate(x + 14, y - 16);
+      stamp(ctx, glyph("🖋️", 30));
+    }
+    return life < frames;
+  };
+}
+
+/** The room drops away for a moment so the seal owns the screen. */
+function dim(frames: number): Actor {
+  let life = 0;
+  const dt = PACE;
+  return (ctx) => {
+    life += dt;
+    ctx.globalAlpha = Math.max(0, Math.min(1, life / 8, (frames - life) / 24)) * 0.66;
+    ctx.fillStyle = "#0c0601";
+    ctx.fillRect(0, 0, innerWidth, innerHeight);
+    return life < frames;
+  };
+}
+
+/** Shake the page itself on impact. */
+function jolt(frames: number): Actor {
+  let done = false;
+  return () => {
+    if (!done) (document.getElementById("root") ?? document.body).animate([{ translate: "0 0" }, { translate: "-7px 5px" }, { translate: "6px -4px" }, { translate: "-4px -2px" }, { translate: "3px 2px" }, { translate: "0 0" }], { duration: frames * TICK });
+    done = true;
+    return false;
+  };
+}
+
+/** A splash of gold and black ink thrown out by the seal. */
+function ink(x: number, y: number): Actor {
+  let life = 0;
+  const dt = PACE;
+  const a = rand(0, Math.PI * 2);
+  let v = rand(5, 19);
+  const r = rand(2, 7);
+  const color = pick(["#ffd166", "#ffe9a8", "#f5a524", "#1a0f02"]);
+  let px = x;
+  let py = y;
+  let vy = 0;
+  const max = rand(36, 64);
+  return (ctx) => {
+    life += dt;
+    v *= 0.9 ** dt;
+    vy += 0.22 * dt;
+    px += Math.cos(a) * v * dt;
+    py += (Math.sin(a) * v + vy) * dt;
+    ctx.globalAlpha = Math.max(0, 1 - life / max);
+    ctx.fillStyle = color;
+    ctx.beginPath();
+    ctx.arc(px, py, r * (1 - (life / max) * 0.5), 0, Math.PI * 2);
+    ctx.fill();
+    return life < max;
+  };
+}
+
+/** "VERIFIED" comes down like a rubber stamp, in gold. */
+function verified(x: number, y: number, frames: number): Actor {
+  let life = 0;
+  const dt = PACE;
+  const w = Math.min(300, innerWidth * 0.8);
+  const h = w * 0.3;
+  const img = sheet("verified", w + 40, h + 40, (g) => {
+    g.translate(20, 20);
+    g.shadowColor = "rgba(255,180,0,0.85)";
+    g.shadowBlur = 16;
+    g.fillStyle = "rgba(35,18,0,0.88)";
+    g.fillRect(0, 0, w, h);
+    g.strokeStyle = "#ffd166";
+    g.lineWidth = 4;
+    g.strokeRect(3, 3, w - 6, h - 6);
+    g.lineWidth = 1.5;
+    g.strokeRect(10, 10, w - 20, h - 20);
+    const gold = g.createLinearGradient(0, h * 0.2, 0, h * 0.8);
+    gold.addColorStop(0, "#fff8d6");
+    gold.addColorStop(0.5, "#ffd166");
+    gold.addColorStop(1, "#d98a0b");
+    g.fillStyle = gold;
+    g.textAlign = "center";
+    g.textBaseline = "middle";
+    g.font = `900 ${h * 0.46}px Georgia, "Times New Roman", serif`;
+    g.fillText("✦ VERIFIED ✦", w / 2, h / 2 + 2, w - 34);
+  });
+  return (ctx) => {
+    life += dt;
+    const scale = life < 8 ? 2.6 - 1.6 * (life / 8) ** 2 : 1;
+    ctx.translate(x, y);
+    ctx.rotate(-0.09);
+    ctx.scale(scale, scale);
+    ctx.globalAlpha = Math.max(0, Math.min(1, life / 5, (frames - life) / 14));
+    ctx.drawImage(img, -(w + 40) / 2, -(h + 40) / 2, w + 40, h + 40);
+    return life < frames;
+  };
+}
+
 // ---------------------------------------------------------------- composed effects
 
 type Pattern = "fountain" | "ring" | "rain";
@@ -901,6 +1276,49 @@ const cue = (fn: () => void): Actor => () => (fn(), false);
 
 /** Custom win effects; anything not listed uses the default for its rarity. */
 const CUSTOM: Record<string, (o: { x: number; y: number }, s: number, el?: Element | null) => void> = {
+  // Plays after every right answer: about two seconds. The frame is gilded, the great seal slams down, the page is VERIFIED.
+  "fx-sealed": (o, s, el) => {
+    const box = boxOf(el, o);
+    const k = Math.min(1.2, s);
+    const hit = { x: box.x + box.w / 2, y: box.y + box.h / 2 };
+    add(
+      dim(96),
+      tracer(box, 14, 110),
+      stampSeal(hit.x, hit.y, { size: Math.min(80, innerWidth * 0.2) * k, frames: 58, drop: 1.9 }),
+      ...later(
+        9,
+        flash("#fff6d5", 0.6, 16),
+        jolt(14),
+        rays(hit.x, hit.y, "rgba(255,225,150,0.9)", 80),
+        ...[RAINBOW[0], RAINBOW[2], RAINBOW[4]].map((c, i) => shockwave(hit.x, hit.y, c, { width: 6, speed: 10 + i * 3, frames: 32, delay: i * 3 })),
+        ...Array.from({ length: Math.round(28 * k) }, () => ink(hit.x, hit.y)),
+        ...Array.from({ length: 12 }, (_, i) => spiral(i % 3 ? "📜" : "✨", hit.x, hit.y, false, i * 2)),
+        ...Array.from({ length: 14 }, (_, i) => glint(hit.x + rand(-170, 170), hit.y + rand(-140, 140), { size: rand(10, 22), delay: i * 3, color: "#fff1b8" })),
+      ),
+      ...later(20, verified(hit.x, Math.max(70, hit.y - Math.min(118, innerHeight * 0.14)), 76)),
+    );
+  },
+  // The big one: candlelight, a scroll that unrolls and writes itself, the seal, then the archive goes wild.
+  "fx-primary-source": (_, s) => {
+    const cx = innerWidth / 2;
+    const cy = innerHeight * 0.4;
+    const mid = { x: cx, y: cy };
+    add(
+      candlelight(cx, cy, 300),
+      scroll(cx, cy, 300),
+      ...Array.from({ length: 26 }, () => mote()),
+      ...later(118, stampSeal(cx, cy + Math.min(96, innerHeight * 0.11), { size: 52, frames: 172 })),
+      ...later(
+        128,
+        flash("#fff1c9", 0.5, 20),
+        prismRays(cx, cy, 130),
+        ...RAINBOW.map((c, i) => shockwave(cx, cy, c, { width: 5, speed: 9 + i * 1.5, frames: 46, delay: i * 3 })),
+        ...sprays(["📜", "🖋️", "📜", "✨"], mid, Math.round(34 * s), "ring", { size: 30, life: 150 }),
+      ),
+      ...later(150, ...confetti(1.1 * s, true)),
+      ...later(168, ...sprays(["📜"], mid, Math.round(30 * s), "rain", { size: 28 })),
+    );
+  },
   "fx-mathwiz": (o, s) => add(...sprays(["∑", "π", "√", "∞", "∫", "÷", "Δ"], o, Math.round(28 * s), "fountain", { color: "#93c5fd", size: rand(26, 40) })),
   "fx-eureka": (o, s) => add(rays(o.x, o.y, "rgba(255,240,160,0.9)"), flash("#fff8d6", 0.35, 14), ...sprays(["💡", "✨", "💡"], o, Math.round(22 * s), "ring")),
   "fx-code-rain": () => add(...codeRain("#22c55e")),
@@ -1082,6 +1500,11 @@ function lockEffect(id: string, from?: Element | null) {
   switch (id) {
     case "fx-lightning":
       return add(bolt(o.x, o.y, { width: 3 }), flash("#dbeafe", 0.18, 10), ...sprays(["⚡"], o, 8, "ring", { size: 22, life: 60 }));
+    case "fx-sealed": {
+      // a quill of light runs round the answer you picked, then the wax touches it
+      const box = boxOf(from, o);
+      return add(tracer(box, 26, 62), ...later(24, stampSeal(box.x + box.w - 30, box.y + box.h / 2, { size: 22, frames: 38 }), ...sprays(["✨"], { x: box.x + box.w - 30, y: box.y + box.h / 2 }, 8, "ring", { size: 16, life: 40, gravity: 0.1 })));
+    }
     case "fx-kaboom":
       return add(shockwave(o.x, o.y, "#ff9a3c", { width: 5, speed: 10, frames: 30 }), ...sprays(["💥", "🔥"], o, 10, "ring", { size: 24, life: 60 }));
     case "fx-golden":
@@ -1099,6 +1522,16 @@ function lockEffect(id: string, from?: Element | null) {
 }
 
 /** Play a win effect by id: custom ones have their own show; the rest go by rarity. */
+/** Runs `then` once nothing is drawing any more (giving up on waiting after 15s). Returns a cancel. */
+export function afterEffects(then: () => void, minMs: number): () => void {
+  const giveUp = Date.now() + 15_000;
+  let t = setTimeout(function check() {
+    if (actors.length && Date.now() < giveUp) t = setTimeout(check, 250);
+    else then();
+  }, minMs);
+  return () => clearTimeout(t);
+}
+
 export function playWinEffect(id: string, from?: Element | null, scale = 1) {
   paced(paceOf(id), () => winEffect(id, from, scale));
 }

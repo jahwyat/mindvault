@@ -1,11 +1,12 @@
 // Playing your 10 questions of a VS match.
+import { usePaintedOpen } from "../lib/paint.ts";
 import { useWakeLock } from "../lib/wake.ts";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { formatMoney } from "../../shared/ladder.ts";
 import { VS_QUESTIONS, type VsAnswerResult, type VsMatch, type VsQuestion } from "../../shared/social.ts";
 import { api } from "../lib/api.ts";
 import { sfx } from "../lib/audio.ts";
-import { playLockEffect, playWinEffect } from "../lib/confetti.ts";
+import { clearEffects, playLockEffect, playWinEffect } from "../lib/confetti.ts";
 import { shake, vibrate } from "../lib/fx.ts";
 import { useKeys } from "../lib/hooks.ts";
 import { Timer } from "../components/Timer.tsx";
@@ -57,9 +58,12 @@ export function VsGame({ matchId, answerFx: fx, onExit }: { matchId: string; ans
   }, [matchId]);
   useEffect(() => void load(), [load]);
 
+  const ready = usePaintedOpen(phase === "question");
+  // Each new question starts with a clean screen.
+  useEffect(() => clearEffects, [q?.question.id]);
   const submit = useCallback(
     async (choice: number | null) => {
-      if (busy.current || phase !== "question" || !q) return;
+      if (busy.current || phase !== "question" || !q || (choice !== null && !ready.current)) return;
       busy.current = true;
       setChosen(choice);
       setPhase("locked");

@@ -199,6 +199,13 @@ RANKS.forEach((r, i) => COSMETICS.push({ id: rankTitleId(r), slot: "title", labe
 COSMETICS.push({ id: "title-primary-source", slot: "title", label: "Primary Source", value: "Primary Source", exclusive: true });
 /** "Admin" is the class only the owner has: their custom set and one-off items. */
 export const ADMIN_CLASS = "Admin";
+/** The rarity to show for an item: its class name and color. Rank titles and packs have their own. */
+export function classOf(c: Cosmetic): { id: string; label: string; color: string } | null {
+  if (c.exclusive) return { id: "admin", label: ADMIN_CLASS, color: "#ffe08a" };
+  if (c.rankTier !== undefined) return { id: "rank", label: "Rank", color: "#9fb4d8" };
+  const r = RARITIES.find((x) => x.id === c.rarity);
+  return r ? { id: r.id, label: r.id, color: r.color } : null;
+}
 /** Best first: Admin, then gold down to blue, then rank titles from the top, then the rest. */
 export function byRarity(a: Cosmetic, b: Cosmetic): number {
   const order = (c: Cosmetic) =>
@@ -217,12 +224,16 @@ export const CUSTOM_ITEMS: Cosmetic[] = (
     ["frame-imperator", "frame", "Imperator Laurel"],
     ["frame-horizon", "frame", "Event Horizon"],
     ["frame-dragonfire", "frame", "Dragonfire"],
+    ["fx-primary-source", "fx", "The Primary Source"],
+    ["fx-sealed", "answer", "Sealed as Fact"],
   ] as const
-).map(([id, slot, label]) => ({ id, slot, label, exclusive: true, custom: true }));
+).map(([id, slot, label]) => ({ id, slot, label, exclusive: true, custom: true, answerFx: slot === "answer" || undefined }));
 COSMETICS.push(...CUSTOM_ITEMS);
 
 /** Emoji each win effect throws on a correct answer. */
 export const FX_EMOJI: Record<string, string[]> = {
+  "fx-primary-source": ["📜", "🖋️", "📜"],
+  "fx-sealed": ["🔏", "📜", "✨"],
   "fx-stardust": ["✨", "⭐", "💫"],
   "fx-brainwave": ["🧠", "💭", "💡"],
   "fx-moon": ["🌑", "🌓", "🌕", "🌗"],

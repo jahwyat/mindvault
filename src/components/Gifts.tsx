@@ -35,7 +35,7 @@ const listFor = (tab: TabId) =>
         .map((c) => describe(c.id)!);
 
 function Art({ thing, name }: { thing: NonNullable<ReturnType<typeof describe>>; name: string }) {
-  return <span className="gift-art">{thing.item ? <ItemPreview item={thing.item} name={name} size={44} /> : <span className="preview-icon">{thing.art}</span>}</span>;
+  return <span className="gift-thumb">{thing.item ? <ItemPreview item={thing.item} name={name} size={44} /> : <span className="preview-icon">{thing.art}</span>}</span>;
 }
 
 export function GiftPicker({ to, onClose }: { to: { id: string; name: string }; onClose: () => void }) {

@@ -30,8 +30,9 @@ setInterval(() => {
 
 export function cleanName(raw: unknown): string | null {
   if (typeof raw !== "string") return null;
-  const name = raw.normalize("NFC").replace(/[\u0000-\u001f\u007f]/g, "").replace(/\s+/g, " ").trim();
-  return name.length >= 1 && name.length <= 20 ? name : null;
+  // Invisible and direction-flipping characters make blank names and look-alikes of other people.
+  const name = raw.normalize("NFC").replace(/[\u0000-\u001f\u007f\u00ad\u200b\u200e\u200f\u202a-\u202e\u2060-\u2064\u2066-\u2069\ufeff]/g, "").replace(/\s+/g, " ").trim();
+  return name.length >= 1 && name.length <= 20 && /[\p{L}\p{N}\p{P}\p{S}]/u.test(name) ? name : null;
 }
 
 export function cleanPin(raw: unknown): string | null {

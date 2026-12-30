@@ -51,7 +51,7 @@ const BRAIN_SCREENS = new Set<Screen["name"]>(["loading", "welcome", "menu"]);
 
 /** Deep link: /join/ABCD (room invite). */
 function readDeepLink(): { join?: string } {
-  const m = location.pathname.match(/^\/join\/([A-Za-z]{4})\/?$/);
+  const m = location.pathname.match(/^\/join\/([A-Za-z]{4}|[A-Za-z]{12})\/?$/);
   return m ? { join: m[1].toUpperCase() } : {};
 }
 const setPath = (path: string) => {

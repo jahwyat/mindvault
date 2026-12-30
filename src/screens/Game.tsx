@@ -1,3 +1,4 @@
+import { painted, usePaintedOpen } from "../lib/paint.ts";
 import { useWakeLock } from "../lib/wake.ts";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
@@ -6,7 +7,7 @@ import type { AnswerResult, QuestionView, RunSummary, RunView, StartRunResponse 
 import { api } from "../lib/api.ts";
 import { sfx } from "../lib/audio.ts";
 import { flyCoins, pulse, shake, vibrate } from "../lib/fx.ts";
-import { playLockEffect, playWinEffect, prewarmEffect } from "../lib/confetti.ts";
+import { afterEffects, clearEffects, playLockEffect, playWinEffect, prewarmEffect } from "../lib/confetti.ts";
 import { useCountUp, useKeys } from "../lib/hooks.ts";
 import { ClimbScene } from "../components/ClimbScene.tsx";
 import type { Who } from "../components/Cosmetics.tsx";
@@ -104,9 +105,22 @@ export function Game({ start, onFinish, onPlayAgain, onExit, onError, onGift, ca
 
   const fail = useCallback((e: unknown) => onError((e as Error).message), [onError]);
 
+  const ready = usePaintedOpen(phase === "question");
+  // The win effect starts late: leaving (or "Play again") cancels it and wipes anything still playing.
+  const winTimer = useRef<ReturnType<typeof setTimeout>>(undefined);
+  const cancelGift = useRef<() => void>(undefined);
+  useEffect(
+    () => () => {
+      clearTimeout(winTimer.current);
+      cancelGift.current?.(); // the case is in the locker either way
+      clearEffects();
+    },
+    [run.id],
+  );
+
   const submit = useCallback(
     async (choice: number | null) => {
-      if (busy.current || phase !== "question") return;
+      if (busy.current || phase !== "question" || (choice !== null && !ready.current)) return;
       busy.current = true;
       setChosen(choice);
       setPhase("locked");
@@ -136,7 +150,12 @@ export function Game({ start, onFinish, onPlayAgain, onExit, onError, onGift, ca
         }
         setResult(res);
         setRun(res.run);
-        if (res.summary?.freeCases?.length) setTimeout(() => onGift(res.summary!.freeCases!), 1400);
+        // A free case from a win waits for the win effect to finish, or the two play on top of each other.
+        if (res.summary?.freeCases?.length) {
+          const gift = () => onGift(res.summary!.freeCases!);
+          if (res.summary.outcome !== "won") setTimeout(gift, 1400);
+          else cancelGift.current = afterEffects(gift, 2500);
+        }
         setPhase("reveal");
         if (res.correct) celebrate(res, choice!);
         else {
@@ -168,7 +187,7 @@ export function Game({ start, onFinish, onPlayAgain, onExit, onError, onGift, ca
     const answerEl = answersRef.current?.children[choice] ?? null;
     const wonRun = cleared === LADDER.length;
     if (answerFx) playWinEffect(answerFx, answerEl, wonRun ? 2 : 1);
-    if (fx && wonRun) setTimeout(() => playWinEffect(fx, answerEl, 2), answerFx ? 700 : 0);
+    if (fx && wonRun) winTimer.current = setTimeout(() => playWinEffect(fx, answerEl, 2), answerFx === "fx-sealed" ? 1700 : answerFx ? 700 : 0);
     flyCoins(answerEl, bankRef.current, 4 + cleared, () => {
       sfx.coin();
       pulse(bankRef.current);
@@ -243,6 +262,7 @@ export function Game({ start, onFinish, onPlayAgain, onExit, onError, onGift, ca
     setPhase("loading");
     try {
       // The ladder interlude plays before fetching: the server clock starts on fetch.
+      clearEffects();
       setClimb(true);
       sfx.whoosh();
       await new Promise<void>((done) => {
@@ -261,6 +281,7 @@ export function Game({ start, onFinish, onPlayAgain, onExit, onError, onGift, ca
         sfx.finalIntro();
         await wait(FINAL_INTRO_MS);
       }
+      await painted(); // the clock starts on this fetch: not while the screen is stuck
       const next = await api.next(run.id);
       setIntro(false);
       showQuestion(next);

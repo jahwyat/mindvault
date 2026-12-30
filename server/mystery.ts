@@ -190,7 +190,8 @@ function validDay(key: string | undefined): string {
   if (!key) return today;
   if (!/^\d{4}-\d{2}-\d{2}$/.test(key)) throw new GameError("Bad date.");
   const back = dayIndex(today) - dayIndex(key);
-  if (dayIndex(key) < 0 || back < 0 || back > ARCHIVE_DAYS) throw new GameError("That puzzle isn't available.", 404);
+  // Dates like "2026-11-31" roll over into a real day; only the real spelling counts.
+  if (Number.isNaN(back) || keyForIndex(dayIndex(key)) !== key || dayIndex(key) < 0 || back < 0 || back > ARCHIVE_DAYS) throw new GameError("That puzzle isn't available.", 404);
   return key;
 }
 

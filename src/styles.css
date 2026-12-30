@@ -61,10 +61,11 @@ kbd {
 
 /* ---------- Background ---------- */
 .bg { position: fixed; inset: 0; overflow: hidden; z-index: -1; background: radial-gradient(ellipse at 50% -10%, #1d1650 0%, var(--bg) 60%); }
-.bg-orb { position: absolute; border-radius: 50%; filter: blur(80px); opacity: 0.35; animation: drift 28s ease-in-out infinite alternate; }
-.bg-orb.a { width: 520px; height: 520px; background: #4c2fd1; top: -140px; left: -120px; }
-.bg-orb.b { width: 440px; height: 440px; background: #b8336a; bottom: -160px; right: -100px; animation-duration: 34s; opacity: 0.22; }
-.bg-orb.c { width: 360px; height: 360px; background: #f5a524; top: 40%; left: 60%; animation-duration: 40s; opacity: 0.08; }
+/* Soft by gradient, not by filter: a live 80px blur over half the screen crawls on some phones and leaves less for effects. */
+.bg-orb { position: absolute; opacity: 0.35; background: radial-gradient(closest-side, var(--orb) 0 32%, color-mix(in srgb, var(--orb) 55%, transparent) 58%, color-mix(in srgb, var(--orb) 18%, transparent) 80%, transparent); animation: drift 28s ease-in-out infinite alternate; will-change: transform; }
+.bg-orb.a { --orb: #4c2fd1; width: 780px; height: 780px; top: -270px; left: -250px; }
+.bg-orb.b { --orb: #b8336a; width: 680px; height: 680px; bottom: -280px; right: -220px; animation-duration: 34s; opacity: 0.22; }
+.bg-orb.c { --orb: #f5a524; width: 580px; height: 580px; top: calc(40% - 110px); left: calc(60% - 110px); animation-duration: 40s; opacity: 0.08; }
 .bg-grain { position: absolute; inset: 0; background-image: radial-gradient(rgba(255,255,255,0.05) 1px, transparent 1px); background-size: 3px 3px; opacity: 0.35; mask-image: radial-gradient(ellipse at center, black 30%, transparent 80%); }
 @keyframes drift { to { transform: translate(80px, 60px) scale(1.15); } }
 
@@ -325,7 +326,7 @@ kbd {
   animation: answerIn 0.4s var(--ease) both;
 }
 @keyframes answerIn { from { opacity: 0; transform: translateY(10px); } }
-.answer:hover:not(:disabled) { transform: translateY(-2px); border-color: rgba(155, 109, 255, 0.7); background: rgba(139, 92, 246, 0.12); box-shadow: 0 10px 28px -14px rgba(139, 92, 246, 0.9); }
+@media (hover: hover) { .answer:hover:not(:disabled) { transform: translateY(-2px); border-color: rgba(155, 109, 255, 0.7); background: rgba(139, 92, 246, 0.12); box-shadow: 0 10px 28px -14px rgba(139, 92, 246, 0.9); } }
 .answer:active:not(:disabled) { transform: scale(0.98); }
 .answer:disabled { cursor: default; }
 .answer-letter { flex: none; width: 32px; height: 32px; border-radius: 9px; display: grid; place-items: center; font-weight: 800; font-size: 14px; background: rgba(255,255,255,0.07); color: var(--muted); transition: all 0.2s; }
@@ -2157,3 +2158,59 @@ html.app :is(input:not([type="range"], [type="radio"], [type="checkbox"]), selec
 /* Scrolled: a soft fade in the page's own colour behind the clock, not a black banner. */
 html.app::after { height: calc(env(safe-area-inset-top, 0px) + 18px); background: linear-gradient(180deg, #1d1650 0, rgba(29, 22, 80, 0.94) calc(100% - 26px), rgba(29, 22, 80, 0) 100%); }
 html.app:has(.brain-bg)::after { background: linear-gradient(180deg, #000 0, rgba(0, 0, 0, 0.9) calc(100% - 26px), transparent 100%); }
+
+/* The speed bonus pop sits where the "kept" line is: hide the line while it floats. */
+.game-top .bank:has(.bonus-pop) .bonus-total { visibility: hidden; }
+/* Passport stamps sit side by side (the results screen's .stamps rule was stacking them). */
+.passport .stamps { flex-direction: row; justify-content: center; }
+
+/* ---------- Locker: one kind of item at a time, in a compact grid ---------- */
+.locker { gap: 10px; }
+.locker-tabs { position: sticky; top: 0; z-index: 8; display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 4px; padding: 6px; border-radius: 16px; background: #171336; border: 1px solid var(--border); }
+html.app .locker-tabs { top: env(safe-area-inset-top, 0px); }
+.locker-tab { display: flex; flex-direction: column; align-items: center; gap: 1px; min-width: 0; padding: 6px 0; border: 0; border-radius: 11px; background: none; color: var(--muted); font: inherit; font-size: 11px; font-weight: 800; cursor: pointer; }
+.locker-tab > span { font-size: 18px; line-height: 1.2; }
+.locker-tab small { font-size: 10px; opacity: 0.65; }
+.locker-tab.on { background: rgba(255, 209, 102, 0.16); color: var(--gold); }
+.locker-wearing { margin: 0; }
+.locker-filter { display: flex; flex-wrap: wrap; gap: 6px; }
+.locker-filter .chip { display: inline-flex; align-items: center; gap: 5px; text-transform: capitalize; font-size: 12px; padding: 4px 10px; }
+.locker-filter .chip i { width: 8px; height: 8px; border-radius: 50%; background: var(--r); }
+.locker-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 8px; }
+.locker-grid.slot-title, .locker-grid.slot-name { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+.locker-tile { position: relative; min-width: 0; border-radius: 14px; background: var(--panel); border: 1px solid var(--border); border-top: 3px solid var(--r, var(--border)); }
+.locker-tile.is-on { border-color: #22c55e; box-shadow: 0 0 0 1px #22c55e inset; }
+.locker-tile.r-admin { border: 2px solid transparent; background: linear-gradient(#171336, #171336) padding-box, linear-gradient(120deg, #ff3b5c, #ff9f1c, #ffe23f, #3ddc84, #22d3ee, #3b82f6, #a855f7) border-box; }
+.locker-tile.r-admin.is-on { box-shadow: 0 0 0 2px #22c55e inset; }
+.locker-wear { display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%; height: 100%; padding: 8px 4px; border: 0; background: none; color: var(--text); font: inherit; cursor: pointer; }
+.locker-art { display: grid; place-items: center; width: 100%; height: 66px; overflow: hidden; font-size: 17px; }
+.locker-art .preview-icon { font-size: 34px; }
+.locker-art .preview-fx { font-size: 24px; }
+.locker-label { max-width: 100%; font-size: 12px; font-weight: 800; line-height: 1.2; text-align: center; overflow-wrap: anywhere; }
+.locker-class { margin-top: auto; font-size: 10px; font-weight: 900; letter-spacing: 0.12em; text-transform: uppercase; color: var(--r); }
+.locker-look { position: absolute; top: 2px; right: 2px; width: 28px; height: 28px; padding: 0; border: 0; border-radius: 8px; background: rgba(0, 0, 0, 0.35); font-size: 12px; cursor: pointer; }
+.locker-on { position: absolute; top: 4px; left: 5px; color: #4ade80; font-weight: 900; font-size: 15px; }
+
+/* Small previews: long names and big titles shrink to fit instead of being cut off. */
+.locker-art .nm, .gift-thumb .nm { max-width: 100%; font-size: 15px; line-height: 1.25; text-align: center; overflow-wrap: anywhere; }
+.locker-art .title-pill, .gift-thumb .title-pill { max-width: 100%; white-space: normal; text-align: center; font-size: 10px; letter-spacing: 0.04em; padding: 2px 6px; }
+.locker-art .title-pill.title-primary-source, .gift-thumb .title-pill.title-primary-source { font-size: 13px; padding: 0; }
+.locker-art .title-pill.title-primary-source::before, .gift-thumb .title-pill.title-primary-source::before,
+.locker-art .title-pill.title-primary-source::after, .gift-thumb .title-pill.title-primary-source::after { content: none; }
+.gift-thumb { display: grid; place-items: center; width: 100%; height: 62px; overflow: hidden; font-size: 15px; }
+.gift-item { min-width: 0; }
+.gift-thumb .preview-icon { font-size: 34px; }
+.gift-thumb .preview-fx { font-size: 24px; }
+.gift-popup .gift-thumb { height: 100px; }
+.gift-popup .gift-thumb .nm { font-size: 26px; }
+.gift-popup .gift-thumb .title-pill { font-size: 16px; }
+
+/* Phones: more of the head shows. The brain sits a little higher, and Play and the player card a little lower. */
+@media (max-width: 560px) {
+  body:has(.menu-v2:not(.welcome)) .brain-bg.tall { --brain-top: calc(env(safe-area-inset-top, 0px) + 40px); --brain-h: min(calc(100vw * 798 / 720 * 1.2), 61dvh); }
+  body:has(.menu-v2:not(.welcome)) .brain-bg.tall :is(video, img) { object-fit: cover; }
+  .screen.menu-v2:not(.welcome) { margin-bottom: -18px; min-height: calc(100dvh - 26px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px)); }
+}
+
+/* Tiles off screen aren't drawn or animated, so a locker of hundreds costs the same as a screenful. */
+.locker-tile, .gift-item { content-visibility: auto; contain-intrinsic-size: auto 132px; }

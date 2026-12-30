@@ -40,7 +40,7 @@ function spend(db: DB, profileId: string, amount: number) {
 const owns = (db: DB, profileId: string, itemId: string) => !!db.prepare("SELECT 1 FROM inventory WHERE profile_id = ? AND item_id = ?").get(profileId, itemId);
 
 export function equip(db: DB, profileId: string, slot: Slot, itemId: string | null): ShopState {
-  if (!(slot in SLOT_COLUMN)) throw new GameError("Unknown slot.");
+  if (!Object.hasOwn(SLOT_COLUMN, slot)) throw new GameError("Unknown slot.");
   const column = SLOT_COLUMN[slot as Exclude<Slot, "drop">];
   if (itemId !== null) {
     const item = COSMETIC_BY_ID.get(itemId);

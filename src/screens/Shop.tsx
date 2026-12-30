@@ -1,6 +1,6 @@
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
-import { ADMIN_CLASS, byRarity, CASES, COSMETIC_BY_ID, RARITIES, caseItems, type CaseResult, type Cosmetic, type Rarity, type ShopState, type Slot } from "../../shared/cosmetics.ts";
+import { ADMIN_CLASS, byRarity, classOf, CASES, COSMETIC_BY_ID, RARITIES, caseItems, type CaseResult, type Cosmetic, type Rarity, type ShopState, type Slot } from "../../shared/cosmetics.ts";
 import { formatMoney, formatMoneyShort } from "../../shared/ladder.ts";
 import type { Profile } from "../../shared/types.ts";
 import type { Equipped } from "../../shared/cosmetics.ts";
@@ -30,7 +30,17 @@ interface Props {
 }
 
 const RARITY = Object.fromEntries(RARITIES.map((r, i) => [r.id, { ...r, tier: i }])) as Record<Rarity, (typeof RARITIES)[number] & { tier: number }>;
-const SLOT_LABEL: Record<Slot, string> = { name: "Name styles", title: "Titles", frame: "Picture outlines", icon: "Icons", fx: "Win effects", answer: "Answer effects", drop: "Packs" };
+
+const LOCKER_SLOTS: [Slot, string, string][] = [
+  ["frame", "⭕", "Borders"],
+  ["name", "🔤", "Names"],
+  ["title", "🏷️", "Titles"],
+  ["fx", "🎆", "Win"],
+  ["answer", "⚡", "Answer"],
+  ["icon", "🙂", "Icons"],
+];
+/** The tab last looked at, so coming back lands on it. */
+let lockerSlot: Slot = "frame";
 
 /** The last shop seen, per player: shown at once while the fresh one loads. */
 const lastShop = new Map<string, ShopState>();
@@ -287,7 +297,8 @@ function CasesTab({ shop, me, busy, onOpen, onInspect, viewing, setViewing }: { 
 }
 
 function Locker({ shop, me, name, busy, onEquip, onShop, onInspect }: { shop: ShopState; me: Me; name: string; onInspect: (i: Cosmetic) => void; busy: boolean; onEquip: (i: Cosmetic, on: boolean) => void; onShop: () => void }) {
-  const [expanded, setExpanded] = useState<Slot | null>(null);
+  const [picked, setPicked] = useState<Slot>(lockerSlot);
+  const [only, setOnly] = useState<string | null>(null);
   const owned = shop.owned.map((id) => COSMETIC_BY_ID.get(id)).filter((c): c is Cosmetic => !!c).sort(byRarity);
   const anything = owned.length || Object.values(shop.freeCases).some((n) => n > 0) || Object.values(shop.lifelines).some((n) => (n ?? 0) > 0);
   if (!anything)
@@ -302,46 +313,68 @@ function Locker({ shop, me, name, busy, onEquip, onShop, onInspect }: { shop: Sh
       </div>
     );
   if (!owned.length) return <p className="muted small">No cosmetics yet. Cases have them.</p>;
+
+  const slots = LOCKER_SLOTS.filter(([s]) => owned.some((c) => c.slot === s));
+  const slot = slots.some(([s]) => s === picked) ? picked : slots[0][0];
+  const all = owned.filter((c) => c.slot === slot);
+  const classes = [...new Map(all.map((c) => classOf(c)).filter((k) => !!k).map((k) => [k.id, k])).values()];
+  const list = only && classes.some((k) => k.id === only) ? all.filter((c) => classOf(c)?.id === only) : all;
+  const worn = all.find((c) => shop.equipped[slot] === c.id);
+  const open = (s: Slot) => {
+    sfx.click();
+    lockerSlot = s;
+    setPicked(s);
+    setOnly(null);
+  };
+
   return (
-    <div className="shop-body">
-      {(["name", "title", "answer", "fx", "frame", "icon"] as Slot[]).map((slot) => {
-        const all = owned.filter((c) => c.slot === slot);
-        if (!all.length) return null;
-        // Collapsed: just what's equipped. Click in to see everything you own for that slot.
-        const isOpen = expanded === slot;
-        const worn = all.filter((c) => shop.equipped[slot] === c.id);
-        const list = isOpen ? all : worn;
-        return (
-          <section key={slot} className={`shop-tier locker-slot ${isOpen ? "open" : ""}`}>
-            <button className="locker-slot-head" onClick={() => (sfx.click(), setExpanded(isOpen ? null : slot))} aria-expanded={isOpen}>
-              <h3>{SLOT_LABEL[slot]} <span className="muted small">{all.length} owned</span></h3>
-              <span className="locker-slot-cta">{isOpen ? "Show less ‹" : `See all (${all.length}) ›`}</span>
+    <div className="shop-body locker">
+      <div className="locker-tabs" role="tablist">
+        {slots.map(([s, icon, label]) => (
+          <button key={s} role="tab" aria-selected={s === slot} className={`locker-tab ${s === slot ? "on" : ""}`} onClick={() => open(s)}>
+            <span aria-hidden>{icon}</span>
+            {label}
+            <small>{owned.filter((c) => c.slot === s).length}</small>
+          </button>
+        ))}
+      </div>
+      <p className="locker-wearing muted small">
+        {worn ? (
+          <>Wearing <b>{worn.label}</b>. Tap it to take it off.</>
+        ) : (
+          <>Nothing on. Tap one to wear it.</>
+        )}
+      </p>
+      {classes.length > 1 && (
+        <div className="locker-filter">
+          <button className={`chip ${!only ? "on" : ""}`} onClick={() => setOnly(null)}>All</button>
+          {classes.map((k) => (
+            <button key={k.id} className={`chip ${only === k.id ? "on" : ""}`} style={{ "--r": k.color } as React.CSSProperties} onClick={() => setOnly(only === k.id ? null : k.id)}>
+              <i aria-hidden />
+              {k.label}
             </button>
-            {!isOpen && !worn.length && <p className="muted small locker-none">Nothing equipped. Click See all to pick one.</p>}
-            <div className="shop-grid">
-              {list.map((item) => {
-                const on = shop.equipped[slot] === item.id;
-                return (
-                  <div
-                    key={item.id}
-                    className={`shop-card locker-card ${on ? "is-on" : ""} ${item.rarity ? `r-${item.rarity}` : item.exclusive ? "r-admin" : ""}`}
-                    style={item.rarity ? ({ "--r": RARITY[item.rarity].color } as React.CSSProperties) : undefined}
-                  >
-                    <button className="shop-preview inspectable" onClick={() => onInspect(item)} title="Inspect">
-                      <ItemPreview item={item} name={name} player={me} />
-                      <span className="inspect-hint" aria-hidden>🔍</span>
-                    </button>
-                    <div className="shop-card-foot">
-                      <span className="shop-item-label">{item.label}<span className="content-kind">{item.exclusive ? `${ADMIN_CLASS} · ` : ""}{kindOf(item)}</span></span>
-                      <button className={`btn small ${on ? "equipped" : ""}`} disabled={busy} onClick={() => onEquip(item, !on)}>{on ? "✓ Equipped" : "Equip"}</button>
-                    </div>
-                  </div>
-                );
-              })}
+          ))}
+        </div>
+      )}
+      <div className={`locker-grid slot-${slot}`}>
+        {list.map((item) => {
+          const on = worn?.id === item.id;
+          const k = classOf(item);
+          return (
+            <div key={item.id} className={`locker-tile ${on ? "is-on" : ""} ${k ? `r-${k.id}` : ""}`} style={{ "--r": k?.color } as React.CSSProperties}>
+              <button className="locker-wear" disabled={busy} aria-pressed={on} aria-label={`${on ? "Take off" : "Wear"} ${item.label}`} onClick={() => onEquip(item, !on)}>
+                <span className="locker-art">
+                  <ItemPreview item={item} name={name} player={me} />
+                </span>
+                <span className="locker-label">{item.label}</span>
+                {k && <span className="locker-class">{k.label}</span>}
+              </button>
+              <button className="locker-look" onClick={() => onInspect(item)} aria-label={`Look closer at ${item.label}`}>🔍</button>
+              {on && <span className="locker-on" aria-hidden>✓</span>}
             </div>
-          </section>
-        );
-      })}
+          );
+        })}
+      </div>
     </div>
   );
 }

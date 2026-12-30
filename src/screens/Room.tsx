@@ -1,5 +1,6 @@
 // Co-op room: lobby → shared ladder → results → pick categories → again.
 // One team, one answer: whoever clicks first locks it in for everybody, and everyone sees who did.
+import { usePaintedOpen } from "../lib/paint.ts";
 import { useWakeLock } from "../lib/wake.ts";
 import { RateStars, ReportButton } from "./Game.tsx";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
@@ -10,7 +11,7 @@ import type { Category } from "../../shared/types.ts";
 import { api, shareBase } from "../lib/api.ts";
 import type { Friend } from "../../shared/social.ts";
 import { sfx } from "../lib/audio.ts";
-import { burst, playLockEffect, playWinEffect } from "../lib/confetti.ts";
+import { afterEffects, clearEffects, burst, playLockEffect, playWinEffect } from "../lib/confetti.ts";
 import { flyCoins, pulse, shake, vibrate } from "../lib/fx.ts";
 import { useKeys } from "../lib/hooks.ts";
 import { useRoom, type RoomConnection } from "../lib/room.ts";
@@ -42,12 +43,17 @@ export function Room({ code, categories, onLeave, onProfileChanged, onGift, canR
   const state = conn.state;
   const gifted = useRef<string | null>(null);
   const summary = state?.summary;
+  const won = state?.outcome === "won";
   useEffect(() => {
-    if (summary?.freeCases?.length && gifted.current !== summary.runId) {
+    if (!summary?.freeCases?.length || gifted.current === summary.runId) return;
+    // After a win, let the win effect finish before the popup covers the screen.
+    const gift = () => {
       gifted.current = summary.runId;
-      onGift(summary.freeCases);
-    }
-  }, [summary, onGift]);
+      onGift(summary.freeCases!);
+    };
+    if (!won) return gift();
+    return afterEffects(gift, 2500);
+  }, [summary?.runId, won]);
 
   if (conn.fatal)
     return (
@@ -256,6 +262,15 @@ function Play({ state, categories, conn, onLeave, onProfileChanged, canRate }: {
   const me = state.players.find((p) => p.id === state.you)!;
   const { lock, reveal } = state;
   const open = state.status === "question" && !climb && !intro && !reading;
+  const ready = usePaintedOpen(open);
+  const winTimer = useRef<ReturnType<typeof setTimeout>>(undefined);
+  useEffect(
+    () => () => {
+      clearTimeout(winTimer.current);
+      clearEffects();
+    },
+    [],
+  );
   const finished = state.status === "finished";
   const isFinal = q.rungIndex === FINAL;
   const key = `${state.runNumber}:${q.id}`;
@@ -296,6 +311,7 @@ function Play({ state, categories, conn, onLeave, onProfileChanged, canRate }: {
       } else setReading(true);
     };
     if (timing.climbUntil) {
+      clearEffects();
       setClimb(true);
       timers.push(setTimeout(startIntro, timing.climbUntil - Date.now()));
     } else startIntro();
@@ -352,7 +368,7 @@ function Play({ state, categories, conn, onLeave, onProfileChanged, canRate }: {
       const answerFx = state.lock?.cosmetics.answer;
       const fx = state.lock?.cosmetics.fx;
       if (answerFx) playWinEffect(answerFx, el, won ? 2 : 1);
-      if (fx && won) setTimeout(() => playWinEffect(fx, el, 2), answerFx ? 700 : 0);
+      if (fx && won) winTimer.current = setTimeout(() => playWinEffect(fx, el, 2), answerFx === "fx-sealed" ? 1700 : answerFx ? 700 : 0);
       flyCoins(answersRef.current?.children[reveal.correctIndex] ?? null, bankRef.current, 4 + state.cleared, () => {
         sfx.coin();
         pulse(bankRef.current);
@@ -380,6 +396,7 @@ function Play({ state, categories, conn, onLeave, onProfileChanged, canRate }: {
   }, [logLen]);
 
   const answer = (i: number) => {
+    if (!ready.current) return;
     if (!open || !me.inRun || removed.has(i)) return;
     sfx.lock();
     vibrate(15);

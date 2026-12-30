@@ -55,7 +55,6 @@ export function Menu({ profile, categories, onJoinRoom, onPlay, onShop, onLocker
     <div className="screen menu-v2">
       <header className="menu-brand">
         <Logo big />
-        <p className="menu-tag">Eleven questions. One million dollars.</p>
       </header>
 
       <aside className="menu-side">

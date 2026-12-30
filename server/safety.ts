@@ -21,16 +21,7 @@ export const REPORT_REASONS = ["Name", "Picture", "Behavior"];
 export const isBlocked = (db: DB, a: string, b: string) =>
   !!db.prepare("SELECT 1 FROM blocks WHERE (blocker = ? AND blocked = ?) OR (blocker = ? AND blocked = ?)").get(a, b, b, a);
 
-type Open = { id: string; challenger: string; opponent: string; wager: number; status: string };
-const refund = (db: DB, who: string, amount: number) => db.prepare("UPDATE profiles SET balance = balance + ? WHERE id = ?").run(amount, who);
-
-/** Hand back whatever each side has put into an unfinished match. */
-function refundMatch(db: DB, m: Open) {
-  if (m.status !== "pending" && m.status !== "active") return;
-  refund(db, m.challenger, m.wager);
-  if (m.status === "active") refund(db, m.opponent, m.wager);
-}
-
+type Open = { id: string; challenger: string; opponent: string; status: string };
 const matchesOf = (db: DB, a: string) => db.prepare("SELECT * FROM vs_matches WHERE challenger = ? OR opponent = ?").all(a, a) as unknown as Open[];
 
 export function blockPlayer(db: DB, me: string, them: string) {
@@ -40,10 +31,9 @@ export function blockPlayer(db: DB, me: string, them: string) {
     db.prepare("INSERT OR IGNORE INTO blocks (blocker, blocked, was_friends) VALUES (?, ?, ?)").run(me, them, friends ? 1 : 0);
     db.prepare("DELETE FROM friends WHERE (requester = ? AND addressee = ?) OR (requester = ? AND addressee = ?)").run(me, them, them, me);
     for (const m of matchesOf(db, me)) {
-      // A match that's on, or one I've already played my side of, stands: blocking isn't a refund button.
+      // A match that's on, or one I've already played my side of, stands: blocking isn't a way out.
       if ((m.challenger !== them && m.opponent !== them) || m.status !== "pending") continue;
       if (m.challenger === me && db.prepare("SELECT 1 FROM vs_answers WHERE match_id = ?").get(m.id)) continue;
-      refundMatch(db, m);
       db.prepare("UPDATE vs_matches SET status = 'cancelled', finished_at = ? WHERE id = ?").run(Date.now(), m.id);
     }
   });
@@ -108,8 +98,6 @@ export function resolveReport(db: DB, id: string, action: ReportAction) {
 export function deleteAccount(db: DB, id: string) {
   tx(db, () => {
     for (const m of matchesOf(db, id)) {
-      // Only the other player's money matters; this account is going away.
-      refundMatch(db, m);
       db.prepare("DELETE FROM vs_answers WHERE match_id = ?").run(m.id);
       db.prepare("DELETE FROM vs_matches WHERE id = ?").run(m.id);
     }

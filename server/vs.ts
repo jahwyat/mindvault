@@ -1,23 +1,21 @@
 // 1v1 VS: both players answer the same 10 questions whenever suits them; higher score wins.
-// Wagers are taken from each player's balance when they commit (challenger on sending, opponent on
-// accepting) and the winner takes the pot. Ties, declines and expiries refund.
+// The winner earns money for each question they got right. Nothing is ever staked or lost.
 import { pickedNote } from "./notes.ts";
 import { randomUUID } from "node:crypto";
 import { LATE_GRACE_MS, readTimeMs } from "../shared/ladder.ts";
-import { VS_BASE_POINTS, VS_EXPIRY_MS, VS_QUESTIONS, VS_TIME_MS, type VsAnswerResult, type VsMatch, type VsQuestion, type VsSide } from "../shared/social.ts";
+import { VS_BASE_POINTS, VS_EXPIRY_MS, VS_PRIZE_DAILY_CAP, VS_PRIZE_PER_CORRECT, VS_QUESTIONS, VS_TIME_MS, type VsAnswerResult, type VsMatch, type VsQuestion, type VsSide } from "../shared/social.ts";
 import { tx, type DB } from "./db.ts";
 import { GameError } from "./engine.ts";
 import { isFriend, playerCard } from "./friends.ts";
 import { shuffle, type QuestionSource, type StoredQuestion } from "./questions.ts";
 
 const RAMP = [1, 1, 2, 2, 3, 3, 4, 4, 5, 5];
-const MIN_WAGER = 1_000;
 
 interface MatchRow {
   id: string;
   challenger: string;
   opponent: string;
-  wager: number;
+  prize: number;
   categories: string;
   questions: string;
   status: VsMatch["status"];
@@ -42,14 +40,6 @@ interface AnswerRow {
 const row = (db: DB, id: string) => db.prepare("SELECT * FROM vs_matches WHERE id = ?").get(id) as MatchRow | undefined;
 const answersOf = (db: DB, matchId: string, who: string) =>
   db.prepare("SELECT * FROM vs_answers WHERE match_id = ? AND profile_id = ? ORDER BY idx").all(matchId, who) as unknown as AnswerRow[];
-const credit = (db: DB, who: string, amount: number) => amount && db.prepare("UPDATE profiles SET balance = balance + ? WHERE id = ?").run(amount, who);
-function debit(db: DB, who: string, amount: number) {
-  if (!amount) return;
-  const { balance } = db.prepare("SELECT balance FROM profiles WHERE id = ?").get(who) as { balance: number };
-  if (balance < amount) throw new GameError("Not enough money for that wager.", 402, "insufficient_funds");
-  db.prepare("UPDATE profiles SET balance = balance - ? WHERE id = ?").run(amount, who);
-}
-
 function question(db: DB, id: string): StoredQuestion {
   const q = db.prepare("SELECT id, category_id, difficulty, text, correct, incorrect, explanation FROM questions WHERE id = ?").get(id) as Record<string, string | number>;
   return { id: q.id as string, categoryId: q.category_id as string, difficulty: q.difficulty as number, text: q.text as string, correct: q.correct as string, incorrect: JSON.parse(q.incorrect as string), explanation: q.explanation as string };
@@ -57,11 +47,9 @@ function question(db: DB, id: string): StoredQuestion {
 
 // ---------------------------------------------------------------- challenge lifecycle
 
-export function challenge(db: DB, source: QuestionSource, me: string, opponent: string, wager: number, categories: string[]): VsMatch {
+export function challenge(db: DB, source: QuestionSource, me: string, opponent: string, categories: string[]): VsMatch {
   if (opponent === me) throw new GameError("You can't challenge yourself.");
   if (!isFriend(db, me, opponent)) throw new GameError("You can only challenge friends.");
-  const stake = Math.floor(Number(wager) || 0);
-  if (stake < 0 || (stake > 0 && stake < MIN_WAGER)) throw new GameError(`Wagers start at $${MIN_WAGER.toLocaleString()}.`);
   let cats = (Array.isArray(categories) ? categories : []).filter((c) => typeof c === "string");
   // No pick means everything (the classic mix).
   if (!cats.length) cats = (db.prepare("SELECT id FROM categories").all() as { id: string }[]).map((c) => c.id);
@@ -74,12 +62,9 @@ export function challenge(db: DB, source: QuestionSource, me: string, opponent: 
     ids.push(q.id);
   }
   const id = randomUUID();
-  tx(db, () => {
-    debit(db, me, stake);
-    db.prepare(
-      `INSERT INTO vs_matches (id, challenger, opponent, wager, categories, questions, status, created_at) VALUES (?, ?, ?, ?, ?, ?, 'pending', ?)`,
-    ).run(id, me, opponent, stake, JSON.stringify(cats), JSON.stringify(ids), Date.now());
-  });
+  db.prepare(
+    `INSERT INTO vs_matches (id, challenger, opponent, categories, questions, status, created_at) VALUES (?, ?, ?, ?, ?, 'pending', ?)`,
+  ).run(id, me, opponent, JSON.stringify(cats), JSON.stringify(ids), Date.now());
   return view(db, me, row(db, id)!);
 }
 
@@ -87,15 +72,8 @@ export function respond(db: DB, me: string, id: string, accept: boolean): VsMatc
   const m = row(db, id);
   if (!m || m.opponent !== me) throw new GameError("No such challenge.", 404);
   if (m.status !== "pending") throw new GameError("That challenge is no longer open.");
-  tx(db, () => {
-    if (accept) {
-      debit(db, me, m.wager);
-      db.prepare("UPDATE vs_matches SET status = 'active', accepted_at = ? WHERE id = ?").run(Date.now(), id);
-    } else {
-      credit(db, m.challenger, m.wager);
-      db.prepare("UPDATE vs_matches SET status = 'declined', finished_at = ? WHERE id = ?").run(Date.now(), id);
-    }
-  });
+  if (accept) db.prepare("UPDATE vs_matches SET status = 'active', accepted_at = ? WHERE id = ?").run(Date.now(), id);
+  else db.prepare("UPDATE vs_matches SET status = 'declined', finished_at = ? WHERE id = ?").run(Date.now(), id);
   return view(db, me, row(db, id)!);
 }
 
@@ -106,10 +84,7 @@ export function cancel(db: DB, me: string, id: string): VsMatch {
   if (m.status !== "pending") throw new GameError("They already accepted.");
   // Otherwise you could play first and withdraw any challenge you scored badly on.
   if (answersOf(db, id, me).length) throw new GameError("You've started playing it, so it stands.");
-  tx(db, () => {
-    credit(db, me, m.wager);
-    db.prepare("UPDATE vs_matches SET status = 'cancelled', finished_at = ? WHERE id = ?").run(Date.now(), id);
-  });
+  db.prepare("UPDATE vs_matches SET status = 'cancelled', finished_at = ? WHERE id = ?").run(Date.now(), id);
   return view(db, me, row(db, id)!);
 }
 
@@ -217,12 +192,18 @@ const finished = (db: DB, matchId: string, who: string) => {
 };
 const total = (db: DB, matchId: string, who: string) => answersOf(db, matchId, who).reduce((s, x) => s + x.points, 0);
 
+/** What the winner of this match earns: per correct answer, within what's left of their 24-hour cap. */
+function prizeFor(db: DB, matchId: string, winner: string) {
+  const correct = answersOf(db, matchId, winner).filter((a) => a.correct).length;
+  const { won } = db.prepare("SELECT COALESCE(SUM(prize), 0) won FROM vs_matches WHERE winner = ? AND finished_at > ?").get(winner, Date.now() - 86_400_000) as { won: number };
+  return Math.max(0, Math.min(correct * VS_PRIZE_PER_CORRECT, VS_PRIZE_DAILY_CAP - won));
+}
+
 function settle(db: DB, m: MatchRow, winner: string | null) {
   tx(db, () => {
-    const pot = m.wager * 2;
-    if (winner) credit(db, winner, pot);
-    else (credit(db, m.challenger, m.wager), credit(db, m.opponent, m.wager));
-    db.prepare("UPDATE vs_matches SET status = 'done', winner = ?, finished_at = ? WHERE id = ?").run(winner, Date.now(), m.id);
+    const prize = winner ? prizeFor(db, m.id, winner) : 0;
+    if (prize) db.prepare("UPDATE profiles SET balance = balance + ? WHERE id = ?").run(prize, winner);
+    db.prepare("UPDATE vs_matches SET status = 'done', winner = ?, prize = ?, finished_at = ? WHERE id = ?").run(winner, prize, Date.now(), m.id);
   });
 }
 
@@ -234,16 +215,13 @@ function settleIfDone(db: DB, id: string) {
   settle(db, m, a === b ? null : a > b ? m.challenger : m.opponent);
 }
 
-/** Challenges nobody acted on in time: refund, or the player who finished wins by forfeit. */
+/** Challenges nobody acted on in time: cancel, or the player who finished wins by forfeit. */
 export function sweepExpired(db: DB) {
   const now = Date.now();
   const stale = db.prepare("SELECT * FROM vs_matches WHERE status IN ('pending', 'active')").all() as unknown as MatchRow[];
   for (const m of stale) {
     if (m.status === "pending" && now - m.created_at > VS_EXPIRY_MS) {
-      tx(db, () => {
-        credit(db, m.challenger, m.wager);
-        db.prepare("UPDATE vs_matches SET status = 'cancelled', finished_at = ? WHERE id = ?").run(now, m.id);
-      });
+      db.prepare("UPDATE vs_matches SET status = 'cancelled', finished_at = ? WHERE id = ?").run(now, m.id);
     } else if (m.status === "active" && now - (m.accepted_at ?? m.created_at) > VS_EXPIRY_MS) {
       const a = finished(db, m.id, m.challenger);
       const b = finished(db, m.id, m.opponent);
@@ -273,7 +251,6 @@ export function view(db: DB, me: string, m: MatchRow): VsMatch {
   return {
     id: m.id,
     status: m.status,
-    wager: m.wager,
     categories: JSON.parse(m.categories),
     createdAt: m.created_at,
     expiresAt: (m.accepted_at ?? m.created_at) + VS_EXPIRY_MS,
@@ -282,7 +259,7 @@ export function view(db: DB, me: string, m: MatchRow): VsMatch {
     them: side(db, m, them, over),
     challenged: m.opponent === me,
     winner,
-    payout: !over || !m.wager ? 0 : winner === "you" ? m.wager * 2 : winner === "tie" ? m.wager : 0,
+    prize: winner === "you" ? m.prize : 0,
   };
 }
 

@@ -1341,15 +1341,7 @@ button.content-card:hover { transform: translateY(-2px); }
 .compare-val.lead { color: #8ff0b4; }
 .compare-val.lead::after { content: " ▲"; font-size: 10px; }
 .challenge h2 { margin: 0; }
-.mode-pick { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-.mode { display: flex; flex-direction: column; gap: 2px; padding: 14px; border-radius: 14px; border: 1px solid var(--border); background: var(--panel); color: var(--text); font: inherit; cursor: pointer; text-align: left; }
-.mode span { font-size: 13px; color: var(--muted); }
-.mode.on { border-color: rgba(255, 209, 102, 0.7); background: rgba(255, 209, 102, 0.1); }
-.wager { display: flex; flex-direction: column; gap: 8px; }
-.wager-presets { display: flex; gap: 6px; flex-wrap: wrap; }
 .chip.on { border-color: rgba(255, 209, 102, 0.8); color: var(--gold); }
-.wager-custom { display: flex; align-items: center; gap: 6px; font-size: 20px; font-weight: 800; }
-.wager-custom input { flex: 1; font-size: 20px; padding: 8px 10px; border-radius: 10px; }
 
 .match { padding: 14px; border-radius: 16px; background: var(--panel); border: 1px solid var(--border); display: flex; flex-direction: column; gap: 8px; }
 .match.pending, .match.active { border-color: rgba(255, 209, 102, 0.45); }
@@ -1357,8 +1349,6 @@ button.content-card:hover { transform: translateY(-2px); }
 .match.done.them { border-color: rgba(239, 68, 68, 0.4); }
 .match.declined, .match.cancelled { opacity: 0.55; }
 .match-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
-.wager-chip { padding: 3px 10px; border-radius: 999px; font-weight: 800; font-size: 13px; color: #2b1600; background: var(--gold-grad); white-space: nowrap; }
-.wager-chip.plain { background: rgba(255, 255, 255, 0.08); color: var(--muted); }
 .match-status { font-weight: 600; }
 .payout.you { color: #8ff0b4; }
 .payout.them { color: #ffb4b4; }

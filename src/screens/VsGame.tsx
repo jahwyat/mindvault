@@ -205,9 +205,7 @@ function VsDone({ m, onExit }: { m: VsMatch; onExit: () => void }) {
       <h2 className={`vs-verdict ${m.winner ?? ""}`}>
         {!over ? `Your 10 are in. ${them.name}'s score stays hidden until they've played too.` : m.winner === "you" ? "🏆 You win!" : m.winner === "them" ? `${them.name} wins this one` : "🤝 It's a tie"}
       </h2>
-      {over && m.wager > 0 && (
-        <p className="vs-money">{m.winner === "you" ? `+${formatMoney(m.payout)} to your balance` : m.winner === "tie" ? `Your ${formatMoney(m.wager)} came back` : `You lost your ${formatMoney(m.wager)} stake`}</p>
-      )}
+      {m.prize > 0 && <p className="vs-money">+{formatMoney(m.prize)} to your balance</p>}
       {!over && m.status === "pending" && <p className="muted">They still have to accept the challenge.</p>}
       <button className="btn primary" onClick={onExit} autoFocus>Back to VS</button>
     </div>

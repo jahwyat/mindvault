@@ -20,7 +20,7 @@
 
 ## Questionnaires (answer truthfully; these are what the code does)
 - **App privacy:** User ID, photos (profile picture), gameplay content, other user content. All linked to the user, used for app functionality, none used for tracking.
-- **Age rating:** user-generated content: yes (names, pictures, questions) with block/report/ban. Simulated gambling: cases and head-to-head wagers use in-game money only, no real money. Expect a teen rating. The questions include mature topics, and the empty-locker message has a swear word, so answer the profanity question with infrequent/mild.
+- **Age rating:** user-generated content: yes (names, pictures, questions) with block/report/ban. Simulated gambling: none (nothing is staked or bet; VS winners earn a prize). Loot boxes: yes (cases, in-game money only, odds shown). Expect a teen rating. The questions include mature topics, and the empty-locker message has a swear word, so answer the profanity question with infrequent/mild.
 - **Encryption:** only standard HTTPS (already declared in the app).
 
 ## Notes for the reviewer

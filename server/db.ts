@@ -433,6 +433,14 @@ const MIGRATIONS: string[] = [
     seen INTEGER NOT NULL DEFAULT 0
   );
   `,
+  // VS stakes are gone (the winner earns a prize instead): hand back anything still held.
+  `
+  UPDATE profiles SET balance = balance
+    + (SELECT COALESCE(SUM(wager), 0) FROM vs_matches WHERE challenger = profiles.id AND status IN ('pending', 'active'))
+    + (SELECT COALESCE(SUM(wager), 0) FROM vs_matches WHERE opponent = profiles.id AND status = 'active');
+  UPDATE vs_matches SET wager = 0 WHERE status IN ('pending', 'active');
+  ALTER TABLE vs_matches ADD COLUMN prize INTEGER NOT NULL DEFAULT 0;
+  `,
 ];
 
 export function openDb(file = process.env.MINDVAULT_DB ?? resolve("data/mindvault.db")): DB {

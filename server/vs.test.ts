@@ -63,34 +63,47 @@ describe("VS", () => {
 
   it("only friends can be challenged", () => {
     const s = setup();
-    expect(err(() => challenge(s.db, s.source, s.josh, s.henry, 0, []))).toMatch(/only challenge friends/);
+    expect(err(() => challenge(s.db, s.source, s.josh, s.henry, []))).toMatch(/only challenge friends/);
   });
 
-  it("a $50K wager: both stakes held, faster player takes the $100K pot", () => {
+  it("the winner earns $50K per correct answer and the loser loses nothing", () => {
     const s = setup();
     friends(s);
-    const m = challenge(s.db, s.source, s.josh, s.henry, 50_000, []);
-    expect(getProfile(s.db, s.josh)!.balance).toBe(50_000);
-    expect(m.status).toBe("pending");
+    const m = challenge(s.db, s.source, s.josh, s.henry, []);
     expect(err(() => nextQuestion(s.db, s.source, s.henry, m.id))).toMatch(/Accept the challenge first/);
     respond(s.db, s.henry, m.id, true);
-    expect(getProfile(s.db, s.henry)!.balance).toBe(50_000);
     const joshPts = play(s, s.josh, m.id, 1_000);
     const henryPts = play(s, s.henry, m.id, 9_000);
     expect(joshPts).toBeGreaterThan(henryPts);
     const [done] = listMatches(s.db, s.josh);
     expect(done.status).toBe("done");
     expect(done.winner).toBe("you");
-    expect(done.payout).toBe(100_000);
-    expect(getProfile(s.db, s.josh)!.balance).toBe(150_000);
-    expect(getProfile(s.db, s.henry)!.balance).toBe(50_000);
+    expect(done.prize).toBe(500_000);
+    expect(listMatches(s.db, s.henry)[0].prize).toBe(0);
+    expect(getProfile(s.db, s.josh)!.balance).toBe(600_000);
+    expect(getProfile(s.db, s.henry)!.balance).toBe(100_000);
     expect(friendsState(s.db, s.josh).friends[0].record.wins).toBe(1);
+  });
+
+  it("prizes stop at $1.5M in 24 hours, then start again", () => {
+    const s = setup();
+    friends(s);
+    const win = () => {
+      const m = challenge(s.db, s.source, s.josh, s.henry, []);
+      respond(s.db, s.henry, m.id, true);
+      play(s, s.josh, m.id, 1_000);
+      play(s, s.henry, m.id, 1_000, false);
+      return listMatches(s.db, s.josh).find((x) => x.id === m.id)!.prize;
+    };
+    expect([win(), win(), win(), win()]).toEqual([500_000, 500_000, 500_000, 0]);
+    vi.setSystemTime(new Date(Date.now() + 86_400_000 + 1000));
+    expect(win()).toBe(500_000);
   });
 
   it("the other score stays hidden until both have played", () => {
     const s = setup();
     friends(s);
-    const m = challenge(s.db, s.source, s.josh, s.henry, 0, []);
+    const m = challenge(s.db, s.source, s.josh, s.henry, []);
     respond(s.db, s.henry, m.id, true);
     play(s, s.josh, m.id, 2_000);
     const henrysView = listMatches(s.db, s.henry)[0];
@@ -99,27 +112,24 @@ describe("VS", () => {
     expect(henrysView.them.perQuestion).toBeNull();
   });
 
-  it("declining or cancelling refunds; can't wager money you don't have", () => {
+  it("declined and cancelled challenges pay nobody", () => {
     const s = setup();
     friends(s);
-    expect(err(() => challenge(s.db, s.source, s.josh, s.henry, 500_000, []))).toMatch(/Not enough money/);
-    const a = challenge(s.db, s.source, s.josh, s.henry, 20_000, []);
-    respond(s.db, s.henry, a.id, false);
-    expect(getProfile(s.db, s.josh)!.balance).toBe(100_000);
-    const b = challenge(s.db, s.source, s.josh, s.henry, 20_000, []);
-    cancel(s.db, s.josh, b.id);
+    respond(s.db, s.henry, challenge(s.db, s.source, s.josh, s.henry, []).id, false);
+    cancel(s.db, s.josh, challenge(s.db, s.source, s.josh, s.henry, []).id);
+    expect(listMatches(s.db, s.josh).map((m) => m.status).sort()).toEqual(["cancelled", "declined"]);
     expect(getProfile(s.db, s.josh)!.balance).toBe(100_000);
   });
 
   it("if only one player finishes before it expires, they win by forfeit", () => {
     const s = setup();
     friends(s);
-    const m = challenge(s.db, s.source, s.josh, s.henry, 10_000, []);
+    const m = challenge(s.db, s.source, s.josh, s.henry, []);
     respond(s.db, s.henry, m.id, true);
-    play(s, s.josh, m.id, 3_000, false);
+    play(s, s.josh, m.id, 3_000);
     vi.setSystemTime(new Date(Date.now() + VS_EXPIRY_MS + 1000));
     const [done] = listMatches(s.db, s.josh);
     expect(done.winner).toBe("you");
-    expect(getProfile(s.db, s.josh)!.balance).toBe(110_000);
+    expect(getProfile(s.db, s.josh)!.balance).toBe(600_000);
   });
 });

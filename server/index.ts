@@ -341,10 +341,10 @@ app.post<{ Body: { id?: string; accept?: boolean } }>("/api/friends/respond", as
 app.delete<{ Params: { id: string } }>("/api/friends/:id", async (req) => friendRemove(db, auth(req), req.params.id));
 app.get("/api/vs", async (req) => listMatches(db, auth(req)));
 app.get<{ Params: { id: string } }>("/api/vs/:id", async (req) => getMatch(db, auth(req), req.params.id));
-app.post<{ Body: { opponent?: string; wager?: number; categories?: string[] } }>("/api/vs", async (req) => {
+app.post<{ Body: { opponent?: string; categories?: string[] } }>("/api/vs", async (req) => {
   const id = auth(req);
   limit(req, "vs-challenge", 60);
-  return challenge(db, source, id, String(req.body?.opponent ?? ""), Number(req.body?.wager ?? 0), req.body?.categories ?? []);
+  return challenge(db, source, id, String(req.body?.opponent ?? ""), req.body?.categories ?? []);
 });
 app.post<{ Params: { id: string }; Body: { accept?: boolean } }>("/api/vs/:id/respond", async (req) => respond(db, auth(req), req.params.id, req.body?.accept === true));
 app.post<{ Params: { id: string } }>("/api/vs/:id/cancel", async (req) => cancel(db, auth(req), req.params.id));

@@ -12,7 +12,7 @@
 7. Take screenshots (6.9" iPhone; the project is set to iPhone only), fill in the listing, submit.
 
 ## Listing draft
-- **Name:** Mindvault (check it's free) · **Subtitle:** All-or-nothing trivia
+- **Name:** Mindvault - Trivia (reserved) · **Subtitle:** All-or-nothing trivia
 - **Category:** Games → Trivia · **Price:** Free, no in-app purchases
 - **Description:** Eleven questions. One million dollars. All or nothing. Pick your topics and climb the ladder: one wrong answer and you walk away with nothing. Team up with friends live, challenge them head to head, crack the Daily Mystery, take the Road Trip, and open cases for name colours, frames and effects. All money and items are in-game only.
 - **Keywords:** trivia,quiz,millionaire,friends,multiplayer,daily,puzzle,knowledge

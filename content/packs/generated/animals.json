@@ -84,7 +84,7 @@
    "id": "gen-wd-breeds-animals-country-kangal-shepherd-dog-dog-turkey",
    "category": "animals",
    "difficulty": 2,
-   "question": "The Kangal Shepherd Dog dog breed originated in which country?",
+   "question": "The Kangal Shepherd Dog breed originated in which country?",
    "correct": "Turkey",
    "incorrect": [
     "Slovakia",
@@ -188,7 +188,7 @@
    "id": "gen-wd-breeds-animals-country-portuguese-water-dog-dog-portugal",
    "category": "animals",
    "difficulty": 3,
-   "question": "The Portuguese water dog dog breed originated in which country?",
+   "question": "The Portuguese water dog breed originated in which country?",
    "correct": "Portugal",
    "incorrect": [
     "Europe",
@@ -214,7 +214,7 @@
    "id": "gen-wd-breeds-animals-country-cordoba-fighting-dog-dog-argentina",
    "category": "animals",
    "difficulty": 4,
-   "question": "The Cordoba Fighting Dog dog breed originated in which country?",
+   "question": "The Cordoba Fighting Dog breed originated in which country?",
    "correct": "Argentina",
    "incorrect": [
     "Mallorca",
@@ -227,7 +227,7 @@
    "id": "gen-wd-breeds-animals-country-central-asian-shepherd-dog-dog-soviet-central-asia",
    "category": "animals",
    "difficulty": 3,
-   "question": "The Central Asian Shepherd Dog dog breed originated in which country?",
+   "question": "The Central Asian Shepherd Dog breed originated in which country?",
    "correct": "Soviet Central Asia",
    "incorrect": [
     "Italy",
@@ -344,7 +344,7 @@
    "id": "gen-wd-breeds-animals-country-basque-shepherd-dog-dog-spain",
    "category": "animals",
    "difficulty": 2,
-   "question": "The Basque Shepherd Dog dog breed originated in which country?",
+   "question": "The Basque Shepherd Dog breed originated in which country?",
    "correct": "Spain",
    "incorrect": [
     "United Kingdom",
@@ -825,7 +825,7 @@
    "id": "gen-wd-breeds-animals-country-peruvian-hairless-dog-dog-peru",
    "category": "animals",
    "difficulty": 2,
-   "question": "The Peruvian Hairless Dog dog breed originated in which country?",
+   "question": "The Peruvian Hairless Dog breed originated in which country?",
    "correct": "Peru",
    "incorrect": [
     "Ibiza",
@@ -1047,7 +1047,7 @@
    "id": "gen-wd-breeds-animals-country-chinese-chongqing-dog-dog-people-s-republic-of-china",
    "category": "animals",
    "difficulty": 4,
-   "question": "The Chinese Chongqing Dog dog breed originated in which country?",
+   "question": "The Chinese Chongqing Dog breed originated in which country?",
    "correct": "People's Republic of China",
    "incorrect": [
     "Vietnam",
@@ -1138,7 +1138,7 @@
    "id": "gen-wd-breeds-animals-country-american-eskimo-dog-dog-united-states",
    "category": "animals",
    "difficulty": 3,
-   "question": "The American Eskimo Dog dog breed originated in which country?",
+   "question": "The American Eskimo Dog breed originated in which country?",
    "correct": "United States",
    "incorrect": [
     "Azerbaijan",
@@ -1190,7 +1190,7 @@
    "id": "gen-wd-breeds-animals-country-carolina-dog-dog-united-states",
    "category": "animals",
    "difficulty": 4,
-   "question": "The Carolina Dog dog breed originated in which country?",
+   "question": "The Carolina Dog breed originated in which country?",
    "correct": "United States",
    "incorrect": [
     "Austria",
@@ -1242,7 +1242,7 @@
    "id": "gen-wd-breeds-animals-country-azores-cattle-dog-dog-portugal",
    "category": "animals",
    "difficulty": 5,
-   "question": "The Azores Cattle Dog dog breed originated in which country?",
+   "question": "The Azores Cattle Dog breed originated in which country?",
    "correct": "Portugal",
    "incorrect": [
     "Ukraine",
@@ -1450,7 +1450,7 @@
    "id": "gen-wd-breeds-animals-country-romanian-raven-shepherd-dog-dog-romania",
    "category": "animals",
    "difficulty": 4,
-   "question": "The Romanian Raven Shepherd Dog dog breed originated in which country?",
+   "question": "The Romanian Raven Shepherd Dog breed originated in which country?",
    "correct": "Romania",
    "incorrect": [
     "Timor-Leste",
@@ -1476,7 +1476,7 @@
    "id": "gen-wd-breeds-animals-country-pyrenean-mountain-dog-dog-spain",
    "category": "animals",
    "difficulty": 3,
-   "question": "The Pyrenean Mountain Dog dog breed originated in which country?",
+   "question": "The Pyrenean Mountain Dog breed originated in which country?",
    "correct": "Spain",
    "incorrect": [
     "Kazakhstan",
@@ -1723,7 +1723,7 @@
    "id": "gen-wd-breeds-animals-country-armant-dog-dog-egypt",
    "category": "animals",
    "difficulty": 3,
-   "question": "The Armant dog dog breed originated in which country?",
+   "question": "The Armant dog breed originated in which country?",
    "correct": "Egypt",
    "incorrect": [
     "Mongolia",
@@ -1749,7 +1749,7 @@
    "id": "gen-wd-breeds-animals-country-thai-bangkaew-dog-dog-thailand",
    "category": "animals",
    "difficulty": 4,
-   "question": "The Thai Bangkaew Dog dog breed originated in which country?",
+   "question": "The Thai Bangkaew Dog breed originated in which country?",
    "correct": "Thailand",
    "incorrect": [
     "Soviet Union",
@@ -1775,7 +1775,7 @@
    "id": "gen-wd-breeds-animals-country-chinese-crested-dog-dog-people-s-republic-of-china",
    "category": "animals",
    "difficulty": 3,
-   "question": "The Chinese Crested Dog dog breed originated in which country?",
+   "question": "The Chinese Crested Dog breed originated in which country?",
    "correct": "People's Republic of China",
    "incorrect": [
     "North Macedonia",
@@ -1931,7 +1931,7 @@
    "id": "gen-wd-breeds-animals-country-karelian-bear-dog-dog-finland",
    "category": "animals",
    "difficulty": 2,
-   "question": "The Karelian Bear Dog dog breed originated in which country?",
+   "question": "The Karelian Bear Dog breed originated in which country?",
    "correct": "Finland",
    "incorrect": [
     "Italy",
@@ -2048,7 +2048,7 @@
    "id": "gen-wd-breeds-animals-country-entlebucher-mountain-dog-dog-switzerland",
    "category": "animals",
    "difficulty": 3,
-   "question": "The Entlebucher Mountain Dog dog breed originated in which country?",
+   "question": "The Entlebucher Mountain Dog breed originated in which country?",
    "correct": "Switzerland",
    "incorrect": [
     "Cornwall",
@@ -2113,7 +2113,7 @@
    "id": "gen-wd-breeds-animals-country-dutch-tulip-dog-dog-netherlands",
    "category": "animals",
    "difficulty": 4,
-   "question": "The Dutch Tulip Dog dog breed originated in which country?",
+   "question": "The Dutch Tulip Dog breed originated in which country?",
    "correct": "Netherlands",
    "incorrect": [
     "Kyrgyzstan",
@@ -2373,7 +2373,7 @@
    "id": "gen-wd-breeds-animals-country-canadian-eskimo-dog-dog-canada",
    "category": "animals",
    "difficulty": 3,
-   "question": "The Canadian Eskimo Dog dog breed originated in which country?",
+   "question": "The Canadian Eskimo Dog breed originated in which country?",
    "correct": "Canada",
    "incorrect": [
     "Belgium",
@@ -2451,7 +2451,7 @@
    "id": "gen-wd-breeds-animals-country-korean-jindo-dog-dog-south-korea",
    "category": "animals",
    "difficulty": 3,
-   "question": "The Korean Jindo Dog dog breed originated in which country?",
+   "question": "The Korean Jindo Dog breed originated in which country?",
    "correct": "South Korea",
    "incorrect": [
     "Belarus",
@@ -2542,7 +2542,7 @@
    "id": "gen-wd-breeds-animals-country-formosan-mountain-dog-dog-taiwan-island",
    "category": "animals",
    "difficulty": 3,
-   "question": "The Formosan Mountain Dog dog breed originated in which country?",
+   "question": "The Formosan Mountain Dog breed originated in which country?",
    "correct": "Taiwan Island",
    "incorrect": [
     "Lithuania",
@@ -2646,7 +2646,7 @@
    "id": "gen-wd-breeds-animals-country-australian-stumpy-tail-cattle-dog-dog-australia",
    "category": "animals",
    "difficulty": 2,
-   "question": "The Australian Stumpy Tail Cattle Dog dog breed originated in which country?",
+   "question": "The Australian Stumpy Tail Cattle Dog breed originated in which country?",
    "correct": "Australia",
    "incorrect": [
     "England",
@@ -2945,7 +2945,7 @@
    "id": "gen-wd-breeds-animals-country-australian-cattle-dog-dog-australia",
    "category": "animals",
    "difficulty": 3,
-   "question": "The Australian Cattle Dog dog breed originated in which country?",
+   "question": "The Australian Cattle Dog breed originated in which country?",
    "correct": "Australia",
    "incorrect": [
     "Chile",
@@ -2971,7 +2971,7 @@
    "id": "gen-wd-breeds-animals-country-bernese-mountain-dog-dog-switzerland",
    "category": "animals",
    "difficulty": 2,
-   "question": "The Bernese Mountain Dog dog breed originated in which country?",
+   "question": "The Bernese Mountain Dog breed originated in which country?",
    "correct": "Switzerland",
    "incorrect": [
     "Ireland",
@@ -3101,7 +3101,7 @@
    "id": "gen-wd-breeds-animals-country-majorca-shepherd-dog-dog-mallorca",
    "category": "animals",
    "difficulty": 3,
-   "question": "The Majorca Shepherd Dog dog breed originated in which country?",
+   "question": "The Majorca Shepherd Dog breed originated in which country?",
    "correct": "Mallorca",
    "incorrect": [
     "Lesotho",
@@ -3128,7 +3128,7 @@
    "id": "gen-wd-breeds-animals-country-bakharwal-dog-dog-india",
    "category": "animals",
    "difficulty": 4,
-   "question": "The Bakharwal Dog dog breed originated in which country?",
+   "question": "The Bakharwal Dog breed originated in which country?",
    "correct": "India",
    "incorrect": [
     "People's Republic of China",
@@ -3622,7 +3622,7 @@
    "id": "gen-wd-breeds-animals-country-tatra-shepherd-dog-dog-poland",
    "category": "animals",
    "difficulty": 3,
-   "question": "The Tatra Shepherd Dog dog breed originated in which country?",
+   "question": "The Tatra Shepherd Dog breed originated in which country?",
    "correct": "Poland",
    "incorrect": [
     "Australia",
@@ -3661,7 +3661,7 @@
    "id": "gen-wd-breeds-animals-country-northern-inuit-dog-dog-england",
    "category": "animals",
    "difficulty": 4,
-   "question": "The Northern Inuit Dog dog breed originated in which country?",
+   "question": "The Northern Inuit Dog breed originated in which country?",
    "correct": "England",
    "incorrect": [
     "California",
@@ -3674,7 +3674,7 @@
    "id": "gen-wd-breeds-animals-country-phu-quoc-ridgeback-dog-dog-vietnam",
    "category": "animals",
    "difficulty": 4,
-   "question": "The Phu Quoc ridgeback dog dog breed originated in which country?",
+   "question": "The Phu Quoc ridgeback dog breed originated in which country?",
    "correct": "Vietnam",
    "incorrect": [
     "Russia",
@@ -4142,7 +4142,7 @@
    "id": "gen-wd-breeds-animals-country-yugoslavian-shepherd-dog-dog-north-macedonia",
    "category": "animals",
    "difficulty": 3,
-   "question": "The Yugoslavian Shepherd Dog dog breed originated in which country?",
+   "question": "The Yugoslavian Shepherd Dog breed originated in which country?",
    "correct": "North Macedonia",
    "incorrect": [
     "Scotland",
@@ -4311,7 +4311,7 @@
    "id": "gen-wd-breeds-animals-country-polish-hunting-dog-dog-poland",
    "category": "animals",
    "difficulty": 4,
-   "question": "The Polish Hunting Dog dog breed originated in which country?",
+   "question": "The Polish Hunting Dog breed originated in which country?",
    "correct": "Poland",
    "incorrect": [
     "Canada",
@@ -4389,7 +4389,7 @@
    "id": "gen-wd-breeds-animals-country-estrela-mountain-dog-dog-portugal",
    "category": "animals",
    "difficulty": 2,
-   "question": "The Estrela Mountain Dog dog breed originated in which country?",
+   "question": "The Estrela Mountain Dog breed originated in which country?",
    "correct": "Portugal",
    "incorrect": [
     "North Macedonia",
@@ -4402,7 +4402,7 @@
    "id": "gen-wd-breeds-animals-country-portuguese-cattle-dog-dog-portugal",
    "category": "animals",
    "difficulty": 4,
-   "question": "The Portuguese Cattle Dog dog breed originated in which country?",
+   "question": "The Portuguese Cattle Dog breed originated in which country?",
    "correct": "Portugal",
    "incorrect": [
     "Belarus",
@@ -4480,7 +4480,7 @@
    "id": "gen-wd-breeds-animals-country-greater-swiss-mountain-dog-dog-switzerland",
    "category": "animals",
    "difficulty": 2,
-   "question": "The Greater Swiss Mountain Dog dog breed originated in which country?",
+   "question": "The Greater Swiss Mountain Dog breed originated in which country?",
    "correct": "Switzerland",
    "incorrect": [
     "Greater Iran",
@@ -4701,7 +4701,7 @@
    "id": "gen-wd-breeds-animals-country-armenian-gampr-dog-dog-armenia",
    "category": "animals",
    "difficulty": 4,
-   "question": "The Armenian Gampr dog dog breed originated in which country?",
+   "question": "The Armenian Gampr dog breed originated in which country?",
    "correct": "Armenia",
    "incorrect": [
     "Mongolia",
@@ -5091,7 +5091,7 @@
    "id": "gen-wd-breeds-animals-country-chukotka-sled-dog-dog-russia",
    "category": "animals",
    "difficulty": 4,
-   "question": "The Chukotka sled dog dog breed originated in which country?",
+   "question": "The Chukotka sled dog breed originated in which country?",
    "correct": "Russia",
    "incorrect": [
     "Poland",
@@ -5143,7 +5143,7 @@
    "id": "gen-wd-breeds-animals-country-karakachan-dog-dog-greece",
    "category": "animals",
    "difficulty": 4,
-   "question": "The Karakachan Dog dog breed originated in which country?",
+   "question": "The Karakachan Dog breed originated in which country?",
    "correct": "Greece",
    "incorrect": [
     "Iceland",
@@ -5208,7 +5208,7 @@
    "id": "gen-wd-breeds-animals-country-donskoy-cat-cat-russia",
    "category": "animals",
    "difficulty": 3,
-   "question": "The Donskoy cat cat breed originated in which country?",
+   "question": "The Donskoy cat breed originated in which country?",
    "correct": "Russia",
    "incorrect": [
     "Europe",
@@ -5221,7 +5221,7 @@
    "id": "gen-wd-breeds-animals-country-serengeti-cat-cat-united-states",
    "category": "animals",
    "difficulty": 3,
-   "question": "The Serengeti cat cat breed originated in which country?",
+   "question": "The Serengeti cat breed originated in which country?",
    "correct": "United States",
    "incorrect": [
     "The Bahamas",
@@ -5273,7 +5273,7 @@
    "id": "gen-wd-breeds-animals-country-aegean-cat-cat-greece",
    "category": "animals",
    "difficulty": 2,
-   "question": "The Aegean cat cat breed originated in which country?",
+   "question": "The Aegean cat breed originated in which country?",
    "correct": "Greece",
    "incorrect": [
     "Malaysia",
@@ -5352,7 +5352,7 @@
    "id": "gen-wd-breeds-animals-country-balinese-cat-cat-thailand",
    "category": "animals",
    "difficulty": 2,
-   "question": "The Balinese cat cat breed originated in which country?",
+   "question": "The Balinese cat breed originated in which country?",
    "correct": "Thailand",
    "incorrect": [
     "Vietnam",
@@ -5482,7 +5482,7 @@
    "id": "gen-wd-breeds-animals-country-birman-cat-cat-france",
    "category": "animals",
    "difficulty": 2,
-   "question": "The Birman cat cat breed originated in which country?",
+   "question": "The Birman cat breed originated in which country?",
    "correct": "France",
    "incorrect": [
     "Taiwan Island",
@@ -5547,7 +5547,7 @@
    "id": "gen-wd-breeds-animals-country-bengal-cat-cat-united-states",
    "category": "animals",
    "difficulty": 2,
-   "question": "The Bengal cat cat breed originated in which country?",
+   "question": "The Bengal cat breed originated in which country?",
    "correct": "United States",
    "incorrect": [
     "Australia",
@@ -5586,7 +5586,7 @@
    "id": "gen-wd-breeds-animals-country-persian-cat-cat-iran",
    "category": "animals",
    "difficulty": 2,
-   "question": "The Persian cat cat breed originated in which country?",
+   "question": "The Persian cat breed originated in which country?",
    "correct": "Iran",
    "incorrect": [
     "Egypt",
@@ -5768,7 +5768,7 @@
    "id": "gen-wd-breeds-animals-country-norwegian-forest-cat-cat-norway",
    "category": "animals",
    "difficulty": 2,
-   "question": "The Norwegian Forest Cat cat breed originated in which country?",
+   "question": "The Norwegian Forest Cat breed originated in which country?",
    "correct": "Norway",
    "incorrect": [
     "Armenia",
@@ -5834,7 +5834,7 @@
    "id": "gen-wd-breeds-animals-country-poitevin-horse-horse-france",
    "category": "animals",
    "difficulty": 4,
-   "question": "The Poitevin horse horse breed originated in which country?",
+   "question": "The Poitevin horse breed originated in which country?",
    "correct": "France",
    "incorrect": [
     "Alaska",
@@ -5860,7 +5860,7 @@
    "id": "gen-wd-breeds-animals-country-icelandic-horse-horse-iceland",
    "category": "animals",
    "difficulty": 2,
-   "question": "The Icelandic horse horse breed originated in which country?",
+   "question": "The Icelandic horse breed originated in which country?",
    "correct": "Iceland",
    "incorrect": [
     "England",
@@ -5873,7 +5873,7 @@
    "id": "gen-wd-breeds-animals-country-riwoche-horse-horse-tibet",
    "category": "animals",
    "difficulty": 3,
-   "question": "The Riwoche horse horse breed originated in which country?",
+   "question": "The Riwoche horse breed originated in which country?",
    "correct": "Tibet",
    "incorrect": [
     "Ancient Rome",
@@ -5912,7 +5912,7 @@
    "id": "gen-wd-breeds-animals-country-frederiksborg-horse-horse-denmark",
    "category": "animals",
    "difficulty": 3,
-   "question": "The Frederiksborg horse horse breed originated in which country?",
+   "question": "The Frederiksborg horse breed originated in which country?",
    "correct": "Denmark",
    "incorrect": [
     "Sudan",
@@ -5938,7 +5938,7 @@
    "id": "gen-wd-breeds-animals-country-rocky-mountain-horse-horse-united-states",
    "category": "animals",
    "difficulty": 4,
-   "question": "The Rocky Mountain Horse horse breed originated in which country?",
+   "question": "The Rocky Mountain Horse breed originated in which country?",
    "correct": "United States",
    "incorrect": [
     "South Korea",
@@ -5951,7 +5951,7 @@
    "id": "gen-wd-breeds-animals-country-namib-desert-horse-horse-namibia",
    "category": "animals",
    "difficulty": 4,
-   "question": "The Namib Desert Horse horse breed originated in which country?",
+   "question": "The Namib Desert Horse breed originated in which country?",
    "correct": "Namibia",
    "incorrect": [
     "The Bahamas",
@@ -5964,7 +5964,7 @@
    "id": "gen-wd-breeds-animals-country-kabarda-horse-horse-russia",
    "category": "animals",
    "difficulty": 4,
-   "question": "The Kabarda horse horse breed originated in which country?",
+   "question": "The Kabarda horse breed originated in which country?",
    "correct": "Russia",
    "incorrect": [
     "Azerbaijan",
@@ -5990,7 +5990,7 @@
    "id": "gen-wd-breeds-animals-country-rhinelander-horse-horse-germany",
    "category": "animals",
    "difficulty": 4,
-   "question": "The Rhinelander horse horse breed originated in which country?",
+   "question": "The Rhinelander horse breed originated in which country?",
    "correct": "Germany",
    "incorrect": [
     "North Africa",
@@ -6016,7 +6016,7 @@
    "id": "gen-wd-breeds-animals-country-friesian-horse-horse-netherlands",
    "category": "animals",
    "difficulty": 2,
-   "question": "The Friesian horse horse breed originated in which country?",
+   "question": "The Friesian horse breed originated in which country?",
    "correct": "Netherlands",
    "incorrect": [
     "Italy",
@@ -6081,7 +6081,7 @@
    "id": "gen-wd-breeds-animals-country-american-miniature-horse-horse-united-states",
    "category": "animals",
    "difficulty": 4,
-   "question": "The American Miniature Horse horse breed originated in which country?",
+   "question": "The American Miniature Horse breed originated in which country?",
    "correct": "United States",
    "incorrect": [
     "Kurdistan",
@@ -6094,7 +6094,7 @@
    "id": "gen-wd-breeds-animals-country-american-quarter-horse-horse-united-states",
    "category": "animals",
    "difficulty": 2,
-   "question": "The American Quarter Horse horse breed originated in which country?",
+   "question": "The American Quarter Horse breed originated in which country?",
    "correct": "United States",
    "incorrect": [
     "Ireland",
@@ -6172,7 +6172,7 @@
    "id": "gen-wd-breeds-animals-country-breton-horse-horse-france",
    "category": "animals",
    "difficulty": 5,
-   "question": "The Breton horse horse breed originated in which country?",
+   "question": "The Breton horse breed originated in which country?",
    "correct": "France",
    "incorrect": [
     "Vietnam",
@@ -6224,7 +6224,7 @@
    "id": "gen-wd-breeds-animals-country-nokota-horse-horse-united-states",
    "category": "animals",
    "difficulty": 4,
-   "question": "The Nokota horse horse breed originated in which country?",
+   "question": "The Nokota horse breed originated in which country?",
    "correct": "United States",
    "incorrect": [
     "Germany",
@@ -6237,7 +6237,7 @@
    "id": "gen-wd-breeds-animals-country-black-forest-horse-horse-germany",
    "category": "animals",
    "difficulty": 5,
-   "question": "The Black Forest Horse horse breed originated in which country?",
+   "question": "The Black Forest Horse breed originated in which country?",
    "correct": "Germany",
    "incorrect": [
     "Epirus",
@@ -6263,7 +6263,7 @@
    "id": "gen-wd-breeds-animals-country-holsteiner-horse-horse-germany",
    "category": "animals",
    "difficulty": 2,
-   "question": "The Holsteiner horse horse breed originated in which country?",
+   "question": "The Holsteiner horse breed originated in which country?",
    "correct": "Germany",
    "incorrect": [
     "Montenegro",
@@ -6276,7 +6276,7 @@
    "id": "gen-wd-breeds-animals-country-canadian-horse-horse-canada",
    "category": "animals",
    "difficulty": 5,
-   "question": "The Canadian horse horse breed originated in which country?",
+   "question": "The Canadian horse breed originated in which country?",
    "correct": "Canada",
    "incorrect": [
     "Azerbaijan",
@@ -6289,7 +6289,7 @@
    "id": "gen-wd-breeds-animals-country-miyako-horse-horse-japan",
    "category": "animals",
    "difficulty": 3,
-   "question": "The Miyako horse horse breed originated in which country?",
+   "question": "The Miyako horse breed originated in which country?",
    "correct": "Japan",
    "incorrect": [
     "Mongolia",
@@ -6315,7 +6315,7 @@
    "id": "gen-wd-breeds-animals-country-nonius-horse-horse-hungary",
    "category": "animals",
    "difficulty": 4,
-   "question": "The Nonius horse horse breed originated in which country?",
+   "question": "The Nonius horse breed originated in which country?",
    "correct": "Hungary",
    "incorrect": [
     "Sweden",
@@ -6328,7 +6328,7 @@
    "id": "gen-wd-breeds-animals-country-merens-horse-horse-france",
    "category": "animals",
    "difficulty": 4,
-   "question": "The Mérens horse horse breed originated in which country?",
+   "question": "The Mérens horse breed originated in which country?",
    "correct": "France",
    "incorrect": [
     "Kurdistan",
@@ -6393,7 +6393,7 @@
    "id": "gen-wd-breeds-animals-country-hackney-horse-horse-england",
    "category": "animals",
    "difficulty": 3,
-   "question": "The Hackney horse horse breed originated in which country?",
+   "question": "The Hackney horse breed originated in which country?",
    "correct": "England",
    "incorrect": [
     "Prussia",
@@ -6406,7 +6406,7 @@
    "id": "gen-wd-breeds-animals-country-ukrainian-riding-horse-horse-ukraine",
    "category": "animals",
    "difficulty": 4,
-   "question": "The Ukrainian Riding Horse horse breed originated in which country?",
+   "question": "The Ukrainian Riding Horse breed originated in which country?",
    "correct": "Ukraine",
    "incorrect": [
     "North Macedonia",
@@ -6458,7 +6458,7 @@
    "id": "gen-wd-breeds-animals-country-budyonny-horse-horse-russia",
    "category": "animals",
    "difficulty": 4,
-   "question": "The Budyonny horse horse breed originated in which country?",
+   "question": "The Budyonny horse breed originated in which country?",
    "correct": "Russia",
    "incorrect": [
     "Serbia",
@@ -6471,7 +6471,7 @@
    "id": "gen-wd-breeds-animals-country-waler-horse-horse-australia",
    "category": "animals",
    "difficulty": 4,
-   "question": "The Waler horse horse breed originated in which country?",
+   "question": "The Waler horse breed originated in which country?",
    "correct": "Australia",
    "incorrect": [
     "California",
@@ -6484,7 +6484,7 @@
    "id": "gen-wd-breeds-animals-country-schleswig-horse-horse-germany",
    "category": "animals",
    "difficulty": 3,
-   "question": "The Schleswig horse horse breed originated in which country?",
+   "question": "The Schleswig horse breed originated in which country?",
    "correct": "Germany",
    "incorrect": [
     "Albania",
@@ -6510,7 +6510,7 @@
    "id": "gen-wd-breeds-animals-country-american-paint-horse-horse-united-states",
    "category": "animals",
    "difficulty": 3,
-   "question": "The American Paint Horse horse breed originated in which country?",
+   "question": "The American Paint Horse breed originated in which country?",
    "correct": "United States",
    "incorrect": [
     "Mali",
@@ -6536,7 +6536,7 @@
    "id": "gen-wd-breeds-animals-country-bashkir-horse-horse-russia",
    "category": "animals",
    "difficulty": 3,
-   "question": "The Bashkir horse horse breed originated in which country?",
+   "question": "The Bashkir horse breed originated in which country?",
    "correct": "Russia",
    "incorrect": [
     "Hungary",
@@ -6588,7 +6588,7 @@
    "id": "gen-wd-breeds-animals-country-clydesdale-horse-horse-scotland",
    "category": "animals",
    "difficulty": 3,
-   "question": "The Clydesdale horse horse breed originated in which country?",
+   "question": "The Clydesdale horse breed originated in which country?",
    "correct": "Scotland",
    "incorrect": [
     "Czech Republic",
@@ -6601,7 +6601,7 @@
    "id": "gen-wd-breeds-animals-country-camargue-horse-horse-france",
    "category": "animals",
    "difficulty": 3,
-   "question": "The Camargue horse horse breed originated in which country?",
+   "question": "The Camargue horse breed originated in which country?",
    "correct": "France",
    "incorrect": [
     "Arabian Peninsula",
@@ -6640,7 +6640,7 @@
    "id": "gen-wd-breeds-animals-country-fjord-horse-horse-norway",
    "category": "animals",
    "difficulty": 3,
-   "question": "The Fjord horse horse breed originated in which country?",
+   "question": "The Fjord horse breed originated in which country?",
    "correct": "Norway",
    "incorrect": [
     "Japan",
@@ -6666,7 +6666,7 @@
    "id": "gen-wd-breeds-animals-country-bosnian-mountain-horse-horse-bosnia-and-herzegovina",
    "category": "animals",
    "difficulty": 3,
-   "question": "The Bosnian Mountain Horse horse breed originated in which country?",
+   "question": "The Bosnian Mountain Horse breed originated in which country?",
    "correct": "Bosnia and Herzegovina",
    "incorrect": [
     "China",
@@ -6705,7 +6705,7 @@
    "id": "gen-wd-breeds-animals-country-tokara-horse-horse-japan",
    "category": "animals",
    "difficulty": 4,
-   "question": "The Tokara horse horse breed originated in which country?",
+   "question": "The Tokara horse breed originated in which country?",
    "correct": "Japan",
    "incorrect": [
     "South Korea",
@@ -6744,7 +6744,7 @@
    "id": "gen-wd-breeds-animals-country-neapolitan-horse-horse-italy",
    "category": "animals",
    "difficulty": 4,
-   "question": "The Neapolitan horse horse breed originated in which country?",
+   "question": "The Neapolitan horse breed originated in which country?",
    "correct": "Italy",
    "incorrect": [
     "Mexico",
@@ -6757,7 +6757,7 @@
    "id": "gen-wd-breeds-animals-country-kentucky-mountain-saddle-horse-horse-united-states",
    "category": "animals",
    "difficulty": 4,
-   "question": "The Kentucky Mountain Saddle Horse horse breed originated in which country?",
+   "question": "The Kentucky Mountain Saddle Horse breed originated in which country?",
    "correct": "United States",
    "incorrect": [
     "Belgium",
@@ -6809,7 +6809,7 @@
    "id": "gen-wd-breeds-animals-country-latvian-horse-horse-latvia",
    "category": "animals",
    "difficulty": 3,
-   "question": "The Latvian horse horse breed originated in which country?",
+   "question": "The Latvian horse breed originated in which country?",
    "correct": "Latvia",
    "incorrect": [
     "Sakha",
@@ -6822,7 +6822,7 @@
    "id": "gen-wd-breeds-animals-country-salerno-horse-horse-italy",
    "category": "animals",
    "difficulty": 4,
-   "question": "The Salerno horse horse breed originated in which country?",
+   "question": "The Salerno horse breed originated in which country?",
    "correct": "Italy",
    "incorrect": [
     "Chile",
@@ -6913,7 +6913,7 @@
    "id": "gen-wd-breeds-animals-country-gelderland-horse-horse-netherlands",
    "category": "animals",
    "difficulty": 5,
-   "question": "The Gelderland horse horse breed originated in which country?",
+   "question": "The Gelderland horse breed originated in which country?",
    "correct": "Netherlands",
    "incorrect": [
     "Bosnia and Herzegovina",
@@ -7017,7 +7017,7 @@
    "id": "gen-wd-breeds-animals-country-comtois-horse-horse-france",
    "category": "animals",
    "difficulty": 4,
-   "question": "The Comtois horse horse breed originated in which country?",
+   "question": "The Comtois horse breed originated in which country?",
    "correct": "France",
    "incorrect": [
     "Tajikistan",
@@ -7069,7 +7069,7 @@
    "id": "gen-wd-breeds-animals-country-morgan-horse-horse-united-states",
    "category": "animals",
    "difficulty": 2,
-   "question": "The Morgan horse horse breed originated in which country?",
+   "question": "The Morgan horse breed originated in which country?",
    "correct": "United States",
    "incorrect": [
     "Pakistan",
@@ -7095,7 +7095,7 @@
    "id": "gen-wd-breeds-animals-country-mongolian-horse-horse-mongolia",
    "category": "animals",
    "difficulty": 3,
-   "question": "The Mongolian horse horse breed originated in which country?",
+   "question": "The Mongolian horse breed originated in which country?",
    "correct": "Mongolia",
    "incorrect": [
     "Mallorca",
@@ -7134,7 +7134,7 @@
    "id": "gen-wd-breeds-animals-country-tersk-horse-horse-russia",
    "category": "animals",
    "difficulty": 4,
-   "question": "The Tersk horse horse breed originated in which country?",
+   "question": "The Tersk horse breed originated in which country?",
    "correct": "Russia",
    "incorrect": [
     "Sweden",
@@ -7160,7 +7160,7 @@
    "id": "gen-wd-breeds-animals-country-tori-horse-horse-estonia",
    "category": "animals",
    "difficulty": 3,
-   "question": "The Tori horse horse breed originated in which country?",
+   "question": "The Tori horse breed originated in which country?",
    "correct": "Estonia",
    "incorrect": [
     "Ibiza",
@@ -7173,7 +7173,7 @@
    "id": "gen-wd-breeds-animals-country-estonian-horse-horse-estonia",
    "category": "animals",
    "difficulty": 4,
-   "question": "The Estonian horse horse breed originated in which country?",
+   "question": "The Estonian horse breed originated in which country?",
    "correct": "Estonia",
    "incorrect": [
     "Prussia",
@@ -7186,7 +7186,7 @@
    "id": "gen-wd-breeds-animals-country-noriker-horse-horse-austria",
    "category": "animals",
    "difficulty": 4,
-   "question": "The Noriker horse horse breed originated in which country?",
+   "question": "The Noriker horse breed originated in which country?",
    "correct": "Austria",
    "incorrect": [
     "People's Republic of China",
@@ -7316,7 +7316,7 @@
    "id": "gen-wd-breeds-animals-country-hanoverian-horse-horse-germany",
    "category": "animals",
    "difficulty": 2,
-   "question": "The Hanoverian horse horse breed originated in which country?",
+   "question": "The Hanoverian horse breed originated in which country?",
    "correct": "Germany",
    "incorrect": [
     "Mallorca",
@@ -7329,7 +7329,7 @@
    "id": "gen-wd-breeds-animals-country-giara-horse-horse-italy",
    "category": "animals",
    "difficulty": 3,
-   "question": "The Giara horse horse breed originated in which country?",
+   "question": "The Giara horse breed originated in which country?",
    "correct": "Italy",
    "incorrect": [
     "Bosnia and Herzegovina",
@@ -7342,7 +7342,7 @@
    "id": "gen-wd-breeds-animals-country-groningen-horse-horse-netherlands",
    "category": "animals",
    "difficulty": 4,
-   "question": "The Groningen horse horse breed originated in which country?",
+   "question": "The Groningen horse breed originated in which country?",
    "correct": "Netherlands",
    "incorrect": [
     "Prussia",
@@ -7368,7 +7368,7 @@
    "id": "gen-wd-breeds-animals-country-albanian-horse-horse-albania",
    "category": "animals",
    "difficulty": 4,
-   "question": "The Albanian horse horse breed originated in which country?",
+   "question": "The Albanian horse breed originated in which country?",
    "correct": "Albania",
    "incorrect": [
     "Slovenia",
@@ -7381,7 +7381,7 @@
    "id": "gen-wd-breeds-animals-country-irish-sport-horse-horse-ireland",
    "category": "animals",
    "difficulty": 3,
-   "question": "The Irish Sport Horse horse breed originated in which country?",
+   "question": "The Irish Sport Horse breed originated in which country?",
    "correct": "Ireland",
    "incorrect": [
     "Ecuador",
@@ -7420,7 +7420,7 @@
    "id": "gen-wd-breeds-animals-country-jutland-horse-horse-denmark",
    "category": "animals",
    "difficulty": 4,
-   "question": "The Jutland horse horse breed originated in which country?",
+   "question": "The Jutland horse breed originated in which country?",
    "correct": "Denmark",
    "incorrect": [
     "Spain",
@@ -7459,7 +7459,7 @@
    "id": "gen-wd-breeds-animals-country-caspian-horse-horse-iran",
    "category": "animals",
    "difficulty": 3,
-   "question": "The Caspian horse horse breed originated in which country?",
+   "question": "The Caspian horse breed originated in which country?",
    "correct": "Iran",
    "incorrect": [
     "Ireland",
@@ -7472,7 +7472,7 @@
    "id": "gen-wd-breeds-animals-country-kazakh-horse-horse-kazakhstan",
    "category": "animals",
    "difficulty": 4,
-   "question": "The Kazakh horse horse breed originated in which country?",
+   "question": "The Kazakh horse breed originated in which country?",
    "correct": "Kazakhstan",
    "incorrect": [
     "Rhodesia",
@@ -7511,7 +7511,7 @@
    "id": "gen-wd-breeds-animals-country-menorquin-horse-horse-spain",
    "category": "animals",
    "difficulty": 3,
-   "question": "The Menorquín horse horse breed originated in which country?",
+   "question": "The Menorquín horse breed originated in which country?",
    "correct": "Spain",
    "incorrect": [
     "Georgia",
@@ -7667,7 +7667,7 @@
    "id": "gen-wd-breeds-animals-country-yakutian-horse-horse-sakha",
    "category": "animals",
    "difficulty": 2,
-   "question": "The Yakutian horse horse breed originated in which country?",
+   "question": "The Yakutian horse breed originated in which country?",
    "correct": "Sakha",
    "incorrect": [
     "Cornwall",
@@ -7680,7 +7680,7 @@
    "id": "gen-wd-breeds-animals-country-yonaguni-horse-horse-japan",
    "category": "animals",
    "difficulty": 3,
-   "question": "The Yonaguni horse horse breed originated in which country?",
+   "question": "The Yonaguni horse breed originated in which country?",
    "correct": "Japan",
    "incorrect": [
     "Germany",
@@ -7693,7 +7693,7 @@
    "id": "gen-wd-breeds-animals-country-florida-cracker-horse-horse-united-states",
    "category": "animals",
    "difficulty": 4,
-   "question": "The Florida Cracker Horse horse breed originated in which country?",
+   "question": "The Florida Cracker Horse breed originated in which country?",
    "correct": "United States",
    "incorrect": [
     "Austria",
@@ -7719,7 +7719,7 @@
    "id": "gen-wd-breeds-animals-country-altai-horse-horse-russia",
    "category": "animals",
    "difficulty": 3,
-   "question": "The Altai horse horse breed originated in which country?",
+   "question": "The Altai horse breed originated in which country?",
    "correct": "Russia",
    "incorrect": [
     "Europe",
@@ -7732,7 +7732,7 @@
    "id": "gen-wd-breeds-animals-country-banker-horse-horse-united-states",
    "category": "animals",
    "difficulty": 4,
-   "question": "The Banker horse horse breed originated in which country?",
+   "question": "The Banker horse breed originated in which country?",
    "correct": "United States",
    "incorrect": [
     "Greece",
@@ -7758,7 +7758,7 @@
    "id": "gen-wd-breeds-animals-country-jeju-horse-horse-south-korea",
    "category": "animals",
    "difficulty": 4,
-   "question": "The Jeju horse horse breed originated in which country?",
+   "question": "The Jeju horse breed originated in which country?",
    "correct": "South Korea",
    "incorrect": [
     "North Macedonia",
@@ -7771,7 +7771,7 @@
    "id": "gen-wd-breeds-animals-country-corsican-horse-horse-france",
    "category": "animals",
    "difficulty": 3,
-   "question": "The Corsican horse horse breed originated in which country?",
+   "question": "The Corsican horse breed originated in which country?",
    "correct": "France",
    "incorrect": [
     "Latvia",
@@ -7810,7 +7810,7 @@
    "id": "gen-wd-breeds-animals-country-australian-stock-horse-horse-australia",
    "category": "animals",
    "difficulty": 4,
-   "question": "The Australian Stock Horse horse breed originated in which country?",
+   "question": "The Australian Stock Horse breed originated in which country?",
    "correct": "Australia",
    "incorrect": [
     "Tajikistan",
@@ -7823,7 +7823,7 @@
    "id": "gen-wd-breeds-animals-country-azteca-horse-horse-mexico",
    "category": "animals",
    "difficulty": 5,
-   "question": "The Azteca horse horse breed originated in which country?",
+   "question": "The Azteca horse breed originated in which country?",
    "correct": "Mexico",
    "incorrect": [
     "Canary Islands",
@@ -7901,7 +7901,7 @@
    "id": "gen-wd-breeds-animals-country-heck-horse-horse-germany",
    "category": "animals",
    "difficulty": 3,
-   "question": "The Heck horse horse breed originated in which country?",
+   "question": "The Heck horse breed originated in which country?",
    "correct": "Germany",
    "incorrect": [
     "Faroe Islands",
@@ -7940,7 +7940,7 @@
    "id": "gen-wd-breeds-animals-country-posavac-horse-horse-croatia",
    "category": "animals",
    "difficulty": 4,
-   "question": "The Posavac horse horse breed originated in which country?",
+   "question": "The Posavac horse breed originated in which country?",
    "correct": "Croatia",
    "incorrect": [
     "Scotland",
@@ -7953,7 +7953,7 @@
    "id": "gen-wd-breeds-animals-country-shire-horse-horse-england",
    "category": "animals",
    "difficulty": 2,
-   "question": "The Shire horse horse breed originated in which country?",
+   "question": "The Shire horse breed originated in which country?",
    "correct": "England",
    "incorrect": [
     "Mexico",
@@ -8213,7 +8213,7 @@
    "id": "gen-wd-breeds-animals-country-anglo-norman-horse-horse-france",
    "category": "animals",
    "difficulty": 3,
-   "question": "The Anglo-Norman horse horse breed originated in which country?",
+   "question": "The Anglo-Norman horse breed originated in which country?",
    "correct": "France",
    "incorrect": [
     "Iran",
@@ -8226,7 +8226,7 @@
    "id": "gen-wd-breeds-animals-country-oldenburg-horse-horse-germany",
    "category": "animals",
    "difficulty": 4,
-   "question": "The Oldenburg horse horse breed originated in which country?",
+   "question": "The Oldenburg horse breed originated in which country?",
    "correct": "Germany",
    "incorrect": [
     "Mexico",
@@ -8239,7 +8239,7 @@
    "id": "gen-wd-breeds-animals-country-north-swedish-horse-horse-sweden",
    "category": "animals",
    "difficulty": 4,
-   "question": "The North Swedish Horse horse breed originated in which country?",
+   "question": "The North Swedish Horse breed originated in which country?",
    "correct": "Sweden",
    "incorrect": [
     "India",
@@ -8265,7 +8265,7 @@
    "id": "gen-wd-breeds-animals-country-westphalian-horse-horse-germany",
    "category": "animals",
    "difficulty": 3,
-   "question": "The Westphalian horse horse breed originated in which country?",
+   "question": "The Westphalian horse breed originated in which country?",
    "correct": "Germany",
    "incorrect": [
     "Lithuania",
@@ -8278,7 +8278,7 @@
    "id": "gen-wd-breeds-animals-country-marwari-horse-horse-india",
    "category": "animals",
    "difficulty": 4,
-   "question": "The Marwari horse horse breed originated in which country?",
+   "question": "The Marwari horse breed originated in which country?",
    "correct": "India",
    "incorrect": [
     "Tajikistan",
@@ -8305,7 +8305,7 @@
    "id": "gen-wd-breeds-animals-country-munchkin-cat-cat-united-states",
    "category": "animals",
    "difficulty": 2,
-   "question": "The Munchkin cat cat breed originated in which country?",
+   "question": "The Munchkin cat breed originated in which country?",
    "correct": "United States",
    "incorrect": [
     "Arabian Peninsula",
@@ -8396,7 +8396,7 @@
    "id": "gen-wd-breeds-animals-country-minuet-cat-cat-united-states",
    "category": "animals",
    "difficulty": 3,
-   "question": "The Minuet cat cat breed originated in which country?",
+   "question": "The Minuet cat breed originated in which country?",
    "correct": "United States",
    "incorrect": [
     "Greece",
@@ -8422,7 +8422,7 @@
    "id": "gen-wd-breeds-animals-country-lykoi-cat-cat-united-states",
    "category": "animals",
    "difficulty": 4,
-   "question": "The Lykoi Cat cat breed originated in which country?",
+   "question": "The Lykoi Cat breed originated in which country?",
    "correct": "United States",
    "incorrect": [
     "North Africa",
@@ -8448,7 +8448,7 @@
    "id": "gen-wd-breeds-animals-country-highlander-cat-cat-united-states",
    "category": "animals",
    "difficulty": 3,
-   "question": "The Highlander cat cat breed originated in which country?",
+   "question": "The Highlander cat breed originated in which country?",
    "correct": "United States",
    "incorrect": [
     "Albania",
@@ -8461,7 +8461,7 @@
    "id": "gen-wd-breeds-animals-country-chilean-horse-horse-chile",
    "category": "animals",
    "difficulty": 4,
-   "question": "The Chilean horse horse breed originated in which country?",
+   "question": "The Chilean horse breed originated in which country?",
    "correct": "Chile",
    "incorrect": [
     "Isle of Man",
@@ -8474,7 +8474,7 @@
    "id": "gen-wd-breeds-animals-country-vyatka-horse-horse-russia",
    "category": "animals",
    "difficulty": 4,
-   "question": "The Vyatka horse horse breed originated in which country?",
+   "question": "The Vyatka horse breed originated in which country?",
    "correct": "Russia",
    "incorrect": [
     "Latvia",
@@ -8539,7 +8539,7 @@
    "id": "gen-wd-breeds-animals-country-dongola-horse-horse-sudan",
    "category": "animals",
    "difficulty": 4,
-   "question": "The Dongola horse horse breed originated in which country?",
+   "question": "The Dongola horse breed originated in which country?",
    "correct": "Sudan",
    "incorrect": [
     "Switzerland",
@@ -8604,7 +8604,7 @@
    "id": "gen-wd-breeds-animals-country-kyrgyz-horse-horse-kyrgyzstan",
    "category": "animals",
    "difficulty": 4,
-   "question": "The Kyrgyz Horse horse breed originated in which country?",
+   "question": "The Kyrgyz Horse breed originated in which country?",
    "correct": "Kyrgyzstan",
    "incorrect": [
     "Iceland",
@@ -8617,7 +8617,7 @@
    "id": "gen-wd-breeds-animals-country-losino-horse-horse-spain",
    "category": "animals",
    "difficulty": 4,
-   "question": "The Losino horse horse breed originated in which country?",
+   "question": "The Losino horse breed originated in which country?",
    "correct": "Spain",
    "incorrect": [
     "Bosnia and Herzegovina",
@@ -8656,7 +8656,7 @@
    "id": "gen-wd-breeds-animals-country-silesian-horse-horse-poland",
    "category": "animals",
    "difficulty": 4,
-   "question": "The Silesian horse horse breed originated in which country?",
+   "question": "The Silesian horse breed originated in which country?",
    "correct": "Poland",
    "incorrect": [
     "Uruguay",
@@ -8682,7 +8682,7 @@
    "id": "gen-wd-breeds-animals-country-karachay-horse-horse-russia",
    "category": "animals",
    "difficulty": 4,
-   "question": "The Karachay horse horse breed originated in which country?",
+   "question": "The Karachay horse breed originated in which country?",
    "correct": "Russia",
    "incorrect": [
     "Austria",
@@ -8786,7 +8786,7 @@
    "id": "gen-wd-breeds-animals-country-jeju-dog-dog-south-korea",
    "category": "animals",
    "difficulty": 5,
-   "question": "The Jeju dog dog breed originated in which country?",
+   "question": "The Jeju dog breed originated in which country?",
    "correct": "South Korea",
    "incorrect": [
     "Albania",
@@ -8812,7 +8812,7 @@
    "id": "gen-wd-breeds-animals-country-xiasi-dog-dog-people-s-republic-of-china",
    "category": "animals",
    "difficulty": 4,
-   "question": "The Xiasi Dog dog breed originated in which country?",
+   "question": "The Xiasi Dog breed originated in which country?",
    "correct": "People's Republic of China",
    "incorrect": [
     "Ireland",
@@ -8838,7 +8838,7 @@
    "id": "gen-wd-breeds-animals-country-carpathian-shepherd-dog-dog-romania",
    "category": "animals",
    "difficulty": 2,
-   "question": "The Carpathian Shepherd Dog dog breed originated in which country?",
+   "question": "The Carpathian Shepherd Dog breed originated in which country?",
    "correct": "Romania",
    "incorrect": [
     "Tajikistan",
@@ -8955,7 +8955,7 @@
    "id": "gen-wd-breeds-animals-country-sulimov-dog-dog-russia",
    "category": "animals",
    "difficulty": 3,
-   "question": "The Sulimov dog dog breed originated in which country?",
+   "question": "The Sulimov dog breed originated in which country?",
    "correct": "Russia",
    "incorrect": [
     "Myanmar",
@@ -9046,7 +9046,7 @@
    "id": "gen-wd-breeds-animals-country-ecuadorian-hairless-dog-dog-ecuador",
    "category": "animals",
    "difficulty": 5,
-   "question": "The Ecuadorian Hairless Dog dog breed originated in which country?",
+   "question": "The Ecuadorian Hairless Dog breed originated in which country?",
    "correct": "Ecuador",
    "incorrect": [
     "Slovakia",
@@ -9111,7 +9111,7 @@
    "id": "gen-wd-breeds-animals-country-moscow-water-dog-dog-russia",
    "category": "animals",
    "difficulty": 5,
-   "question": "The Moscow Water Dog dog breed originated in which country?",
+   "question": "The Moscow Water Dog breed originated in which country?",
    "correct": "Russia",
    "incorrect": [
     "Belarus",
@@ -9163,7 +9163,7 @@
    "id": "gen-wd-breeds-animals-country-catahoula-leopard-dog-dog-united-states",
    "category": "animals",
    "difficulty": 2,
-   "question": "The Catahoula Leopard Dog dog breed originated in which country?",
+   "question": "The Catahoula Leopard Dog breed originated in which country?",
    "correct": "United States",
    "incorrect": [
     "China",
@@ -9254,7 +9254,7 @@
    "id": "gen-wd-breeds-animals-country-me-imurje-horse-horse-croatia",
    "category": "animals",
    "difficulty": 4,
-   "question": "The Međimurje horse horse breed originated in which country?",
+   "question": "The Međimurje horse breed originated in which country?",
    "correct": "Croatia",
    "incorrect": [
     "Sweden",
@@ -9267,7 +9267,7 @@
    "id": "gen-wd-breeds-animals-country-spiti-horse-horse-india",
    "category": "animals",
    "difficulty": 4,
-   "question": "The Spiti Horse horse breed originated in which country?",
+   "question": "The Spiti Horse breed originated in which country?",
    "correct": "India",
    "incorrect": [
     "Switzerland",

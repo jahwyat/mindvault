@@ -6027,7 +6027,7 @@
    "id": "gen-geo-continent-fiji",
    "category": "geography",
    "difficulty": 1,
-   "question": "On which continent is Fiji?",
+   "question": "Which part of the world is Fiji in?",
    "correct": "Oceania",
    "incorrect": [
     "Europe",
@@ -6040,7 +6040,7 @@
    "id": "gen-geo-continent-kiribati",
    "category": "geography",
    "difficulty": 2,
-   "question": "On which continent is Kiribati?",
+   "question": "Which part of the world is Kiribati in?",
    "correct": "Oceania",
    "incorrect": [
     "Africa",
@@ -6053,7 +6053,7 @@
    "id": "gen-geo-continent-the-marshall-islands",
    "category": "geography",
    "difficulty": 2,
-   "question": "On which continent is the Marshall Islands?",
+   "question": "Which part of the world is the Marshall Islands in?",
    "correct": "Oceania",
    "incorrect": [
     "North America",
@@ -6066,7 +6066,7 @@
    "id": "gen-geo-continent-micronesia",
    "category": "geography",
    "difficulty": 2,
-   "question": "On which continent is Micronesia?",
+   "question": "Which part of the world is Micronesia in?",
    "correct": "Oceania",
    "incorrect": [
     "North America",
@@ -6079,7 +6079,7 @@
    "id": "gen-geo-continent-palau",
    "category": "geography",
    "difficulty": 2,
-   "question": "On which continent is Palau?",
+   "question": "Which part of the world is Palau in?",
    "correct": "Oceania",
    "incorrect": [
     "North America",
@@ -6092,7 +6092,7 @@
    "id": "gen-geo-continent-papua-new-guinea",
    "category": "geography",
    "difficulty": 1,
-   "question": "On which continent is Papua New Guinea?",
+   "question": "Which part of the world is Papua New Guinea in?",
    "correct": "Oceania",
    "incorrect": [
     "South America",
@@ -6105,7 +6105,7 @@
    "id": "gen-geo-continent-samoa",
    "category": "geography",
    "difficulty": 2,
-   "question": "On which continent is Samoa?",
+   "question": "Which part of the world is Samoa in?",
    "correct": "Oceania",
    "incorrect": [
     "Europe",
@@ -6118,7 +6118,7 @@
    "id": "gen-geo-continent-the-solomon-islands",
    "category": "geography",
    "difficulty": 2,
-   "question": "On which continent is the Solomon Islands?",
+   "question": "Which part of the world is the Solomon Islands in?",
    "correct": "Oceania",
    "incorrect": [
     "Europe",
@@ -6131,7 +6131,7 @@
    "id": "gen-geo-continent-tonga",
    "category": "geography",
    "difficulty": 2,
-   "question": "On which continent is Tonga?",
+   "question": "Which part of the world is Tonga in?",
    "correct": "Oceania",
    "incorrect": [
     "South America",
@@ -6144,7 +6144,7 @@
    "id": "gen-geo-continent-tuvalu",
    "category": "geography",
    "difficulty": 2,
-   "question": "On which continent is Tuvalu?",
+   "question": "Which part of the world is Tuvalu in?",
    "correct": "Oceania",
    "incorrect": [
     "Africa",
@@ -6157,7 +6157,7 @@
    "id": "gen-geo-continent-vanuatu",
    "category": "geography",
    "difficulty": 2,
-   "question": "On which continent is Vanuatu?",
+   "question": "Which part of the world is Vanuatu in?",
    "correct": "Oceania",
    "incorrect": [
     "Africa",

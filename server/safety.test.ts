@@ -37,6 +37,26 @@ describe("names", () => {
 });
 
 describe("blocking", () => {
+  it("gives the friendship back on unblock, once neither side is blocking", () => {
+    const { db, josh, amy } = setup();
+    db.prepare("INSERT INTO friends (requester, addressee, status, created_at) VALUES (?, ?, 'accepted', 1)").run(josh, amy);
+    blockPlayer(db, josh, amy);
+    blockPlayer(db, josh, amy); // a second tap mustn't forget they were friends
+    blockPlayer(db, amy, josh);
+    unblockPlayer(db, josh, amy);
+    expect(friendsState(db, josh).friends).toEqual([]);
+    unblockPlayer(db, amy, josh);
+    expect(friendsState(db, josh).friends).toHaveLength(1);
+    expect(friendsState(db, amy).friends).toHaveLength(1);
+  });
+
+  it("doesn't make friends of people who weren't", () => {
+    const { db, josh, amy } = setup();
+    blockPlayer(db, josh, amy);
+    unblockPlayer(db, josh, amy);
+    expect(friendsState(db, josh).friends).toEqual([]);
+  });
+
   it("ends the friendship, refunds open wagers and stops new requests either way", () => {
     const { db, josh, amy } = setup();
     db.prepare("INSERT INTO friends (requester, addressee, status, created_at) VALUES (?, ?, 'accepted', 1)").run(josh, amy);

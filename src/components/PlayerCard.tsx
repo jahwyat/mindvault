@@ -76,6 +76,7 @@ export function PlayerCardHost({ me }: { me: string | null }) {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [safety, setSafety] = useState<"closed" | "open" | "reported" | "blocked">("closed");
+  const [sure, setSure] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
   const [pos, setPos] = useState<{ left: number; top: number } | null>(null);
 
@@ -91,6 +92,7 @@ export function PlayerCardHost({ me }: { me: string | null }) {
   useEffect(() => {
     setError(null);
     setSafety("closed");
+    setSure(false);
     if (!open) return setCard(null);
     const hit = cache.get(open.id);
     if (hit && Date.now() - hit.at < 30_000) return setCard(hit.card);
@@ -226,7 +228,7 @@ export function PlayerCardHost({ me }: { me: string | null }) {
             (safety === "closed" ? (
               <button className="pcard-action" onClick={() => setSafety("open")}>Report or block</button>
             ) : safety === "blocked" ? (
-              <p className="pcard-since">Blocked. Undo this in Settings.</p>
+              <p className="pcard-since">Blocked. Unblock them any time in Settings ⚙.</p>
             ) : (
               <>
                 {safety === "reported" ? (
@@ -238,7 +240,7 @@ export function PlayerCardHost({ me }: { me: string | null }) {
                     </button>
                   ))
                 )}
-                <button className="pcard-action danger" onClick={() => safely(() => api.block(card.id), "blocked")}>Block player</button>
+                <button className="pcard-action danger" onClick={() => (sure ? void safely(() => api.block(card.id), "blocked") : setSure(true))}>{sure ? "Tap again to block" : "Block player"}</button>
               </>
             ))}
           {error && <p className="pcard-error">{error}</p>}

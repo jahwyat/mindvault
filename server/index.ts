@@ -22,6 +22,7 @@ import { answer, cancel, challenge, getMatch, listMatches, nextQuestion, respond
 import type { QuestionDraft } from "../shared/submissions.ts";
 import { isLifeline } from "../shared/lifelines.ts";
 import type { Slot } from "../shared/cosmetics.ts";
+import { gmailSender, reportMailer } from "./mail.ts";
 import { SqliteQuestionSource, rateQuestion, relearnDifficulty } from "./questions.ts";
 import { RunManager } from "./runs.ts";
 import type { Category, ReportAction, ServerConfig } from "../shared/types.ts";
@@ -53,6 +54,7 @@ console.log(
 console.log(`[content] difficulty learned from play for ${relearnDifficulty(db)} questions`);
 setInterval(() => relearnDifficulty(db), 60 * 60_000).unref();
 
+const mailReport = reportMailer(db, gmailSender());
 const source = new SqliteQuestionSource(db);
 const runs = new RunManager(db, source);
 const rooms = new RoomManager(db, source);
@@ -520,6 +522,7 @@ app.post<{ Params: { id: string }; Body: { reason?: string } }>("/api/questions/
     Date.now(),
   );
   if (reason === "Too easy" || reason === "Too hard") relearnDifficulty(db);
+  void mailReport(req.params.id, reason); // not awaited: the player shouldn't wait on the mail server
   return { ok: true };
 });
 

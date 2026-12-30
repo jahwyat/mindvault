@@ -36,7 +36,8 @@ const matchesOf = (db: DB, a: string) => db.prepare("SELECT * FROM vs_matches WH
 export function blockPlayer(db: DB, me: string, them: string) {
   if (me === them || !getProfile(db, them)) throw new GameError("No such player.", 404);
   tx(db, () => {
-    db.prepare("INSERT OR IGNORE INTO blocks (blocker, blocked) VALUES (?, ?)").run(me, them);
+    const friends = db.prepare("SELECT 1 FROM friends WHERE status = 'accepted' AND ((requester = ? AND addressee = ?) OR (requester = ? AND addressee = ?))").get(me, them, them, me);
+    db.prepare("INSERT OR IGNORE INTO blocks (blocker, blocked, was_friends) VALUES (?, ?, ?)").run(me, them, friends ? 1 : 0);
     db.prepare("DELETE FROM friends WHERE (requester = ? AND addressee = ?) OR (requester = ? AND addressee = ?)").run(me, them, them, me);
     for (const m of matchesOf(db, me)) {
       // A match that's on, or one I've already played my side of, stands: blocking isn't a refund button.
@@ -48,7 +49,18 @@ export function blockPlayer(db: DB, me: string, them: string) {
   });
 }
 
-export const unblockPlayer = (db: DB, me: string, them: string) => db.prepare("DELETE FROM blocks WHERE blocker = ? AND blocked = ?").run(me, them);
+/** Undo a block. If they were friends before it, they are again. */
+export function unblockPlayer(db: DB, me: string, them: string) {
+  tx(db, () => {
+    const row = db.prepare("SELECT was_friends FROM blocks WHERE blocker = ? AND blocked = ?").get(me, them) as { was_friends: number } | undefined;
+    if (!row) return;
+    db.prepare("DELETE FROM blocks WHERE blocker = ? AND blocked = ?").run(me, them);
+    if (!row.was_friends) return;
+    // They blocked me too: the friendship comes back when they unblock.
+    if (isBlocked(db, me, them)) db.prepare("UPDATE blocks SET was_friends = 1 WHERE blocker = ? AND blocked = ?").run(them, me);
+    else db.prepare("INSERT OR IGNORE INTO friends (requester, addressee, status, created_at) VALUES (?, ?, 'accepted', ?)").run(me, them, Date.now());
+  });
+}
 
 export function blockedList(db: DB, me: string): { id: string; name: string }[] {
   return (db.prepare("SELECT blocked FROM blocks WHERE blocker = ?").all(me) as { blocked: string }[]).map((r) => ({ id: r.blocked, name: getProfile(db, r.blocked)!.name }));

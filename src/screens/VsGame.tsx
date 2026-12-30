@@ -11,6 +11,7 @@ import { useKeys } from "../lib/hooks.ts";
 import { Timer } from "../components/Timer.tsx";
 import { Avatar, Name } from "../components/Cosmetics.tsx";
 import { celebrateResult } from "./Social.tsx";
+import { ReportButton } from "./Game.tsx";
 
 const LETTERS = ["A", "B", "C", "D"];
 type Phase = "loading" | "reading" | "question" | "locked" | "reveal" | "done";
@@ -169,6 +170,7 @@ export function VsGame({ matchId, answerFx: fx, onExit }: { matchId: string; ans
                 <button className="btn primary" onClick={next} autoFocus>
                   {result.done ? "See the result" : `Next question`} <kbd>Enter</kbd>
                 </button>
+                <ReportButton key={q.question.id} questionId={q.question.id} />
               </div>
             </div>
           )}

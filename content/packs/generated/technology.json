@@ -28536,7 +28536,7 @@
     "Martin Richards",
     "James Gosling"
    ],
-   "explanation": "Plankalkül was designed by Konrad Zuse. Plankalkül: programming language designed 1942 to 1945. Plankalkül appeared in 1942. Plankalkül was developed by Konrad Zuse."
+   "explanation": "Plankalkül was designed by Konrad Zuse. Plankalkül: programming language designed 1942 to 1945. Plankalkül appeared in 1942."
   },
   {
    "id": "gen-wd-languages-technology-designer-go-robert-griesemer",
@@ -28575,7 +28575,7 @@
     "Barbara Liskov",
     "Doug Gregor"
    ],
-   "explanation": "Common Lisp was designed by Richard P. Gabriel. Common Lisp: ANSI-standardized dialect of Lisp. Common Lisp appeared in 1984. Common Lisp was developed by Common Lisp committee, J13."
+   "explanation": "Common Lisp was designed by Richard P. Gabriel. Common Lisp: ANSI-standardized dialect of Lisp. Common Lisp appeared in 1984."
   },
   {
    "id": "gen-wd-languages-technology-designer-ml-robin-milner",
@@ -28588,7 +28588,7 @@
     "Don Syme",
     "Richard Stallman"
    ],
-   "explanation": "ML was designed by Robin Milner. ML: functional programming language. ML appeared in 1973. ML was developed by Robin Milner."
+   "explanation": "ML was designed by Robin Milner. ML: functional programming language. ML appeared in 1973."
   },
   {
    "id": "gen-wd-languages-technology-designer-boo-rodrigo-b-de-oliveira",
@@ -28601,7 +28601,7 @@
     "John Warnock",
     "Martin Odersky"
    ],
-   "explanation": "Boo was designed by Rodrigo B. De Oliveira. Boo: programming language. Boo appeared in 2003. Boo was developed by Rodrigo B. De Oliveira."
+   "explanation": "Boo was designed by Rodrigo B. De Oliveira. Boo: programming language. Boo appeared in 2003."
   },
   {
    "id": "gen-wd-languages-technology-designer-typescript-microsoft",
@@ -28614,7 +28614,7 @@
     "Walter Bright",
     "Grace Hopper"
    ],
-   "explanation": "TypeScript was designed by Microsoft. TypeScript: programming language, superset of JavaScript that compiles to JavaScript. TypeScript appeared in 2012. TypeScript was developed by Microsoft."
+   "explanation": "TypeScript was designed by Microsoft. TypeScript: programming language, superset of JavaScript that compiles to JavaScript. TypeScript appeared in 2012."
   },
   {
    "id": "gen-wd-languages-technology-designer-snap-jens-monig",
@@ -28640,7 +28640,7 @@
     "John Hughes",
     "Peter Naur"
    ],
-   "explanation": "ABC was designed by Steven Pemberton. ABC: node js. ABC appeared in 1975. ABC was developed by Centrum Wiskunde & Informatica."
+   "explanation": "ABC was designed by Steven Pemberton. ABC: node js. ABC appeared in 1975."
   },
   {
    "id": "gen-wd-languages-technology-designer-coffeescript-jeremy-ashkenas",
@@ -28653,7 +28653,7 @@
     "Norman Ramsey",
     "Bjarne Stroustrup"
    ],
-   "explanation": "CoffeeScript was designed by Jeremy Ashkenas. CoffeeScript: programming language which compiles to JavaScript. CoffeeScript appeared in 2009. CoffeeScript was developed by Jeremy Ashkenas."
+   "explanation": "CoffeeScript was designed by Jeremy Ashkenas. CoffeeScript: programming language which compiles to JavaScript. CoffeeScript appeared in 2009."
   },
   {
    "id": "gen-wd-languages-technology-designer-curl-steve-ward",
@@ -28718,7 +28718,7 @@
     "Hermann Bottenbruch",
     "William Wulf"
    ],
-   "explanation": "Oberon was designed by Niklaus Wirth. Oberon: programming language. Oberon appeared in 1987. Oberon was developed by Niklaus Wirth."
+   "explanation": "Oberon was designed by Niklaus Wirth. Oberon: programming language. Oberon appeared in 1987."
   },
   {
    "id": "gen-wd-languages-technology-designer-emacs-lisp-guy-l-steele-jr",
@@ -28731,7 +28731,7 @@
     "Julien Green",
     "Friedrich L. Bauer"
    ],
-   "explanation": "Emacs Lisp was designed by Guy L. Steele Jr.. Emacs Lisp: dialect of Lisp used in GNU Emacs. Emacs Lisp appeared in 1985. Emacs Lisp was developed by GNU Project."
+   "explanation": "Emacs Lisp was designed by Guy L. Steele Jr.. Emacs Lisp: dialect of Lisp used in GNU Emacs. Emacs Lisp appeared in 1985."
   },
   {
    "id": "gen-wd-languages-technology-designer-rebol-carl-sassenrath",
@@ -28784,7 +28784,7 @@
     "Simon Peyton Jones",
     "Martin Richards"
    ],
-   "explanation": "Factor was designed by Slava Pestov. Factor: programming language. Factor appeared in 2003. Factor was developed by Slava Pestov."
+   "explanation": "Factor was designed by Slava Pestov. Factor: programming language. Factor appeared in 2003."
   },
   {
    "id": "gen-wd-languages-technology-designer-sass-hampton-lintorn-catlin",
@@ -28862,7 +28862,7 @@
     "Stephen Wolfram",
     "Joseph Henry Wegstein"
    ],
-   "explanation": "BLISS was designed by William Wulf. BLISS: systems programming language. BLISS appeared in 1970. BLISS was developed by Carnegie Mellon University."
+   "explanation": "BLISS was designed by William Wulf. BLISS: systems programming language. BLISS appeared in 1970."
   },
   {
    "id": "gen-wd-languages-technology-designer-delphi-anders-hejlsberg",
@@ -28875,7 +28875,7 @@
     "Konrad Zuse",
     "Raymond F. Boyce"
    ],
-   "explanation": "Delphi was designed by Anders Hejlsberg. Delphi: programming language (dialect of Object Pascal, used in Embarcadero Delphi). Delphi appeared in 1995. Delphi was developed by Anders Hejlsberg."
+   "explanation": "Delphi was designed by Anders Hejlsberg. Delphi: programming language (dialect of Object Pascal, used in Embarcadero Delphi). Delphi appeared in 1995."
   },
   {
    "id": "gen-wd-languages-technology-designer-lean-leonardo-de-moura",
@@ -28954,7 +28954,7 @@
     "David J. Farber",
     "IBM"
    ],
-   "explanation": "Ruby was designed by Yukihiro Matsumoto. Ruby: general-purpose programming language. Ruby appeared in 1995. Ruby was developed by Yukihiro Matsumoto."
+   "explanation": "Ruby was designed by Yukihiro Matsumoto. Ruby: general-purpose programming language. Ruby appeared in 1995."
   },
   {
    "id": "gen-wd-languages-technology-designer-prolog-robert-kowalski",
@@ -29071,7 +29071,7 @@
     "Don Syme",
     "Raymond F. Boyce"
    ],
-   "explanation": "Lua was designed by Roberto Ierusalimschy. Lua: lightweight programming language. Lua appeared in 1993. Lua was developed by Roberto Ierusalimschy."
+   "explanation": "Lua was designed by Roberto Ierusalimschy. Lua: lightweight programming language. Lua appeared in 1993."
   },
   {
    "id": "gen-wd-languages-technology-designer-simula-ole-johan-dahl",
@@ -29084,7 +29084,7 @@
     "David May",
     "Walter Bright"
    ],
-   "explanation": "Simula was designed by Ole-Johan Dahl. Simula: programming language. Simula appeared in 1962. Simula was developed by Kristen Nygaard."
+   "explanation": "Simula was designed by Ole-Johan Dahl. Simula: programming language. Simula appeared in 1962."
   },
   {
    "id": "gen-wd-languages-technology-designer-postscript-john-warnock",
@@ -29097,7 +29097,7 @@
     "Steven Pemberton",
     "David Moon"
    ],
-   "explanation": "PostScript was designed by John Warnock. PostScript: programming language. PostScript appeared in 1982. PostScript was developed by Adobe."
+   "explanation": "PostScript was designed by John Warnock. PostScript: programming language. PostScript appeared in 1982."
   },
   {
    "id": "gen-wd-languages-technology-designer-pl-i-ibm",
@@ -29110,7 +29110,7 @@
     "Robert Griesemer",
     "Benoît Minisini"
    ],
-   "explanation": "PL/I was designed by IBM. PL/I: procedural, imperative computer programming language. PL/I appeared in 1964. PL/I was developed by IBM."
+   "explanation": "PL/I was designed by IBM. PL/I: procedural, imperative computer programming language. PL/I appeared in 1964."
   },
   {
    "id": "gen-wd-languages-technology-designer-actionscript-gary-grossman",
@@ -29123,7 +29123,7 @@
     "Bernard Vauquois",
     "Martin Odersky"
    ],
-   "explanation": "ActionScript was designed by Gary Grossman. ActionScript: object-oriented programming language. ActionScript appeared in 1998. ActionScript was developed by Macromedia."
+   "explanation": "ActionScript was designed by Gary Grossman. ActionScript: object-oriented programming language. ActionScript appeared in 1998."
   },
   {
    "id": "gen-wd-languages-technology-designer-smalltalk-palo-alto-research-center",
@@ -29149,7 +29149,7 @@
     "Randall Smith",
     "Chris Lattner"
    ],
-   "explanation": "Forth was designed by Charles H. Moore. Forth: programming language. Forth appeared in 1970. Forth was developed by Charles H. Moore."
+   "explanation": "Forth was designed by Charles H. Moore. Forth: programming language. Forth appeared in 1970."
   },
   {
    "id": "gen-wd-languages-technology-designer-a-arthur-whitney",
@@ -29162,7 +29162,7 @@
     "Robin Milner",
     "Robert Kowalski"
    ],
-   "explanation": "A+ was designed by Arthur Whitney. A+: programming language. A+ appeared in 1988. A+ was developed by Morgan Stanley."
+   "explanation": "A+ was designed by Arthur Whitney. A+: programming language. A+ appeared in 1988."
   },
   {
    "id": "gen-wd-languages-technology-designer-m4-brian-kernighan",
@@ -29188,7 +29188,7 @@
     "Charles H. Moore",
     "Joe Armstrong"
    ],
-   "explanation": "Make was designed by Stuart Feldman. make: standard UNIX utility and programming language for build automation. Make appeared in 1976. Make was developed by Stuart Feldman."
+   "explanation": "Make was designed by Stuart Feldman. make: standard UNIX utility and programming language for build automation. Make appeared in 1976."
   },
   {
    "id": "gen-wd-languages-technology-designer-d-walter-bright",
@@ -29253,7 +29253,7 @@
     "Robert Gentleman",
     "Martin Odersky"
    ],
-   "explanation": "SNOBOL was designed by David J. Farber. SNOBOL: text-oriented programming language developed between 1962 and 1967 at AT&T Bell Laboratories by David J. Farber, Ralph Griswold and Ivan P. Polonsky. SNOBOL appeared in 1962. SNOBOL was developed by Bell Labs."
+   "explanation": "SNOBOL was designed by David J. Farber. SNOBOL: text-oriented programming language developed between 1962 and 1967 at AT&T Bell Laboratories by David J. Farber, Ralph Griswold and Ivan P. Polonsky. SNOBOL appeared in 1962."
   },
   {
    "id": "gen-wd-languages-technology-designer-inform-graham-nelson",
@@ -29266,7 +29266,7 @@
     "Robert Griesemer",
     "Roberto Ierusalimschy"
    ],
-   "explanation": "Inform was designed by Graham Nelson. Inform: programming language and design system for interactive fiction. Inform appeared in 1993. Inform was developed by Graham Nelson."
+   "explanation": "Inform was designed by Graham Nelson. Inform: programming language and design system for interactive fiction. Inform appeared in 1993."
   },
   {
    "id": "gen-wd-languages-technology-designer-rust-graydon-hoare",
@@ -29292,7 +29292,7 @@
     "Audrey Tang",
     "Mads Torgersen"
    ],
-   "explanation": "Gambas was designed by Benoît Minisini. Gambas: integrated development environment for the BASIC dialect Gambas. Gambas appeared in 1999. Gambas was developed by Benoît Minisini."
+   "explanation": "Gambas was designed by Benoît Minisini. Gambas: integrated development environment for the BASIC dialect Gambas. Gambas appeared in 1999."
   },
   {
    "id": "gen-wd-languages-technology-designer-f-don-syme",
@@ -29331,7 +29331,7 @@
     "Charles H. Moore",
     "David Moon"
    ],
-   "explanation": "Eiffel was designed by Bertrand Meyer. Eiffel: programming language. Eiffel appeared in 1986. Eiffel was developed by Bertrand Meyer."
+   "explanation": "Eiffel was designed by Bertrand Meyer. Eiffel: programming language. Eiffel appeared in 1986."
   },
   {
    "id": "gen-wd-languages-technology-designer-clu-barbara-liskov",
@@ -29357,7 +29357,7 @@
     "Lennart Augustsson",
     "Richard E. Pattis"
    ],
-   "explanation": "Modula-2 was designed by Niklaus Wirth. Modula-2: programming language. Modula-2 appeared in 1978. Modula-2 was developed by Niklaus Wirth."
+   "explanation": "Modula-2 was designed by Niklaus Wirth. Modula-2: programming language. Modula-2 appeared in 1978."
   },
   {
    "id": "gen-wd-languages-technology-designer-miranda-david-turner",
@@ -29409,7 +29409,7 @@
     "Anders Hejlsberg",
     "Charles H. Moore"
    ],
-   "explanation": "Occam was designed by David May. occam: concurrent programming language. Occam appeared in 1983. Occam was developed by Inmos."
+   "explanation": "Occam was designed by David May. occam: concurrent programming language. Occam appeared in 1983."
   },
   {
    "id": "gen-wd-languages-technology-designer-sql-donald-d-chamberlin",
@@ -29475,7 +29475,7 @@
     "S. Tucker Taft",
     "David May"
    ],
-   "explanation": "C# was designed by Mads Torgersen. C#: multi-paradigm (object-oriented) programming language. C# appeared in 2001. C# was developed by Microsoft.",
+   "explanation": "C# was designed by Mads Torgersen. C#: multi-paradigm (object-oriented) programming language. C# appeared in 2001.",
    "status": "retired"
   },
   {
@@ -29489,7 +29489,7 @@
     "Slava Pestov",
     "Peter Naur"
    ],
-   "explanation": "C++ was designed by Bjarne Stroustrup. C++: general-purpose programming language. C++ appeared in 1983. C++ was developed by Bjarne Stroustrup."
+   "explanation": "C++ was designed by Bjarne Stroustrup. C++: general-purpose programming language. C++ appeared in 1983."
   },
   {
    "id": "gen-wd-languages-technology-designer-algol-60-john-backus",
@@ -29541,7 +29541,7 @@
     "1995",
     "1991"
    ],
-   "explanation": "XPath appeared in 1999. XPath: query language for selecting nodes from an XML document. XPath was developed by World Wide Web Consortium."
+   "explanation": "XPath appeared in 1999. XPath: query language for selecting nodes from an XML document."
   },
   {
    "id": "gen-wd-languages-technology-year-agda-2007",
@@ -29554,7 +29554,7 @@
     "2005",
     "2006"
    ],
-   "explanation": "Agda appeared in 2007. Agda: dependently typed, purely functional programming language and proof assistant. Agda was developed by Chalmers University of Technology."
+   "explanation": "Agda appeared in 2007. Agda: dependently typed, purely functional programming language and proof assistant."
   },
   {
    "id": "gen-wd-languages-technology-year-xslt-1999",
@@ -29567,7 +29567,7 @@
     "1990",
     "1996"
    ],
-   "explanation": "XSLT appeared in 1999. XSLT: language for transforming XML documents. XSLT was developed by World Wide Web Consortium."
+   "explanation": "XSLT appeared in 1999. XSLT: language for transforming XML documents."
   },
   {
    "id": "gen-wd-languages-technology-year-java-1995",
@@ -29606,7 +29606,7 @@
     "1975",
     "2005"
    ],
-   "explanation": "Plankalkül appeared in 1942. Plankalkül: programming language designed 1942 to 1945. Plankalkül was designed by Konrad Zuse. Plankalkül was developed by Konrad Zuse."
+   "explanation": "Plankalkül appeared in 1942. Plankalkül: programming language designed 1942 to 1945. Plankalkül was designed by Konrad Zuse."
   },
   {
    "id": "gen-wd-languages-technology-year-go-2009",
@@ -29671,7 +29671,7 @@
     "1982",
     "1980"
    ],
-   "explanation": "Common Lisp appeared in 1984. Common Lisp: ANSI-standardized dialect of Lisp. Common Lisp was designed by Richard P. Gabriel. Common Lisp was developed by Common Lisp committee, J13."
+   "explanation": "Common Lisp appeared in 1984. Common Lisp: ANSI-standardized dialect of Lisp. Common Lisp was designed by Richard P. Gabriel."
   },
   {
    "id": "gen-wd-languages-technology-year-ml-1973",
@@ -29684,7 +29684,7 @@
     "1972",
     "1978"
    ],
-   "explanation": "ML appeared in 1973. ML: functional programming language. ML was designed by Robin Milner. ML was developed by Robin Milner."
+   "explanation": "ML appeared in 1973. ML: functional programming language. ML was designed by Robin Milner."
   },
   {
    "id": "gen-wd-languages-technology-year-boo-2003",
@@ -29697,7 +29697,7 @@
     "2000",
     "2007"
    ],
-   "explanation": "Boo appeared in 2003. Boo: programming language. Boo was designed by Rodrigo B. De Oliveira. Boo was developed by Rodrigo B. De Oliveira."
+   "explanation": "Boo appeared in 2003. Boo: programming language. Boo was designed by Rodrigo B. De Oliveira."
   },
   {
    "id": "gen-wd-languages-technology-year-root-1995",
@@ -29710,7 +29710,7 @@
     "1991",
     "1993"
    ],
-   "explanation": "Root appeared in 1995. root: data analysis software. Root was developed by CERN."
+   "explanation": "Root appeared in 1995. root: data analysis software."
   },
   {
    "id": "gen-wd-languages-technology-year-qml-2009",
@@ -29723,7 +29723,7 @@
     "2000",
     "2002"
    ],
-   "explanation": "QML appeared in 2009. QML: programming language. QML was developed by Qt Project."
+   "explanation": "QML appeared in 2009. QML: programming language."
   },
   {
    "id": "gen-wd-languages-technology-year-visual-j-1996",
@@ -29763,7 +29763,7 @@
     "2015",
     "2014"
    ],
-   "explanation": "TypeScript appeared in 2012. TypeScript: programming language, superset of JavaScript that compiles to JavaScript. TypeScript was designed by Microsoft. TypeScript was developed by Microsoft."
+   "explanation": "TypeScript appeared in 2012. TypeScript: programming language, superset of JavaScript that compiles to JavaScript. TypeScript was designed by Microsoft."
   },
   {
    "id": "gen-wd-languages-technology-year-snap-2011",
@@ -29802,7 +29802,7 @@
     "1986",
     "1988"
    ],
-   "explanation": "GW-BASIC appeared in 1983. GW-BASIC: dialect of the BASIC programming language. GW-BASIC was developed by Microsoft.",
+   "explanation": "GW-BASIC appeared in 1983. GW-BASIC: dialect of the BASIC programming language.",
    "status": "retired"
   },
   {
@@ -29816,7 +29816,7 @@
     "2009",
     "2001"
    ],
-   "explanation": "A# appeared in 2004. A#: programming language port. A# was developed by GNAT."
+   "explanation": "A# appeared in 2004. A#: programming language port."
   },
   {
    "id": "gen-wd-languages-technology-year-processing-2001",
@@ -29829,7 +29829,7 @@
     "2002",
     "2007"
    ],
-   "explanation": "Processing appeared in 2001. Processing: programming environment and graphics library. Processing was developed by Processing Foundation."
+   "explanation": "Processing appeared in 2001. Processing: programming environment and graphics library."
   },
   {
    "id": "gen-wd-languages-technology-year-intercal-1972",
@@ -29855,7 +29855,7 @@
     "1988",
     "1980"
    ],
-   "explanation": "QuickBASIC appeared in 1985. QuickBASIC: programming language. QuickBASIC was developed by Microsoft."
+   "explanation": "QuickBASIC appeared in 1985. QuickBASIC: programming language."
   },
   {
    "id": "gen-wd-languages-technology-year-abc-1975",
@@ -29868,7 +29868,7 @@
     "1973",
     "1972"
    ],
-   "explanation": "ABC appeared in 1975. ABC: node js. ABC was designed by Steven Pemberton. ABC was developed by Centrum Wiskunde & Informatica."
+   "explanation": "ABC appeared in 1975. ABC: node js. ABC was designed by Steven Pemberton."
   },
   {
    "id": "gen-wd-languages-technology-year-c-shell-1978",
@@ -29881,7 +29881,7 @@
     "1973",
     "1979"
    ],
-   "explanation": "C shell appeared in 1978. C shell: Unix shell. C shell was developed by Bill Joy."
+   "explanation": "C shell appeared in 1978. C shell: Unix shell."
   },
   {
    "id": "gen-wd-languages-technology-year-coffeescript-2009",
@@ -29894,7 +29894,7 @@
     "2007",
     "2008"
    ],
-   "explanation": "CoffeeScript appeared in 2009. CoffeeScript: programming language which compiles to JavaScript. CoffeeScript was designed by Jeremy Ashkenas. CoffeeScript was developed by Jeremy Ashkenas."
+   "explanation": "CoffeeScript appeared in 2009. CoffeeScript: programming language which compiles to JavaScript. CoffeeScript was designed by Jeremy Ashkenas."
   },
   {
    "id": "gen-wd-languages-technology-year-mathcad-1986",
@@ -29907,7 +29907,7 @@
     "1984",
     "1987"
    ],
-   "explanation": "Mathcad appeared in 1986. Mathcad: computer algebra system. Mathcad was developed by Mathsoft."
+   "explanation": "Mathcad appeared in 1986. Mathcad: computer algebra system."
   },
   {
    "id": "gen-wd-languages-technology-year-curl-1998",
@@ -29933,7 +29933,7 @@
     "1966",
     "1960"
    ],
-   "explanation": "CICS appeared in 1968. CICS: IBM customer data and transaction management application. CICS was developed by IBM."
+   "explanation": "CICS appeared in 1968. CICS: IBM customer data and transaction management application."
   },
   {
    "id": "gen-wd-languages-technology-year-icon-1977",
@@ -29959,7 +29959,7 @@
     "2007",
     "2008"
    ],
-   "explanation": "J# appeared in 2002. J#: programming language. J# was developed by Microsoft."
+   "explanation": "J# appeared in 2002. J#: programming language."
   },
   {
    "id": "gen-wd-languages-technology-year-unrealscript-1998",
@@ -29985,7 +29985,7 @@
     "1991",
     "1992"
    ],
-   "explanation": "Turbo C++ appeared in 1990. Turbo C++: compiler and integrated development environment and computer language originally from Borland. Turbo C++ was developed by Borland."
+   "explanation": "Turbo C++ appeared in 1990. Turbo C++: compiler and integrated development environment and computer language originally from Borland."
   },
   {
    "id": "gen-wd-languages-technology-year-microsoft-basic-1975",
@@ -29998,7 +29998,7 @@
     "1970",
     "1976"
    ],
-   "explanation": "Microsoft BASIC appeared in 1975. Microsoft BASIC: foundation product of the Microsoft company. Microsoft BASIC was developed by Microsoft."
+   "explanation": "Microsoft BASIC appeared in 1975. Microsoft BASIC: foundation product of the Microsoft company."
   },
   {
    "id": "gen-wd-languages-technology-year-stata-1985",
@@ -30011,7 +30011,7 @@
     "1986",
     "1980"
    ],
-   "explanation": "Stata appeared in 1985. Stata: statistical software package. Stata was developed by StataCorp."
+   "explanation": "Stata appeared in 1985. Stata: statistical software package."
   },
   {
    "id": "gen-wd-languages-technology-year-oz-1991",
@@ -30037,7 +30037,7 @@
     "1996",
     "1994"
    ],
-   "explanation": "Racket appeared in 1995. Racket: functional and contractual programming language, with strong, dynamic and reflective typing, derived from Scheme. Racket was developed by Matthias Felleisen."
+   "explanation": "Racket appeared in 1995. Racket: functional and contractual programming language, with strong, dynamic and reflective typing, derived from Scheme."
   },
   {
    "id": "gen-wd-languages-technology-year-metapost-1994",
@@ -30089,7 +30089,7 @@
     "1972",
     "1974"
    ],
-   "explanation": "S appeared in 1976. S: statistical programming language. S was developed by John Chambers."
+   "explanation": "S appeared in 1976. S: statistical programming language."
   },
   {
    "id": "gen-wd-languages-technology-year-turbo-basic-1987",
@@ -30102,7 +30102,7 @@
     "1981",
     "1986"
    ],
-   "explanation": "Turbo Basic appeared in 1987. Turbo Basic: programming language. Turbo Basic was developed by Borland."
+   "explanation": "Turbo Basic appeared in 1987. Turbo Basic: programming language."
   },
   {
    "id": "gen-wd-languages-technology-year-oberon-1987",
@@ -30115,7 +30115,7 @@
     "1981",
     "1985"
    ],
-   "explanation": "Oberon appeared in 1987. Oberon: programming language. Oberon was designed by Niklaus Wirth. Oberon was developed by Niklaus Wirth."
+   "explanation": "Oberon appeared in 1987. Oberon: programming language. Oberon was designed by Niklaus Wirth."
   },
   {
    "id": "gen-wd-languages-technology-year-emacs-lisp-1985",
@@ -30128,7 +30128,7 @@
     "1980",
     "1989"
    ],
-   "explanation": "Emacs Lisp appeared in 1985. Emacs Lisp: dialect of Lisp used in GNU Emacs. Emacs Lisp was designed by Guy L. Steele Jr.. Emacs Lisp was developed by GNU Project."
+   "explanation": "Emacs Lisp appeared in 1985. Emacs Lisp: dialect of Lisp used in GNU Emacs. Emacs Lisp was designed by Guy L. Steele Jr.."
   },
   {
    "id": "gen-wd-languages-technology-year-rebol-1997",
@@ -30193,7 +30193,7 @@
     "2005",
     "2007"
    ],
-   "explanation": "Factor appeared in 2003. Factor: programming language. Factor was designed by Slava Pestov. Factor was developed by Slava Pestov."
+   "explanation": "Factor appeared in 2003. Factor: programming language. Factor was designed by Slava Pestov."
   },
   {
    "id": "gen-wd-languages-technology-year-gnu-guile-1993",
@@ -30206,7 +30206,7 @@
     "1997",
     "1996"
    ],
-   "explanation": "GNU Guile appeared in 1993. GNU Guile: Scheme implementation intended especially for extensions. GNU Guile was developed by GNU Project."
+   "explanation": "GNU Guile appeared in 1993. GNU Guile: Scheme implementation intended especially for extensions."
   },
   {
    "id": "gen-wd-languages-technology-year-teco-1962",
@@ -30219,7 +30219,7 @@
     "1968",
     "1966"
    ],
-   "explanation": "TECO appeared in 1962. TECO: programmable text editor. TECO was developed by Daniel Murphy."
+   "explanation": "TECO appeared in 1962. TECO: programmable text editor."
   },
   {
    "id": "gen-wd-languages-technology-year-netwide-assembler-1996",
@@ -30232,7 +30232,7 @@
     "1998",
     "1992"
    ],
-   "explanation": "Netwide Assembler appeared in 1996. Netwide Assembler: assembler and disassembler for the Intel x86 architecture. Netwide Assembler was developed by Hans Peter Anvin."
+   "explanation": "Netwide Assembler appeared in 1996. Netwide Assembler: assembler and disassembler for the Intel x86 architecture."
   },
   {
    "id": "gen-wd-languages-technology-year-pike-1994",
@@ -30297,7 +30297,7 @@
     "1985",
     "1982"
    ],
-   "explanation": "Microsoft Macro Assembler appeared in 1981. Microsoft Macro Assembler: x86 assembler that uses the Intel syntax for MS-DOS and Microsoft Windows. Microsoft Macro Assembler was developed by Microsoft."
+   "explanation": "Microsoft Macro Assembler appeared in 1981. Microsoft Macro Assembler: x86 assembler that uses the Intel syntax for MS-DOS and Microsoft Windows."
   },
   {
    "id": "gen-wd-languages-technology-year-paradox-1985",
@@ -30310,7 +30310,7 @@
     "1983",
     "1989"
    ],
-   "explanation": "Paradox appeared in 1985. Paradox: relational database management system. Paradox was developed by Corel."
+   "explanation": "Paradox appeared in 1985. Paradox: relational database management system."
   },
   {
    "id": "gen-wd-languages-technology-year-game-maker-language-1999",
@@ -30323,7 +30323,7 @@
     "1996",
     "1998"
    ],
-   "explanation": "Game Maker Language appeared in 1999. Game Maker Language: programming language. Game Maker Language was developed by Mark Overmars."
+   "explanation": "Game Maker Language appeared in 1999. Game Maker Language: programming language."
   },
   {
    "id": "gen-wd-languages-technology-year-self-1987",
@@ -30363,7 +30363,7 @@
     "1995",
     "1996"
    ],
-   "explanation": "Piet appeared in 1993. Piet: visual programming language. Piet was developed by David Morgan-Mar."
+   "explanation": "Piet appeared in 1993. Piet: visual programming language."
   },
   {
    "id": "gen-wd-languages-technology-year-modula-3-1989",
@@ -30376,7 +30376,7 @@
     "1985",
     "1980"
    ],
-   "explanation": "Modula-3 appeared in 1989. Modula-3: programming language. Modula-3 was developed by Digital Equipment Corporation."
+   "explanation": "Modula-3 appeared in 1989. Modula-3: programming language."
   },
   {
    "id": "gen-wd-languages-technology-year-pawn-1999",
@@ -30428,7 +30428,7 @@
     "1976",
     "1975"
    ],
-   "explanation": "PL/M appeared in 1973. PL/M: high-level programming language for Intel microprocessors. PL/M was developed by Gary Kildall."
+   "explanation": "PL/M appeared in 1973. PL/M: high-level programming language for Intel microprocessors."
   },
   {
    "id": "gen-wd-languages-technology-year-cpl-1963",
@@ -30454,7 +30454,7 @@
     "1974",
     "1970"
    ],
-   "explanation": "Modula appeared in 1975. Modula: programming language. Modula was developed by Niklaus Wirth."
+   "explanation": "Modula appeared in 1975. Modula: programming language."
   },
   {
    "id": "gen-wd-languages-technology-year-foxpro-1991",
@@ -30506,7 +30506,7 @@
     "1976",
     "1974"
    ],
-   "explanation": "BLISS appeared in 1970. BLISS: systems programming language. BLISS was designed by William Wulf. BLISS was developed by Carnegie Mellon University."
+   "explanation": "BLISS appeared in 1970. BLISS: systems programming language. BLISS was designed by William Wulf."
   },
   {
    "id": "gen-wd-languages-technology-year-delphi-1995",
@@ -30519,7 +30519,7 @@
     "1990",
     "1994"
    ],
-   "explanation": "Delphi appeared in 1995. Delphi: programming language (dialect of Object Pascal, used in Embarcadero Delphi). Delphi was designed by Anders Hejlsberg. Delphi was developed by Anders Hejlsberg."
+   "explanation": "Delphi appeared in 1995. Delphi: programming language (dialect of Object Pascal, used in Embarcadero Delphi). Delphi was designed by Anders Hejlsberg."
   },
   {
    "id": "gen-wd-languages-technology-year-elixir-2011",
@@ -30532,7 +30532,7 @@
     "2012",
     "2014"
    ],
-   "explanation": "Elixir appeared in 2011. Elixir: programming language. Elixir was developed by José Valim."
+   "explanation": "Elixir appeared in 2011. Elixir: programming language."
   },
   {
    "id": "gen-wd-languages-technology-year-google-apps-script-2009",
@@ -30545,7 +30545,7 @@
     "2007",
     "2005"
    ],
-   "explanation": "Google Apps Script appeared in 2009. Google Apps Script: scripting platform developed by Google. Google Apps Script was developed by Google."
+   "explanation": "Google Apps Script appeared in 2009. Google Apps Script: scripting platform developed by Google."
   },
   {
    "id": "gen-wd-languages-technology-year-lean-2013",
@@ -30597,7 +30597,7 @@
     "2011",
     "2016"
    ],
-   "explanation": "Hack appeared in 2014. Hack: programming language. Hack was developed by Meta Platforms."
+   "explanation": "Hack appeared in 2014. Hack: programming language."
   },
   {
    "id": "gen-wd-languages-technology-year-svelte-2016",
@@ -30623,7 +30623,7 @@
     "1984",
     "1982"
    ],
-   "explanation": "Mathematica appeared in 1988. Mathematica: computational software program. Mathematica was developed by Wolfram Research."
+   "explanation": "Mathematica appeared in 1988. Mathematica: computational software program."
   },
   {
    "id": "gen-wd-languages-technology-year-c-1997",
@@ -30690,7 +30690,7 @@
     "1985",
     "1987"
    ],
-   "explanation": "Maple appeared in 1982. Maple: computer algebra system. Maple was developed by Waterloo Maple."
+   "explanation": "Maple appeared in 1982. Maple: computer algebra system."
   },
   {
    "id": "gen-wd-languages-technology-year-blitz-basic-2000",
@@ -30730,7 +30730,7 @@
     "1997",
     "1994"
    ],
-   "explanation": "Ruby appeared in 1995. Ruby: general-purpose programming language. Ruby was designed by Yukihiro Matsumoto. Ruby was developed by Yukihiro Matsumoto."
+   "explanation": "Ruby appeared in 1995. Ruby: general-purpose programming language. Ruby was designed by Yukihiro Matsumoto."
   },
   {
    "id": "gen-wd-languages-technology-year-prolog-1972",
@@ -30756,7 +30756,7 @@
     "1983",
     "1981"
    ],
-   "explanation": "CLIPS appeared in 1985. CLIPS: public domain software tool for building expert systems. CLIPS was developed by Lyndon B. Johnson Space Center."
+   "explanation": "CLIPS appeared in 1985. CLIPS: public domain software tool for building expert systems."
   },
   {
    "id": "gen-wd-languages-technology-year-assembly-language-1949",
@@ -30795,7 +30795,7 @@
     "1973",
     "1970"
    ],
-   "explanation": "UCSD Pascal appeared in 1978. UCSD Pascal: Pascal programming language system. UCSD Pascal was developed by University of California, San Diego.",
+   "explanation": "UCSD Pascal appeared in 1978. UCSD Pascal: Pascal programming language system.",
    "status": "retired"
   },
   {
@@ -30887,7 +30887,7 @@
     "1994",
     "1991"
    ],
-   "explanation": "Mercury appeared in 1995. Mercury: functional logic programming language. Mercury was developed by University of Melbourne."
+   "explanation": "Mercury appeared in 1995. Mercury: functional logic programming language."
   },
   {
    "id": "gen-wd-languages-technology-year-r-1993",
@@ -30913,7 +30913,7 @@
     "1999",
     "1996"
    ],
-   "explanation": "Lua appeared in 1993. Lua: lightweight programming language. Lua was designed by Roberto Ierusalimschy. Lua was developed by Roberto Ierusalimschy."
+   "explanation": "Lua appeared in 1993. Lua: lightweight programming language. Lua was designed by Roberto Ierusalimschy."
   },
   {
    "id": "gen-wd-languages-technology-year-simula-1962",
@@ -30926,7 +30926,7 @@
     "1964",
     "1968"
    ],
-   "explanation": "Simula appeared in 1962. Simula: programming language. Simula was designed by Ole-Johan Dahl. Simula was developed by Kristen Nygaard."
+   "explanation": "Simula appeared in 1962. Simula: programming language. Simula was designed by Ole-Johan Dahl."
   },
   {
    "id": "gen-wd-languages-technology-year-postscript-1982",
@@ -30939,7 +30939,7 @@
     "1986",
     "1983"
    ],
-   "explanation": "PostScript appeared in 1982. PostScript: programming language. PostScript was designed by John Warnock. PostScript was developed by Adobe."
+   "explanation": "PostScript appeared in 1982. PostScript: programming language. PostScript was designed by John Warnock."
   },
   {
    "id": "gen-wd-languages-technology-year-pl-i-1964",
@@ -30952,7 +30952,7 @@
     "1962",
     "1969"
    ],
-   "explanation": "PL/I appeared in 1964. PL/I: procedural, imperative computer programming language. PL/I was designed by IBM. PL/I was developed by IBM."
+   "explanation": "PL/I appeared in 1964. PL/I: procedural, imperative computer programming language. PL/I was designed by IBM."
   },
   {
    "id": "gen-wd-languages-technology-year-gnu-octave-1988",
@@ -30965,7 +30965,7 @@
     "1984",
     "1981"
    ],
-   "explanation": "GNU Octave appeared in 1988. GNU Octave: numerical computation software. GNU Octave was developed by John W. Eaton."
+   "explanation": "GNU Octave appeared in 1988. GNU Octave: numerical computation software."
   },
   {
    "id": "gen-wd-languages-technology-year-actionscript-1998",
@@ -30978,7 +30978,7 @@
     "1995",
     "1991"
    ],
-   "explanation": "ActionScript appeared in 1998. ActionScript: object-oriented programming language. ActionScript was designed by Gary Grossman. ActionScript was developed by Macromedia."
+   "explanation": "ActionScript appeared in 1998. ActionScript: object-oriented programming language. ActionScript was designed by Gary Grossman."
   },
   {
    "id": "gen-wd-languages-technology-year-smalltalk-1972",
@@ -31004,7 +31004,7 @@
     "1999",
     "1994"
    ],
-   "explanation": "Brainfuck appeared in 1993. Brainfuck: esoteric, minimalist programming language. Brainfuck was developed by Urban Müller."
+   "explanation": "Brainfuck appeared in 1993. Brainfuck: esoteric, minimalist programming language."
   },
   {
    "id": "gen-wd-languages-technology-year-extensible-application-markup-language-2008",
@@ -31030,7 +31030,7 @@
     "2008",
     "2003"
    ],
-   "explanation": "Common Intermediate Language appeared in 2000. Common Intermediate Language: programming language. Common Intermediate Language was developed by Microsoft."
+   "explanation": "Common Intermediate Language appeared in 2000. Common Intermediate Language: programming language."
   },
   {
    "id": "gen-wd-languages-technology-year-scratch-2003",
@@ -31043,7 +31043,7 @@
     "2005",
     "2008"
    ],
-   "explanation": "Scratch appeared in 2003. Scratch: programming language learning environment. Scratch was developed by MIT Media Lab."
+   "explanation": "Scratch appeared in 2003. Scratch: programming language learning environment."
   },
   {
    "id": "gen-wd-languages-technology-year-forth-1970",
@@ -31056,7 +31056,7 @@
     "1973",
     "1979"
    ],
-   "explanation": "Forth appeared in 1970. Forth: programming language. Forth was designed by Charles H. Moore. Forth was developed by Charles H. Moore."
+   "explanation": "Forth appeared in 1970. Forth: programming language. Forth was designed by Charles H. Moore."
   },
   {
    "id": "gen-wd-languages-technology-year-a-1988",
@@ -31069,7 +31069,7 @@
     "1983",
     "1981"
    ],
-   "explanation": "A+ appeared in 1988. A+: programming language. A+ was designed by Arthur Whitney. A+ was developed by Morgan Stanley."
+   "explanation": "A+ appeared in 1988. A+: programming language. A+ was designed by Arthur Whitney."
   },
   {
    "id": "gen-wd-languages-technology-year-darkbasic-2000",
@@ -31082,7 +31082,7 @@
     "2007",
     "2008"
    ],
-   "explanation": "DarkBASIC appeared in 2000. DarkBASIC: BASIC dialect. DarkBASIC was developed by The Game Creators."
+   "explanation": "DarkBASIC appeared in 2000. DarkBASIC: BASIC dialect."
   },
   {
    "id": "gen-wd-languages-technology-year-haxe-2005",
@@ -31134,7 +31134,7 @@
     "1999",
     "1996"
    ],
-   "explanation": "AMOS appeared in 1990. AMOS: programming language. AMOS was developed by François Lionet."
+   "explanation": "AMOS appeared in 1990. AMOS: programming language."
   },
   {
    "id": "gen-wd-languages-technology-year-make-1976",
@@ -31147,7 +31147,7 @@
     "1973",
     "1977"
    ],
-   "explanation": "Make appeared in 1976. make: standard UNIX utility and programming language for build automation. Make was designed by Stuart Feldman. Make was developed by Stuart Feldman."
+   "explanation": "Make appeared in 1976. make: standard UNIX utility and programming language for build automation. Make was designed by Stuart Feldman."
   },
   {
    "id": "gen-wd-languages-technology-year-bc-1975",
@@ -31212,7 +31212,7 @@
     "1993",
     "1990"
    ],
-   "explanation": "Active Server Pages appeared in 1996. Active Server Pages: server-side script engine. Active Server Pages was developed by Microsoft."
+   "explanation": "Active Server Pages appeared in 1996. Active Server Pages: server-side script engine."
   },
   {
    "id": "gen-wd-languages-technology-year-webgl-2011",
@@ -31225,7 +31225,7 @@
     "2012",
     "2014"
    ],
-   "explanation": "WebGL appeared in 2011. WebGL: JavaScript bindings for OpenGL in web browsers. WebGL was developed by Khronos Group."
+   "explanation": "WebGL appeared in 2011. WebGL: JavaScript bindings for OpenGL in web browsers."
   },
   {
    "id": "gen-wd-languages-technology-year-clean-1987",
@@ -31264,7 +31264,7 @@
     "1996",
     "1997"
    ],
-   "explanation": "QBasic appeared in 1991. QBasic: programming language. QBasic was developed by Microsoft."
+   "explanation": "QBasic appeared in 1991. QBasic: programming language."
   },
   {
    "id": "gen-wd-languages-technology-year-modelica-1997",
@@ -31277,7 +31277,7 @@
     "1992",
     "1995"
    ],
-   "explanation": "Modelica appeared in 1997. Modelica: programming language. Modelica was developed by Modelica Association."
+   "explanation": "Modelica appeared in 1997. Modelica: programming language."
   },
   {
    "id": "gen-wd-languages-technology-year-scala-2004",
@@ -31342,7 +31342,7 @@
     "1966",
     "1968"
    ],
-   "explanation": "SNOBOL appeared in 1962. SNOBOL: text-oriented programming language developed between 1962 and 1967 at AT&T Bell Laboratories by David J. Farber, Ralph Griswold and Ivan P. Polonsky. SNOBOL was designed by David J. Farber. SNOBOL was developed by Bell Labs."
+   "explanation": "SNOBOL appeared in 1962. SNOBOL: text-oriented programming language developed between 1962 and 1967 at AT&T Bell Laboratories by David J. Farber, Ralph Griswold and Ivan P. Polonsky. SNOBOL was designed by David J. Farber."
   },
   {
    "id": "gen-wd-languages-technology-year-inform-1993",
@@ -31355,7 +31355,7 @@
     "1998",
     "1995"
    ],
-   "explanation": "Inform appeared in 1993. Inform: programming language and design system for interactive fiction. Inform was designed by Graham Nelson. Inform was developed by Graham Nelson."
+   "explanation": "Inform appeared in 1993. Inform: programming language and design system for interactive fiction. Inform was designed by Graham Nelson."
   },
   {
    "id": "gen-wd-languages-technology-year-limbo-1995",
@@ -31368,7 +31368,7 @@
     "1991",
     "1990"
    ],
-   "explanation": "Limbo appeared in 1995. Limbo: programming language. Limbo was developed by Bell Labs."
+   "explanation": "Limbo appeared in 1995. Limbo: programming language."
   },
   {
    "id": "gen-wd-languages-technology-year-jscript-1996",
@@ -31381,7 +31381,7 @@
     "1999",
     "1995"
    ],
-   "explanation": "JScript appeared in 1996. JScript: implementation of ECMAScript by Microsoft. JScript was developed by Microsoft."
+   "explanation": "JScript appeared in 1996. JScript: implementation of ECMAScript by Microsoft."
   },
   {
    "id": "gen-wd-languages-technology-year-rust-2006",
@@ -31407,7 +31407,7 @@
     "1972",
     "1979"
    ],
-   "explanation": "Integer BASIC appeared in 1977. Integer BASIC: BASIC interpreter of the Apple I and original Apple II computers. Integer BASIC was developed by Steve Wozniak."
+   "explanation": "Integer BASIC appeared in 1977. Integer BASIC: BASIC interpreter of the Apple I and original Apple II computers."
   },
   {
    "id": "gen-wd-languages-technology-year-cobra-2006",
@@ -31434,7 +31434,7 @@
     "1970",
     "1976"
    ],
-   "explanation": "Applesoft BASIC appeared in 1977. Applesoft BASIC: floating-point BASIC interpreter. Applesoft BASIC was developed by Microsoft."
+   "explanation": "Applesoft BASIC appeared in 1977. Applesoft BASIC: floating-point BASIC interpreter."
   },
   {
    "id": "gen-wd-languages-technology-year-object-pascal-1986",
@@ -31460,7 +31460,7 @@
     "1991",
     "1997"
    ],
-   "explanation": "Gambas appeared in 1999. Gambas: integrated development environment for the BASIC dialect Gambas. Gambas was designed by Benoît Minisini. Gambas was developed by Benoît Minisini."
+   "explanation": "Gambas appeared in 1999. Gambas: integrated development environment for the BASIC dialect Gambas. Gambas was designed by Benoît Minisini."
   },
   {
    "id": "gen-wd-languages-technology-year-f-2005",
@@ -31486,7 +31486,7 @@
     "1998",
     "1996"
    ],
-   "explanation": "Visual Basic for Applications appeared in 1993. Visual Basic for Applications: programming language. Visual Basic for Applications was developed by Microsoft."
+   "explanation": "Visual Basic for Applications appeared in 1993. Visual Basic for Applications: programming language."
   },
   {
    "id": "gen-wd-languages-technology-year-netlogo-1999",
@@ -31525,7 +31525,7 @@
     "2000",
     "2001"
    ],
-   "explanation": "OpenCL appeared in 2009. OpenCL: open standard for programming heterogenous computing systems, such as CPUs or GPUs. OpenCL was developed by Khronos Group."
+   "explanation": "OpenCL appeared in 2009. OpenCL: open standard for programming heterogenous computing systems, such as CPUs or GPUs."
   },
   {
    "id": "gen-wd-languages-technology-year-rexx-1979",
@@ -31565,7 +31565,7 @@
     "1995",
     "1997"
    ],
-   "explanation": "XML User Interface Language appeared in 1999. XML User Interface Language: user interface markup language implemented as an XML dialect. XML User Interface Language was developed by Mozilla Foundation."
+   "explanation": "XML User Interface Language appeared in 1999. XML User Interface Language: user interface markup language implemented as an XML dialect."
   },
   {
    "id": "gen-wd-languages-technology-year-eiffel-1986",
@@ -31578,7 +31578,7 @@
     "1984",
     "1981"
    ],
-   "explanation": "Eiffel appeared in 1986. Eiffel: programming language. Eiffel was designed by Bertrand Meyer. Eiffel was developed by Bertrand Meyer."
+   "explanation": "Eiffel appeared in 1986. Eiffel: programming language. Eiffel was designed by Bertrand Meyer."
   },
   {
    "id": "gen-wd-languages-technology-year-aspectj-2001",
@@ -31591,7 +31591,7 @@
     "2003",
     "2006"
    ],
-   "explanation": "AspectJ appeared in 2001. AspectJ: aspect-oriented programming (AOP) extension created at PARC for the Java programming language. AspectJ was developed by Eclipse Foundation."
+   "explanation": "AspectJ appeared in 2001. AspectJ: aspect-oriented programming (AOP) extension created at PARC for the Java programming language."
   },
   {
    "id": "gen-wd-languages-technology-year-visual-foxpro-1984",
@@ -31604,7 +31604,7 @@
     "1983",
     "1980"
    ],
-   "explanation": "Visual FoxPro appeared in 1984. Visual FoxPro: programming language. Visual FoxPro was developed by Microsoft."
+   "explanation": "Visual FoxPro appeared in 1984. Visual FoxPro: programming language."
   },
   {
    "id": "gen-wd-languages-technology-year-io-2002",
@@ -31617,7 +31617,7 @@
     "2001",
     "2004"
    ],
-   "explanation": "Io appeared in 2002. Io: programming language. Io was developed by Steve Dekorte."
+   "explanation": "Io appeared in 2002. Io: programming language."
   },
   {
    "id": "gen-wd-languages-technology-year-squeak-1996",
@@ -31630,7 +31630,7 @@
     "1995",
     "1994"
    ],
-   "explanation": "Squeak appeared in 1996. Squeak: programming language. Squeak was developed by Apple Inc.."
+   "explanation": "Squeak appeared in 1996. Squeak: programming language."
   },
   {
    "id": "gen-wd-languages-technology-year-microsoft-small-basic-2008",
@@ -31643,7 +31643,7 @@
     "2001",
     "2004"
    ],
-   "explanation": "Microsoft Small Basic appeared in 2008. Microsoft Small Basic: programming language dialect and development environment. Microsoft Small Basic was developed by Microsoft."
+   "explanation": "Microsoft Small Basic appeared in 2008. Microsoft Small Basic: programming language dialect and development environment."
   },
   {
    "id": "gen-wd-languages-technology-year-clu-1975",
@@ -31669,7 +31669,7 @@
     "1972",
     "1973"
    ],
-   "explanation": "Modula-2 appeared in 1978. Modula-2: programming language. Modula-2 was designed by Niklaus Wirth. Modula-2 was developed by Niklaus Wirth.",
+   "explanation": "Modula-2 appeared in 1978. Modula-2: programming language. Modula-2 was designed by Niklaus Wirth.",
    "status": "retired"
   },
   {
@@ -31696,7 +31696,7 @@
     "2001",
     "2002"
    ],
-   "explanation": "OpenGL Shading Language appeared in 2004. OpenGL Shading Language: shading language. OpenGL Shading Language was developed by OpenGL Architecture Review Board."
+   "explanation": "OpenGL Shading Language appeared in 2004. OpenGL Shading Language: shading language."
   },
   {
    "id": "gen-wd-languages-technology-year-miranda-1985",
@@ -31774,7 +31774,7 @@
     "1991",
     "1995"
    ],
-   "explanation": "BETA appeared in 1992. BETA: object-oriented programming language. BETA was developed by Kristen Nygaard."
+   "explanation": "BETA appeared in 1992. BETA: object-oriented programming language."
   },
   {
    "id": "gen-wd-languages-technology-year-clipper-1985",
@@ -31800,7 +31800,7 @@
     "1984",
     "1981"
    ],
-   "explanation": "Occam appeared in 1983. occam: concurrent programming language. Occam was designed by David May. Occam was developed by Inmos."
+   "explanation": "Occam appeared in 1983. occam: concurrent programming language. Occam was designed by David May."
   },
   {
    "id": "gen-wd-languages-technology-year-rpg-1959",
@@ -31813,7 +31813,7 @@
     "1970",
     "1957"
    ],
-   "explanation": "RPG appeared in 1959. RPG: programming language from IBM. RPG was developed by IBM."
+   "explanation": "RPG appeared in 1959. RPG: programming language from IBM."
   },
   {
    "id": "gen-wd-languages-technology-year-bourne-shell-1979",
@@ -31826,7 +31826,7 @@
     "1977",
     "1978"
    ],
-   "explanation": "Bourne shell appeared in 1979. Bourne shell: command line interpreter for operating systems. Bourne shell was developed by Stephen R. Bourne."
+   "explanation": "Bourne shell appeared in 1979. Bourne shell: command line interpreter for operating systems."
   },
   {
    "id": "gen-wd-languages-technology-year-sql-1974",
@@ -31852,7 +31852,7 @@
     "2001",
     "2004"
    ],
-   "explanation": "Clojure appeared in 2007. Clojure: dialect of the Lisp programming language. Clojure was developed by Richard Hickey."
+   "explanation": "Clojure appeared in 2007. Clojure: dialect of the Lisp programming language."
   },
   {
    "id": "gen-wd-languages-technology-year-swift-2014",
@@ -31930,7 +31930,7 @@
     "2012",
     "2014"
    ],
-   "explanation": "Zig appeared in 2015. Zig: programming language. Zig was developed by Andrew Kelley."
+   "explanation": "Zig appeared in 2015. Zig: programming language."
   },
   {
    "id": "gen-wd-languages-technology-year-carbon-2020",
@@ -31943,7 +31943,7 @@
     "1957",
     "2016"
    ],
-   "explanation": "Carbon appeared in 2020. Carbon: programming language. Carbon was developed by Google."
+   "explanation": "Carbon appeared in 2020. Carbon: programming language."
   },
   {
    "id": "gen-wd-languages-technology-year-javascript-1995",
@@ -31969,7 +31969,7 @@
     "2005",
     "2004"
    ],
-   "explanation": "C# appeared in 2001. C#: multi-paradigm (object-oriented) programming language. C# was designed by Mads Torgersen. C# was developed by Microsoft.",
+   "explanation": "C# appeared in 2001. C#: multi-paradigm (object-oriented) programming language. C# was designed by Mads Torgersen.",
    "status": "retired"
   },
   {
@@ -31983,7 +31983,7 @@
     "1995",
     "1999"
    ],
-   "explanation": "Classic Visual Basic appeared in 1991. Classic Visual Basic: legacy programming language by Microsoft. Classic Visual Basic was developed by Microsoft."
+   "explanation": "Classic Visual Basic appeared in 1991. Classic Visual Basic: legacy programming language by Microsoft."
   },
   {
    "id": "gen-wd-languages-technology-year-c-1983",
@@ -31996,7 +31996,7 @@
     "1981",
     "1982"
    ],
-   "explanation": "C++ appeared in 1983. C++: general-purpose programming language. C++ was designed by Bjarne Stroustrup. C++ was developed by Bjarne Stroustrup."
+   "explanation": "C++ appeared in 1983. C++: general-purpose programming language. C++ was designed by Bjarne Stroustrup."
   },
   {
    "id": "gen-wd-languages-technology-year-tex-1978",
@@ -32009,7 +32009,7 @@
     "1972",
     "1970"
    ],
-   "explanation": "TeX appeared in 1978. TeX: typesetting system. TeX was developed by Donald Knuth."
+   "explanation": "TeX appeared in 1978. TeX: typesetting system."
   },
   {
    "id": "gen-wd-languages-technology-dev-xpath-world-wide-web-consortium",
@@ -49992,7 +49992,7 @@
     "1987",
     "1988"
    ],
-   "explanation": "3DO first appeared in 1989. 3DO: home video game console. 3DO Company."
+   "explanation": "3DO first appeared in 1989. 3DO: home video game console."
   },
   {
    "id": "gen-wd-software-technology-year-pubmed-central-2000",
@@ -54448,7 +54448,7 @@
     "1990",
     "1994"
    ],
-   "explanation": "Wireshark first appeared in 1998. Wireshark: network traffic analyzer. Wireshark team."
+   "explanation": "Wireshark first appeared in 1998. Wireshark: network traffic analyzer."
   },
   {
    "id": "gen-wd-software-technology-year-dart-2011",
@@ -54567,7 +54567,7 @@
     "1992",
     "1994"
    ],
-   "explanation": "CVS first appeared in 1990. CVS: historical centralized version control system. CVS Team."
+   "explanation": "CVS first appeared in 1990. CVS: historical centralized version control system."
   },
   {
    "id": "gen-wd-software-technology-year-catia-1977",
@@ -58047,7 +58047,7 @@
     "1997",
     "1995"
    ],
-   "explanation": "Debian first appeared in 1993. Debian: free operating system. Debian Project."
+   "explanation": "Debian first appeared in 1993. Debian: free operating system."
   },
   {
    "id": "gen-wd-software-technology-year-google-keep-2013",

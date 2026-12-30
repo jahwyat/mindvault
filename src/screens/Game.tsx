@@ -45,7 +45,6 @@ export function Game({ start, onFinish, onPlayAgain, onExit, onError, onGift, ca
   const [urgent, setUrgent] = useState(false);
   const [bonusPop, setBonusPop] = useState<{ key: number; amount: number; tier: string | null } | null>(null);
   const [flash, setFlash] = useState<"good" | "bad" | "final" | null>(null);
-  const [reported, setReported] = useState<"open" | "done" | null>(null);
   const [edge, setEdge] = useState(0); // lightning edge-flash key
   const [lightning, setLightning] = useState(0); // consecutive LIGHTNING answers
   const [intro, setIntro] = useState(false);
@@ -197,7 +196,6 @@ export function Game({ start, onFinish, onPlayAgain, onExit, onError, onGift, ca
     setResult(null);
     setFlash(null);
     setBonusPop(null);
-    setReported(null);
     setDeadline(performance.now() + readTimeMs(next.text) + next.timeLimitMs);
     setPhase("reading");
     sfx.whoosh();
@@ -436,7 +434,7 @@ export function Game({ start, onFinish, onPlayAgain, onExit, onError, onGift, ca
                 <button className={`btn ${finished ? "ghost" : "primary"}`} onClick={advance} disabled={phase === "loading"} autoFocus>
                   {finished ? "See results" : `Next: ${formatMoney(nextPrize)}`} <kbd>Enter</kbd>
                 </button>
-                <ReportButton state={reported} onOpen={() => setReported("open")} onReport={(r) => { void api.report(q.id, r); setReported("done"); }} />
+                <ReportButton key={q.id} questionId={q.id} />
               </div>
               {canRate && <RateStars key={q.id} questionId={q.id} current={q.difficulty} />}
             </div>
@@ -456,18 +454,19 @@ export function Game({ start, onFinish, onPlayAgain, onExit, onError, onGift, ca
   );
 }
 
-function ReportButton({ state, onOpen, onReport }: { state: "open" | "done" | null; onOpen: () => void; onReport: (r: string) => void }) {
+export function ReportButton({ questionId }: { questionId: string }) {
+  const [state, setState] = useState<"open" | "done" | null>(null);
   if (state === "done") return <span className="report done">Thanks, noted</span>;
   if (state === "open")
     return (
       <span className="report open">
         {["Too easy", "Too hard", "Wrong answer", "Unclear", "Typo"].map((r) => (
-          <button key={r} className="chip" onClick={() => onReport(r)}>{r}</button>
+          <button key={r} className="chip" onClick={() => { void api.report(questionId, r); setState("done"); }}>{r}</button>
         ))}
       </span>
     );
   return (
-    <button className="report" onClick={onOpen} title="Report a problem with this question">
+    <button className="report" onClick={() => setState("open")} title="Report a problem with this question">
       ⚑ Rate / report
     </button>
   );

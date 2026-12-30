@@ -128,12 +128,13 @@ function SettingsPanel({ profile, muted, onMuted, onProfile, onSignedOut, onClos
                   <span>🛡 Sign out all other devices</span>
                   <span className="muted small">If someone else got in. Change your PIN too.</span>
                 </button>
-                <Blocked />
                 <button className="setting-action" onClick={() => setView("delete")}>
                   <span>🗑 Delete account</span>
                 </button>
               </section>
             )}
+
+            {profile && <Blocked />}
 
             <section className="setting-group about">
               <h4>About</h4>
@@ -329,13 +330,15 @@ function Blocked() {
     api.blocks().then(setList).catch(() => {});
   }, []);
   return (
-    <>
+    <section className="setting-group">
+      <h4>Blocked players</h4>
+      {!list.length && <p className="muted small">You haven't blocked anyone.</p>}
       {list.map((b) => (
         <button key={b.id} className="setting-action" onClick={() => api.unblock(b.id).then(setList).catch(() => {})}>
           <span>Unblock {b.name}</span>
         </button>
       ))}
-    </>
+    </section>
   );
 }
 

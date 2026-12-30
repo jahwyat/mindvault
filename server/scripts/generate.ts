@@ -46,6 +46,8 @@ function load<T>(file: string): T {
   return JSON.parse(readFileSync(join(CONTENT_DIR, "data", file), "utf8")) as T;
 }
 function add(out: Q[], q: Q) {
+  // "The Persian cat cat breed": names that already end in their kind.
+  q.question = q.question.replace(/\b(dog|cat|horse|pony|sheep|cattle|goat|pig|chicken|rabbit) \1\b/gi, "$1");
   if (new Set([q.correct, ...q.incorrect].map((x) => x.toLowerCase())).size !== 4) return; // not enough distinct options
   // No giveaways: the answer can't be in the question, and a name it shares with the question ("…Czech Republic?"
   // → "Czech koruna") must be shared by every wrong answer too.
@@ -116,7 +118,8 @@ function geography(): Q[] {
       id: `gen-geo-continent-${slug(c.name)}`,
       category: "geography",
       difficulty: c.fame === 2 ? 1 : 2,
-      question: `On which continent is ${c.name}?`,
+      // Oceania isn't a continent to everyone, so don't call it one.
+      question: c.continent === "Oceania" ? `Which part of the world is ${c.name} in?` : `On which continent is ${c.name}?`,
       correct: c.continent,
       incorrect: pick(continents, 3, r, (x) => x === c.continent),
       explanation: `${c.name} is in ${c.continent}${c.capital ? `; its capital is ${c.capital}` : ""}.`,

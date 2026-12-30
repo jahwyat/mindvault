@@ -113,7 +113,8 @@ export function openCase(db: DB, profileId: string, caseId: string, free = false
   // Filler for the spinning reel, drawn with the same odds so it looks like the real thing.
   const reel = Array.from({ length: REEL_LENGTH }, (_, i) => {
     if (i === PRIZE_INDEX) return item.id;
-    const p = items.filter((x) => x.rarity === rollRarity());
+    const want = rollRarity(); // one roll per slot, not one per item compared
+    const p = items.filter((x) => x.rarity === want);
     return p[randomInt(0, p.length)].id;
   });
   return { caseId, item, rarity, duplicate, refund: duplicate ? refundFor : 0, reel, prizeIndex: PRIZE_INDEX, shop: shopState(db, profileId) };

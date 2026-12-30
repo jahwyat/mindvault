@@ -1,7 +1,7 @@
 // Co-op room: lobby → shared ladder → results → pick categories → again.
 // One team, one answer: whoever clicks first locks it in for everybody, and everyone sees who did.
 import { useWakeLock } from "../lib/wake.ts";
-import { RateStars } from "./Game.tsx";
+import { RateStars, ReportButton } from "./Game.tsx";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { LADDER, formatMoney, readTimeMs, suspenseMs } from "../../shared/ladder.ts";
@@ -531,6 +531,7 @@ function Play({ state, categories, conn, onLeave, onProfileChanged, canRate }: {
                 ) : (
                   <button className="btn primary" onClick={next} autoFocus>Next: {formatMoney(nextPrize)} <kbd>Enter</kbd></button>
                 )}
+                <ReportButton key={q.id} questionId={q.id} />
               </div>
               {canRate && <RateStars key={q.id} questionId={q.id} current={q.difficulty} />}
             </div>

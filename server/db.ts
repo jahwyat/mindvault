@@ -411,6 +411,10 @@ const MIGRATIONS: string[] = [
   // The owner is flagged by row, not by name: a freed-up name must not inherit the job.
   // (The column is left over from an old sign-in design, so reset it.)
   `UPDATE profiles SET is_admin = (name = 'Jah' COLLATE NOCASE);`,
+  `
+  -- So unblocking can give back the friendship that blocking removed.
+  ALTER TABLE blocks ADD COLUMN was_friends INTEGER NOT NULL DEFAULT 0;
+  `,
 ];
 
 export function openDb(file = process.env.MINDVAULT_DB ?? resolve("data/mindvault.db")): DB {

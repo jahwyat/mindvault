@@ -15,8 +15,9 @@ const setup = () => {
   const make = (n: string) => createProfile(db, n, "4821", "PC").profile.id;
   return { db, josh: make("Zebulon"), amy: make("Amy") };
 };
+const balance = (db: DB, id: string) => (db.prepare("SELECT balance FROM profiles WHERE id = ?").get(id) as { balance: number }).balance;
 const match = (db: DB, id: string, challenger: string, opponent: string, status: string) =>
-  db.prepare("INSERT INTO vs_matches (id, challenger, opponent, categories, questions, status, created_at) VALUES (?, ?, ?, '[]', '[]', ?, 1)").run(id, challenger, opponent, status);
+  db.prepare("INSERT INTO vs_matches (id, challenger, opponent, wager, categories, questions, status, created_at) VALUES (?, ?, ?, 5000, '[]', '[]', ?, 1)").run(id, challenger, opponent, status);
 
 /** Every text cell of every table that mentions any of the needles. */
 const mentions = (db: DB, needles: string[]) =>
@@ -56,13 +57,13 @@ describe("blocking", () => {
     expect(friendsState(db, josh).friends).toEqual([]);
   });
 
-  it("ends the friendship, cancels open challenges and stops new requests either way", () => {
+  it("ends the friendship, refunds open wagers and stops new requests either way", () => {
     const { db, josh, amy } = setup();
     db.prepare("INSERT INTO friends (requester, addressee, status, created_at) VALUES (?, ?, 'accepted', 1)").run(josh, amy);
     match(db, "m1", amy, josh, "pending");
     blockPlayer(db, josh, amy);
     expect(isBlocked(db, amy, josh)).toBe(true);
-    expect(db.prepare("SELECT status FROM vs_matches WHERE id = 'm1'").get()).toMatchObject({ status: "cancelled" });
+    expect(balance(db, amy)).toBe(5000);
     expect(friendsState(db, josh).friends).toEqual([]);
     friendRequest(db, amy, "Zebulon");
     friendRequest(db, josh, "Amy");
@@ -86,7 +87,7 @@ describe("reports", () => {
 });
 
 describe("deleting an account", () => {
-  it("leaves no trace", () => {
+  it("leaves no trace and returns the other player's stake", () => {
     const { db, josh, amy } = setup();
     db.prepare("INSERT INTO categories (id, name, icon, color) VALUES ('c', 'C', 'x', '#000')").run();
     db.prepare("INSERT INTO friends (requester, addressee, status, created_at) VALUES (?, ?, 'accepted', 1)").run(josh, amy);
@@ -106,11 +107,12 @@ describe("deleting an account", () => {
     blockPlayer(db, amy, josh);
     deleteAccount(db, josh);
     expect(mentions(db, [josh, "Zebulon"])).toEqual([]);
+    expect(balance(db, amy)).toBeGreaterThanOrEqual(5000);
     expect(db.prepare("SELECT status, explanation FROM questions WHERE id = 'community-1'").get()).toMatchObject({ status: "retired", explanation: "Because." });
   });
 });
 
-describe("gaming the matches", () => {
+describe("gaming the wagers", () => {
   const answered = (db: DB, matchId: string, who: string) =>
     db.prepare("INSERT INTO vs_answers (match_id, profile_id, idx, question_id, answers, correct_index, opens_at, deadline) VALUES (?, ?, 0, 'q', '[]', 0, 1, 2)").run(matchId, who);
   const status = (db: DB, id: string) => (db.prepare("SELECT status FROM vs_matches WHERE id = ?").get(id) as { status: string }).status;
@@ -122,6 +124,7 @@ describe("gaming the matches", () => {
     answered(db, "played", josh);
     blockPlayer(db, josh, amy);
     expect([status(db, "live"), status(db, "played")]).toEqual(["active", "pending"]);
+    expect(balance(db, josh)).toBe(0);
   });
 
   it("you can't play first and then take the challenge back", () => {

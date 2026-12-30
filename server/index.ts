@@ -18,7 +18,7 @@ import { mysteryDay, mysteryGuess } from "./mystery.ts";
 import { answerTrail, joinTrail, scratchTrail, setOut, towTrail, trailView } from "./trail.ts";
 import { mySubmissions, submitQuestion } from "./submissions.ts";
 import { friendRemove, friendRequest, friendRespond, friendsState } from "./friends.ts";
-import { answer, cancel, challenge, getMatch, listMatches, nextQuestion, respond } from "./vs.ts";
+import { answer, cancel, challenge, getMatch, listMatches, nextQuestion, respond, vsInbox } from "./vs.ts";
 import type { QuestionDraft } from "../shared/submissions.ts";
 import { isLifeline } from "../shared/lifelines.ts";
 import type { Slot } from "../shared/cosmetics.ts";
@@ -85,6 +85,14 @@ app.addHook("onRequest", async (req, reply) => {
   if (req.method !== "GET" && req.method !== "HEAD") limit(req, "write", 900);
   else if (req.url.startsWith("/api/")) limit(req, "read", 3000);
   if (req.protocol === "https") reply.header("strict-transport-security", "max-age=15552000");
+});
+
+const fromApp = (req: FastifyRequest) => !!req.headers.origin && APP_ORIGINS.has(req.headers.origin);
+// The app has no wagers, so its menu badge mustn't count them.
+app.addHook("preSerialization", async (req, _reply, body: any) => {
+  const p = body?.inbox ? body : body?.profile;
+  if (p?.inbox && fromApp(req)) p.inbox.vs = vsInbox(db, p.id, true);
+  return body;
 });
 
 app.setErrorHandler((err, _req, reply) => {
@@ -339,12 +347,12 @@ app.post<{ Body: { name?: string; id?: string } }>("/api/friends/request", async
 });
 app.post<{ Body: { id?: string; accept?: boolean } }>("/api/friends/respond", async (req) => friendRespond(db, auth(req), String(req.body?.id ?? ""), req.body?.accept === true));
 app.delete<{ Params: { id: string } }>("/api/friends/:id", async (req) => friendRemove(db, auth(req), req.params.id));
-app.get("/api/vs", async (req) => listMatches(db, auth(req)));
+app.get("/api/vs", async (req) => listMatches(db, auth(req), fromApp(req)));
 app.get<{ Params: { id: string } }>("/api/vs/:id", async (req) => getMatch(db, auth(req), req.params.id));
-app.post<{ Body: { opponent?: string; categories?: string[] } }>("/api/vs", async (req) => {
+app.post<{ Body: { opponent?: string; wager?: number; categories?: string[] } }>("/api/vs", async (req) => {
   const id = auth(req);
   limit(req, "vs-challenge", 60);
-  return challenge(db, source, id, String(req.body?.opponent ?? ""), req.body?.categories ?? []);
+  return challenge(db, source, id, String(req.body?.opponent ?? ""), Number(req.body?.wager ?? 0), req.body?.categories ?? [], fromApp(req));
 });
 app.post<{ Params: { id: string }; Body: { accept?: boolean } }>("/api/vs/:id/respond", async (req) => respond(db, auth(req), req.params.id, req.body?.accept === true));
 app.post<{ Params: { id: string } }>("/api/vs/:id/cancel", async (req) => cancel(db, auth(req), req.params.id));

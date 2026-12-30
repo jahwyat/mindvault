@@ -6,7 +6,7 @@ workflows:
     environment: { node: 24, xcode: latest }
     scripts:
       - npm ci
-      - npm run build && npx cap sync ios
+      - VITE_APP=1 npm run build && npx cap sync ios
       - xcodebuild -project ios/App/App.xcodeproj -scheme App -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO build
   ios-testflight:
     name: iPhone app to TestFlight
@@ -18,7 +18,7 @@ workflows:
       ios_signing: { distribution_type: app_store, bundle_identifier: mindvault.lol }
     scripts:
       - npm ci
-      - npm run build && npx cap sync ios
+      - VITE_APP=1 npm run build && npx cap sync ios
       - cd ios/App && agvtool new-version -all $BUILD_NUMBER
       - xcode-project use-profiles
       - xcode-project build-ipa --project ios/App/App.xcodeproj --scheme App

@@ -8,8 +8,12 @@ import { api } from "../lib/api.ts";
 import { sfx } from "../lib/audio.ts";
 import { burst } from "../lib/confetti.ts";
 import { useKeys } from "../lib/hooks.ts";
+import { isApp } from "../lib/native.ts";
 import { Avatar, Name, Title } from "../components/Cosmetics.tsx";
 import { Friends } from "./Friends.tsx";
+
+// Website only. VITE_APP is set on app builds, so the wager screens aren't in them at all.
+const WAGERS = !import.meta.env.VITE_APP && !isApp;
 
 export type SocialTab = "coop" | "vs" | "friends";
 
@@ -91,7 +95,7 @@ export function Social({ profile, selected, onEnterRoom, tab, onTab, onPlay, onB
               <span className="social-card-icon" aria-hidden>⚔️</span>
               <div>
                 <h3>Head-to-head {waiting ? <span className="tab-badge">{waiting}</span> : null}</h3>
-                <p>Same 10 questions, points for speed. Play on your own time; the winner earns cash.</p>
+                <p>Same 10 questions, points for speed. Play on your own time{WAGERS ? ", and wager if you dare" : "; the winner earns cash"}.</p>
               </div>
             </header>
             <VsTab
@@ -112,10 +116,11 @@ export function Social({ profile, selected, onEnterRoom, tab, onTab, onPlay, onB
         createPortal(
           <ChallengeDialog
             them={challenging}
+            balance={profile.balance}
             onClose={() => setChallenging(null)}
-            onSend={() =>
+            onSend={(wager) =>
               act(
-                () => api.vsChallenge(challenging.id, []),
+                () => api.vsChallenge(challenging.id, wager, []),
                 (m) => {
                   setChallenging(null);
                   onPlay(m.id);
@@ -278,18 +283,52 @@ function Compare({ me, mine, friend, onClose, onChallenge }: { me: Profile; mine
   );
 }
 
-function ChallengeDialog({ them, onClose, onSend }: { them: PlayerCard; onClose: () => void; onSend: () => void }) {
+function ChallengeDialog({ them, balance, onClose, onSend }: { them: PlayerCard; balance: number; onClose: () => void; onSend: (wager: number) => void }) {
+  const [mode, setMode] = useState<"regular" | "wager">("regular");
+  const [amount, setAmount] = useState(50_000);
   useKeys((k) => (k === "escape" ? (onClose(), true) : undefined), []);
+  const tooMuch = mode === "wager" && amount > balance;
   return (
     <div className="case-modal" role="dialog" aria-label="Challenge" onClick={onClose}>
       <div className="challenge" onClick={(e) => e.stopPropagation()}>
         <h2>⚔️ Challenge {them.name}</h2>
         <p className="muted small">10 questions, easy to hard. Right answers score 500 points plus up to 500 more for speed. You each play whenever you like; higher score wins.</p>
-        <p className="muted small">
-          The winner gets {formatMoney(VS_PRIZE_PER_CORRECT)} for each question they got right, up to {formatMoney(VS_PRIZE_DAILY_CAP)} a day.
-        </p>
+        {WAGERS && <div className="mode-pick">
+          <button className={`mode ${mode === "regular" ? "on" : ""}`} onClick={() => setMode("regular")}>
+            <b>Regular</b>
+            <span>Winner earns a prize</span>
+          </button>
+          <button className={`mode ${mode === "wager" ? "on" : ""}`} onClick={() => setMode("wager")}>
+            <b>💰 Wager</b>
+            <span>Winner takes the pot</span>
+          </button>
+        </div>}
+        {mode === "regular" && (
+          <p className="muted small">
+            The winner gets {formatMoney(VS_PRIZE_PER_CORRECT)} for each question they got right, up to {formatMoney(VS_PRIZE_DAILY_CAP)} a day.
+          </p>
+        )}
+        {WAGERS && mode === "wager" && (
+          <div className="wager">
+            <div className="wager-presets">
+              {[10_000, 25_000, 50_000, 100_000, 250_000].map((v) => (
+                <button key={v} className={`chip ${amount === v ? "on" : ""}`} onClick={() => setAmount(v)} disabled={v > balance}>
+                  {formatMoneyShort(v)}
+                </button>
+              ))}
+            </div>
+            <label className="wager-custom">
+              <span>$</span>
+              <input type="number" min={1000} step={1000} value={amount} onChange={(e) => setAmount(Math.max(0, Math.floor(Number(e.target.value))))} />
+            </label>
+            <p className="muted small">
+              You both put in {formatMoney(amount)}; the winner takes {formatMoney(amount * 2)}. A tie or a decline gives everyone their money back. Your balance: {formatMoney(balance)}.
+            </p>
+            {tooMuch && <p className="error small">That's more than your balance.</p>}
+          </div>
+        )}
         <div className="unbox-actions">
-          <button className="btn play" onClick={onSend}>
+          <button className="btn play" disabled={tooMuch || (mode === "wager" && amount < 1000)} onClick={() => onSend(mode === "wager" ? amount : 0)}>
             Send & play my 10
           </button>
           <button className="btn ghost" onClick={onClose}>Cancel</button>
@@ -352,10 +391,11 @@ function VsTab({
 
 function MatchCard({ m, open, onToggle, onRespond, onCancel, onPlay }: { m: VsMatch; open: boolean; onToggle: () => void; onRespond: (id: string, ok: boolean) => void; onCancel: (id: string) => void; onPlay: (id: string) => void }) {
   const them = m.them.player.name;
+  const stake = !WAGERS ? null : m.wager ? <span className="wager-chip">💰 {formatMoneyShort(m.wager)}</span> : <span className="wager-chip plain">Regular</span>;
   let status: React.ReactNode;
   let actions: React.ReactNode = null;
   if (m.status === "pending" && m.challenged) {
-    status = <>{them} challenged you!</>;
+    status = <>{them} challenged you{m.wager ? ` for ${formatMoney(m.wager)}` : ""}!</>;
     actions = (
       <>
         <button className="btn small play" onClick={() => onRespond(m.id, true)}>Accept & play</button>
@@ -378,16 +418,18 @@ function MatchCard({ m, open, onToggle, onRespond, onCancel, onPlay }: { m: VsMa
     status = (
       <>
         {head} · {m.you.points.toLocaleString()} – {m.them.points.toLocaleString()}
+        {m.wager ? <b className={`vs-payout ${m.winner}`}> {m.winner === "you" ? `+${formatMoney(m.payout)}` : m.winner === "tie" ? "refunded" : `−${formatMoney(m.wager)}`}</b> : null}
         {m.prize > 0 && <b className="vs-payout you"> +{formatMoney(m.prize)}</b>}
       </>
     );
     actions = <button className="btn small ghost" onClick={onToggle}>{open ? "Hide" : "Details"}</button>;
-  } else status = <>{m.status === "declined" ? `${m.challenged ? "You" : them} declined` : "Cancelled"}</>;
+  } else status = <>{m.status === "declined" ? `${m.challenged ? "You" : them} declined` : "Cancelled"}{m.wager ? " · refunded" : ""}</>;
 
   return (
     <div className={`match ${m.status} ${m.winner ?? ""}`}>
       <div className="match-top">
         <Who p={m.them.player} />
+        {stake}
       </div>
       <div className="match-status">{status}</div>
       {actions && <div className="social-actions">{actions}</div>}
@@ -414,7 +456,7 @@ function MatchCard({ m, open, onToggle, onRespond, onCancel, onPlay }: { m: VsMa
 export function celebrateResult(m: VsMatch) {
   if (m.status === "done" && m.winner === "you") {
     sfx.fanfare();
-    burst(m.prize ? 2.4 : 1.4, m.prize > 0);
+    burst(m.wager || m.prize ? 2.4 : 1.4, !!(m.wager || m.prize));
   }
 }
 
@@ -472,8 +514,9 @@ export function FriendsDrawer({ profile, onClose, onPlay }: { profile: Profile; 
       {challenging && (
         <ChallengeDialog
           them={challenging}
+          balance={profile.balance}
           onClose={() => setChallenging(null)}
-          onSend={() => act(() => api.vsChallenge(challenging.id, []), (m) => (setChallenging(null), onClose(), onPlay(m.id)))}
+          onSend={(wager) => act(() => api.vsChallenge(challenging.id, wager, []), (m) => (setChallenging(null), onClose(), onPlay(m.id)))}
         />
       )}
     </>,

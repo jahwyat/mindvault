@@ -4,7 +4,7 @@ import { openDb } from "./db.ts";
 import { friendRequest, friendRespond, friendsState } from "./friends.ts";
 import { createProfile, getProfile } from "./profiles.ts";
 import { SqliteQuestionSource } from "./questions.ts";
-import { answer, cancel, challenge, listMatches, nextQuestion, respond } from "./vs.ts";
+import { answer, cancel, challenge, listMatches, nextQuestion, respond, vsInbox } from "./vs.ts";
 
 afterEach(() => vi.useRealTimers());
 
@@ -63,13 +63,13 @@ describe("VS", () => {
 
   it("only friends can be challenged", () => {
     const s = setup();
-    expect(err(() => challenge(s.db, s.source, s.josh, s.henry, []))).toMatch(/only challenge friends/);
+    expect(err(() => challenge(s.db, s.source, s.josh, s.henry, 0, []))).toMatch(/only challenge friends/);
   });
 
   it("the winner earns $50K per correct answer and the loser loses nothing", () => {
     const s = setup();
     friends(s);
-    const m = challenge(s.db, s.source, s.josh, s.henry, []);
+    const m = challenge(s.db, s.source, s.josh, s.henry, 0, []);
     expect(err(() => nextQuestion(s.db, s.source, s.henry, m.id))).toMatch(/Accept the challenge first/);
     respond(s.db, s.henry, m.id, true);
     const joshPts = play(s, s.josh, m.id, 1_000);
@@ -89,7 +89,7 @@ describe("VS", () => {
     const s = setup();
     friends(s);
     const win = () => {
-      const m = challenge(s.db, s.source, s.josh, s.henry, []);
+      const m = challenge(s.db, s.source, s.josh, s.henry, 0, []);
       respond(s.db, s.henry, m.id, true);
       play(s, s.josh, m.id, 1_000);
       play(s, s.henry, m.id, 1_000, false);
@@ -103,7 +103,7 @@ describe("VS", () => {
   it("the other score stays hidden until both have played", () => {
     const s = setup();
     friends(s);
-    const m = challenge(s.db, s.source, s.josh, s.henry, []);
+    const m = challenge(s.db, s.source, s.josh, s.henry, 0, []);
     respond(s.db, s.henry, m.id, true);
     play(s, s.josh, m.id, 2_000);
     const henrysView = listMatches(s.db, s.henry)[0];
@@ -115,16 +115,31 @@ describe("VS", () => {
   it("declined and cancelled challenges pay nobody", () => {
     const s = setup();
     friends(s);
-    respond(s.db, s.henry, challenge(s.db, s.source, s.josh, s.henry, []).id, false);
-    cancel(s.db, s.josh, challenge(s.db, s.source, s.josh, s.henry, []).id);
+    respond(s.db, s.henry, challenge(s.db, s.source, s.josh, s.henry, 0, []).id, false);
+    cancel(s.db, s.josh, challenge(s.db, s.source, s.josh, s.henry, 0, []).id);
     expect(listMatches(s.db, s.josh).map((m) => m.status).sort()).toEqual(["cancelled", "declined"]);
     expect(getProfile(s.db, s.josh)!.balance).toBe(100_000);
+  });
+
+  it("website wagers pay the pot and no prize; the app never sends or sees them", () => {
+    const s = setup();
+    friends(s);
+    expect(challenge(s.db, s.source, s.josh, s.henry, 50_000, [], true).wager).toBe(0);
+    const m = challenge(s.db, s.source, s.josh, s.henry, 50_000, []);
+    expect(listMatches(s.db, s.henry, true).map((x) => x.wager)).toEqual([0]);
+    expect([vsInbox(s.db, s.henry), vsInbox(s.db, s.henry, true)]).toEqual([2, 1]);
+    respond(s.db, s.henry, m.id, true);
+    play(s, s.josh, m.id, 1_000);
+    play(s, s.henry, m.id, 1_000, false);
+    const done = listMatches(s.db, s.josh).find((x) => x.id === m.id)!;
+    expect([done.payout, done.prize]).toEqual([100_000, 0]);
+    expect(getProfile(s.db, s.josh)!.balance).toBe(150_000);
   });
 
   it("if only one player finishes before it expires, they win by forfeit", () => {
     const s = setup();
     friends(s);
-    const m = challenge(s.db, s.source, s.josh, s.henry, []);
+    const m = challenge(s.db, s.source, s.josh, s.henry, 0, []);
     respond(s.db, s.henry, m.id, true);
     play(s, s.josh, m.id, 3_000);
     vi.setSystemTime(new Date(Date.now() + VS_EXPIRY_MS + 1000));

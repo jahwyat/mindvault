@@ -1,4 +1,4 @@
-// Friends and 1v1 VS matches (the winner earns a prize; nobody stakes anything). Wire types shared by client and server.
+// Friends and 1v1 VS matches (wagers are website only). Wire types shared by client and server.
 import type { Equipped } from "./cosmetics.ts";
 import type { QuestionView } from "./types.ts";
 
@@ -7,7 +7,7 @@ export const VS_TIME_MS = 20_000;
 /** Correct answers score this much, plus up to the same again for speed. */
 export const VS_BASE_POINTS = 500;
 export const VS_EXPIRY_MS = 3 * 86_400_000;
-/** The winner gets this for each question they got right, up to the cap in any 24 hours. */
+/** Regular matches: the winner gets this for each question they got right, up to the cap in any 24 hours. */
 export const VS_PRIZE_PER_CORRECT = 50_000;
 export const VS_PRIZE_DAILY_CAP = 1_500_000;
 
@@ -59,6 +59,7 @@ export interface VsSide {
 export interface VsMatch {
   id: string;
   status: VsStatus;
+  wager: number;
   categories: string[];
   createdAt: number;
   expiresAt: number;
@@ -67,7 +68,9 @@ export interface VsMatch {
   /** You were challenged (and can accept/decline while pending). */
   challenged: boolean;
   winner: "you" | "them" | "tie" | null;
-  /** Money you won, once done. */
+  /** Your result in money (+pot, -stake, 0) once done. */
+  payout: number;
+  /** Winner's prize from a regular match, if you won it. */
   prize: number;
 }
 
